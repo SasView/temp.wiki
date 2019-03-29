@@ -1,0 +1,24 @@
+
+= Work Plan for Code Camp IV =
+The primary work plan consists of the tickets that the team have [#TicketsMarkedCriticalorBlockerforRelease4.0 marked as blocker or critical for release] and [#SESANSIntegrationTickets SESANS sub-project tasks].
+
+Once all the [#TicketsMarkedCriticalorBlockerforRelease4.0 critical/blocker tickets] have been addressed, [#OtherTicketsforRelease4.0 other issues] can be looked at.
+
+As tickets are closed or updated during the Code Camp they will appear on the [wiki:CodeCampIV/Planning/WorkDone work done list].
+
+
+== Tickets Marked Critical or Blocker for Release 4.0 ==
+
+[[TicketQuery(priority=blocker|critical&status!=closed&milestone=SasView 4.0.0,format=table,order=priority,col=summary|owner|reporter|workpackage)]]
+
+
+== SESANS Integration Tickets Progress: ==
+Progress: http://sasview.org/wiki/SESANS%20Analysis
+[[TicketQuery(workpackage=SESANS Integration,format=table,order=priority,col=summary|owner|reporter|workpackage)]]
+
+
+== Other Tickets for Release 4.0 ==
+
+[[TicketQuery(priority!=blocker|critical&status!=closed&milestone=SasView 4.0.0,format=table,order=priority,col=summary|owner|reporter|workpackage)]]
+
+

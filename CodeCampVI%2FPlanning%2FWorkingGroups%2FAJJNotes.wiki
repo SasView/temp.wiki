@@ -1,0 +1,16 @@
+= Tickets =
+
+== Owned Tickets ==
+[[TicketQuery(status!=closed&owner=ajj,format=table,order=priority,col=summary|owner|reporter|workpackage)]]
+
+
+== Tickets Closed at Code Camp ==
+[[TicketQuery(status=closed&owner=ajj&time=2017-03-31..2017-04-15&or&status=closed&owner=ajj&changetime=2017-03-31..2017-04-15&desc=1,format=table,col=resolution|summary|owner|reporter)]]
+
+
+== Reported Tickets ==
+
+[[TicketQuery(status!=closed&reporter=ajj,format=table,order=priority,col=summary|owner|reporter|workpackage)]]
+
+
+= Notes =

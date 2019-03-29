@@ -1,0 +1,30 @@
+= !SasView Code Camp VI =
+
+== Introduction ==
+The sixth !SasView Code Camp was held at the [http://www.esrf.eu ESRF] and the [http://www.ill.eu Institut Laue Langevin (ILL)] in Grenoble, France from 4th to 11th April 2017.
+
+Local arrangements were made by Miguel Gonzales with details on the [wiki:CodeCampVI/Planning planning page].
+
+== Initial Goals ==
+
+
+
+== Participants ==
+
+== Progress and Outcomes ==
+
+=== Code Stats ===
+
+
+== Next Steps ==
+
+
+== Photos ==
+
+[https://www.flickr.com/photos/andrewjjackson/albums/72157678996673014 All photos from the code camp on Flickr]
+
+== Ticket Summary ==
+
+
+=== Tickets Closed ===
+[[TicketQuery(changetime=2017-04-03..2017-04-11&status=closed,group=milestone,desc=1,format=table,col=resolution|summary|owner|reporter)]]

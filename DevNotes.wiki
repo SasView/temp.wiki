@@ -1,0 +1,8 @@
+comment on [https://docs.google.com/forms/d/1vq0kv8UxmQ0G3WHP7vAttU3ghDvT5ALFhF9N9_sihDM/edit SasView 5.0 feedback form] to go to sas2018 !SasView user meeting attendees.
+
+= Developer Documentation =
+ * [https://www.google.com/calendar/embed?src=sansdanse%40gmail.com meeting calendar]
+ * [wiki:DevNotes/DevGuide Developer Guides and API]
+ * [wiki:DevNotes/Processeses Admin Processes and Procedure Notes]
+ * [wiki:DevNotes/Projects Active Project Pages]
+ * [wiki:DevNotes/Obsolete Historical Archive of Obsolete Pages]

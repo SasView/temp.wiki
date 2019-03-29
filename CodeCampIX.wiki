@@ -1,0 +1,268 @@
+= Code Camp IX  =
+
+The ninth !SasView Code Camp was be held in Grenoble, France starting March 25th 2019.  
+
+Planning details are on the [wiki:CodeCampIX/Planning Planning Page]
+
+== Photos ==
+All the photos from the code camp can be found on Flickr here: [https://www.flickr.com/photos/andrewjjackson/albums/72157707782093654 SasView Code Camp IX]
+
+
+== !Workgroups/Work topics ==
+The following is a list of proposed areas pulled from current tickets, work packages, and recent discussions and feedback on major areas of interest. Should you have requests please let the management team know!  These can serve as a starting point for organizing the workflow at Code Camp but the participants ultimately will decide what they can/desire to contribute. In that vein, here there is a list of suggestions and you should look at the work and decide where your talents are best employed if you don't already have a specific project you came to work on.
+
+||= Topic =||= Owner =||= Participants =||= Relevant Tickets etc =||
+|| Sasview 5.0 Package (check and close tickets, fix bugs, etc) || Piotr Rozyczko  || Piotr, Miguel, Washington, Breßler, Heenan, Ford || [http://trac.sasview.org/query?status=accepted&status=assigned&status=new&status=reopened&milestone=SasView+5.0.0&col=id&group=milestone&col=summary&col=status&col=type&col=priority&col=owner&order=priority 5.0 Ticket] ||
+|| Models Package (new, check, fix, docs etc) || Paul Butler || Paul, Miguel, Honecker, Dresen, Liu, Li, Cheng, Ford || [http://trac.sasview.org/query?status=accepted&status=assigned&status=new&status=reopened&workpackage=SasModels+New+Model&workpackage=SasModels+Model+Issues&group=workpackage&col=id&col=summary&col=status&col=type&col=priority&col=milestone&col=owner&report=12&order=milestone Model Tickets] ||
+|| Beta Approximation Package || Richard Heenan || Liu, Heenan, Ford || [http://trac.sasview.org/query?status=accepted&status=assigned&status=new&status=reopened&workpackage=Beta+Approximation+Project&group=workpackage&col=id&col=summary&col=status&col=type&col=priority&col=milestone&col=owner&report=12&order=milestone Beta Approximation Project Tickets] ||
+|| Tutorials & Documentation Package || Steve King || Steve, Paul B. || [http://trac.sasview.org/query?status=accepted&status=assigned&status=new&status=reopened&workpackage=SasView+Documentation&group=workpackage&col=id&col=summary&col=status&col=type&col=priority&col=milestone&col=owner&report=12&order=milestone Documentation Tickets] ||
+|| McSAS integration package || Ingo Breßler || Breßler, (Pauw) || [http://trac.sasview.org/query?status=accepted&status=assigned&status=new&status=reopened&workpackage=McSAS+Integration+Project&group=workpackage&col=id&col=summary&col=status&col=type&col=priority&col=milestone&col=owner&report=12&order=milestone McSAS tickets] ||
+|| !SasView Publication Database Package || Jeff Krzywon || Krzywon(remotely) || #483 ||
+|| Magnetic Scattering/pol beam Package ||  || Honecker, Dresen, (Maranville) || [wiki:CodeCampIX/MagenticSANS Magnetic SANS] ||
+|| !SysAdmin Package (FIX mail archive, move to new DANSE machine, fix twitter and slack feeds, Trac->!GitHub migration, etc) || Andrew Jackson || Jackson, Wojciech, Snow || [http://trac.sasview.org/query?status=accepted&status=assigned&status=new&status=reopened&workpackage=Support+Infrastructure&group=workpackage&col=id&col=summary&col=status&col=type&col=priority&col=milestone&col=owner&report=12&order=priority Support Infrastructure Tickets] ||
+|| Bug Fixing SPRINT? ||  || EVERYONE? || [http://trac.sasview.org/query?status=accepted&status=assigned&status=new&status=reopened&workpackage=SasView+Bug+Fixing&group=workpackage&col=id&col=summary&col=status&col=type&col=priority&col=milestone&col=owner&report=12&order=priority Bug Tickets] ||
+
+
+== Work Done ==
+'''Tickets Created and Addressed During the Code Camp'''
+[[TicketQuery(time=2019-03-23..2019-04-01&or&changetime=2019-03-23..2019-04-01&group=milestone,desc=1,format=table,col=resolution|summary|owner|reporter)]]
+
+== !SasView 5.0 Developer Tools Links ==
+FOR 5.0 GUI work ONLY:
+ * JIRA : [https://jira.esss.lu.se/secure/RapidBoard.jspa?rapidView=692&quickFilter=2252]
+ * Conda setup for 5.0: http://trac.sasview.org/wiki/DevNotes/DevGuide/CondaDevSetup5.0]
+
+OTHERWISE:
+ * Conda setup 4.0 http://trac.sasview.org/wiki/DevNotes/DevGuide/CondaDevSetup4.x
+
+AND:
+ * Jenkins: https://jenkins.esss.dk/sasview-beta/
+ * Github: https://github.com/sasview
+ * Trac: http://trac.sasview.org
+
+== Agenda (tentative) ==
+{{{#!td colspan=2 align=center
+
+=== Monday March 25th ===
+}}}
+|-
+{{{#!td
+
+ * 09:00 Arrival at ESRF/ILL site
+ * 09:15 Introduction to the site and computer setup
+ * 10:00 Code Camp Plan Discussion
+ * 11:00 Split
+   * New developer orientation
+   * Regulars - start working
+ * 12:15 Lunch
+ * 13:30 Split
+   * New developer orientation
+   * Regulars - work
+ * 15:30 work
+}}}
+{{{#!td
+
+ * Site entrance
+ * MD-1-21 (ESRF ring)
+ * MD-1-21 (ESRF ring)
+ * Room/building split
+ * SB-401 (Science Building)
+ * MD-1-21 (ESRF ring)
+ * Cafeteria
+ * Room/building split
+ * SB-401 (Science Building)
+ * MD-1-21 (ESRF ring)
+ * MD-1-21 (ESRF ring)
+
+}}}
+|- 
+{{{#!td colspan=2 align=center
+
+=== Tuesday March 26th ===
+}}}
+|-
+{{{#!td
+
+ * 9:00 Arrival at ESRF/ILL site
+ * 9:05 Daily issues discussion
+ * 9:15 start work
+ * 12:00 Lunch
+ * 13:00 Work
+ * 15:00 Split
+   * Work
+   * [wiki:CodeCampIX/BreakOut1 Discussion I:] From Roadmap - Next sasmodels enhancements discussion (reparametrize models, other structure factors, scatter 2D modeling, 1D oriented data, etc); New item - computational speeds - benchmarking, exploring integration options, etc
+ * 17:30 Work?
+
+}}}
+{{{#!td
+
+ * MD-1-21 (ESRF ring)
+ * MD-1-21 (ESRF ring)
+ * MD-1-21 (ESRF ring)
+ * Cafeteria
+ * MD-1-21 (ESRF ring)
+ * Room/building split
+  * MD-1-21 (ESRF ring)
+  * SB-31 (Science Building) - TENTATIVE -- WATCH FOR CHANGES
+ * MD-1-21 (ESRF ring)
+
+}}}
+|-
+{{{#!td colspan=2 align=center
+
+=== Wednesday March 27th ===
+}}}
+|-
+{{{#!td
+
+ * 9:00 Arrival at ESRF/ILL site - start Work
+ * 9:05 Daily issues discussion
+ * 9:15 start work
+ * 12:15 Lunch
+ * 13:30 Split
+   * Work
+   * [wiki:CodeCampIX/TOFResolution TOF resolution] : How to calculate/represent TOF resolution
+  * 15:30 Work
+
+}}}
+{{{#!td
+
+ * MD-1-21 (ESRF ring)
+ * MD-1-21 (ESRF ring)
+ * MD-1-21 (ESRF ring)
+ * Cafeteria
+ * Room/building split
+ * MD-1-21 (ESRF ring)
+ * SB-401 (Science Building)
+ * MD-1-21 (ESRF ring)
+
+}}}
+|-
+{{{#!td colspan=2 align=center
+
+=== Thursday March 28th ===
+}}}
+|-
+{{{#!td
+
+ * 09:00 Arrival at ESRF/ILL site
+ * 9:05 Daily issues discussion
+ * 9:15 start work
+ * 12:15 Lunch
+ * 13:30 **BUG FIXING SPRINT**
+ * 20:00 Steak Night (tenative)
+
+}}}
+{{{#!td
+
+ * MD-1-21 (ESRF ring)
+ * MD-1-21 (ESRF ring)
+ * MD-1-21 (ESRF ring)
+ * Cafeteria
+ * MD-1-21 (ESRF ring)
+ * TBA
+
+}}}
+|-
+{{{#!td colspan=2 align=center
+
+=== Friday March 29th ===
+}}}
+|-
+{{{#!td
+
+ * 9:00 Arrival at ESRF/ILL site - start Work
+ * 9:05 Daily issues discussion
+ * 9:15 start work
+ * 12:15 Lunch
+ * 13:30 [wiki:CodeCampIX/RoadmapDiscuss **General Discussion**]
+   * From Roadmap: expanding and engaging a broader community
+   * Roadmap assessment and updates
+ * 15:30 work
+
+}}}
+{{{#!td
+
+ * MD-1-21 (ESRF ring)
+ * MD-1-21 (ESRF ring)
+ * MD-1-21 (ESRF ring)
+ * Cafeteria
+ * MD-1-21 (ESRF ring)
+ * MD-1-21 (ESRF ring)
+ * MD-1-21 (ESRF ring)
+ * MD-1-21 (ESRF ring)
+
+}}}
+|-
+{{{#!td colspan=2 align=center
+
+=== Saturday March 30th ===
+}}}
+|-
+{{{#!td
+
+ * 9:00 Arrival at ESRF/ILL site - start Work
+ * 9:05 Daily issues discussion
+ * 9:15 start work
+ * 12:15 Lunch
+ * 13:30 **BUG FIXING SPRINT**
+ * 20:00 Pizza night(tentative)
+
+}}}
+{{{#!td
+
+ * MD-1-21 (ESRF ring)
+ * MD-1-21 (ESRF ring)
+ * MD-1-21 (ESRF ring)
+ * TBA
+ * MD-1-21 (ESRF ring)
+ * Pizzeria
+
+}}}
+|-
+{{{#!td colspan=2 align=center
+
+=== Sunday March 31st ===
+}}}
+|-
+{{{#!td
+
+ * 9:00 Arrival at ESRF/ILL site - start Work
+ * 9:05 Daily issues discussion
+ * 9:15 start work
+ * 12:15 TBA
+ * 13:30 FINAL SPRINT
+
+}}}
+{{{#!td
+
+ * MD-1-21 (ESRF ring)
+ * MD-1-21 (ESRF ring)
+ * MD-1-21 (ESRF ring)
+ * Cafeteria if open
+ * MD-1-21 (ESRF ring)
+
+}}}
+
+
+
+== Participants (current list) ==
+||= Participant =|| Affiliation || Arrival || Departure || Hotel || Notes ||
+|| Paul Butler || NIST || 2019-03-23 || 2019-04-01 || Europole booked || Arrive Geneva (GVA) Sat morning return from GVA Monday noon.  Will return for simSAS but NOT staying for Mantid ||
+|| Andrew Jackson || ESS || 2019-03-23 ||  || AirBnB booked || Staying for Mantid and simSAS ||
+|| Wojtek Potrzebowski || ESS || 2019-03-24 || 2019-03-31 || Europole booked || coming late on 24th ||
+|| Piotr Rozyczko || ESS || 2019-03-24 || 2019-03-31 || Europole booked || ||
+|| Ricardo Ferraz Leal || ORNL || 2019-03-24 || 2019-04-08 || Airbnb || Staying for Mantid. Traveling to Paris then TGV to Grenoble. ||
+|| Steve King || ISIS || 2019-03-24 || 2019-04-05 || Europole to Apr 1, then Le Grand || Arrive BA358 16:00 LYS. Depart 17:35 Fri 5; staying for Mantid but ''not'' simSAS ||
+|| Richard Heenan || ISIS || 2019-03-24 || 2019-03-31 || Europole || Arrive BA358 16:00 LYS. Depart 17:35 Sun 31 ||
+|| Adam Washington || ISIS || 2019-03-24 || 2019-04-05 || Europole || Arrive BA358 16:00 LYS. Depart 17:35 Sun 31 ||
+|| Tianfu Li || CARR || 2019-03-24 || 2019-04-06 || Europole booked || awaiting VISA ||
+|| Dongfeng Chen || CARR || 2019-03-24 || 2019-04-06 || Europole booked || awaiting VISA ||
+|| Yun Liu || NIST || 2019-03-24 || 2019-03-28 || Europole booked || ||
+|| Miguel A. Gonzalez || ILL || 2019-03-25 || 2019-03-31  || Local ||  ||
+|| Ingo Breßler || BAM || 2019-03-24 || 2019-03-30 || Europole || all booked ||
+|| Dirk Honecker || ILL || 2019-03-25 || 2019-03-31  || Local ||  ||
+|| Dominique Dresen || U. Cologne || 2019-03-27 || 2019-03-31 || || ||
+|| Rachel Ford || Caltech || || || Europole || ||
+
+

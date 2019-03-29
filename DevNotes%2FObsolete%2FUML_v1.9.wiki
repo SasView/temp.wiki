@@ -1,0 +1,17 @@
+= UML diagrams for !SansView version 1.9.1 =
+
+[http://danse.chem.utk.edu/diagrams.html Old UML Diagrams showing external and internal class dependencies] - circa !SansView 1
+
+Direct link to PDFs below:
+
+- [https://github.com/SasView/documents/blob/master/Development/Old_UML_Stuff/SansviewGeneralOverview.pdf General overview of SansView]
+- [https://github.com/SasView/documents/blob/master/Development/Old_UML_Stuff/GuiframeOverview.pdf Guiframe Overview]
+- [https://github.com/SasView/documents/blob/master/Development/Old_UML_Stuff/GuiframePerspectivesModules.pdf Guiframe "local perspectives" modules]
+- [https://github.com/SasView/documents/blob/master/Development/Old_UML_Stuff/SansviewFittingAndTestPerspective.pdf SansView Fitting and Test Perspective]
+- [https://github.com/SasView/documents/blob/master/Development/Old_UML_Stuff/CalculatorCalculatorView.pdf Calculator and Calculator View]
+- [https://github.com/SasView/documents/blob/master/Development/Old_UML_Stuff/InvariantAndInvariantview.pdf Invariant and InvariantView]
+- [https://github.com/SasView/documents/blob/master/Development/Old_UML_Stuff/PRViewPerspectiveOverview.pdf Pr Overview]
+- [https://github.com/SasView/documents/blob/master/Development/Old_UML_Stuff/PRViewAndPRInversion.pdf PrView and PrInversion]
+- [https://github.com/SasView/documents/blob/master/Development/Old_UML_Stuff/DataLoader.pdf Data Loader]
+- [https://github.com/SasView/documents/blob/master/Development/Old_UML_Stuff/Plottools.pdf Plottools]
+- [https://github.com/SasView/documents/blob/master/Development/Old_UML_Stuff/ParkIntegration.pdf Park Integration]

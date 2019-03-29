@@ -1,0 +1,4 @@
+= Code Camp VI Work Done =
+
+'''Tickets Created and Addressed During the Code Camp'''
+[[TicketQuery(time=2017-03-31..2017-04-15&or&changetime=2017-03-31..2017-04-15&group=milestone,desc=1,format=table,col=resolution|summary|owner|reporter)]]

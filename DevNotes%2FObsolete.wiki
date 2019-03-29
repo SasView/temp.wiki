@@ -1,0 +1,17 @@
+= Historical Archive of Obsolete Wiki Pages =
+
+As the project advances some pages become completely obsolete and clutter up the wiki site.  However one is loathe to delete artifacts which may be useful some day in trying to figure out something that we vaguely remember happened in the dim past.  This page then is a place to store rather than destroy such historical information
+
+- [wiki:IdeasNewGui/ Use cases and ideas for new gui, plotting etc.] '''OBSOLETE'''
+- [wiki:DevNotes/Obsolete/WebsiteUpgrade Web Page Update Project] '''CLOSED'''
+- [wiki:CodeCampIII/ScheduleAndWork/DocumentationWP Documentation Work Package] '''CLOSED'''
+- [wiki:CodeCampIII/ScheduleAndWork/SasModelsWP SasModels Work Package] '''CLOSED'''
+- [wiki:DevNotes/Obsolete/CodeRefactoring Suggestions for a Code Refactoring Project] '''OBSOLETE'''
+- [wiki:DevNotes/Obsolete/Development Developing SasView prior to v3.1 with Eclipse and SourceForge] '''OBSOLETE'''
+- [wiki:DevNotes/Obsolete/SASNewModel Adding new models to SasView prior to v4.0] '''OBSOLETE'''
+- [wiki:DevNotes/Obsolete/AnacondaSetup First Anaconda Setup] '''OBSOLETE'''
+- [wiki:DevNotes/Obsolete/v3p1PunchList Release 3.1.0 Punch List] '''CLOSED'''
+- [wiki:DevNotes/Obsolete/UML_v1.9 Old UML Diagrams] circa !SansView 1.9.1 '''OBSOLETE'''
+- [wiki:DevNotes/Obsolete/OldWebPageInstructions Old UTK Web Page Updating Instructions]
+- [wiki:DevNotes/Obsolete/OldBuildServers Old Build server information] '''OBSOLETE'''
+- [wiki:DevNotes/Obsolete/Transitioning 2012 Report from ILL summer student Kieran Campbell on Transitioning Models from Python to C++ and a unified library] '''OBSOLETE'''

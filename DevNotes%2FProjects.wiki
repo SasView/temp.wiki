@@ -1,0 +1,13 @@
+= Currently Active Project Pages =
+
+- [wiki:DevNotes/Projects/BetaApproximation Beta Approximation Work Package]
+- [wiki:DevNotes/Projects/McSASIntegration McSAS Integration Work Package]
+- [wiki:DevNotes/Projects/Debian Debian Work Package]
+- [wiki:DevNotes/Projects/ServerUpgrade SasView Server Upgrade/Long Term Maintenance Project]
+- [wiki:OpenClTest Documenting card/machine support for our OpenCL models]
+- [wiki:DevNotes/Projects/sesans SESANS Project]
+- [wiki:DevNotes/Projects/Licensing Licensing Project]
+- [wiki:DevNotes/Projects/categories Categories in SasView]
+- build dependencies Project [raw-attachment:sasview-dependencies-survey.pdf:ticket:213 Table]
+
+
