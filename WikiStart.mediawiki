@@ -35,7 +35,7 @@ The current list of Next-Generation Tutorials, and instructions on how to write 
 
  }}}
 
-{{{#!box 
+
 
 = Code Camps =
 [wiki:CodeCampPlanning Code Camp planning page]
@@ -50,4 +50,3 @@ The current list of Next-Generation Tutorials, and instructions on how to write 
  * [wiki:CodeCampII Code Camp-II] was held at ISIS, 30 March - 6 April 2014
  * Code Camp-I was held at NIST, 3 April - 7 April 2013
 
-}}}
