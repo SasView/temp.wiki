@@ -1,28 +1,30 @@
-Swedness SANS Course - SANS Data Analysis using SasView
+Swedness SANS Course - SANS Data Analysis using SasView {#SwednessSANSCourse-SANSDataAnalysisusingSasView}
 =======================================================
 
-+----------------------------------------------------------------------+
-| **Table of Contents**                                                |
-+======================================================================+
-| [Introduction](Tutorials_Swedness_Lab1A#intro)                       |
-+----------------------------------------------------------------------+
-| [1. Familiarisation with SasView](Tutorials_Swedness_Lab1A#section1) |
-+----------------------------------------------------------------------+
-| [2. Exploring geometrical models](Tutorials_Swedness_Lab1A#section2) |
-+----------------------------------------------------------------------+
-| [2.1 Spheres](Tutorials_Swedness_Lab1A#section21)                    |
-+----------------------------------------------------------------------+
-| [2.2 Cylinders](Tutorials_Swedness_Lab1A#section22)                  |
-+----------------------------------------------------------------------+
-| [2.3 Polydispersity](Tutorials_Swedness_Lab1A#section23)             |
-+----------------------------------------------------------------------+
-| [2.4 Resolution](Tutorials_Swedness_Lab1A#section24)                 |
-+----------------------------------------------------------------------+
-| [3. Handling SANS Data](Tutorials_Swedness_Lab1A#section3)           |
-+----------------------------------------------------------------------+
++-----------------------------------------------------------------------+
+| **Table of Contents**                                                 |
++=======================================================================+
+| [Introduction](Tutorials_Swedness_Lab1A#intro){.wiki}                 |
++-----------------------------------------------------------------------+
+| [1. Familiarisation with                                              |
+| SasView](Tutorials_Swedness_Lab1A#section1){.wiki}                    |
++-----------------------------------------------------------------------+
+| [2. Exploring geometrical                                             |
+| models](Tutorials_Swedness_Lab1A#section2){.wiki}                     |
++-----------------------------------------------------------------------+
+| [2.1 Spheres](Tutorials_Swedness_Lab1A#section21){.wiki}              |
++-----------------------------------------------------------------------+
+| [2.2 Cylinders](Tutorials_Swedness_Lab1A#section22){.wiki}            |
++-----------------------------------------------------------------------+
+| [2.3 Polydispersity](Tutorials_Swedness_Lab1A#section23){.wiki}       |
++-----------------------------------------------------------------------+
+| [2.4 Resolution](Tutorials_Swedness_Lab1A#section24){.wiki}           |
++-----------------------------------------------------------------------+
+| [3. Handling SANS Data](Tutorials_Swedness_Lab1A#section3){.wiki}     |
++-----------------------------------------------------------------------+
 
-Introduction
-------------
+[ Introduction ]{#intro .wikianchor} {#Introduction}
+------------------------------------
 
 This exercise will introduce you to analysing SANS data using
 geometrical models in SasView. In the first lab session you will look at
@@ -33,32 +35,39 @@ to the data in SasView.
 
 This first exercise is divided into 3 sections:
 
-1.  [Familiarisation with SasView](Tutorials_Swedness_Lab1A#section1)
-2.  [Exploring geometrical models](Tutorials_Swedness_Lab1A#section2)
-3.  [Handling SANS Data](Tutorials_Swedness_Lab1A#section3)
+1.  [Familiarisation with
+    SasView](Tutorials_Swedness_Lab1A#section1){.wiki}
+2.  [Exploring geometrical
+    models](Tutorials_Swedness_Lab1A#section2){.wiki}
+3.  [Handling SANS Data](Tutorials_Swedness_Lab1A#section3){.wiki}
 
 Before beginning the exercise, you must first ensure that SasView is
 installed. If you have not done so already, follow [these installation
-instructions](KEMM37_InstallSasView).
+instructions](KEMM37_InstallSasView){.wiki} .
 
 Tasks you should perform are shown thus:
 
+::: {.wikipage style="background: lightblue"}
 **TASK 0:** Install SasView. Installation instructions can be found
-here: [KEMM37/InstallSasView](KEMM37_InstallSasView)
+here: [KEMM37/InstallSasView](KEMM37_InstallSasView){.wiki}
+:::
 
-1. Familiarisation with SasView
--------------------------------
+[ 1. ]{#section1 .wikianchor} Familiarisation with SasView {#a1.FamiliarisationwithSasView}
+----------------------------------------------------------
 
-**TASK 1:** Start SasView. The application should open and look
-something like the images below.
+::: {.wikipage style="background: lightblue"}
+[ **TASK 1:** ]{#task1 .wikianchor} Start SasView. The application
+should open and look something like the images below.
+:::
 
 +-----------------------------------+-----------------------------------+
 | [![](http://trac.sasview.org/raw- | [![](http://trac.sasview.org/raw- |
 | attachment/wiki/Tutorials/Swednes | attachment/wiki/Tutorials/Swednes |
-| s/Lab1A/kemm37_sasviewmac.png)](h | s/Lab1A/kemm37_sasviewwin.png)](h |
-| ttp://trac.sasview.org/attachment | ttp://trac.sasview.org/attachment |
-| /wiki/Tutorials/Swedness/Lab1A/ke | /wiki/Tutorials/Swedness/Lab1A/ke |
-| mm37_sasviewmac.png)              | mm37_sasviewwin.png)              |
+| s/Lab1A/kemm37_sasviewmac.png){wi | s/Lab1A/kemm37_sasviewwin.png){wi |
+| dth="500px"}](http://trac.sasview | dth="500px"}](http://trac.sasview |
+| .org/attachment/wiki/Tutorials/Sw | .org/attachment/wiki/Tutorials/Sw |
+| edness/Lab1A/kemm37_sasviewmac.pn | edness/Lab1A/kemm37_sasviewwin.pn |
+| g)                                | g)                                |
 +-----------------------------------+-----------------------------------+
 | SasView 4.1.2 on Mac OS           | SasView 4.1.2 on Windows 10       |
 +-----------------------------------+-----------------------------------+
@@ -84,41 +93,51 @@ The SasView user interface contains 4 main areas:
 -   The plot windows (which appear when something is plotted)
 -   The menus, toolbar, and status area.
 
-The capabilities of SasView are described in more detail in the
-[​application documentation](http://www.sasview.org/docs/user/user.html)
+The capabilities of SasView are described in more detail in the [[ ​
+]{.icon} application
+documentation](http://www.sasview.org/docs/user/user.html){.ext-link}
 with links to the relevant parts of the documentation available as
 \"Help\" buttons in each part of the GUI.
 
-**TASK 2:** Briefly familiarise yourself with SasView panels, menus and
-documentation. Try changing to different analysis tools.
+::: {.wikipage style="background: lightblue"}
+[ **TASK 2:** ]{#task2 .wikianchor} Briefly familiarise yourself with
+SasView panels, menus and documentation. Try changing to different
+analysis tools.
+:::
 
-2. Exploring geometrical models
--------------------------------
+[ 2. Exploring geometrical models ]{#section2 .wikianchor} {#a2.Exploringgeometricalmodels}
+----------------------------------------------------------
 
 In this part of the exercise, you will plot the scattering patterns
 calculated using different geometrical models and explore the effect
 that the model parameters have on the scattering.
 
-**TASK 3:** Restart SasView
+::: {.wikipage style="background: lightblue"}
+[ **TASK 3:** ]{#task3 .wikianchor} Restart SasView
 
 Before starting this part of the exercise, you should have a clean
 SasView instance. Quit SasView and restart it.
+:::
 
-### 2.1 Spheres
+### [ 2.1 Spheres ]{#section21 .wikianchor} {#a2.1Spheres}
 
-**TASK 4:** Plot the scattering from a collection of spherical particles
+::: {.wikipage style="background: lightblue"}
+[ **TASK 4:** ]{#task4 .wikianchor} Plot the scattering from a
+collection of spherical particles
 
 In the Fit Panel, there should be a single tab labelled \"Fitpage1\". In
 that tab, choose the model category \"Sphere\" and the model \"sphere\".
+:::
 
 The fit panel and a plot panel that appears should look like the
 following:
 
-[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_fitpage1_1.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_fitpage1_1.png)
-[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_sphere.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_sphere.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_fitpage1_1.png){width="500px"}](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_fitpage1_1.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_sphere.png){width="500px"}](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_sphere.png)
 
-**TASK 5:** Change the parameters and note the changes in the scattering
-pattern.
+::: {.wikipage style="background: lightblue"}
+[ **TASK 5:** ]{#task5 .wikianchor} Change the parameters and note the
+changes in the scattering pattern.
 
 In the \"Fitpage1\" tab, scroll down to the bottom and:
 
@@ -139,24 +158,29 @@ What effect do the each of the parameters have on the scattering curve?
 -   background
 -   sld and sld\_solvent
 -   radius
+:::
 
-### 2.2 Cylinders
+### [ 2.2 Cylinders ]{#section22 .wikianchor} {#a2.2Cylinders}
 
-**TASK 6:** Plot the scattering from a collection of cylindrical
-particles
+::: {.wikipage style="background: lightblue"}
+[ **TASK 6:** ]{#task6 .wikianchor} Plot the scattering from a
+collection of cylindrical particles
 
 From the \"Fitting\" menu, select \"New Fit Page\".
 
 In the Fit panel, a new tab labelled \"Fitpage2\" should appear. In that
 tab, choose the model category \"Cylinder\" and the model \"cylinder\".
+:::
 
 The fit panel and a plot panel that appears should look like the
 following:
 
-[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_fitpage2_1.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_fitpage2_1.png)[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_cylinder.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_cylinder.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_fitpage2_1.png){width="500px"}](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_fitpage2_1.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_cylinder.png){width="500px"}](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_cylinder.png)
 
-**TASK 7:** Change the parameters and note the changes in the scattering
-pattern.
+::: {.wikipage style="background: lightblue"}
+[ **TASK 7:** ]{#task7 .wikianchor} Change the parameters and note the
+changes in the scattering pattern.
 
 In the \"Fitpage2\" tab, scroll down to the bottom and:
 
@@ -178,10 +202,13 @@ What effect do the each of the parameters have on the scattering curve?
 -   sld and sld\_solvent
 -   radius
 -   length
+:::
 
-### 2.3 Polydispersity
+### [ 2.3 Polydispersity ]{#section23 .wikianchor} {#a2.3Polydispersity}
 
-**TASK 8:** Apply polydispersity to model parameters
+::: {.wikipage style="background: lightblue"}
+[ **TASK 8:** ]{#task8 .wikianchor} Apply polydispersity to model
+parameters
 
 Select the \"Fitpage1\" tab that contains the sphere model.
 
@@ -190,6 +217,9 @@ Distribution\"
 
 -   Click the \"On\" radio button and a new section should appear
     labelled \"Distribution of radius\".
+
+<!-- -->
+
 -   Enter a value for \"PD\[ratio\]\" between 0.0 and 1.0 - this is the
     polydispersity defined as sigma\_r/r.
 
@@ -197,10 +227,13 @@ What effect does varying the polydispersity have on the scattering
 curve?
 
 Repeat the exercise for the cylinder model in \"Fitpage2\"
+:::
 
-### 2.4 Resolution
+### [ 2.4 Resolution ]{#section24 .wikianchor} {#a2.4Resolution}
 
-**TASK 9:** Apply resolution functions to your model
+::: {.wikipage style="background: lightblue"}
+[ **TASK 9:** ]{#task9 .wikianchor} Apply resolution functions to your
+model
 
 Select the \"Fitpage1\" tab that contains the sphere model.
 
@@ -214,37 +247,47 @@ Find the section labelled \"Set Instrumental Smearing\"
 
 -   Click on the \"Custom Pinhole Smear\" radio button and a data entry
     box should appear.
+
+<!-- -->
+
 -   Enter a value for the percentage dQ/Q that is applied to the model -
     start with a value of 10.
+
+<!-- -->
+
 -   Try various values of dQ/Q ranging from 1% to 50%.
 
 What effect does this have on the scattering curve?
+:::
 
-3. Handling SANS data
----------------------
+[ 3. Handling SANS data ]{#section3 .wikianchor} {#a3.HandlingSANSdata}
+------------------------------------------------
 
 This part of the exercise will use real SANS data taken from a study of
 surfactant self assembly in deep eutectic solvents (DES).
 
-**TASK 10:** Restart SasView
+::: {.wikipage style="background: lightblue"}
+[ **TASK 10:** ]{#task10 .wikianchor} Restart SasView
 
 Before starting this part of the exercise, you should have a clean
 SasView instance. Quit SasView and restart it.
+:::
 
-### 3.1 Background Information
+### [ 3.1 Background Information ]{#section31 .wikianchor} {#a3.1BackgroundInformation}
 
 Deep eutectic solvents are a class of ionic liquids formed from a
 hydrogen bond donor and a halide salt. At a certain mixture ratio, the
 eutectic mixture, the melting point is significantly depressed to values
 below room temperature.
 
-Here we will examine the self-assembly of a
-[​surfactant](https://en.wikipedia.org/wiki/Surfactant), [​sodium
-dodecyl sulfate
-(SDS)](https://en.wikipedia.org/wiki/Sodium_dodecyl_sulfate) in the deep
-eutectic solvent formed from a 1:2 molar ratio mixture of [​choline
-chloride](https://en.wikipedia.org/wiki/Choline_chloride) and
-[​urea](https://en.wikipedia.org/wiki/Urea).
+Here we will examine the self-assembly of a [[ ​ ]{.icon}
+surfactant](https://en.wikipedia.org/wiki/Surfactant){.ext-link} , [[ ​
+]{.icon} sodium dodecyl sulfate
+(SDS)](https://en.wikipedia.org/wiki/Sodium_dodecyl_sulfate){.ext-link}
+in the deep eutectic solvent formed from a 1:2 molar ratio mixture of [[
+​ ]{.icon} choline
+chloride](https://en.wikipedia.org/wiki/Choline_chloride){.ext-link} and
+[[ ​ ]{.icon} urea](https://en.wikipedia.org/wiki/Urea){.ext-link} .
 
 +-----------------------+-----------------------+-----------------------+
 | Sodium Dodecyl        | Choline Chloride      | Urea                  |
@@ -261,10 +304,13 @@ chloride](https://en.wikipedia.org/wiki/Choline_chloride) and
 | ng)                   | holine.png)           | .png)                 |
 +-----------------------+-----------------------+-----------------------+
 
-**TASK 11:** Download the SANS data :
-[SwednessSasViewTutorialData.zip](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/SwednessSasViewTutorialData.zip "Attachment 'SwednessSasViewTutorialData.zip' in Tutorials/Swedness/Lab1A")[​](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1A/SwednessSasViewTutorialData.zip "Download")
+::: {.wikipage style="background: lightblue"}
+[ **TASK 11:** ]{#task11 .wikianchor} Download the SANS data :
+[SwednessSasViewTutorialData.zip](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/SwednessSasViewTutorialData.zip "Attachment 'SwednessSasViewTutorialData.zip' in Tutorials/Swedness/Lab1A"){.attachment}
+[​](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1A/SwednessSasViewTutorialData.zip "Download"){.trac-rawlink}
 and unzip the file in a known location on your filesystem. Note where
 you have placed the data.
+:::
 
 You should now have a folder called \"Subtracted\" containing a set of
 files named as follows:
@@ -303,25 +349,31 @@ signal on absolute scale.
 Additionally there is a folder called \"Not subtracted\" containing the
 data for TASKS 12 and 13.
 
-### 3.2 Loading data and Subtracting a Solvent Background
+### [ 3.2 Loading data and Subtracting a Solvent Background ]{#section33 .wikianchor} {#a3.2LoadingdataandSubtractingaSolventBackground}
 
 You will now load in the original reduced data for the 0.5 wt%
 concentration of SDS and subtract the solvent background from it.
 
-**TASK 12:** Click on the \"Load Data\" button in the Data Explorer
+::: {.wikipage style="background: lightblue"}
+[ **TASK 12:** ]{#task13 .wikianchor} Click on the \"Load Data\" button
+in the Data Explorer
 
 Locate the folder where you placed the data, select all the files in the
 \"Not subtracted\" folder and click \"Open\" in the dialog.
+:::
 
-**TASK 13:** Subtract the solvent background using the \"Data
-Operation\" Tool
+::: {.wikipage style="background: lightblue"}
+[ **TASK 13:** ]{#task14 .wikianchor} Subtract the solvent background
+using the \"Data Operation\" Tool
 
 From the \"Tools\" menu, select \"Data Operation\".
+:::
 
 You should have a window that looks something like this:
 
-[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_dataoperation.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_dataoperation.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_dataoperation.png){width="500px"}](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_dataoperation.png)
 
+::: {.wikipage style="background: lightblue"}
 Give your output data set a name of your choosing in the \"Output Data
 Name\" box
 
@@ -348,41 +400,50 @@ Does the result look reasonable? What effects have subtracting the
 solvent scattering from the sample scattering had on the scattering
 curve? What are possible sources of the background signal that you are
 removing?
+:::
 
-### 3.4 Loading and Plotting the subtracted data
+### [ 3.4 Loading and Plotting the subtracted data ]{#section34 .wikianchor} {#a3.4LoadingandPlottingthesubtracteddata}
 
 You will now load the background subtracted data into SasView and make a
 plot in order to visually inspect the scattering curves.
 
-**TASK 14:** Restart SasView
+::: {.wikipage style="background: lightblue"}
+[ **TASK 14:** ]{#task15 .wikianchor} Restart SasView
 
 Before starting this part of the exercise, you should have a clean
 SasView instance. Quit SasView and restart it.
+:::
 
-**TASK 15:** Click on the \"Load Data\" button in the Data Explorer
+::: {.wikipage style="background: lightblue"}
+[ **TASK 15:** ]{#task16 .wikianchor} Click on the \"Load Data\" button
+in the Data Explorer
 
 Locate the folder where you placed the data, select all the files in the
 \"subtracted\" folder and click \"Open\" in the dialog.
+:::
 
 The Available Data section of the Data Explorer should look something
 like:
 
 [![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_loaddata.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_loaddata.png)
 
-**TASK 16:** Plot the loaded data
+::: {.wikipage style="background: lightblue"}
+[ **TASK 16:** ]{#task17 .wikianchor} Plot the loaded data
 
 Make sure that all the datasets have check marks next to them in the
 Available Data section of the Data Explorer, as shown above.
 
 Click the \"New Plot\" button in the Data Explorer.
+:::
 
 A new window should appear with a plot of the data that looks something
 like:
 
 [![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_dataplot.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_dataplot.png)
 
-What\'s Next?
+What\'s Next? {#WhatsNext}
 -------------
 
 You can now move on to the second lab session looking at evaluation of
-data : [Data Analysis II Rapid Evaluation](Tutorials_Swedness_Lab1B)
+data : [Data Analysis II Rapid
+Evaluation](Tutorials_Swedness_Lab1B){.wiki}

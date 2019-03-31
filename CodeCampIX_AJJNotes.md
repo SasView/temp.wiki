@@ -1,9 +1,10 @@
-Tickets
+Tickets {#Tickets}
 =======
 
-Owned Tickets
+Owned Tickets {#OwnedTickets}
 -------------
 
+::: {xmlns="http://www.w3.org/1999/xhtml"}
 +-------------+-------------+-------------+-------------+-------------+
 | [Ticket](ht | [Summary](h | [Owner](htt | [Reporter]( | [Work       |
 | tp://trac.s | ttp://trac. | p://trac.sa | http://trac | Package](ht |
@@ -103,10 +104,12 @@ Owned Tickets
 |             | View ticket |             |             |             |
 |             | ")          |             |             |             |
 +-------------+-------------+-------------+-------------+-------------+
+:::
 
-Tickets Closed at Code Camp
+Tickets Closed at Code Camp {#TicketsClosedatCodeCamp}
 ---------------------------
 
+::: {xmlns="http://www.w3.org/1999/xhtml"}
 +-------------+-------------+-------------+-------------+-------------+
 | [Ticket](ht | [Resolution | [Summary](h | [Owner](htt | [Reporter]( |
 | tp://trac.s | ](http://tr | ttp://trac. | p://trac.sa | http://trac |
@@ -137,8 +140,8 @@ Tickets Closed at Code Camp
 | [\#1262](/t | fixed       | [Recreate   | ajj         | ajj         |
 | icket/1262  |             | missing     |             |             |
 | "View ticke |             | mailing     |             |             |
-| t")         |             | list        |             |             |
-|             |             | archives    |             |             |
+| t"){.closed |             | list        |             |             |
+| }           |             | archives    |             |             |
 |             |             | from        |             |             |
 |             |             | personal    |             |             |
 |             |             | mailbox](/t |             |             |
@@ -149,7 +152,7 @@ Tickets Closed at Code Camp
 | [\#952](/ti | fixed       | [pearl\_nec | ajj         | richardh    |
 | cket/952 "V |             | klace       |             |             |
 | iew ticket" |             | - check     |             |             |
-| )           |             | equation in |             |             |
+| ){.closed}  |             | equation in |             |             |
 |             |             | documentati |             |             |
 |             |             | on](/ticket |             |             |
 |             |             | /952 "View  |             |             |
@@ -158,17 +161,19 @@ Tickets Closed at Code Camp
 | [\#947](/ti | fixed       | [Include    | ajj         | ajj         |
 | cket/947 "V |             | sasmodels   |             |             |
 | iew ticket" |             | api docs in |             |             |
-| )           |             | sasview     |             |             |
+| ){.closed}  |             | sasview     |             |             |
 |             |             | developer   |             |             |
 |             |             | documentati |             |             |
 |             |             | on](/ticket |             |             |
 |             |             | /947 "View  |             |             |
 |             |             | ticket")    |             |             |
 +-------------+-------------+-------------+-------------+-------------+
+:::
 
-Reported Tickets
+Reported Tickets {#ReportedTickets}
 ----------------
 
+::: {xmlns="http://www.w3.org/1999/xhtml"}
 +-------------+-------------+-------------+-------------+-------------+
 | [Ticket](ht | [Summary](h | [Owner](htt | [Reporter]( | [Work       |
 | tp://trac.s | ttp://trac. | p://trac.sa | http://trac | Package](ht |
@@ -351,6 +356,7 @@ Reported Tickets
 |             | View ticket |             |             |             |
 |             | ")          |             |             |             |
 +-------------+-------------+-------------+-------------+-------------+
+:::
 
-Notes
+Notes {#Notes}
 =====

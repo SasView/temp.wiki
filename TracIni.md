@@ -1,123 +1,137 @@
-The Trac Configuration File
+The Trac Configuration File {#TheTracConfigurationFile}
 ===========================
 
-*\[Note To Editors\] Please discuss documentation changes in the
-[\#Discussion](TracIni#Discussion) section. Even better, send us
-[documentation patches?](TracDev_SubmittingPatches) against the* code
-*(i.e. where the configuration entries are documented), either on
-Trac-dev or on new tickets.*
+> *\[Note To Editors\] Please discuss documentation changes in the
+> [\#Discussion](TracIni#Discussion){.wiki} section. Even better, send
+> us [documentation patches?](TracDev_SubmittingPatches){.missing .wiki}
+> against the* code *(i.e. where the configuration entries are
+> documented), either on Trac-dev or on new tickets.*
 
-Table of Contents
+::: {.wiki-toc}
+#### Table of Contents
 
--   [Index](TracGuide)
--   [Installation](TracInstall)
--   [Customization](TracInterfaceCustomization)
--   [Plugins](TracPlugins)
--   [Upgrading](TracUpgrade)
--   [Configuration](TracIni)
--   [Administration](TracAdmin)
--   [Backup](TracBackup)
--   [Logging](TracLogging)
--   [Permissions](TracPermissions)
--   [The Wiki](TracWiki)
--   [Wiki Formatting](WikiFormatting)
--   [Timeline](TracTimeline)
--   [Repository Browser](TracBrowser)
--   [Revision Log](TracRevisionLog)
--   [Changesets](TracChangeset)
--   [Tickets](TracTickets)
--   [Workflow](TracWorkflow)
--   [Roadmap](TracRoadmap)
--   [Ticket Queries](TracQuery)
--   [Batch Modify](TracBatchModify)
--   [Reports](TracReports)
--   [RSS Support](TracRss)
--   [Notification](TracNotification)
+-   [Index](TracGuide){.False}
+-   [Installation](TracInstall){.False}
+-   [Customization](TracInterfaceCustomization){.False}
+-   [Plugins](TracPlugins){.False}
+-   [Upgrading](TracUpgrade){.False}
+-   [Configuration](TracIni){.False}
+-   [Administration](TracAdmin){.False}
+-   [Backup](TracBackup){.False}
+-   [Logging](TracLogging){.False}
+-   [Permissions](TracPermissions){.False}
+-   [The Wiki](TracWiki){.False}
+-   [Wiki Formatting](WikiFormatting){.False}
+-   [Timeline](TracTimeline){.False}
+-   [Repository Browser](TracBrowser){.False}
+-   [Revision Log](TracRevisionLog){.False}
+-   [Changesets](TracChangeset){.False}
+-   [Tickets](TracTickets){.False}
+-   [Workflow](TracWorkflow){.False}
+-   [Roadmap](TracRoadmap){.False}
+-   [Ticket Queries](TracQuery){.False}
+-   [Batch Modify](TracBatchModify){.False}
+-   [Reports](TracReports){.False}
+-   [RSS Support](TracRss){.False}
+-   [Notification](TracNotification){.False}
+:::
 
+::: {.wiki-toc}
 1.  [The Trac Configuration File](#TheTracConfigurationFile)
     1.  [Global Configuration](#GlobalConfiguration)
     2.  [Reference for settings](#Referenceforsettings)
+:::
 
-Trac configuration is done by editing the **trac.ini** config file,
-located in \<projectenv\>/conf/trac.ini. Changes to the configuration
-are usually reflected immediately, though changes to the \[components\]
-or \[logging\] sections will require restarting the web server. You may
-also need to restart the web server after creating a global
-configuration file when none was previously present.
+Trac configuration is done by editing the **`      trac.ini     `**
+config file, located in `     <projectenv>/conf/trac.ini    ` . Changes
+to the configuration are usually reflected immediately, though changes
+to the `     [components]    ` or `     [logging]    ` sections will
+require restarting the web server. You may also need to restart the web
+server after creating a global configuration file when none was
+previously present.
 
-The trac.ini configuration file and its parent directory should be
-writable by the web server, as Trac currently relies on the possibility
-to trigger a complete environment reload to flush its caches.
+The `     trac.ini    ` configuration file and its parent directory
+should be writable by the web server, as Trac currently relies on the
+possibility to trigger a complete environment reload to flush its
+caches.
 
-Global Configuration
+Global Configuration {#GlobalConfiguration}
 --------------------
 
 In versions prior to 0.11, the global configuration was by default
-located in \$prefix/share/trac/conf/trac.ini or /etc/trac/trac.ini,
-depending on the distribution. If you\'re upgrading, you may want to
-specify that file to inherit from. Literally, when you\'re upgrading to
-0.11, you have to add an \[inherit\] section to your project\'s trac.ini
-file. Additionally, you have to move your customized templates and
-common images from \$prefix/share/trac/\... to the new location.
+located in `     $prefix/share/trac/conf/trac.ini    ` or
+/etc/trac/trac.ini, depending on the distribution. If you\'re upgrading,
+you may want to specify that file to inherit from. Literally, when
+you\'re upgrading to 0.11, you have to add an `     [inherit]    `
+section to your project\'s `     trac.ini    ` file. Additionally, you
+have to move your customized templates and common images from
+`     $prefix/share/trac/...    ` to the new location.
 
 Global options will be merged with the environment-specific options,
 where local options override global options. The options file is
 specified as follows:
 
-    [inherit] file = /path/to/global/trac.ini 
+``` {.wiki}
+[inherit]
+file = /path/to/global/trac.ini
+```
 
 Multiple files can be specified using a comma-separated list.
 
 Note that you can also specify a global option file when creating a new
-project, by adding the option \--inherit=/path/to/global/trac.ini to
-[trac-admin](TracAdmin#initenv)\'s initenv command. If you do not do
-this but nevertheless intend to use a global option file with your new
-environment, you will have to go through the newly generated
-conf/trac.ini file and delete the entries that will otherwise override
-those set in the global file.
+project, by adding the option
+`     --inherit=/path/to/global/trac.ini    ` to
+[trac-admin](TracAdmin#initenv){.wiki} \'s `     initenv    ` command.
+If you do not do this but nevertheless intend to use a global option
+file with your new environment, you will have to go through the newly
+generated `     conf/trac.ini    ` file and delete the entries that will
+otherwise override those set in the global file.
 
 There are two more entries in the
-[\[inherit\]](http://trac.sasview.org/wiki/TracIni#inherit-section)
-section, templates\_dir for sharing global templates and plugins\_dir,
-for sharing plugins. Those entries can themselves be specified in the
-shared configuration file, and in fact, configuration files can even be
-chained if you specify another \[inherit\] file there.
+[\[inherit\]](http://trac.sasview.org/wiki/TracIni#inherit-section){.wiki}
+section, `     templates_dir    ` for sharing global templates and
+`     plugins_dir    ` , for sharing plugins. Those entries can
+themselves be specified in the shared configuration file, and in fact,
+configuration files can even be chained if you specify another
+`     [inherit] file    ` there.
 
-Note that the templates found in the templates/ directory of the
-[TracEnvironment](TracEnvironment) have precedence over those found in
-\[inherit\] templates\_dir. In turn, the latter have precedence over the
-installed templates, so be careful about what you put there, notably if
-you override a default template be sure to refresh your modifications
-when you upgrade to a new version of Trac (the preferred way to perform
-[TracInterfaceCustomization](TracInterfaceCustomization) being still to
-write a custom plugin doing an appropriate ITemplateStreamFilter
-transformation).
+Note that the templates found in the `     templates/    ` directory of
+the [TracEnvironment](TracEnvironment){.wiki} have precedence over those
+found in `     [inherit] templates_dir    ` . In turn, the latter have
+precedence over the installed templates, so be careful about what you
+put there, notably if you override a default template be sure to refresh
+your modifications when you upgrade to a new version of Trac (the
+preferred way to perform
+[TracInterfaceCustomization](TracInterfaceCustomization){.wiki} being
+still to write a custom plugin doing an appropriate
+`     ITemplateStreamFilter    ` transformation).
 
-Reference for settings
+Reference for settings {#Referenceforsettings}
 ----------------------
 
 This is a brief reference of available configuration options, and their
 default settings.
 
-### \[account-manager\]
+::: {.tracini}
+### `      [account-manager]     ` {#account-manager-section}
 
 +-----------------------+-----------------------+-----------------------+
-| account\_changes\_not | List of email         | (no default)          |
-| ify\_addresses        | addresses that get    |                       |
-|                       | notified of user      |                       |
+| `         account_cha | List of email         | (no default)          |
+| nges_notify_addresses | addresses that get    |                       |
+|         `             | notified of user      |                       |
 |                       | changes, ie, new      |                       |
 |                       | user, password change |                       |
 |                       | and delete user.      |                       |
 +-----------------------+-----------------------+-----------------------+
-| allow\_delete\_accoun | Allow users to delete | true                  |
-| t                     | their own account.    |                       |
+| `         allow_delet | Allow users to delete | `         true        |
+| e_account        `    | their own account.    |  `                    |
 +-----------------------+-----------------------+-----------------------+
-| authentication\_url   | URL of the HTTP       | (no default)          |
-|                       | authentication        |                       |
+| `         authenticat | URL of the HTTP       | (no default)          |
+| ion_url        `      | authentication        |                       |
 |                       | service               |                       |
 +-----------------------+-----------------------+-----------------------+
-| cookie\_refresh\_pct  | Persistent sessions   | 10                    |
-|                       | randomly get a new    |                       |
+| `         cookie_refr | Persistent sessions   | `         10        ` |
+| esh_pct        `      | randomly get a new    |                       |
 |                       | session cookie ID     |                       |
 |                       | with likelihood in    |                       |
 |                       | percent per work hour |                       |
@@ -128,15 +142,15 @@ default settings.
 |                       | long-lasting          |                       |
 |                       | sessions.             |                       |
 +-----------------------+-----------------------+-----------------------+
-| db\_htdigest\_realm   | Realm to select       | (no default)          |
-|                       | relevant htdigest db  |                       |
+| `         db_htdigest | Realm to select       | (no default)          |
+| _realm        `       | relevant htdigest db  |                       |
 |                       | entries               |                       |
 +-----------------------+-----------------------+-----------------------+
-| db\_htpasswd\_hash\_t | Default hash type of  | crypt                 |
-| ype                   | new/updated passwords |                       |
+| `         db_htpasswd | Default hash type of  | `         crypt       |
+| _hash_type        `   | new/updated passwords |   `                   |
 +-----------------------+-----------------------+-----------------------+
-| environ\_auth\_overwr | Whether environment   | true                  |
-| ite                   | variable REMOTE\_USER |                       |
+| `         environ_aut | Whether environment   | `         true        |
+| h_overwrite        `  | variable REMOTE\_USER |  `                    |
 |                       | should get            |                       |
 |                       | overwritten after     |                       |
 |                       | processing login form |                       |
@@ -145,55 +159,55 @@ default settings.
 |                       | unset at the time of  |                       |
 |                       | authentication.       |                       |
 +-----------------------+-----------------------+-----------------------+
-| force\_passwd\_change | Force the user to     | true                  |
-|                       | change password when  |                       |
+| `         force_passw | Force the user to     | `         true        |
+| d_change        `     | change password when  |  `                    |
 |                       | it\'s reset.          |                       |
 +-----------------------+-----------------------+-----------------------+
-| generated\_password\_ | Length of the         | 8                     |
-| length                | randomly-generated    |                       |
-|                       | passwords created     |                       |
+| `         generated_p | Length of the         | `         8        `  |
+| assword_length        | randomly-generated    |                       |
+|  `                    | passwords created     |                       |
 |                       | when resetting the    |                       |
 |                       | password for an       |                       |
 |                       | account.              |                       |
 +-----------------------+-----------------------+-----------------------+
-| hash\_method          | IPasswordHashMethod   | HtDigestHashMethod    |
-|                       | used to create        |                       |
+| `         hash_method | IPasswordHashMethod   | `         HtDigestHas |
+|         `             | used to create        | hMethod        `      |
 |                       | new/updated passwords |                       |
 +-----------------------+-----------------------+-----------------------+
-| htdigest\_file        | Path relative to Trac | (no default)          |
-|                       | environment or full   |                       |
+| `         htdigest_fi | Path relative to Trac | (no default)          |
+| le        `           | environment or full   |                       |
 |                       | host machine path to  |                       |
 |                       | password file         |                       |
 +-----------------------+-----------------------+-----------------------+
-| htdigest\_realm       | Realm to select       | (no default)          |
-|                       | relevant htdigest     |                       |
+| `         htdigest_re | Realm to select       | (no default)          |
+| alm        `          | relevant htdigest     |                       |
 |                       | file entries          |                       |
 +-----------------------+-----------------------+-----------------------+
-| htpasswd\_file        | Path relative to Trac | (no default)          |
-|                       | environment or full   |                       |
+| `         htpasswd_fi | Path relative to Trac | (no default)          |
+| le        `           | environment or full   |                       |
 |                       | host machine path to  |                       |
 |                       | password file         |                       |
 +-----------------------+-----------------------+-----------------------+
-| htpasswd\_hash\_type  | Default hash type of  | crypt                 |
-|                       | new/updated passwords |                       |
+| `         htpasswd_ha | Default hash type of  | `         crypt       |
+| sh_type        `      | new/updated passwords |   `                   |
 +-----------------------+-----------------------+-----------------------+
-| login\_opt\_list      | Set to True, to       | false                 |
-|                       | switch login page     |                       |
+| `         login_opt_l | Set to True, to       | `         false       |
+| ist        `          | switch login page     |   `                   |
 |                       | style showing         |                       |
 |                       | alternative actions   |                       |
 |                       | in a single listing   |                       |
 |                       | together.             |                       |
 +-----------------------+-----------------------+-----------------------+
-| password\_format      | Legacy option,        | (no default)          |
-|                       | deprecated since      |                       |
+| `         password_fo | Legacy option,        | (no default)          |
+| rmat        `         | deprecated since      |                       |
 |                       | acct\_mgr-0.1.2       |                       |
 +-----------------------+-----------------------+-----------------------+
-| password\_store       | Ordered list of       | (no default)          |
-|                       | password stores,      |                       |
+| `         password_st | Ordered list of       | (no default)          |
+| ore        `          | password stores,      |                       |
 |                       | queried in turn.      |                       |
 +-----------------------+-----------------------+-----------------------+
-| persistent\_sessions  | Allow the user to be  | false                 |
-|                       | remembered across     |                       |
+| `         persistent_ | Allow the user to be  | `         false       |
+| sessions        `     | remembered across     |   `                   |
 |                       | sessions without      |                       |
 |                       | needing to            |                       |
 |                       | re-authenticate. This |                       |
@@ -204,8 +218,8 @@ default settings.
 |                       | site, he\'ll be       |                       |
 |                       | remembered.           |                       |
 +-----------------------+-----------------------+-----------------------+
-| refresh\_passwd       | Re-set passwords on   | false                 |
-|                       | successful            |                       |
+| `         refresh_pas | Re-set passwords on   | `         false       |
+| swd        `          | successful            |   `                   |
 |                       | authentication. This  |                       |
 |                       | is most useful to     |                       |
 |                       | move users to a new   |                       |
@@ -217,73 +231,73 @@ default settings.
 |                       | disabled/unset        |                       |
 |                       | otherwise.            |                       |
 +-----------------------+-----------------------+-----------------------+
-| register\_check       | Ordered list of       | BasicCheck,           |
-|                       | IAccountRegistrationI | EmailCheck,           |
-|                       | nspector\'s           | BotTrapCheck,         |
-|                       | to use for            | RegExpCheck,          |
-|                       | registration checks.  | UsernamePermCheck     |
+| `         register_ch | Ordered list of       | `         BasicCheck, |
+| eck        `          | IAccountRegistrationI |  EmailCheck, BotTrapC |
+|                       | nspector\'s           | heck, RegExpCheck,    |
+|                       | to use for            |                Userna |
+|                       | registration checks.  | mePermCheck        `  |
 +-----------------------+-----------------------+-----------------------+
-| reset\_password       | Set to False, if      | true                  |
-|                       | there is no email     |                       |
+| `         reset_passw | Set to False, if      | `         true        |
+| ord        `          | there is no email     |  `                    |
 |                       | system setup.         |                       |
 +-----------------------+-----------------------+-----------------------+
-| username\_char\_black | Always exclude some   | :\[\]                 |
-| list                  | special characters    |                       |
+| `         username_ch | Always exclude some   | `         :[]         |
+| ar_blacklist        ` | special characters    | `                     |
 |                       | from usernames. This  |                       |
 |                       | is enforced upon new  |                       |
 |                       | user registration.    |                       |
 +-----------------------+-----------------------+-----------------------+
-| verify\_email         | Verify the email      | true                  |
-|                       | address of Trac       |                       |
+| `         verify_emai | Verify the email      | `         true        |
+| l        `            | address of Trac       |  `                    |
 |                       | users.                |                       |
 +-----------------------+-----------------------+-----------------------+
 
-### \[announcer\]
+### `      [announcer]     ` {#announcer-section}
 
 +-----------------------+-----------------------+-----------------------+
-| always\_notify\_cc    | The                   | true                  |
-|                       | always\_notify\_cc    |                       |
+| `         always_noti | The                   | `         true        |
+| fy_cc        `        | always\_notify\_cc    |  `                    |
 |                       | will notify users in  |                       |
 |                       | the cc field by       |                       |
 |                       | default when a ticket |                       |
 |                       | is modified.          |                       |
 +-----------------------+-----------------------+-----------------------+
-| always\_notify\_cc\_d | Comma-separated list  | email                 |
-| istributor            | of distributors to    |                       |
-|                       | send the message to   |                       |
+| `         always_noti | Comma-separated list  | `         email       |
+| fy_cc_distributor     | of distributors to    |   `                   |
+|     `                 | send the message to   |                       |
 |                       | by default. ex.       |                       |
 |                       | email, xmpp           |                       |
 +-----------------------+-----------------------+-----------------------+
-| always\_notify\_compo | Whether or not to     | true                  |
-| nent\_owner           | notify the owner of   |                       |
-|                       | the ticket\'s         |                       |
+| `         always_noti | Whether or not to     | `         true        |
+| fy_component_owner    | notify the owner of   |  `                    |
+|      `                | the ticket\'s         |                       |
 |                       | component. The user   |                       |
 |                       | can override this     |                       |
 |                       | setting in their      |                       |
 |                       | preferences.          |                       |
 +-----------------------+-----------------------+-----------------------+
-| always\_notify\_compo | Comma-separated list  | email                 |
-| nent\_owner\_distribu | of distributors to    |                       |
-| tor                   | send the message to   |                       |
+| `         always_noti | Comma-separated list  | `         email       |
+| fy_component_owner_di | of distributors to    |   `                   |
+| stributor        `    | send the message to   |                       |
 |                       | by default. ex.       |                       |
 |                       | email, xmpp           |                       |
 +-----------------------+-----------------------+-----------------------+
-| always\_notify\_custo | The                   | true                  |
-| m\_cc                 | always\_notify\_custo |                       |
+| `         always_noti | The                   | `         true        |
+| fy_custom_cc        ` | always\_notify\_custo |  `                    |
 |                       | m\_cc                 |                       |
 |                       | will notify the users |                       |
 |                       | in the custom cc      |                       |
 |                       | field by default when |                       |
 |                       | a ticket is modified. |                       |
 +-----------------------+-----------------------+-----------------------+
-| always\_notify\_custo | Comma-separated list  | email                 |
-| m\_cc\_distributor    | of distributors to    |                       |
-|                       | send the message to   |                       |
+| `         always_noti | Comma-separated list  | `         email       |
+| fy_custom_cc_distribu | of distributors to    |   `                   |
+| tor        `          | send the message to   |                       |
 |                       | by default. ex.       |                       |
 |                       | email, xmpp           |                       |
 +-----------------------+-----------------------+-----------------------+
-| always\_notify\_owner | The                   | true                  |
-|                       | always\_notify\_owner |                       |
+| `         always_noti | The                   | `         true        |
+| fy_owner        `     | always\_notify\_owner |  `                    |
 |                       | option mimics the     |                       |
 |                       | option of the same    |                       |
 |                       | name in the           |                       |
@@ -292,67 +306,67 @@ default settings.
 |                       | override it in their  |                       |
 |                       | preferences.          |                       |
 +-----------------------+-----------------------+-----------------------+
-| always\_notify\_owner | Comma-separated list  | email                 |
-| \_distributor         | of distributors to    |                       |
-|                       | send the message to   |                       |
+| `         always_noti | Comma-separated list  | `         email       |
+| fy_owner_distributor  | of distributors to    |   `                   |
+|        `              | send the message to   |                       |
 |                       | by default. ex.       |                       |
 |                       | email, xmpp           |                       |
 +-----------------------+-----------------------+-----------------------+
-| always\_notify\_repor | The                   | true                  |
-| ter                   | always\_notify\_repor |                       |
+| `         always_noti | The                   | `         true        |
+| fy_reporter        `  | always\_notify\_repor |  `                    |
 |                       | ter                   |                       |
 |                       | will notify the       |                       |
 |                       | ticket reporter when  |                       |
 |                       | a ticket is modified  |                       |
 |                       | by default.           |                       |
 +-----------------------+-----------------------+-----------------------+
-| always\_notify\_repor | Comma-separated list  | email                 |
-| ter\_distributor      | of distributors to    |                       |
-|                       | send the message to   |                       |
+| `         always_noti | Comma-separated list  | `         email       |
+| fy_reporter_distribut | of distributors to    |   `                   |
+| or        `           | send the message to   |                       |
 |                       | by default. ex.       |                       |
 |                       | email, xmpp           |                       |
 +-----------------------+-----------------------+-----------------------+
-| always\_notify\_user\ | Sent user account     | true                  |
-| _admins               | notification to admin |                       |
-|                       | users per default, so |                       |
+| `         always_noti | Sent user account     | `         true        |
+| fy_user_admins        | notification to admin |  `                    |
+|  `                    | users per default, so |                       |
 |                       | they may opt-out      |                       |
 |                       | individually instead  |                       |
 |                       | of requiring everyone |                       |
 |                       | to opt-in.            |                       |
 +-----------------------+-----------------------+-----------------------+
-| always\_notify\_user\ | Comma-separated list  | email                 |
-| _admins\_distributor  | of distributors to    |                       |
-|                       | send the message to   |                       |
+| `         always_noti | Comma-separated list  | `         email       |
+| fy_user_admins_distri | of distributors to    |   `                   |
+| butor        `        | send the message to   |                       |
 |                       | by default. ex.       |                       |
 |                       | email, xmpp           |                       |
 +-----------------------+-----------------------+-----------------------+
-| ctxtnav\_names        | Text of context       | Watch This, Unwatch   |
-|                       | navigation entries.   | This                  |
-|                       | An empty list removes |                       |
+| `         ctxtnav_nam | Text of context       | `         Watch This, |
+| es        `           | navigation entries.   |  Unwatch This         |
+|                       | An empty list removes | `                     |
 |                       | them from the context |                       |
 |                       | navigation bar.       |                       |
 +-----------------------+-----------------------+-----------------------+
-| custom\_cc\_fields    | Field names that      | (no default)          |
-|                       | contain users that    |                       |
+| `         custom_cc_f | Field names that      | (no default)          |
+| ields        `        | contain users that    |                       |
 |                       | should be notified on |                       |
 |                       | ticket changes        |                       |
 +-----------------------+-----------------------+-----------------------+
-| default\_email\_forma | The default mime type | text/plain            |
-| t                     | of the email          |                       |
+| `         default_ema | The default mime type | `         text/plain  |
+| il_format        `    | of the email          |        `              |
 |                       | notifications. This   |                       |
 |                       | can be overridden on  |                       |
 |                       | a per user basis      |                       |
 |                       | through the announcer |                       |
 |                       | preferences panel.    |                       |
 +-----------------------+-----------------------+-----------------------+
-| email\_address\_resol |                       | SpecifiedEmailResolve |
-| vers                  |                       | r,                    |
-|                       |                       | SessionEmailResolver, |
-|                       |                       | DefaultDomainEmailRes |
-|                       |                       | olver                 |
+| `         email_addre |                       | `         SpecifiedEm |
+| ss_resolvers        ` |                       | ailResolver, SessionE |
+|                       |                       | mailResolver, Default |
+|                       |                       | DomainEmailResolver   |
+|                       |                       |       `               |
 +-----------------------+-----------------------+-----------------------+
-| email\_always\_bcc    | Email addresses       | (no default)          |
-|                       | specified here will   |                       |
+| `         email_alway | Email addresses       | (no default)          |
+| s_bcc        `        | specified here will   |                       |
 |                       | always be bcc\'d on   |                       |
 |                       | all announcements.    |                       |
 |                       | This setting is       |                       |
@@ -360,8 +374,8 @@ default settings.
 |                       | accountmanager is     |                       |
 |                       | present.              |                       |
 +-----------------------+-----------------------+-----------------------+
-| email\_always\_cc     | Email addresses       | (no default)          |
-|                       | specified here will   |                       |
+| `         email_alway | Email addresses       | (no default)          |
+| s_cc        `         | specified here will   |                       |
 |                       | always be cc\'d on    |                       |
 |                       | all announcements.    |                       |
 |                       | This setting is       |                       |
@@ -369,8 +383,8 @@ default settings.
 |                       | accountmanager is     |                       |
 |                       | present.              |                       |
 +-----------------------+-----------------------+-----------------------+
-| email\_crypto         | Enable                | (no default)          |
-|                       | cryptographically     |                       |
+| `         email_crypt | Enable                | (no default)          |
+| o        `            | cryptographically     |                       |
 |                       | operation on email    |                       |
 |                       | msg body. Empty       |                       |
 |                       | string, the default   |                       |
@@ -386,38 +400,42 @@ default settings.
 |                       | sign,encrypt sign,    |                       |
 |                       | than encrypt msg body |                       |
 +-----------------------+-----------------------+-----------------------+
-| email\_default\_domai | Default host/domain   | (no default)          |
-| n                     | to append to address  |                       |
+| `         email_defau | Default host/domain   | (no default)          |
+| lt_domain        `    | to append to address  |                       |
 |                       | that do not specify   |                       |
 |                       | one                   |                       |
 +-----------------------+-----------------------+-----------------------+
-| email\_enabled        | Enable email          | true                  |
-|                       | notification.         |                       |
+| `         email_enabl | Enable email          | `         true        |
+| ed        `           | notification.         |  `                    |
 +-----------------------+-----------------------+-----------------------+
-| email\_from           | Sender address to use | trac\@localhost       |
-|                       | in notification       |                       |
+| `         email_from  | Sender address to use | `         trac@localh |
+|        `              | in notification       | ost        `          |
 |                       | emails.               |                       |
 +-----------------------+-----------------------+-----------------------+
-| email\_from\_name     | Sender name to use in | (no default)          |
-|                       | notification emails.  |                       |
+| `         email_from_ | Sender name to use in | (no default)          |
+| name        `         | notification emails.  |                       |
 +-----------------------+-----------------------+-----------------------+
-| email\_replyto        | Reply-To address to   | trac\@localhost       |
-|                       | use in notification   |                       |
+| `         email_reply | Reply-To address to   | `         trac@localh |
+| to        `           | use in notification   | ost        `          |
 |                       | emails.               |                       |
 +-----------------------+-----------------------+-----------------------+
-| email\_sender         | Name of the component | SmtpEmailSender       |
-|                       | implementing          |                       |
-|                       | IEmailSender. This    |                       |
-|                       | component is used by  |                       |
-|                       | the announcer system  |                       |
-|                       | to send emails.       |                       |
-|                       | Currently,            |                       |
-|                       | SmtpEmailSender and   |                       |
-|                       | SendmailEmailSender   |                       |
+| `         email_sende | Name of the component | `         SmtpEmailSe |
+| r        `            | implementing          | nder        `         |
+|                       | `         IEmailSende |                       |
+|                       | r        `            |                       |
+|                       | . This component is   |                       |
+|                       | used by the announcer |                       |
+|                       | system to send        |                       |
+|                       | emails. Currently,    |                       |
+|                       | `         SmtpEmailSe |                       |
+|                       | nder        `         |                       |
+|                       | and                   |                       |
+|                       | `         SendmailEma |                       |
+|                       | ilSender        `     |                       |
 |                       | are provided.         |                       |
 +-----------------------+-----------------------+-----------------------+
-| email\_subject\_prefi | Text to prepend to    | \_\_default\_\_       |
-| x                     | subject line of       |                       |
+| `         email_subje | Text to prepend to    | `         __default__ |
+| ct_prefix        `    | subject line of       |         `             |
 |                       | notification emails.  |                       |
 |                       | If the setting is not |                       |
 |                       | defined, then the     |                       |
@@ -428,8 +446,8 @@ default settings.
 |                       | option will disable   |                       |
 |                       | it.                   |                       |
 +-----------------------+-----------------------+-----------------------+
-| email\_threaded\_real | These are realms with | ticket,wiki           |
-| ms                    | announcements that    |                       |
+| `         email_threa | These are realms with | `         ticket,wiki |
+| ded_realms        `   | announcements that    |         `             |
 |                       | should be threaded    |                       |
 |                       | emails. In order for  |                       |
 |                       | email threads to      |                       |
@@ -445,14 +463,15 @@ default settings.
 |                       | representation in     |                       |
 |                       | it\'s realm           |                       |
 +-----------------------+-----------------------+-----------------------+
-| email\_to             | Default To: field     | undisclosed-recipient |
-|                       |                       | s:                    |
-|                       |                       | ;                     |
+| `         email_to    | Default To: field     | `         undisclosed |
+|      `                |                       | -recipients: ;        |
+|                       |                       |  `                    |
 +-----------------------+-----------------------+-----------------------+
-| filter\_exception\_re | The                   | acct\_mgr             |
-| alms                  | [PermissionFilter?](P |                       |
-|                       | ermissionFilter)      |                       |
-|                       | will filter           |                       |
+| `         filter_exce | The                   | `         acct_mgr    |
+| ption_realms        ` | [PermissionFilter?](P |      `                |
+|                       | ermissionFilter){.mis |                       |
+|                       | sing                  |                       |
+|                       | .wiki} will filter    |                       |
 |                       | announcements, for    |                       |
 |                       | which the user        |                       |
 |                       | doesn\'t have         |                       |
@@ -471,10 +490,12 @@ default settings.
 |                       | permissions could be  |                       |
 |                       | bypassed using the    |                       |
 |                       | [AnnouncerPlugin?](An |                       |
-|                       | nouncerPlugin).       |                       |
+|                       | nouncerPlugin){.missi |                       |
+|                       | ng                    |                       |
+|                       | .wiki} .              |                       |
 +-----------------------+-----------------------+-----------------------+
-| gpg\_binary           | GnuPG binary name,    | gpg                   |
-|                       | allows for full path  |                       |
+| `         gpg_binary  | GnuPG binary name,    | `         gpg         |
+|        `              | allows for full path  | `                     |
 |                       | too. Value \'gpg\' is |                       |
 |                       | same default as in    |                       |
 |                       | python-gnupg itself.  |                       |
@@ -484,8 +505,8 @@ default settings.
 |                       | binary is             |                       |
 |                       | auto-detected.        |                       |
 +-----------------------+-----------------------+-----------------------+
-| gpg\_home             | Directory containing  | (no default)          |
-|                       | keyring files. In     |                       |
+| `         gpg_home    | Directory containing  | (no default)          |
+|      `                | keyring files. In     |                       |
 |                       | case of wrong         |                       |
 |                       | configuration missing |                       |
 |                       | keyring files without |                       |
@@ -498,8 +519,8 @@ default settings.
 |                       | corresponding parent  |                       |
 |                       | directory.            |                       |
 +-----------------------+-----------------------+-----------------------+
-| gpg\_signing\_key     | Keyid of private key  | (no default)          |
-|                       | (last 8 chars or      |                       |
+| `         gpg_signing | Keyid of private key  | (no default)          |
+| _key        `         | (last 8 chars or      |                       |
 |                       | more) used for        |                       |
 |                       | signing. If unset, a  |                       |
 |                       | private key will be   |                       |
@@ -514,8 +535,8 @@ default settings.
 |                       | private key, msg body |                       |
 |                       | will get emptied.     |                       |
 +-----------------------+-----------------------+-----------------------+
-| ignore\_cc\_changes   | When true, the system | false                 |
-|                       | will not send out     |                       |
+| `         ignore_cc_c | When true, the system | `         false       |
+| hanges        `       | will not send out     |   `                   |
 |                       | announcement events   |                       |
 |                       | if the only field     |                       |
 |                       | that was changed was  |                       |
@@ -526,8 +547,8 @@ default settings.
 |                       | still result in an    |                       |
 |                       | event being created.  |                       |
 +-----------------------+-----------------------+-----------------------+
-| joinable\_groups      | Joinable groups       | (no default)          |
-|                       | represent \'opt-in\'  |                       |
+| `         joinable_gr | Joinable groups       | (no default)          |
+| oups        `         | represent \'opt-in\'  |                       |
 |                       | groups that users may |                       |
 |                       | freely join. Enter a  |                       |
 |                       | list of groups        |                       |
@@ -547,8 +568,8 @@ default settings.
 |                       | that ticket is        |                       |
 |                       | changed.              |                       |
 +-----------------------+-----------------------+-----------------------+
-| mime\_encoding        | Specifies the MIME    | base64                |
-|                       | encoding scheme for   |                       |
+| `         mime_encodi | Specifies the MIME    | `         base64      |
+| ng        `           | encoding scheme for   |    `                  |
 |                       | emails. Valid options |                       |
 |                       | are \'base64\' for    |                       |
 |                       | Base64 encoding,      |                       |
@@ -563,27 +584,27 @@ default settings.
 |                       | problems with         |                       |
 |                       | notifications.        |                       |
 +-----------------------+-----------------------+-----------------------+
-| never\_notify\_update | The                   | false                 |
-| r                     | never\_notify\_update |                       |
+| `         never_notif | The                   | `         false       |
+| y_updater        `    | never\_notify\_update |   `                   |
 |                       | r                     |                       |
 |                       | stops users from      |                       |
 |                       | recieving             |                       |
 |                       | announcements when    |                       |
 |                       | they update tickets.  |                       |
 +-----------------------+-----------------------+-----------------------+
-| never\_notify\_update | Comma-separated list  | email                 |
-| r\_distributor        | of distributors to    |                       |
-|                       | send the message to   |                       |
+| `         never_notif | Comma-separated list  | `         email       |
+| y_updater_distributor | of distributors to    |   `                   |
+|         `             | send the message to   |                       |
 |                       | by default. ex.       |                       |
 |                       | email, xmpp           |                       |
 +-----------------------+-----------------------+-----------------------+
-| rcpt\_allow\_regexp   | A whitelist pattern   | (no default)          |
-|                       | to match any address  |                       |
+| `         rcpt_allow_ | A whitelist pattern   | (no default)          |
+| regexp        `       | to match any address  |                       |
 |                       | to before adding to   |                       |
 |                       | recipients list.      |                       |
 +-----------------------+-----------------------+-----------------------+
-| rcpt\_local\_regexp   | A whitelist pattern   | (no default)          |
-|                       | to match any address, |                       |
+| `         rcpt_local_ | A whitelist pattern   | (no default)          |
+| regexp        `       | to match any address, |                       |
 |                       | that should be        |                       |
 |                       | considered local.     |                       |
 |                       | This will be          |                       |
@@ -596,31 +617,31 @@ default settings.
 |                       | unencrypted email     |                       |
 |                       | messages.             |                       |
 +-----------------------+-----------------------+-----------------------+
-| subscription\_resolve | Comma-separated list  | SubscriptionResolver  |
-| rs                    | of subscription       |                       |
+| `         subscriptio | Comma-separated list  | `         Subscriptio |
+| n_resolvers        `  | of subscription       | nResolver        `    |
 |                       | resolver components   |                       |
 |                       | in the order they     |                       |
 |                       | will be called.       |                       |
 +-----------------------+-----------------------+-----------------------+
-| ticket\_email\_header | Comma-separated list  | owner, reporter,      |
-| \_fields              | of fields to appear   | milestone, priority,  |
-|                       | in tickets. Use \* to | severity              |
-|                       | include all headers.  |                       |
+| `         ticket_emai | Comma-separated list  | `         owner, repo |
+| l_header_fields       | of fields to appear   | rter, milestone, prio |
+|   `                   | in tickets. Use \* to | rity, severity        |
+|                       | include all headers.  |  `                    |
 +-----------------------+-----------------------+-----------------------+
-| ticket\_email\_subjec | Format string for     | Ticket                |
-| t                     | ticket email subject. | \#\${ticket.id}:      |
-|                       | This is a mini genshi | \${ticket\[\'summary\ |
-|                       | template that is      | '\]}                  |
-|                       | passed the ticket     | {% if action          |
-|                       | event and action      | %}\[\${action}\]{%    |
-|                       | objects.              | end %}                |
+| `         ticket_emai | Format string for     | `         Ticket #${t |
+| l_subject        `    | ticket email subject. | icket.id}: ${ticket[' |
+|                       | This is a mini genshi | summary']} {% if acti |
+|                       | template that is      | on %}[${action}]{% en |
+|                       | passed the ticket     | d %}        `         |
+|                       | event and action      |                       |
+|                       | objects.              |                       |
 +-----------------------+-----------------------+-----------------------+
-| ticket\_link\_with\_c | Include last change   | false                 |
-| omment                | anchor in the ticket  |                       |
-|                       | URL.                  |                       |
+| `         ticket_link | Include last change   | `         false       |
+| _with_comment         | anchor in the ticket  |   `                   |
+| `                     | URL.                  |                       |
 +-----------------------+-----------------------+-----------------------+
-| use\_public\_cc       | Recipients can see    | false                 |
-|                       | email addresses of    |                       |
+| `         use_public_ | Recipients can see    | `         false       |
+| cc        `           | email addresses of    |   `                   |
 |                       | other CC\'ed          |                       |
 |                       | recipients. If this   |                       |
 |                       | option is disabled    |                       |
@@ -628,8 +649,8 @@ default settings.
 |                       | recipients are put on |                       |
 |                       | BCC                   |                       |
 +-----------------------+-----------------------+-----------------------+
-| use\_threaded\_delive | Do message delivery   | false                 |
-| ry                    | in a separate thread. |                       |
+| `         use_threade | Do message delivery   | `         false       |
+| d_delivery        `   | in a separate thread. |   `                   |
 |                       | Enabling this will    |                       |
 |                       | improve               |                       |
 |                       | responsiveness for    |                       |
@@ -646,41 +667,44 @@ default settings.
 |                       | threading\' to see if |                       |
 |                       | it raises an error.   |                       |
 +-----------------------+-----------------------+-----------------------+
-| watchable\_paths      | List of URL paths to  | wiki/\*,ticket/\*     |
-|                       | allow watching. Globs |                       |
+| `         watchable_p | List of URL paths to  | `         wiki/*,tick |
+| aths        `         | allow watching. Globs | et/*        `         |
 |                       | are supported.        |                       |
 +-----------------------+-----------------------+-----------------------+
-| wiki\_email\_diff     | Should a wiki diff be | true                  |
-|                       | sent with emails?     |                       |
+| `         wiki_email_ | Should a wiki diff be | `         true        |
+| diff        `         | sent with emails?     |  `                    |
 +-----------------------+-----------------------+-----------------------+
-| wiki\_email\_subject  | Format string for the | Page: \${page.name}   |
-|                       | wiki email subject.   | \${action}            |
-|                       | This is a mini genshi |                       |
+| `         wiki_email_ | Format string for the | `         Page: ${pag |
+| subject        `      | wiki email subject.   | e.name} ${action}     |
+|                       | This is a mini genshi |     `                 |
 |                       | template and it is    |                       |
 |                       | passed the page,      |                       |
 |                       | event and action      |                       |
 |                       | objects.              |                       |
 +-----------------------+-----------------------+-----------------------+
 
-### \[attachment\]
+### `      [attachment]     ` {#attachment-section}
 
 +-----------------------+-----------------------+-----------------------+
-| max\_size             | Maximum allowed file  | 262144                |
-|                       | size (in bytes) for   |                       |
+| `         max_size    | Maximum allowed file  | `         262144      |
+|      `                | size (in bytes) for   |    `                  |
 |                       | ticket and wiki       |                       |
 |                       | attachments.          |                       |
 +-----------------------+-----------------------+-----------------------+
-| max\_zip\_size        | Maximum allowed total | 2097152               |
-|                       | size (in bytes) for   |                       |
+| `         max_zip_siz | Maximum allowed total | `         2097152     |
+| e        `            | size (in bytes) for   |     `                 |
 |                       | an attachment list to |                       |
 |                       | be downloadable as a  |                       |
-|                       | .zip. Set this to -1  |                       |
-|                       | to disable download   |                       |
-|                       | as .zip. (*since      |                       |
-|                       | 1.0*)                 |                       |
+|                       | `         .zip        |                       |
+|                       |  `                    |                       |
+|                       | . Set this to -1 to   |                       |
+|                       | disable download as   |                       |
+|                       | `         .zip        |                       |
+|                       |  `                    |                       |
+|                       | . ( *since 1.0* )     |                       |
 +-----------------------+-----------------------+-----------------------+
-| render\_unsafe\_conte | Whether attachments   | false                 |
-| nt                    | should be rendered in |                       |
+| `         render_unsa | Whether attachments   | `         false       |
+| fe_content        `   | should be rendered in |   `                   |
 |                       | the browser, or only  |                       |
 |                       | made downloadable.    |                       |
 |                       | Pretty much any file  |                       |
@@ -701,21 +725,21 @@ default settings.
 |                       | default).             |                       |
 +-----------------------+-----------------------+-----------------------+
 
-### \[browser\]
+### `      [browser]     ` {#browser-section}
 
 +-----------------------+-----------------------+-----------------------+
-| color\_scale          | Enable colorization   | true                  |
-|                       | of the *age* column.  |                       |
+| `         color_scale | Enable colorization   | `         true        |
+|         `             | of the *age* column.  |  `                    |
 |                       | This uses the same    |                       |
 |                       | color scale as the    |                       |
 |                       | source code           |                       |
 |                       | annotation: blue is   |                       |
 |                       | older, red is newer.  |                       |
-|                       | (*since 0.11*)        |                       |
+|                       | ( *since 0.11* )      |                       |
 +-----------------------+-----------------------+-----------------------+
-| downloadable\_paths   | List of repository    | /trunk, /branches/\*, |
-|                       | paths that can be     | /tags/\*              |
-|                       | downloaded. Leave     |                       |
+| `         downloadabl | List of repository    | `         /trunk, /br |
+| e_paths        `      | paths that can be     | anches/*, /tags/*     |
+|                       | downloaded. Leave     |     `                 |
 |                       | this option empty if  |                       |
 |                       | you want to disable   |                       |
 |                       | all downloads,        |                       |
@@ -741,74 +765,84 @@ default settings.
 |                       | paths, so aliases     |                       |
 |                       | won\'t get            |                       |
 |                       | automatically         |                       |
-|                       | resolved. (*since     |                       |
-|                       | 0.10*)                |                       |
+|                       | resolved. ( *since    |                       |
+|                       | 0.10* )               |                       |
 +-----------------------+-----------------------+-----------------------+
-| hide\_properties      | Comma-separated list  | svk:merge             |
-|                       | of version control    |                       |
+| `         hide_proper | Comma-separated list  | `         svk:merge   |
+| ties        `         | of version control    |       `               |
 |                       | properties to hide    |                       |
 |                       | from the repository   |                       |
-|                       | browser. (*since      |                       |
-|                       | 0.9*)                 |                       |
+|                       | browser. ( *since     |                       |
+|                       | 0.9* )                |                       |
 +-----------------------+-----------------------+-----------------------+
-| intermediate\_color   | (r,g,b) color triple  | (no default)          |
-|                       | to use for the color  |                       |
+| `         intermediat | (r,g,b) color triple  | (no default)          |
+| e_color        `      | to use for the color  |                       |
 |                       | corresponding to the  |                       |
 |                       | intermediate color,   |                       |
 |                       | if two linear         |                       |
 |                       | interpolations are    |                       |
 |                       | used for the color    |                       |
 |                       | scale (see            |                       |
-|                       | intermediate\_point). |                       |
-|                       | If not set, the       |                       |
+|                       | `         intermediat |                       |
+|                       | e_point        `      |                       |
+|                       | ). If not set, the    |                       |
 |                       | intermediate color    |                       |
-|                       | between oldest\_color |                       |
-|                       | and newest\_color     |                       |
-|                       | will be used. (*since |                       |
-|                       | 0.11*)                |                       |
+|                       | between               |                       |
+|                       | `         oldest_colo |                       |
+|                       | r        `            |                       |
+|                       | and                   |                       |
+|                       | `         newest_colo |                       |
+|                       | r        `            |                       |
+|                       | will be used. (       |                       |
+|                       | *since 0.11* )        |                       |
 +-----------------------+-----------------------+-----------------------+
-| intermediate\_point   | If set to a value     | (no default)          |
-|                       | between 0 and 1       |                       |
+| `         intermediat | If set to a value     | (no default)          |
+| e_point        `      | between 0 and 1       |                       |
 |                       | (exclusive), this     |                       |
 |                       | will be the point     |                       |
 |                       | chosen to set the     |                       |
-|                       | intermediate\_color   |                       |
+|                       | `         intermediat |                       |
+|                       | e_color        `      |                       |
 |                       | for interpolating the |                       |
-|                       | color value. (*since  |                       |
-|                       | 0.11*)                |                       |
+|                       | color value. ( *since |                       |
+|                       | 0.11* )               |                       |
 +-----------------------+-----------------------+-----------------------+
-| newest\_color         | (r,g,b) color triple  | (255, 136, 136)       |
-|                       | to use for the color  |                       |
+| `         newest_colo | (r,g,b) color triple  | `         (255, 136,  |
+| r        `            | to use for the color  | 136)        `         |
 |                       | corresponding to the  |                       |
 |                       | newest color, for the |                       |
 |                       | color scale used in   |                       |
 |                       | *blame* or the        |                       |
 |                       | browser *age* column  |                       |
-|                       | if color\_scale is    |                       |
-|                       | enabled. (*since      |                       |
-|                       | 0.11*)                |                       |
+|                       | if                    |                       |
+|                       | `         color_scale |                       |
+|                       |         `             |                       |
+|                       | is enabled. ( *since  |                       |
+|                       | 0.11* )               |                       |
 +-----------------------+-----------------------+-----------------------+
-| oldest\_color         | (r,g,b) color triple  | (136, 136, 255)       |
-|                       | to use for the color  |                       |
+| `         oldest_colo | (r,g,b) color triple  | `         (136, 136,  |
+| r        `            | to use for the color  | 255)        `         |
 |                       | corresponding to the  |                       |
 |                       | oldest color, for the |                       |
 |                       | color scale used in   |                       |
 |                       | *blame* or the        |                       |
 |                       | browser *age* column  |                       |
-|                       | if color\_scale is    |                       |
-|                       | enabled. (*since      |                       |
-|                       | 0.11*)                |                       |
+|                       | if                    |                       |
+|                       | `         color_scale |                       |
+|                       |         `             |                       |
+|                       | is enabled. ( *since  |                       |
+|                       | 0.11* )               |                       |
 +-----------------------+-----------------------+-----------------------+
-| oneliner\_properties  | Comma-separated list  | trac:summary          |
-|                       | of version control    |                       |
+| `         oneliner_pr | Comma-separated list  | `         trac:summar |
+| operties        `     | of version control    | y        `            |
 |                       | properties to render  |                       |
 |                       | as oneliner wiki      |                       |
 |                       | content in the        |                       |
-|                       | repository browser.   |                       |
-|                       | (*since 0.11*)        |                       |
+|                       | repository browser. ( |                       |
+|                       | *since 0.11* )        |                       |
 +-----------------------+-----------------------+-----------------------+
-| render\_unsafe\_conte | Whether raw files     | false                 |
-| nt                    | should be rendered in |                       |
+| `         render_unsa | Whether raw files     | `         false       |
+| fe_content        `   | should be rendered in |   `                   |
 |                       | the browser, or only  |                       |
 |                       | made downloadable.    |                       |
 |                       | Pretty much any file  |                       |
@@ -827,38 +861,38 @@ default settings.
 |                       | disabled (which is    |                       |
 |                       | the default).         |                       |
 +-----------------------+-----------------------+-----------------------+
-| wiki\_properties      | Comma-separated list  | trac:description      |
-|                       | of version control    |                       |
+| `         wiki_proper | Comma-separated list  | `         trac:descri |
+| ties        `         | of version control    | ption        `        |
 |                       | properties to render  |                       |
 |                       | as wiki content in    |                       |
 |                       | the repository        |                       |
-|                       | browser. (*since      |                       |
-|                       | 0.11*)                |                       |
+|                       | browser. ( *since     |                       |
+|                       | 0.11* )               |                       |
 +-----------------------+-----------------------+-----------------------+
 
-### \[changeset\]
+### `      [changeset]     ` {#changeset-section}
 
 +-----------------------+-----------------------+-----------------------+
-| max\_diff\_bytes      | Maximum total size in | 10000000              |
-|                       | bytes of the modified |                       |
+| `         max_diff_by | Maximum total size in | `         10000000    |
+| tes        `          | bytes of the modified |      `                |
 |                       | files (their old size |                       |
 |                       | plus their new size)  |                       |
 |                       | for which the         |                       |
 |                       | changeset view will   |                       |
 |                       | attempt to show the   |                       |
-|                       | diffs inlined (*since |                       |
-|                       | 0.10*).               |                       |
+|                       | diffs inlined (       |                       |
+|                       | *since 0.10* ).       |                       |
 +-----------------------+-----------------------+-----------------------+
-| max\_diff\_files      | Maximum number of     | 0                     |
-|                       | modified files for    |                       |
+| `         max_diff_fi | Maximum number of     | `         0        `  |
+| les        `          | modified files for    |                       |
 |                       | which the changeset   |                       |
 |                       | view will attempt to  |                       |
 |                       | show the diffs        |                       |
-|                       | inlined (*since       |                       |
-|                       | 0.10*).               |                       |
+|                       | inlined ( *since      |                       |
+|                       | 0.10* ).              |                       |
 +-----------------------+-----------------------+-----------------------+
-| wiki\_format\_message | Whether wiki          | true                  |
-| s                     | formatting should be  |                       |
+| `         wiki_format | Whether wiki          | `         true        |
+| _messages        `    | formatting should be  |  `                    |
 |                       | applied to changeset  |                       |
 |                       | messages. If this     |                       |
 |                       | option is disabled,   |                       |
@@ -867,14 +901,14 @@ default settings.
 |                       | pre-formatted text.   |                       |
 +-----------------------+-----------------------+-----------------------+
 
-### \[components\]
+### `      [components]     ` {#components-section}
 
 This section is used to enable or disable components provided by
 plugins, as well as by Trac itself. The component to enable/disable is
 specified via the name of the option. Whether its enabled is determined
-by the option value; setting the value to enabled or on will enable the
-component, any other value (typically disabled or off) will disable the
-component.
+by the option value; setting the value to `      enabled     ` or
+`      on     ` will enable the component, any other value (typically
+`      disabled     ` or `      off     ` ) will disable the component.
 
 The option name is either the fully qualified name of the components or
 the module/package prefix of the component. The former enables/disables
@@ -883,23 +917,28 @@ the specified package/module.
 
 Consider the following configuration snippet:
 
-    [components] trac.ticket.report.ReportModule = disabled webadmin.* = enabled 
+``` {.wiki}
+[components]
+trac.ticket.report.ReportModule = disabled
+webadmin.* = enabled
+```
 
-The first option tells Trac to disable the [report module](TracReports).
-The second option instructs Trac to enable all components in the
-webadmin package. Note that the trailing wildcard is required for
-module/package matching.
+The first option tells Trac to disable the [report
+module](TracReports){.wiki} . The second option instructs Trac to enable
+all components in the `      webadmin     ` package. Note that the
+trailing wildcard is required for module/package matching.
 
 To view the list of active components, go to the *Plugins* page on
-*About Trac* (requires CONFIG\_VIEW [permissions](TracPermissions)).
+*About Trac* (requires `      CONFIG_VIEW     `
+[permissions](TracPermissions){.wiki} ).
 
-See also: [TracPlugins](TracPlugins)
+See also: [TracPlugins](TracPlugins){.wiki}
 
-### \[fullblog\]
+### `      [fullblog]     ` {#fullblog-section}
 
 +-----------------------+-----------------------+-----------------------+
-| default\_postname     | Option for a default  | (no default)          |
-|                       | naming scheme for new |                       |
+| `         default_pos | Option for a default  | (no default)          |
+| tname        `        | naming scheme for new |                       |
 |                       | posts. The string can |                       |
 |                       | include substitution  |                       |
 |                       | markers for time      |                       |
@@ -909,142 +948,163 @@ See also: [TracPlugins](TracPlugins)
 |                       | %M=minute, %S=second, |                       |
 |                       | \$USER. Example       |                       |
 |                       | template string:      |                       |
-|                       | %Y/%m/%d/my\_topic    |                       |
+|                       | `         %Y/%m/%d/my |                       |
+|                       | _topic        `       |                       |
 +-----------------------+-----------------------+-----------------------+
 
-### \[fullblog-announcement\]
+### `      [fullblog-announcement]     ` {#fullblog-announcement-section}
 
 +-----------------------+-----------------------+-----------------------+
-| always\_notify\_autho | Notify the blog       | true                  |
-| r                     | author of any changes |                       |
+| `         always_noti | Notify the blog       | `         true        |
+| fy_author        `    | author of any changes |  `                    |
 |                       | to her blogs,         |                       |
 |                       | including changes to  |                       |
 |                       | comments.             |                       |
 +-----------------------+-----------------------+-----------------------+
-| blog\_email\_subject  | Format string for the | Blog: \${blog.name}   |
-|                       | blog email subject.   | \${action}            |
-|                       | This is a mini genshi |                       |
+| `         blog_email_ | Format string for the | `         Blog: ${blo |
+| subject        `      | blog email subject.   | g.name} ${action}     |
+|                       | This is a mini genshi |     `                 |
 |                       | template and it is    |                       |
 |                       | passed the blog\_post |                       |
 |                       | and action objects.   |                       |
 +-----------------------+-----------------------+-----------------------+
 
-### \[git\]
+### `      [git]     ` {#git-section}
 
 +-----------------------+-----------------------+-----------------------+
-| cached\_repository    | Wrap GitRepository in | false                 |
-|                       | CachedRepository.     |                       |
+| `         cached_repo | Wrap                  | `         false       |
+| sitory        `       | `         GitReposito |   `                   |
+|                       | ry        `           |                       |
+|                       | in                    |                       |
+|                       | `         CachedRepos |                       |
+|                       | itory        `        |                       |
+|                       | .                     |                       |
 +-----------------------+-----------------------+-----------------------+
-| git\_bin              | Path to the git       | git                   |
-|                       | executable.           |                       |
+| `         git_bin     | Path to the git       | `         git         |
+|     `                 | executable.           | `                     |
 +-----------------------+-----------------------+-----------------------+
-| git\_fs\_encoding     | Define charset        | utf-8                 |
-|                       | encoding of paths     |                       |
+| `         git_fs_enco | Define charset        | `         utf-8       |
+| ding        `         | encoding of paths     |   `                   |
 |                       | within git            |                       |
 |                       | repositories.         |                       |
 +-----------------------+-----------------------+-----------------------+
-| persistent\_cache     | Enable persistent     | false                 |
-|                       | caching of commit     |                       |
+| `         persistent_ | Enable persistent     | `         false       |
+| cache        `        | caching of commit     |   `                   |
 |                       | tree.                 |                       |
 +-----------------------+-----------------------+-----------------------+
-| projects\_base        | Path to the base of   | (no default)          |
-|                       | your git projects     |                       |
+| `         projects_ba | Path to the base of   | (no default)          |
+| se        `           | your git projects     |                       |
 +-----------------------+-----------------------+-----------------------+
-| projects\_list        | Path to a             | (no default)          |
-|                       | gitweb-formatted      |                       |
+| `         projects_li | Path to a             | (no default)          |
+| st        `           | gitweb-formatted      |                       |
 |                       | projects.list         |                       |
 +-----------------------+-----------------------+-----------------------+
-| projects\_url         | Template for project  | (no default)          |
-|                       | URLs. %s will be      |                       |
+| `         projects_ur | Template for project  | (no default)          |
+| l        `            | URLs. %s will be      |                       |
 |                       | replaced with the     |                       |
 |                       | repo name             |                       |
 +-----------------------+-----------------------+-----------------------+
-| shortrev\_len         | The length at which a | 7                     |
-|                       | sha1 should be        |                       |
+| `         shortrev_le | The length at which a | `         7        `  |
+| n        `            | sha1 should be        |                       |
 |                       | abbreviated to (must  |                       |
 |                       | be ≥ 4 and ⇐ 40).     |                       |
 +-----------------------+-----------------------+-----------------------+
-| trac\_user\_rlookup   | Enable reverse        | false                 |
-|                       | mapping of git email  |                       |
+| `         trac_user_r | Enable reverse        | `         false       |
+| lookup        `       | mapping of git email  |   `                   |
 |                       | addresses to trac     |                       |
 |                       | user ids (costly if   |                       |
 |                       | you have many users). |                       |
 +-----------------------+-----------------------+-----------------------+
-| use\_committer\_id    | Use git-committer id  | true                  |
-|                       | instead of git-author |                       |
+| `         use_committ | Use git-committer id  | `         true        |
+| er_id        `        | instead of git-author |  `                    |
 |                       | id for the changeset  |                       |
 |                       | *Author* field.       |                       |
 +-----------------------+-----------------------+-----------------------+
-| use\_committer\_time  | Use git-committer     | true                  |
-|                       | timestamp instead of  |                       |
+| `         use_committ | Use git-committer     | `         true        |
+| er_time        `      | timestamp instead of  |  `                    |
 |                       | git-author timestamp  |                       |
 |                       | for the changeset     |                       |
 |                       | *Timestamp* field.    |                       |
 +-----------------------+-----------------------+-----------------------+
-| wikishortrev\_len     | The minimum length of | 40                    |
-|                       | an hex-string for     |                       |
+| `         wikishortre | The minimum length of | `         40        ` |
+| v_len        `        | an hex-string for     |                       |
 |                       | which auto-detection  |                       |
 |                       | as sha1 is performed  |                       |
 |                       | (must be ≥ 4 and ⇐    |                       |
 |                       | 40).                  |                       |
 +-----------------------+-----------------------+-----------------------+
 
-### \[github\]
-
-+----------+-----------------------------------------------+--------------+
-| branches | Notify only commits on these branches to Trac | (no default) |
-+----------+-----------------------------------------------+--------------+
-
-### \[header\_logo\]
+### `      [github]     ` {#github-section}
 
 +-----------------------+-----------------------+-----------------------+
-| alt                   | Alternative text for  | (please configure the |
-|                       | the header logo.      | \[header\_logo\]      |
-|                       |                       | section in trac.ini)  |
+| `         branches    | Notify only commits   | (no default)          |
+|      `                | on these branches to  |                       |
+|                       | Trac                  |                       |
 +-----------------------+-----------------------+-----------------------+
-| height                | Height of the header  | -1                    |
-|                       | logo image in pixels. |                       |
+
+### `      [header_logo]     ` {#header_logo-section}
+
 +-----------------------+-----------------------+-----------------------+
-| link                  | URL to link to, from  | (no default)          |
-|                       | the header logo.      |                       |
+| `         alt         | Alternative text for  | `         (please con |
+| `                     | the header logo.      | figure the [header_lo |
+|                       |                       | go] section in trac.i |
+|                       |                       | ni)        `          |
 +-----------------------+-----------------------+-----------------------+
-| src                   | URL of the image to   | site/your\_project\_l |
-|                       | use as header logo.   | ogo.png               |
-|                       | It can be absolute,   |                       |
+| `         height      | Height of the header  | `         -1        ` |
+|    `                  | logo image in pixels. |                       |
++-----------------------+-----------------------+-----------------------+
+| `         link        | URL to link to, from  | (no default)          |
+|  `                    | the header logo.      |                       |
++-----------------------+-----------------------+-----------------------+
+| `         src         | URL of the image to   | `         site/your_p |
+| `                     | use as header logo.   | roject_logo.png       |
+|                       | It can be absolute,   |   `                   |
 |                       | server relative or    |                       |
 |                       | relative. If          |                       |
 |                       | relative, it is       |                       |
 |                       | relative to one of    |                       |
-|                       | the /chrome           |                       |
+|                       | the                   |                       |
+|                       | `         /chrome     |                       |
+|                       |     `                 |                       |
 |                       | locations:            |                       |
-|                       | site/your-logo.png if |                       |
-|                       | your-logo.png is      |                       |
-|                       | located in the htdocs |                       |
+|                       | `         site/your-l |                       |
+|                       | ogo.png        `      |                       |
+|                       | if                    |                       |
+|                       | `         your-logo.p |                       |
+|                       | ng        `           |                       |
+|                       | is located in the     |                       |
+|                       | `         htdocs      |                       |
+|                       |    `                  |                       |
 |                       | folder within your    |                       |
 |                       | [TracEnvironment](Tra |                       |
-|                       | cEnvironment);        |                       |
-|                       | common/your-logo.png  |                       |
-|                       | if your-logo.png is   |                       |
-|                       | located in the folder |                       |
-|                       | mapped to the         |                       |
+|                       | cEnvironment){.wiki}  |                       |
+|                       | ;                     |                       |
+|                       | `         common/your |                       |
+|                       | -logo.png        `    |                       |
+|                       | if                    |                       |
+|                       | `         your-logo.p |                       |
+|                       | ng        `           |                       |
+|                       | is located in the     |                       |
+|                       | folder mapped to the  |                       |
 |                       | [htdocs\_location](ht |                       |
 |                       | tp://trac.sasview.org |                       |
 |                       | /wiki/TracIni#trac-se |                       |
-|                       | ction)                |                       |
+|                       | ction){.wiki}         |                       |
 |                       | URL. Only specifying  |                       |
-|                       | your-logo.png is      |                       |
-|                       | equivalent to the     |                       |
+|                       | `         your-logo.p |                       |
+|                       | ng        `           |                       |
+|                       | is equivalent to the  |                       |
 |                       | latter.               |                       |
 +-----------------------+-----------------------+-----------------------+
-| width                 | Width of the header   | -1                    |
-|                       | logo image in pixels. |                       |
+| `         width       | Width of the header   | `         -1        ` |
+|   `                   | logo image in pixels. |                       |
 +-----------------------+-----------------------+-----------------------+
 
-### \[inherit\]
+### `      [inherit]     ` {#inherit-section}
 
 +-----------------------+-----------------------+-----------------------+
-| htdocs\_dir           | Path to the *shared   | (no default)          |
-|                       | htdocs directory*.    |                       |
+| `         htdocs_dir  | Path to the *shared   | (no default)          |
+|        `              | htdocs directory* .   |                       |
 |                       | Static resources in   |                       |
 |                       | that directory are    |                       |
 |                       | mapped to             |                       |
@@ -1057,92 +1117,118 @@ See also: [TracPlugins](TracPlugins)
 |                       | interface             |                       |
 |                       | customization of      |                       |
 |                       | multiple Trac         |                       |
-|                       | environments. (*since |                       |
-|                       | 1.0*)                 |                       |
+|                       | environments. (       |                       |
+|                       | *since 1.0* )         |                       |
 +-----------------------+-----------------------+-----------------------+
-| plugins\_dir          | Path to the *shared   | (no default)          |
-|                       | plugins directory*.   |                       |
+| `         plugins_dir | Path to the *shared   | (no default)          |
+|         `             | plugins directory* .  |                       |
 |                       | Plugins in that       |                       |
 |                       | directory are loaded  |                       |
 |                       | in addition to those  |                       |
 |                       | in the directory of   |                       |
 |                       | the environment       |                       |
-|                       | plugins, with this    |                       |
-|                       | one taking            |                       |
-|                       | precedence. (*since   |                       |
-|                       | 0.11*)                |                       |
+|                       | `         plugins     |                       |
+|                       |     `                 |                       |
+|                       | , with this one       |                       |
+|                       | taking precedence. (  |                       |
+|                       | *since 0.11* )        |                       |
 +-----------------------+-----------------------+-----------------------+
-| templates\_dir        | Path to the *shared   | (no default)          |
-|                       | templates directory*. |                       |
-|                       | Templates in that     |                       |
+| `         templates_d | Path to the *shared   | (no default)          |
+| ir        `           | templates directory*  |                       |
+|                       | . Templates in that   |                       |
 |                       | directory are loaded  |                       |
 |                       | in addition to those  |                       |
 |                       | in the environments   |                       |
-|                       | templates directory,  |                       |
-|                       | but the latter take   |                       |
-|                       | precedence. (*since   |                       |
-|                       | 0.11*)                |                       |
+|                       | `         templates   |                       |
+|                       |       `               |                       |
+|                       | directory, but the    |                       |
+|                       | latter take           |                       |
+|                       | precedence. ( *since  |                       |
+|                       | 0.11* )               |                       |
 +-----------------------+-----------------------+-----------------------+
 
-### \[intertrac\]
+### `      [intertrac]     ` {#intertrac-section}
 
-This section configures [InterTrac](InterTrac) prefixes. Options in this
-section whose name contain a \".\" define aspects of the
-[InterTrac](InterTrac) prefix corresponding to the option name up to the
-\".\". Options whose name don\'t contain a \".\" define an alias.
+This section configures [InterTrac](InterTrac){.wiki} prefixes. Options
+in this section whose name contain a \".\" define aspects of the
+[InterTrac](InterTrac){.wiki} prefix corresponding to the option name up
+to the \".\". Options whose name don\'t contain a \".\" define an alias.
 
-The .url is mandatory and is used for locating the other Trac. This can
-be a relative URL in case that Trac environment is located on the same
-server.
+The `      .url     ` is mandatory and is used for locating the other
+Trac. This can be a relative URL in case that Trac environment is
+located on the same server.
 
-The .title information is used for providing a useful tooltip when
-moving the cursor over an [InterTrac](InterTrac) link.
+The `      .title     ` information is used for providing a useful
+tooltip when moving the cursor over an [InterTrac](InterTrac){.wiki}
+link.
 
-The .compat option can be used to activate or disable a *compatibility*
-mode:
+The `      .compat     ` option can be used to activate or disable a
+*compatibility* mode:
 
--   If the targeted Trac is running a version below
-    [​0.10](http://trac.edgewall.org/intertrac/milestone%3A0.10 "milestone:0.10 in Trac project trac")
-    ([​r3526](http://trac.edgewall.org/intertrac/r3526 "r3526 in Trac project trac")
+-   If the targeted Trac is running a version below [[ ​ ]{.icon}
+    0.10](http://trac.edgewall.org/intertrac/milestone%3A0.10 "milestone:0.10 in Trac project trac"){.ext-link}
+    ( [[ ​ ]{.icon}
+    r3526](http://trac.edgewall.org/intertrac/r3526 "r3526 in Trac project trac"){.ext-link}
     to be precise), then it doesn\'t know how to dispatch an
-    [InterTrac](InterTrac) link, and it\'s up to the local Trac to
-    prepare the correct link. Not all links will work that way, but the
-    most common do. This is called the compatibility mode, and is true
-    by default.
+    [InterTrac](InterTrac){.wiki} link, and it\'s up to the local Trac
+    to prepare the correct link. Not all links will work that way, but
+    the most common do. This is called the compatibility mode, and is
+    `       true      ` by default.
 -   If you know that the remote Trac knows how to dispatch
-    [InterTrac](InterTrac) links, you can explicitly disable this
-    compatibility mode and then *any* [TracLinks](TracLinks) can become
-    [InterTrac](InterTrac) links.
+    [InterTrac](InterTrac){.wiki} links, you can explicitly disable this
+    compatibility mode and then *any* [TracLinks](TracLinks){.wiki} can
+    become [InterTrac](InterTrac){.wiki} links.
 
 Example configuration:
 
-    [intertrac] # -- Example of setting up an alias: t = trac # -- Link to an external Trac: trac.title = Edgewall's Trac for Trac trac.url = http://trac.edgewall.org 
+``` {.wiki}
+[intertrac]
+# -- Example of setting up an alias:
+t = trac
 
-### \[interwiki\]
+# -- Link to an external Trac:
+trac.title = Edgewall's Trac for Trac
+trac.url = http://trac.edgewall.org
+```
 
-Every option in the \[interwiki\] section defines one
-[InterWiki](InterWiki) prefix. The option name defines the prefix. The
-option value defines the URL, optionally followed by a description
-separated from the URL by whitespace. Parametric URLs are supported as
-well.
+### `      [interwiki]     ` {#interwiki-section}
+
+Every option in the `      [interwiki]     ` section defines one
+[InterWiki](InterWiki){.wiki} prefix. The option name defines the
+prefix. The option value defines the URL, optionally followed by a
+description separated from the URL by whitespace. Parametric URLs are
+supported as well.
 
 **Example:**
 
-    [interwiki] MeatBall = http://www.usemod.com/cgi-bin/mb.pl? PEP = http://www.python.org/peps/pep-$1.html Python Enhancement Proposal $1 tsvn = tsvn: Interact with TortoiseSvn 
+``` {.wiki}
+[interwiki]
+MeatBall = http://www.usemod.com/cgi-bin/mb.pl?
+PEP = http://www.python.org/peps/pep-$1.html Python Enhancement Proposal $1
+tsvn = tsvn: Interact with TortoiseSvn
+```
 
-### \[logging\]
+### `      [logging]     ` {#logging-section}
 
 +-----------------------+-----------------------+-----------------------+
-| log\_file             | If log\_type is file, | trac.log              |
-|                       | this should be a path |                       |
-|                       | to the log-file.      |                       |
+| `         log_file    | If                    | `         trac.log    |
+|      `                | `         log_type    |      `                |
+|                       |      `                |                       |
+|                       | is                    |                       |
+|                       | `         file        |                       |
+|                       |  `                    |                       |
+|                       | , this should be a    |                       |
+|                       | path to the log-file. |                       |
 |                       | Relative paths are    |                       |
 |                       | resolved relative to  |                       |
-|                       | the log directory of  |                       |
-|                       | the environment.      |                       |
+|                       | the                   |                       |
+|                       | `         log         |                       |
+|                       | `                     |                       |
+|                       | directory of the      |                       |
+|                       | environment.          |                       |
 +-----------------------+-----------------------+-----------------------+
-| log\_format           | Custom logging        | (no default)          |
-|                       | format. If nothing is |                       |
+| `         log_format  | Custom logging        | (no default)          |
+|        `              | format. If nothing is |                       |
 |                       | set, the following    |                       |
 |                       | will be used:         |                       |
 |                       | Trac\[\$(module)s\]   |                       |
@@ -1151,13 +1237,14 @@ well.
 |                       | addition to regular   |                       |
 |                       | key names supported   |                       |
 |                       | by the Python logger  |                       |
-|                       | library (see          |                       |
-|                       | [​http://docs.python. |                       |
-|                       | org/library/logging.h |                       |
-|                       | tml](http://docs.pyth |                       |
-|                       | on.org/library/loggin |                       |
-|                       | g.html)),             |                       |
-|                       | one could use: -      |                       |
+|                       | library (see [[ ​     |                       |
+|                       | ]{.icon}              |                       |
+|                       | http://docs.python.or |                       |
+|                       | g/library/logging.htm |                       |
+|                       | l](http://docs.python |                       |
+|                       | .org/library/logging. |                       |
+|                       | html){.ext-link}      |                       |
+|                       | ), one could use: -   |                       |
 |                       | \$(path)s the path    |                       |
 |                       | for the current       |                       |
 |                       | environment -         |                       |
@@ -1167,47 +1254,81 @@ well.
 |                       | environment -         |                       |
 |                       | \$(project)s the      |                       |
 |                       | project name Note the |                       |
-|                       | usage of \$(\...)s    |                       |
-|                       | instead of %(\...)s   |                       |
+|                       | usage of              |                       |
+|                       | `         $(...)s     |                       |
+|                       |     `                 |                       |
+|                       | instead of            |                       |
+|                       | `         %(...)s     |                       |
+|                       |     `                 |                       |
 |                       | as the latter form    |                       |
 |                       | would be interpreted  |                       |
 |                       | by the                |                       |
 |                       | [ConfigParser?](Confi |                       |
-|                       | gParser)              |                       |
-|                       | itself. Example:      |                       |
-|                       | (\$(thread)d)         |                       |
-|                       | Trac\[\$(basename)s:\ |                       |
-|                       | $(module)s\]          |                       |
-|                       | \$(levelname)s:       |                       |
-|                       | \$(message)s *(since  |                       |
-|                       | 0.10.5)*              |                       |
+|                       | gParser){.missing     |                       |
+|                       | .wiki} itself.        |                       |
+|                       | Example:              |                       |
+|                       | `         ($(thread)d |                       |
+|                       | ) Trac[$(basename)s:$ |                       |
+|                       | (module)s] $(levelnam |                       |
+|                       | e)s: $(message)s      |                       |
+|                       |    `                  |                       |
+|                       | *(since 0.10.5)*      |                       |
 +-----------------------+-----------------------+-----------------------+
-| log\_level            | Level of verbosity in | DEBUG                 |
-|                       | log. Should be one of |                       |
-|                       | (CRITICAL, ERROR,     |                       |
-|                       | WARN, INFO, DEBUG).   |                       |
+| `         log_level   | Level of verbosity in | `         DEBUG       |
+|       `               | log. Should be one of |   `                   |
+|                       | (                     |                       |
+|                       | `         CRITICAL    |                       |
+|                       |      `                |                       |
+|                       | ,                     |                       |
+|                       | `         ERROR       |                       |
+|                       |   `                   |                       |
+|                       | ,                     |                       |
+|                       | `         WARN        |                       |
+|                       |  `                    |                       |
+|                       | ,                     |                       |
+|                       | `         INFO        |                       |
+|                       |  `                    |                       |
+|                       | ,                     |                       |
+|                       | `         DEBUG       |                       |
+|                       |   `                   |                       |
+|                       | ).                    |                       |
 +-----------------------+-----------------------+-----------------------+
-| log\_type             | Logging facility to   | none                  |
-|                       | use. Should be one of |                       |
-|                       | (none, file, stderr,  |                       |
-|                       | syslog, winlog).      |                       |
+| `         log_type    | Logging facility to   | `         none        |
+|      `                | use. Should be one of |  `                    |
+|                       | (                     |                       |
+|                       | `         none        |                       |
+|                       |  `                    |                       |
+|                       | ,                     |                       |
+|                       | `         file        |                       |
+|                       |  `                    |                       |
+|                       | ,                     |                       |
+|                       | `         stderr      |                       |
+|                       |    `                  |                       |
+|                       | ,                     |                       |
+|                       | `         syslog      |                       |
+|                       |    `                  |                       |
+|                       | ,                     |                       |
+|                       | `         winlog      |                       |
+|                       |    `                  |                       |
+|                       | ).                    |                       |
 +-----------------------+-----------------------+-----------------------+
 
-### \[milestone\]
+### `      [milestone]     ` {#milestone-section}
 
 +-----------------------+-----------------------+-----------------------+
-| stats\_provider       | Name of the component | DefaultTicketGroupSta |
-|                       | implementing          | tsProvider            |
-|                       | ITicketGroupStatsProv |                       |
-|                       | ider,                 |                       |
-|                       | which is used to      |                       |
+| `         stats_provi | Name of the component | `         DefaultTick |
+| der        `          | implementing          | etGroupStatsProvider  |
+|                       | `         ITicketGrou |        `              |
+|                       | pStatsProvider        |                       |
+|                       |  `                    |                       |
+|                       | , which is used to    |                       |
 |                       | collect statistics on |                       |
 |                       | groups of tickets for |                       |
 |                       | display in the        |                       |
 |                       | milestone views.      |                       |
 +-----------------------+-----------------------+-----------------------+
 
-### \[milestone-groups\]
+### `      [milestone-groups]     ` {#milestone-groups-section}
 
 As the workflow for tickets is now configurable, there can be many
 ticket states, and simply displaying closed tickets vs. all the others
@@ -1215,14 +1336,45 @@ is maybe not appropriate in all cases. This section enables one to
 easily create *groups* of states that will be shown in different colors
 in the milestone progress bar.
 
-Note that the groups can only be based on the ticket *status*, nothing
+Note that the groups can only be based on the ticket *status* , nothing
 else. In particular, it\'s not possible to distinguish between different
-closed tickets based on the *resolution*.
+closed tickets based on the *resolution* .
 
-Example configuration with three groups, *closed*, *new* and *active*
+Example configuration with three groups, *closed* , *new* and *active*
 (the default only has closed and active):
 
-    # the 'closed' group correspond to the 'closed' tickets closed = closed # .order: sequence number in the progress bar closed.order = 0 # .query_args: optional parameters for the corresponding # query. In this example, the changes from the # default are two additional columns ('created' and # 'modified'), and sorting is done on 'created'. closed.query_args = group=resolution,order=time,col=id,col=summary,col=owner,col=type,col=priority,col=component,col=severity,col=time,col=changetime # .overall_completion: indicates groups that count for overall # completion percentage closed.overall_completion = true new = new new.order = 1 new.css_class = new new.label = new # Note: one catch-all group for other statuses is allowed active = * active.order = 2 # .css_class: CSS class for this interval active.css_class = open # .label: displayed label for this group active.label = in progress 
+``` {.wiki}
+# the 'closed' group correspond to the 'closed' tickets
+closed = closed
+
+# .order: sequence number in the progress bar
+closed.order = 0
+
+# .query_args: optional parameters for the corresponding
+#              query.  In this example, the changes from the
+#              default are two additional columns ('created' and
+#              'modified'), and sorting is done on 'created'.
+closed.query_args = group=resolution,order=time,col=id,col=summary,col=owner,col=type,col=priority,col=component,col=severity,col=time,col=changetime
+
+# .overall_completion: indicates groups that count for overall
+#                      completion percentage
+closed.overall_completion = true
+
+new = new
+new.order = 1
+new.css_class = new
+new.label = new
+
+# Note: one catch-all group for other statuses is allowed
+active = *
+active.order = 2
+
+# .css_class: CSS class for this interval
+active.css_class = open
+
+# .label: displayed label for this group
+active.label = in progress
+```
 
 The definition consists in a comma-separated list of accepted status.
 Also, \'\*\' means any status and could be used to associate all
@@ -1230,35 +1382,35 @@ remaining states to one catch-all group.
 
 The CSS class can be one of: new (yellow), open (no color) or closed
 (green). Other styles can easily be added using custom CSS rule:
-table.progress td.\<class\> { background: \<color\> } to a
-[site/style.css](TracInterfaceCustomization#SiteAppearance) file for
-example.
+`      table.progress td.<class> { background: <color> }     ` to a
+[site/style.css](TracInterfaceCustomization#SiteAppearance){.wiki} file
+for example.
 
-(*since 0.11*)
+( *since 0.11* )
 
-### \[mimeviewer\]
+### `      [mimeviewer]     ` {#mimeviewer-section}
 
 +-----------------------+-----------------------+-----------------------+
-| max\_preview\_size    | Maximum file size for | 262144                |
-|                       | HTML preview. (*since |                       |
-|                       | 0.9*)                 |                       |
+| `         max_preview | Maximum file size for | `         262144      |
+| _size        `        | HTML preview. (       |    `                  |
+|                       | *since 0.9* )         |                       |
 +-----------------------+-----------------------+-----------------------+
-| mime\_map             | List of additional    | text/x-dylan:dylan,   |
-|                       | MIME types and        | text/x-idl:ice,       |
-|                       | keyword mappings.     | text/x-ada:ads:adb    |
-|                       | Mappings are          |                       |
+| `         mime_map    | List of additional    | `         text/x-dyla |
+|      `                | MIME types and        | n:dylan, text/x-idl:i |
+|                       | keyword mappings.     | ce, text/x-ada:ads:ad |
+|                       | Mappings are          | b        `            |
 |                       | comma-separated, and  |                       |
 |                       | for each MIME type,   |                       |
 |                       | there\'s a colon      |                       |
 |                       | (\":\") separated     |                       |
 |                       | list of associated    |                       |
 |                       | keywords or file      |                       |
-|                       | extensions. (*since   |                       |
-|                       | 0.10*)                |                       |
+|                       | extensions. ( *since  |                       |
+|                       | 0.10* )               |                       |
 +-----------------------+-----------------------+-----------------------+
-| mime\_map\_patterns   | List of additional    | text/plain:README|INS |
-|                       | MIME types associated | TALL|COPYING.\*       |
-|                       | to filename patterns. |                       |
+| `         mime_map_pa | List of additional    | `         text/plain: |
+| tterns        `       | MIME types associated | README|INSTALL|COPYIN |
+|                       | to filename patterns. | G.*        `          |
 |                       | Mappings are          |                       |
 |                       | comma-separated, and  |                       |
 |                       | each mapping consists |                       |
@@ -1266,27 +1418,33 @@ example.
 |                       | Python regexp used    |                       |
 |                       | for matching          |                       |
 |                       | filenames, separated  |                       |
-|                       | by a colon (\":\").   |                       |
-|                       | (*since 1.0*)         |                       |
+|                       | by a colon (\":\"). ( |                       |
+|                       | *since 1.0* )         |                       |
 +-----------------------+-----------------------+-----------------------+
-| pygments\_default\_st | The default style to  | trac                  |
-| yle                   | use for Pygments      |                       |
+| `         pygments_de | The default style to  | `         trac        |
+| fault_style        `  | use for Pygments      |  `                    |
 |                       | syntax highlighting.  |                       |
 +-----------------------+-----------------------+-----------------------+
-| pygments\_modes       | List of additional    | (no default)          |
-|                       | MIME types known by   |                       |
+| `         pygments_mo | List of additional    | (no default)          |
+| des        `          | MIME types known by   |                       |
 |                       | Pygments. For each, a |                       |
 |                       | tuple                 |                       |
-|                       | mimetype:mode:quality |                       |
+|                       | `         mimetype:mo |                       |
+|                       | de:quality        `   |                       |
 |                       | has to be specified,  |                       |
-|                       | where mimetype is the |                       |
-|                       | MIME type, mode is    |                       |
-|                       | the corresponding     |                       |
+|                       | where                 |                       |
+|                       | `         mimetype    |                       |
+|                       |      `                |                       |
+|                       | is the MIME type,     |                       |
+|                       | `         mode        |                       |
+|                       |  `                    |                       |
+|                       | is the corresponding  |                       |
 |                       | Pygments mode to be   |                       |
 |                       | used for the          |                       |
 |                       | conversion and        |                       |
-|                       | quality is the        |                       |
-|                       | quality ratio         |                       |
+|                       | `         quality     |                       |
+|                       |     `                 |                       |
+|                       | is the quality ratio  |                       |
 |                       | associated to this    |                       |
 |                       | conversion. That can  |                       |
 |                       | also be used to       |                       |
@@ -1294,42 +1452,41 @@ example.
 |                       | quality ratio used by |                       |
 |                       | the Pygments render.  |                       |
 +-----------------------+-----------------------+-----------------------+
-| tab\_width            | Displayed tab width   | 8                     |
-|                       | in file preview.      |                       |
-|                       | (*since 0.9*)         |                       |
+| `         tab_width   | Displayed tab width   | `         8        `  |
+|       `               | in file preview. (    |                       |
+|                       | *since 0.9* )         |                       |
 +-----------------------+-----------------------+-----------------------+
-| treat\_as\_binary     | Comma-separated list  | application/octet-str |
-|                       | of MIME types that    | eam,                  |
-|                       | should be treated as  | application/pdf,      |
-|                       | binary data. (*since  | application/postscrip |
-|                       | 0.11.5*)              | t,                    |
-|                       |                       | application/msword,ap |
-|                       |                       | plication/rtf,        |
+| `         treat_as_bi | Comma-separated list  | `         application |
+| nary        `         | of MIME types that    | /octet-stream, applic |
+|                       | should be treated as  | ation/pdf, applicatio |
+|                       | binary data. ( *since | n/postscript, applica |
+|                       | 0.11.5* )             | tion/msword,applicati |
+|                       |                       | on/rtf,        `      |
 +-----------------------+-----------------------+-----------------------+
 
-### \[notification\]
+### `      [notification]     ` {#notification-section}
 
 +-----------------------+-----------------------+-----------------------+
-| always\_notify\_owner | Always send           | false                 |
-|                       | notifications to the  |                       |
-|                       | ticket owner (*since  |                       |
-|                       | 0.9*).                |                       |
+| `         always_noti | Always send           | `         false       |
+| fy_owner        `     | notifications to the  |   `                   |
+|                       | ticket owner ( *since |                       |
+|                       | 0.9* ).               |                       |
 +-----------------------+-----------------------+-----------------------+
-| always\_notify\_repor | Always send           | false                 |
-| ter                   | notifications to any  |                       |
+| `         always_noti | Always send           | `         false       |
+| fy_reporter        `  | notifications to any  |   `                   |
 |                       | address in the        |                       |
 |                       | *reporter* field.     |                       |
 +-----------------------+-----------------------+-----------------------+
-| always\_notify\_updat | Always send           | true                  |
-| er                    | notifications to the  |                       |
+| `         always_noti | Always send           | `         true        |
+| fy_updater        `   | notifications to the  |  `                    |
 |                       | person who causes the |                       |
 |                       | ticket property       |                       |
 |                       | change and to any     |                       |
 |                       | previous updater of   |                       |
 |                       | that ticket.          |                       |
 +-----------------------+-----------------------+-----------------------+
-| ambiguous\_char\_widt | Which width of        | single                |
-| h                     | ambiguous characters  |                       |
+| `         ambiguous_c | Which width of        | `         single      |
+| har_width        `    | ambiguous characters  |    `                  |
 |                       | (e.g. \'single\' or   |                       |
 |                       | \'double\') should be |                       |
 |                       | used in the table of  |                       |
@@ -1345,42 +1502,47 @@ example.
 |                       | CJK users. *(since    |                       |
 |                       | 0.12.2)*              |                       |
 +-----------------------+-----------------------+-----------------------+
-| batch\_subject\_templ | Like                  | \$prefix Batch        |
-| ate                   | ticket\_subject\_temp | modify:               |
-|                       | late                  | \$tickets\_descr      |
+| `         batch_subje | Like                  | `         $prefix Bat |
+| ct_template        `  | ticket\_subject\_temp | ch modify: $tickets_d |
+|                       | late                  | escr        `         |
 |                       | but for batch         |                       |
 |                       | modifications. By     |                       |
 |                       | default, the template |                       |
-|                       | is \$prefix Batch     |                       |
-|                       | modify:               |                       |
-|                       | \$tickets\_descr.     |                       |
-|                       | *(since 1.0)*         |                       |
+|                       | is                    |                       |
+|                       | `         $prefix Bat |                       |
+|                       | ch modify: $tickets_d |                       |
+|                       | escr        `         |                       |
+|                       | . *(since 1.0)*       |                       |
 +-----------------------+-----------------------+-----------------------+
-| ticket\_subject\_temp | A Genshi text         | \$prefix              |
-| late                  | template snippet used | \#\$ticket.id:        |
-|                       | to get the            | \$summary             |
+| `         ticket_subj | A Genshi text         | `         $prefix #$t |
+| ect_template        ` | template snippet used | icket.id: $summary    |
+|                       | to get the            |      `                |
 |                       | notification subject. |                       |
 |                       | By default, the       |                       |
 |                       | subject template is   |                       |
-|                       | \$prefix              |                       |
-|                       | \#\$ticket.id:        |                       |
-|                       | \$summary. \$prefix   |                       |
+|                       | `         $prefix #$t |                       |
+|                       | icket.id: $summary    |                       |
+|                       |      `                |                       |
+|                       | .                     |                       |
+|                       | `         $prefix     |                       |
+|                       |     `                 |                       |
 |                       | being the value of    |                       |
 |                       | the                   |                       |
-|                       | smtp\_subject\_prefix |                       |
+|                       | `         smtp_subjec |                       |
+|                       | t_prefix        `     |                       |
 |                       | option. *(since       |                       |
 |                       | 0.11)*                |                       |
 +-----------------------+-----------------------+-----------------------+
 
-### \[project\]
+### `      [project]     ` {#project-section}
 
 +-----------------------+-----------------------+-----------------------+
-| admin                 | E-Mail address of the | (no default)          |
-|                       | project\'s            |                       |
+| `         admin       | E-Mail address of the | (no default)          |
+|   `                   | project\'s            |                       |
 |                       | administrator.        |                       |
 +-----------------------+-----------------------+-----------------------+
-| admin\_trac\_url      | Base URL of a Trac    | .                     |
-|                       | instance where errors |                       |
+| `         admin_trac_ | Base URL of a Trac    | `         .        `  |
+| url        `          | instance where errors |                       |
 |                       | in this Trac should   |                       |
 |                       | be reported. This can |                       |
 |                       | be an absolute or     |                       |
@@ -1389,152 +1551,168 @@ example.
 |                       | this Trac instance.   |                       |
 |                       | An empty value will   |                       |
 |                       | disable the reporting |                       |
-|                       | buttons. (*since      |                       |
-|                       | 0.11.3*)              |                       |
+|                       | buttons. ( *since     |                       |
+|                       | 0.11.3* )             |                       |
 +-----------------------+-----------------------+-----------------------+
-| descr                 | Short description of  | My example project    |
-|                       | the project.          |                       |
+| `         descr       | Short description of  | `         My example  |
+|   `                   | the project.          | project        `      |
 +-----------------------+-----------------------+-----------------------+
-| footer                | Page footer text      | Visit the Trac open   |
-|                       | (right-aligned).      | source project at\<br |
-|                       |                       | /\>\<a                |
-|                       |                       | href=\"http://trac.ed |
-|                       |                       | gewall.org/\"\>http:/ |
-|                       |                       | /trac.edgewall.org/\< |
-|                       |                       | /a\>                  |
+| `         footer      | Page footer text      | `         Visit the T |
+|    `                  | (right-aligned).      | rac open source proje |
+|                       |                       | ct at<br /><a href="h |
+|                       |                       | ttp://trac.edgewall.o |
+|                       |                       | rg/">http://trac.edge |
+|                       |                       | wall.org/</a>         |
+|                       |                       | `                     |
 +-----------------------+-----------------------+-----------------------+
-| icon                  | URL of the icon of    | common/trac.ico       |
-|                       | the project.          |                       |
+| `         icon        | URL of the icon of    | `         common/trac |
+|  `                    | the project.          | .ico        `         |
 +-----------------------+-----------------------+-----------------------+
-| name                  | Name of the project.  | My Project            |
+| `         name        | Name of the project.  | `         My Project  |
+|  `                    |                       |        `              |
 +-----------------------+-----------------------+-----------------------+
-| url                   | URL of the main       | (no default)          |
-|                       | project web site,     |                       |
+| `         url         | URL of the main       | (no default)          |
+| `                     | project web site,     |                       |
 |                       | usually the website   |                       |
 |                       | in which the          |                       |
-|                       | base\_url resides.    |                       |
-|                       | This is used in       |                       |
-|                       | notification e-mails. |                       |
+|                       | `         base_url    |                       |
+|                       |      `                |                       |
+|                       | resides. This is used |                       |
+|                       | in notification       |                       |
+|                       | e-mails.              |                       |
 +-----------------------+-----------------------+-----------------------+
 
-### \[query\]
+### `      [query]     ` {#query-section}
 
 +-----------------------+-----------------------+-----------------------+
-| default\_anonymous\_q | The default query for | status!=closed&cc\~=\ |
-| uery                  | anonymous users. The  | $USER                 |
-|                       | query is either in    |                       |
+| `         default_ano | The default query for | `         status!=clo |
+| nymous_query        ` | anonymous users. The  | sed&cc~=$USER         |
+|                       | query is either in    | `                     |
 |                       | [query                |                       |
 |                       | language](TracQuery#Q |                       |
-|                       | ueryLanguage)         |                       |
+|                       | ueryLanguage){.wiki}  |                       |
 |                       | syntax, or a URL      |                       |
 |                       | query string starting |                       |
-|                       | with ? as used in     |                       |
-|                       | query: [Trac          |                       |
+|                       | with                  |                       |
+|                       | `         ?        `  |                       |
+|                       | as used in            |                       |
+|                       | `         query:      |                       |
+|                       |    `                  |                       |
+|                       | [Trac                 |                       |
 |                       | links](TracQuery#Usin |                       |
-|                       | gTracLinks).          |                       |
-|                       | (*since 0.11.2*)      |                       |
+|                       | gTracLinks){.wiki}    |                       |
+|                       | . ( *since 0.11.2* )  |                       |
 +-----------------------+-----------------------+-----------------------+
-| default\_query        | The default query for | status!=closed&owner= |
-|                       | authenticated users.  | \$USER                |
-|                       | The query is either   |                       |
+| `         default_que | The default query for | `         status!=clo |
+| ry        `           | authenticated users.  | sed&owner=$USER       |
+|                       | The query is either   |   `                   |
 |                       | in [query             |                       |
 |                       | language](TracQuery#Q |                       |
-|                       | ueryLanguage)         |                       |
+|                       | ueryLanguage){.wiki}  |                       |
 |                       | syntax, or a URL      |                       |
 |                       | query string starting |                       |
-|                       | with ? as used in     |                       |
-|                       | query: [Trac          |                       |
+|                       | with                  |                       |
+|                       | `         ?        `  |                       |
+|                       | as used in            |                       |
+|                       | `         query:      |                       |
+|                       |    `                  |                       |
+|                       | [Trac                 |                       |
 |                       | links](TracQuery#Usin |                       |
-|                       | gTracLinks).          |                       |
-|                       | (*since 0.11.2*)      |                       |
+|                       | gTracLinks){.wiki}    |                       |
+|                       | . ( *since 0.11.2* )  |                       |
 +-----------------------+-----------------------+-----------------------+
-| items\_per\_page      | Number of tickets     | 100                   |
-|                       | displayed per page in |                       |
+| `         items_per_p | Number of tickets     | `         100         |
+| age        `          | displayed per page in | `                     |
 |                       | ticket queries, by    |                       |
-|                       | default (*since       |                       |
-|                       | 0.11*)                |                       |
+|                       | default ( *since      |                       |
+|                       | 0.11* )               |                       |
 +-----------------------+-----------------------+-----------------------+
-| ticketlink\_query     | The base query to be  | ?status=!closed       |
-|                       | used when linkifying  |                       |
+| `         ticketlink_ | The base query to be  | `         ?status=!cl |
+| query        `        | used when linkifying  | osed        `         |
 |                       | values of ticket      |                       |
 |                       | fields. The query is  |                       |
 |                       | a URL query string    |                       |
-|                       | starting with ? as    |                       |
-|                       | used in query: [Trac  |                       |
+|                       | starting with         |                       |
+|                       | `         ?        `  |                       |
+|                       | as used in            |                       |
+|                       | `         query:      |                       |
+|                       |    `                  |                       |
+|                       | [Trac                 |                       |
 |                       | links](TracQuery#Usin |                       |
-|                       | gTracLinks).          |                       |
-|                       | (*since 0.12*)        |                       |
+|                       | gTracLinks){.wiki}    |                       |
+|                       | . ( *since 0.12* )    |                       |
 +-----------------------+-----------------------+-----------------------+
 
-### \[report\]
+### `      [report]     ` {#report-section}
 
 +-----------------------+-----------------------+-----------------------+
-| items\_per\_page      | Number of tickets     | 100                   |
-|                       | displayed per page in |                       |
+| `         items_per_p | Number of tickets     | `         100         |
+| age        `          | displayed per page in | `                     |
 |                       | ticket reports, by    |                       |
-|                       | default (*since       |                       |
-|                       | 0.11*)                |                       |
+|                       | default ( *since      |                       |
+|                       | 0.11* )               |                       |
 +-----------------------+-----------------------+-----------------------+
-| items\_per\_page\_rss | Number of tickets     | 0                     |
-|                       | displayed in the rss  |                       |
-|                       | feeds for reports     |                       |
-|                       | (*since 0.11*)        |                       |
+| `         items_per_p | Number of tickets     | `         0        `  |
+| age_rss        `      | displayed in the rss  |                       |
+|                       | feeds for reports (   |                       |
+|                       | *since 0.11* )        |                       |
 +-----------------------+-----------------------+-----------------------+
 
-### \[repositories\]
+### `      [repositories]     ` {#repositories-section}
 
 One of the alternatives for registering new repositories is to populate
-the \[repositories\] section of the trac.ini.
+the `      [repositories]     ` section of the `      trac.ini     ` .
 
 This is especially suited for setting up convenience aliases,
 short-lived repositories, or during the initial phases of an
 installation.
 
 See
-[TracRepositoryAdmin](http://trac.sasview.org/wiki/TracRepositoryAdmin#Intrac.ini)
+[TracRepositoryAdmin](http://trac.sasview.org/wiki/TracRepositoryAdmin#Intrac.ini){.wiki}
 for details about the format adopted for this section and the rest of
 that page for the other alternatives.
 
-(*since 0.12*)
+( *since 0.12* )
 
-### \[revisionlog\]
+### `      [revisionlog]     ` {#revisionlog-section}
 
 +-----------------------+-----------------------+-----------------------+
-| default\_log\_limit   | Default value for the | 100                   |
-|                       | limit argument in the |                       |
+| `         default_log | Default value for the | `         100         |
+| _limit        `       | limit argument in the | `                     |
 |                       | [TracRevisionLog](Tra |                       |
-|                       | cRevisionLog).        |                       |
-|                       | (*since 0.11*)        |                       |
+|                       | cRevisionLog){.wiki}  |                       |
+|                       | . ( *since 0.11* )    |                       |
 +-----------------------+-----------------------+-----------------------+
-| graph\_colors         | Comma-separated list  | \#cc0, \#0c0, \#0cc,  |
-|                       | of colors to use for  | \#00c, \#c0c, \#c00   |
-|                       | the                   |                       |
+| `         graph_color | Comma-separated list  | `         #cc0, #0c0, |
+| s        `            | of colors to use for  |  #0cc, #00c, #c0c, #c |
+|                       | the                   | 00        `           |
 |                       | [TracRevisionLog](Tra |                       |
-|                       | cRevisionLog)         |                       |
-|                       | graph display.        |                       |
-|                       | (*since 1.0*)         |                       |
+|                       | cRevisionLog){.wiki}  |                       |
+|                       | graph display. (      |                       |
+|                       | *since 1.0* )         |                       |
 +-----------------------+-----------------------+-----------------------+
 
-### \[roadmap\]
+### `      [roadmap]     ` {#roadmap-section}
 
 +-----------------------+-----------------------+-----------------------+
-| stats\_provider       | Name of the component | DefaultTicketGroupSta |
-|                       | implementing          | tsProvider            |
-|                       | ITicketGroupStatsProv |                       |
-|                       | ider,                 |                       |
-|                       | which is used to      |                       |
+| `         stats_provi | Name of the component | `         DefaultTick |
+| der        `          | implementing          | etGroupStatsProvider  |
+|                       | `         ITicketGrou |        `              |
+|                       | pStatsProvider        |                       |
+|                       |  `                    |                       |
+|                       | , which is used to    |                       |
 |                       | collect statistics on |                       |
 |                       | groups of tickets for |                       |
 |                       | display in the        |                       |
 |                       | roadmap views.        |                       |
 +-----------------------+-----------------------+-----------------------+
 
-### \[search\]
+### `      [search]     ` {#search-section}
 
 +-----------------------+-----------------------+-----------------------+
-| default\_disabled\_fi | Specifies which       | (no default)          |
-| lters                 | search filters should |                       |
-|                       | be disabled by        |                       |
+| `         default_dis | Specifies which       | (no default)          |
+| abled_filters         | search filters should |                       |
+| `                     | be disabled by        |                       |
 |                       | default on the search |                       |
 |                       | page. This will also  |                       |
 |                       | restrict the filters  |                       |
@@ -1542,15 +1720,25 @@ that page for the other alternatives.
 |                       | function. The filter  |                       |
 |                       | names defined by      |                       |
 |                       | default components    |                       |
-|                       | are: wiki, ticket,    |                       |
-|                       | milestone and         |                       |
-|                       | changeset. For        |                       |
-|                       | plugins, look for     |                       |
-|                       | their implementation  |                       |
-|                       | of the ISearchSource  |                       |
+|                       | are:                  |                       |
+|                       | `         wiki        |                       |
+|                       |  `                    |                       |
+|                       | ,                     |                       |
+|                       | `         ticket      |                       |
+|                       |    `                  |                       |
+|                       | ,                     |                       |
+|                       | `         milestone   |                       |
+|                       |       `               |                       |
+|                       | and                   |                       |
+|                       | `         changeset   |                       |
+|                       |       `               |                       |
+|                       | . For plugins, look   |                       |
+|                       | for their             |                       |
+|                       | implementation of the |                       |
+|                       | ISearchSource         |                       |
 |                       | interface, in the     |                       |
-|                       | get\_search\_filters( |                       |
-|                       | )                     |                       |
+|                       | `         get_search_ |                       |
+|                       | filters()        `    |                       |
 |                       | method, the first     |                       |
 |                       | member of returned    |                       |
 |                       | tuple. Once disabled, |                       |
@@ -1560,202 +1748,228 @@ that page for the other alternatives.
 |                       | on the search page.   |                       |
 |                       | (since 0.12)          |                       |
 +-----------------------+-----------------------+-----------------------+
-| min\_query\_length    | Minimum length of     | 3                     |
-|                       | query string allowed  |                       |
+| `         min_query_l | Minimum length of     | `         3        `  |
+| ength        `        | query string allowed  |                       |
 |                       | when performing a     |                       |
 |                       | search.               |                       |
 +-----------------------+-----------------------+-----------------------+
 
-### \[sendmail\]
+### `      [sendmail]     ` {#sendmail-section}
 
 +-----------------------+-----------------------+-----------------------+
-| sendmail\_path        | Path to the sendmail  | sendmail              |
-|                       | executable. The       |                       |
+| `         sendmail_pa | Path to the sendmail  | `         sendmail    |
+| th        `           | executable. The       |      `                |
 |                       | sendmail program must |                       |
-|                       | accept the -i and -f  |                       |
+|                       | accept the            |                       |
+|                       | `         -i        ` |                       |
+|                       | and                   |                       |
+|                       | `         -f        ` |                       |
 |                       | options.              |                       |
 +-----------------------+-----------------------+-----------------------+
 
-### \[slack\]
+### `      [slack]     ` {#slack-section}
 
 +-----------------------+-----------------------+-----------------------+
-| channel               | Channel name on Slack | \#Trac                |
+| `         channel     | Channel name on Slack | `         #Trac       |
+|     `                 |                       |   `                   |
 +-----------------------+-----------------------+-----------------------+
-| fields                | Fields to include in  | type,component,resolu |
-|                       | Slack notification    | tion                  |
+| `         fields      | Fields to include in  | `         type,compon |
+|    `                  | Slack notification    | ent,resolution        |
+|                       |                       |  `                    |
 +-----------------------+-----------------------+-----------------------+
-| username              | Username of the bot   | Trac-Bot              |
-|                       | on Slack notify       |                       |
+| `         username    | Username of the bot   | `         Trac-Bot    |
+|      `                | on Slack notify       |      `                |
 +-----------------------+-----------------------+-----------------------+
-| webhook               | Incoming webhook for  | https://hooks.slack.c |
-|                       | Slack                 | om/services/          |
+| `         webhook     | Incoming webhook for  | `         https://hoo |
+|     `                 | Slack                 | ks.slack.com/services |
+|                       |                       | /        `            |
 +-----------------------+-----------------------+-----------------------+
-| wiki-channel          | Channel name on Slack | \#TracWiki            |
+| `         wiki-channe | Channel name on Slack | `         #TracWiki   |
+| l        `            |                       |       `               |
 +-----------------------+-----------------------+-----------------------+
-| wiki-username         | Username of the bot   | Trac-Bot              |
-|                       | on Slack notify       |                       |
+| `         wiki-userna | Username of the bot   | `         Trac-Bot    |
+| me        `           | on Slack notify       |      `                |
 +-----------------------+-----------------------+-----------------------+
-| wiki-webhook          | Incoming webhook for  | https://hooks.slack.c |
-|                       | Slack                 | om/services/          |
+| `         wiki-webhoo | Incoming webhook for  | `         https://hoo |
+| k        `            | Slack                 | ks.slack.com/services |
+|                       |                       | /        `            |
 +-----------------------+-----------------------+-----------------------+
-| wikiadd               | Turn add notification | 1                     |
-|                       | on or off (defaults   |                       |
+| `         wikiadd     | Turn add notification | `         1        `  |
+|     `                 | on or off (defaults   |                       |
 |                       | on)                   |                       |
 +-----------------------+-----------------------+-----------------------+
-| wikichange            | Turn change           | 0                     |
-|                       | notification on or    |                       |
+| `         wikichange  | Turn change           | `         0        `  |
+|        `              | notification on or    |                       |
 |                       | off (defaults off)    |                       |
 +-----------------------+-----------------------+-----------------------+
-| wikidel               | Turn delete           | 1                     |
-|                       | notification on or    |                       |
+| `         wikidel     | Turn delete           | `         1        `  |
+|     `                 | notification on or    |                       |
 |                       | off (defaults on)     |                       |
 +-----------------------+-----------------------+-----------------------+
-| wikipages             | Regex of wiki pages   | .\*                   |
-|                       | to notify on change   |                       |
+| `         wikipages   | Regex of wiki pages   | `         .*        ` |
+|       `               | to notify on change   |                       |
 |                       | of                    |                       |
 +-----------------------+-----------------------+-----------------------+
 
-### \[smtp\]
+### `      [smtp]     ` {#smtp-section}
 
 +-----------------------+-----------------------+-----------------------+
-| debuglevel            | Set to 1 for useful   | 0                     |
-|                       | smtp debugging on     |                       |
+| `         debuglevel  | Set to 1 for useful   | `         0        `  |
+|        `              | smtp debugging on     |                       |
 |                       | stdout.               |                       |
 +-----------------------+-----------------------+-----------------------+
-| password              | Password for SMTP     | (no default)          |
-|                       | server.               |                       |
+| `         password    | Password for SMTP     | (no default)          |
+|      `                | server.               |                       |
 +-----------------------+-----------------------+-----------------------+
-| port                  | SMTP server port to   | 25                    |
-|                       | use for email         |                       |
+| `         port        | SMTP server port to   | `         25        ` |
+|  `                    | use for email         |                       |
 |                       | notification.         |                       |
 +-----------------------+-----------------------+-----------------------+
-| server                | SMTP server hostname  | localhost             |
-|                       | to use for email      |                       |
+| `         server      | SMTP server hostname  | `         localhost   |
+|    `                  | to use for email      |       `               |
 |                       | notifications.        |                       |
 +-----------------------+-----------------------+-----------------------+
-| timeout               | SMTP server           | 10                    |
-|                       | connection timeout.   |                       |
+| `         timeout     | SMTP server           | `         10        ` |
+|     `                 | connection timeout.   |                       |
 |                       | (requires python-2.6) |                       |
 +-----------------------+-----------------------+-----------------------+
-| use\_ssl              | Use ssl for smtp      | false                 |
-|                       | connection.           |                       |
+| `         use_ssl     | Use ssl for smtp      | `         false       |
+|     `                 | connection.           |   `                   |
 +-----------------------+-----------------------+-----------------------+
-| use\_tls              | Use SSL/TLS to send   | false                 |
-|                       | notifications over    |                       |
+| `         use_tls     | Use SSL/TLS to send   | `         false       |
+|     `                 | notifications over    |   `                   |
 |                       | SMTP.                 |                       |
 +-----------------------+-----------------------+-----------------------+
-| user                  | Username for SMTP     | (no default)          |
-|                       | server.               |                       |
+| `         user        | Username for SMTP     | (no default)          |
+|  `                    | server.               |                       |
 +-----------------------+-----------------------+-----------------------+
 
-### \[sqlite\]
+### `      [sqlite]     ` {#sqlite-section}
 
 +-----------------------+-----------------------+-----------------------+
-| extensions            | Paths to sqlite       | (no default)          |
-|                       | extensions, relative  |                       |
+| `         extensions  | Paths to sqlite       | (no default)          |
+|        `              | extensions, relative  |                       |
 |                       | to Trac               |                       |
 |                       | environment\'s        |                       |
 |                       | directory or          |                       |
-|                       | absolute. (*since     |                       |
-|                       | 0.12*)                |                       |
+|                       | absolute. ( *since    |                       |
+|                       | 0.12* )               |                       |
 +-----------------------+-----------------------+-----------------------+
 
-### \[svn\]
+### `      [svn]     ` {#svn-section}
 
 +-----------------------+-----------------------+-----------------------+
-| branches              | Comma separated list  | trunk, branches/\*    |
-|                       | of paths categorized  |                       |
+| `         branches    | Comma separated list  | `         trunk, bran |
+|      `                | of paths categorized  | ches/*        `       |
 |                       | as branches. If a     |                       |
 |                       | path ends with        |                       |
 |                       | \'\*\', then all the  |                       |
 |                       | directory entries     |                       |
 |                       | found below that path |                       |
 |                       | will be included.     |                       |
-|                       | Example: /trunk,      |                       |
-|                       | /branches/\*,         |                       |
-|                       | /projectAlpha/trunk,  |                       |
-|                       | /sandbox/\*           |                       |
+|                       | Example:              |                       |
+|                       | `         /trunk, /br |                       |
+|                       | anches/*, /projectAlp |                       |
+|                       | ha/trunk, /sandbox/*  |                       |
+|                       |        `              |                       |
 +-----------------------+-----------------------+-----------------------+
-| tags                  | Comma separated list  | tags/\*               |
-|                       | of paths categorized  |                       |
+| `         tags        | Comma separated list  | `         tags/*      |
+|  `                    | of paths categorized  |    `                  |
 |                       | as tags. If a path    |                       |
 |                       | ends with \'\*\',     |                       |
 |                       | then all the          |                       |
 |                       | directory entries     |                       |
 |                       | found below that path |                       |
 |                       | will be included.     |                       |
-|                       | Example: /tags/\*,    |                       |
-|                       | /projectAlpha/tags/A- |                       |
-|                       | 1.0,                  |                       |
-|                       | /projectAlpha/tags/A- |                       |
-|                       | v1.1                  |                       |
+|                       | Example:              |                       |
+|                       | `         /tags/*, /p |                       |
+|                       | rojectAlpha/tags/A-1. |                       |
+|                       | 0, /projectAlpha/tags |                       |
+|                       | /A-v1.1        `      |                       |
 +-----------------------+-----------------------+-----------------------+
 
-### \[svn:externals\]
+### `      [svn:externals]     ` {#svn:externals-section}
 
-The [TracBrowser](TracBrowser) for Subversion can interpret the
-svn:externals property of folders. By default, it only turns the URLs
-into links as Trac can\'t browse remote repositories.
+The [TracBrowser](TracBrowser){.wiki} for Subversion can interpret the
+`      svn:externals     ` property of folders. By default, it only
+turns the URLs into links as Trac can\'t browse remote repositories.
 
 However, if you have another Trac instance (or an other repository
-browser like [​ViewVC](http://www.viewvc.org/)) configured to browse the
-target repository, then you can instruct Trac which other repository
-browser to use for which external URL. This mapping is done in the
-\[svn:externals\] section of the [TracIni](TracIni).
+browser like [[ ​ ]{.icon} ViewVC](http://www.viewvc.org/){.ext-link} )
+configured to browse the target repository, then you can instruct Trac
+which other repository browser to use for which external URL. This
+mapping is done in the `      [svn:externals]     ` section of the
+[TracIni](TracIni){.wiki} .
 
 Example:
 
-    [svn:externals] 1 = svn://server/repos1 http://trac/proj1/browser/$path?rev=$rev 2 = svn://server/repos2 http://trac/proj2/browser/$path?rev=$rev 3 = http://theirserver.org/svn/eng-soft http://ourserver/viewvc/svn/$path/?pathrev=25914 4 = svn://anotherserver.com/tools_repository http://ourserver/tracs/tools/browser/$path?rev=$rev 
+``` {.wiki}
+[svn:externals]
+1 = svn://server/repos1                       http://trac/proj1/browser/$path?rev=$rev
+2 = svn://server/repos2                       http://trac/proj2/browser/$path?rev=$rev
+3 = http://theirserver.org/svn/eng-soft       http://ourserver/viewvc/svn/$path/?pathrev=25914
+4 = svn://anotherserver.com/tools_repository  http://ourserver/tracs/tools/browser/$path?rev=$rev
+```
 
 With the above, the
-svn://anotherserver.com/tools\_repository/tags/1.1/tools external will
-be mapped to http://ourserver/tracs/tools/browser/tags/1.1/tools?rev=
-(and rev will be set to the appropriate revision number if the external
-additionally specifies a revision, see the [​SVN Book on
-externals](http://svnbook.red-bean.com/en/1.4/svn.advanced.externals.html)
+`      svn://anotherserver.com/tools_repository/tags/1.1/tools     `
+external will be mapped to
+`      http://ourserver/tracs/tools/browser/tags/1.1/tools?rev=     `
+(and `      rev     ` will be set to the appropriate revision number if
+the external additionally specifies a revision, see the [[ ​ ]{.icon}
+SVN Book on
+externals](http://svnbook.red-bean.com/en/1.4/svn.advanced.externals.html){.ext-link}
 for more details).
 
 Note that the number used as a key in the above section is purely used
 as a place holder, as the URLs themselves can\'t be used as a key due to
 various limitations in the configuration file parser.
 
-Finally, the relative URLs introduced in [​Subversion
-1.5](http://subversion.apache.org/docs/release-notes/1.5.html#externals)
+Finally, the relative URLs introduced in [[ ​ ]{.icon} Subversion
+1.5](http://subversion.apache.org/docs/release-notes/1.5.html#externals){.ext-link}
 are not yet supported.
 
-(*since 0.11*)
+( *since 0.11* )
 
-### \[tags\]
+### `      [tags]     ` {#tags-section}
 
 +-----------------------+-----------------------+-----------------------+
-| cloud\_caseless\_sort | Whether the tag cloud | false                 |
-|                       | should be sorted      |                       |
+| `         cloud_casel | Whether the tag cloud | `         false       |
+| ess_sort        `     | should be sorted      |   `                   |
 |                       | case-sensitive.       |                       |
 +-----------------------+-----------------------+-----------------------+
-| cloud\_mincount       | Integer threshold to  | 1                     |
-|                       | hide tags with        |                       |
+| `         cloud_minco | Integer threshold to  | `         1        `  |
+| unt        `          | hide tags with        |                       |
 |                       | smaller count.        |                       |
 +-----------------------+-----------------------+-----------------------+
-| default\_format       | Set the default       | oldlist               |
-|                       | format for the        |                       |
-|                       | handler of the /tags  |                       |
-|                       | domain. || oldlist    |                       |
+| `         default_for | Set the default       | `         oldlist     |
+| mat        `          | format for the        |     `                 |
+|                       | handler of the        |                       |
+|                       | `         /tags       |                       |
+|                       |   `                   |                       |
+|                       | domain. ||            |                       |
+|                       | `         oldlist     |                       |
+|                       |     `                 |                       |
 |                       | (default value) ||    |                       |
 |                       | The original format   |                       |
 |                       | with a bulleted-list  |                       |
 |                       | of \"linked-id        |                       |
 |                       | description (tags)\"  |                       |
-|                       | || || compact ||      |                       |
-|                       | bulleted-list of      |                       |
+|                       | || ||                 |                       |
+|                       | `         compact     |                       |
+|                       |     `                 |                       |
+|                       | || bulleted-list of   |                       |
 |                       | \"linked-description\ |                       |
 |                       | "                     |                       |
-|                       | || || table ||        |                       |
-|                       | table\... (see        |                       |
+|                       | || ||                 |                       |
+|                       | `         table       |                       |
+|                       |   `                   |                       |
+|                       | || table... (see      |                       |
 |                       | corresponding column  |                       |
 |                       | option) ||            |                       |
 +-----------------------+-----------------------+-----------------------+
-| default\_table\_cols  | Select columns and    | id|description|tags   |
-|                       | order for table       |                       |
+| `         default_tab | Select columns and    | `         id|descript |
+| le_cols        `      | order for table       | ion|tags        `     |
 |                       | format using a        |                       |
 |                       | \"|\"-separated list  |                       |
 |                       | of column names.      |                       |
@@ -1763,8 +1977,8 @@ are not yet supported.
 |                       | realm, id,            |                       |
 |                       | description, tags     |                       |
 +-----------------------+-----------------------+-----------------------+
-| exclude\_realms       | Comma-separated list  | (no default)          |
-|                       | of realms to exclude  |                       |
+| `         exclude_rea | Comma-separated list  | (no default)          |
+| lms        `          | of realms to exclude  |                       |
 |                       | from tags queries by  |                       |
 |                       | default, unless       |                       |
 |                       | specifically included |                       |
@@ -1772,80 +1986,91 @@ are not yet supported.
 |                       | \"realm:realm-name\"  |                       |
 |                       | in a query.           |                       |
 +-----------------------+-----------------------+-----------------------+
-| ignore\_closed\_ticke | Do not collect tags   | true                  |
-| ts                    | from closed tickets.  |                       |
+| `         ignore_clos | Do not collect tags   | `         true        |
+| ed_tickets        `   | from closed tickets.  |  `                    |
 +-----------------------+-----------------------+-----------------------+
-| listtagged\_default\_ | Set the default       | oldlist               |
-| format                | format for the        |                       |
-|                       | handler of the /tags  |                       |
-|                       | domain. || oldlist    |                       |
+| `         listtagged_ | Set the default       | `         oldlist     |
+| default_format        | format for the        |     `                 |
+|  `                    | handler of the        |                       |
+|                       | `         /tags       |                       |
+|                       |   `                   |                       |
+|                       | domain. ||            |                       |
+|                       | `         oldlist     |                       |
+|                       |     `                 |                       |
 |                       | (default value) ||    |                       |
 |                       | The original format   |                       |
 |                       | with a bulleted-list  |                       |
 |                       | of \"linked-id        |                       |
 |                       | description (tags)\"  |                       |
-|                       | || || compact ||      |                       |
-|                       | bulleted-list of      |                       |
+|                       | || ||                 |                       |
+|                       | `         compact     |                       |
+|                       |     `                 |                       |
+|                       | || bulleted-list of   |                       |
 |                       | \"linked-description\ |                       |
 |                       | "                     |                       |
-|                       | || || table ||        |                       |
-|                       | table\... (see        |                       |
+|                       | || ||                 |                       |
+|                       | `         table       |                       |
+|                       |   `                   |                       |
+|                       | || table... (see      |                       |
 |                       | corresponding column  |                       |
 |                       | option) ||            |                       |
 +-----------------------+-----------------------+-----------------------+
-| listtagged\_default\_ | Select columns and    | id|description|tags   |
-| table\_cols           | order for table       |                       |
-|                       | format using a        |                       |
+| `         listtagged_ | Select columns and    | `         id|descript |
+| default_table_cols    | order for table       | ion|tags        `     |
+|      `                | format using a        |                       |
 |                       | \"|\"-separated list  |                       |
 |                       | of column names.      |                       |
 |                       | Supported columns:    |                       |
 |                       | realm, id,            |                       |
 |                       | description, tags     |                       |
 +-----------------------+-----------------------+-----------------------+
-| listtagged\_exclude\_ | Comma-separated list  | (no default)          |
-| realms                | of realms to exclude  |                       |
-|                       | from tags queries by  |                       |
+| `         listtagged_ | Comma-separated list  | (no default)          |
+| exclude_realms        | of realms to exclude  |                       |
+|  `                    | from tags queries by  |                       |
 |                       | default, unless       |                       |
 |                       | specifically included |                       |
 |                       | using                 |                       |
 |                       | \"realm:realm-name\"  |                       |
 |                       | in a query.           |                       |
 +-----------------------+-----------------------+-----------------------+
-| listtagged\_items\_pe | Number of tagged      | 100                   |
-| r\_page               | resources displayed   |                       |
-|                       | per page in tag       |                       |
+| `         listtagged_ | Number of tagged      | `         100         |
+| items_per_page        | resources displayed   | `                     |
+|  `                    | per page in tag       |                       |
 |                       | queries, by default   |                       |
 +-----------------------+-----------------------+-----------------------+
-| query\_exclude\_wiki\ | Whether tagged wiki   | true                  |
-| _templates            | page templates should |                       |
-|                       | be queried.           |                       |
+| `         query_exclu | Whether tagged wiki   | `         true        |
+| de_wiki_templates     | page templates should |  `                    |
+|     `                 | be queried.           |                       |
 +-----------------------+-----------------------+-----------------------+
-| revisable\_realms     | Comma-separated list  | wiki                  |
-|                       | of realms requiring   |                       |
+| `         revisable_r | Comma-separated list  | `         wiki        |
+| ealms        `        | of realms requiring   |  `                    |
 |                       | tag change history.   |                       |
 +-----------------------+-----------------------+-----------------------+
-| ticket\_fields        | List of ticket fields | keywords              |
-|                       | to expose as tags.    |                       |
+| `         ticket_fiel | List of ticket fields | `         keywords    |
+| ds        `           | to expose as tags.    |      `                |
 +-----------------------+-----------------------+-----------------------+
-| wiki\_page\_link      | Link a tag to the     | true                  |
-|                       | wiki page with same   |                       |
+| `         wiki_page_l | Link a tag to the     | `         true        |
+| ink        `          | wiki page with same   |  `                    |
 |                       | name, if it exists.   |                       |
 +-----------------------+-----------------------+-----------------------+
 
-### \[theme\]
-
-+-------------+------------------------------------------+---------+
-| enable\_css | Enable or disable custom CSS from theme. | false   |
-+-------------+------------------------------------------+---------+
-| theme       | The theme to use to style this Trac.     | default |
-+-------------+------------------------------------------+---------+
-
-### \[ticket\]
+### `      [theme]     ` {#theme-section}
 
 +-----------------------+-----------------------+-----------------------+
-| commit\_ticket\_updat | Check that the        | true                  |
-| e\_check\_perms       | committer has         |                       |
-|                       | permission to perform |                       |
+| `         enable_css  | Enable or disable     | `         false       |
+|        `              | custom CSS from       |   `                   |
+|                       | theme.                |                       |
++-----------------------+-----------------------+-----------------------+
+| `         theme       | The theme to use to   | `         default     |
+|   `                   | style this Trac.      |     `                 |
++-----------------------+-----------------------+-----------------------+
+
+### `      [ticket]     ` {#ticket-section}
+
++-----------------------+-----------------------+-----------------------+
+| `         commit_tick | Check that the        | `         true        |
+| et_update_check_perms | committer has         |  `                    |
+|         `             | permission to perform |                       |
 |                       | the requested         |                       |
 |                       | operations on the     |                       |
 |                       | referenced tickets.   |                       |
@@ -1855,13 +2080,13 @@ are not yet supported.
 |                       | repository            |                       |
 |                       | operations.           |                       |
 +-----------------------+-----------------------+-----------------------+
-| commit\_ticket\_updat | Commands that close   | close closed closes   |
-| e\_commands.close     | tickets, as a         | fix fixed fixes       |
-|                       | space-separated list. |                       |
+| `         commit_tick | Commands that close   | `         close close |
+| et_update_commands.cl | tickets, as a         | d closes fix fixed fi |
+| ose        `          | space-separated list. | xes        `          |
 +-----------------------+-----------------------+-----------------------+
-| commit\_ticket\_updat | Commands that add a   | addresses re          |
-| e\_commands.refs      | reference, as a       | references refs see   |
-|                       | space-separated list. |                       |
+| `         commit_tick | Commands that add a   | `         addresses r |
+| et_update_commands.re | reference, as a       | e references refs see |
+| fs        `           | space-separated list. |         `             |
 |                       | If set to the special |                       |
 |                       | value \<ALL\>, all    |                       |
 |                       | tickets referenced by |                       |
@@ -1869,9 +2094,9 @@ are not yet supported.
 |                       | a reference to the    |                       |
 |                       | changeset.            |                       |
 +-----------------------+-----------------------+-----------------------+
-| commit\_ticket\_updat | Require commands to   | (no default)          |
-| e\_envelope           | be enclosed in an     |                       |
-|                       | envelope. Must be     |                       |
+| `         commit_tick | Require commands to   | (no default)          |
+| et_update_envelope    | be enclosed in an     |                       |
+|      `                | envelope. Must be     |                       |
 |                       | empty or contain two  |                       |
 |                       | characters. For       |                       |
 |                       | example, if set to    |                       |
@@ -1882,73 +2107,75 @@ are not yet supported.
 |                       | view.org/ticket/4 "de |                       |
 |                       | fect: Clean up warnin |                       |
 |                       | gs in C/C++ code (clo |                       |
-|                       | sed: wontfix)")\].    |                       |
+|                       | sed: wontfix)"){.clos |                       |
+|                       | ed                    |                       |
+|                       | .ticket} \].          |                       |
 +-----------------------+-----------------------+-----------------------+
-| commit\_ticket\_updat | Send ticket change    | true                  |
-| e\_notify             | notification when     |                       |
-|                       | updating a ticket.    |                       |
+| `         commit_tick | Send ticket change    | `         true        |
+| et_update_notify      | notification when     |  `                    |
+|    `                  | updating a ticket.    |                       |
 +-----------------------+-----------------------+-----------------------+
-| default\_cc           | Default cc: list for  | (no default)          |
-|                       | newly created         |                       |
+| `         default_cc  | Default cc: list for  | (no default)          |
+|        `              | newly created         |                       |
 |                       | tickets.              |                       |
 +-----------------------+-----------------------+-----------------------+
-| default\_component    | Default component for | (no default)          |
-|                       | newly created         |                       |
+| `         default_com | Default component for | (no default)          |
+| ponent        `       | newly created         |                       |
 |                       | tickets.              |                       |
 +-----------------------+-----------------------+-----------------------+
-| default\_description  | Default description   | (no default)          |
-|                       | for newly created     |                       |
+| `         default_des | Default description   | (no default)          |
+| cription        `     | for newly created     |                       |
 |                       | tickets.              |                       |
 +-----------------------+-----------------------+-----------------------+
-| default\_keywords     | Default keywords for  | (no default)          |
-|                       | newly created         |                       |
+| `         default_key | Default keywords for  | (no default)          |
+| words        `        | newly created         |                       |
 |                       | tickets.              |                       |
 +-----------------------+-----------------------+-----------------------+
-| default\_milestone    | Default milestone for | (no default)          |
-|                       | newly created         |                       |
+| `         default_mil | Default milestone for | (no default)          |
+| estone        `       | newly created         |                       |
 |                       | tickets.              |                       |
 +-----------------------+-----------------------+-----------------------+
-| default\_owner        | Default owner for     | \< default \>         |
-|                       | newly created         |                       |
+| `         default_own | Default owner for     | `         < default > |
+| er        `           | newly created         |         `             |
 |                       | tickets.              |                       |
 +-----------------------+-----------------------+-----------------------+
-| default\_priority     | Default priority for  | major                 |
-|                       | newly created         |                       |
+| `         default_pri | Default priority for  | `         major       |
+| ority        `        | newly created         |   `                   |
 |                       | tickets.              |                       |
 +-----------------------+-----------------------+-----------------------+
-| default\_resolution   | Default resolution    | fixed                 |
-|                       | for resolving         |                       |
-|                       | (closing) tickets     |                       |
-|                       | (*since 0.11*).       |                       |
+| `         default_res | Default resolution    | `         fixed       |
+| olution        `      | for resolving         |   `                   |
+|                       | (closing) tickets (   |                       |
+|                       | *since 0.11* ).       |                       |
 +-----------------------+-----------------------+-----------------------+
-| default\_severity     | Default severity for  | (no default)          |
-|                       | newly created         |                       |
+| `         default_sev | Default severity for  | (no default)          |
+| erity        `        | newly created         |                       |
 |                       | tickets.              |                       |
 +-----------------------+-----------------------+-----------------------+
-| default\_summary      | Default summary       | (no default)          |
-|                       | (title) for newly     |                       |
+| `         default_sum | Default summary       | (no default)          |
+| mary        `         | (title) for newly     |                       |
 |                       | created tickets.      |                       |
 +-----------------------+-----------------------+-----------------------+
-| default\_type         | Default type for      | defect                |
-|                       | newly created tickets |                       |
-|                       | (*since 0.9*).        |                       |
+| `         default_typ | Default type for      | `         defect      |
+| e        `            | newly created tickets |    `                  |
+|                       | ( *since 0.9* ).      |                       |
 +-----------------------+-----------------------+-----------------------+
-| default\_version      | Default version for   | (no default)          |
-|                       | newly created         |                       |
+| `         default_ver | Default version for   | (no default)          |
+| sion        `         | newly created         |                       |
 |                       | tickets.              |                       |
 +-----------------------+-----------------------+-----------------------+
-| max\_comment\_size    | Don\'t accept tickets | 262144                |
-|                       | with a too big        |                       |
-|                       | comment. (*since      |                       |
-|                       | 0.11.2*)              |                       |
+| `         max_comment | Don\'t accept tickets | `         262144      |
+| _size        `        | with a too big        |    `                  |
+|                       | comment. ( *since     |                       |
+|                       | 0.11.2* )             |                       |
 +-----------------------+-----------------------+-----------------------+
-| max\_description\_siz | Don\'t accept tickets | 262144                |
-| e                     | with a too big        |                       |
-|                       | description. (*since  |                       |
-|                       | 0.11*).               |                       |
+| `         max_descrip | Don\'t accept tickets | `         262144      |
+| tion_size        `    | with a too big        |    `                  |
+|                       | description. ( *since |                       |
+|                       | 0.11* ).              |                       |
 +-----------------------+-----------------------+-----------------------+
-| preserve\_newlines    | Whether Wiki          | default               |
-|                       | formatter should      |                       |
+| `         preserve_ne | Whether Wiki          | `         default     |
+| wlines        `       | formatter should      |     `                 |
 |                       | respect the new lines |                       |
 |                       | present in the Wiki   |                       |
 |                       | text. If set to       |                       |
@@ -1958,11 +2185,11 @@ are not yet supported.
 |                       | but keeps the old     |                       |
 |                       | behavior for upgraded |                       |
 |                       | environments (i.e.    |                       |
-|                       | \'no\'). (*since      |                       |
-|                       | 0.11*).               |                       |
+|                       | \'no\'). ( *since     |                       |
+|                       | 0.11* ).              |                       |
 +-----------------------+-----------------------+-----------------------+
-| restrict\_owner       | Make the owner field  | false                 |
-|                       | of tickets use a      |                       |
+| `         restrict_ow | Make the owner field  | `         false       |
+| ner        `          | of tickets use a      |   `                   |
 |                       | drop-down menu. Be    |                       |
 |                       | sure to understand    |                       |
 |                       | the performance       |                       |
@@ -1974,8 +2201,8 @@ are not yet supported.
 |                       | List](http://trac.sas |                       |
 |                       | view.org/wiki/TracTic |                       |
 |                       | kets#Assign-toasDrop- |                       |
-|                       | DownList).            |                       |
-|                       | Please note that      |                       |
+|                       | DownList){.wiki}      |                       |
+|                       | . Please note that    |                       |
 |                       | e-mail addresses are  |                       |
 |                       | **not** obfuscated in |                       |
 |                       | the resulting         |                       |
@@ -1983,35 +2210,37 @@ are not yet supported.
 |                       | this option should    |                       |
 |                       | not be used if e-mail |                       |
 |                       | addresses must remain |                       |
-|                       | protected. (*since    |                       |
-|                       | 0.9*)                 |                       |
+|                       | protected. ( *since   |                       |
+|                       | 0.9* )                |                       |
 +-----------------------+-----------------------+-----------------------+
-| workflow              | Ordered list of       | ConfigurableTicketWor |
-|                       | workflow controllers  | kflow                 |
-|                       | to use for ticket     |                       |
-|                       | actions (*since       |                       |
-|                       | 0.11*).               |                       |
+| `         workflow    | Ordered list of       | `         Configurabl |
+|      `                | workflow controllers  | eTicketWorkflow       |
+|                       | to use for ticket     |   `                   |
+|                       | actions ( *since      |                       |
+|                       | 0.11* ).              |                       |
 +-----------------------+-----------------------+-----------------------+
 
-### \[ticket-custom\]
+### `      [ticket-custom]     ` {#ticket-custom-section}
 
 In this section, you can define additional fields for tickets. See
-[TracTicketsCustomFields](TracTicketsCustomFields) for more details.
+[TracTicketsCustomFields](TracTicketsCustomFields){.wiki} for more
+details.
 
-### \[ticket-workflow\]
+### `      [ticket-workflow]     ` {#ticket-workflow-section}
 
 The workflow for tickets is controlled by plugins. By default, there\'s
-only a ConfigurableTicketWorkflow component in charge. That component
-allows the workflow to be configured via this section in the trac.ini
-file. See [TracWorkflow](TracWorkflow) for more details.
+only a `      ConfigurableTicketWorkflow     ` component in charge. That
+component allows the workflow to be configured via this section in the
+`      trac.ini     ` file. See [TracWorkflow](TracWorkflow){.wiki} for
+more details.
 
-(*since 0.11*)
+( *since 0.11* )
 
-### \[timeline\]
+### `      [timeline]     ` {#timeline-section}
 
 +-----------------------+-----------------------+-----------------------+
-| abbreviated\_messages | Whether               | true                  |
-|                       | wiki-formatted event  |                       |
+| `         abbreviated | Whether               | `         true        |
+| _messages        `    | wiki-formatted event  |  `                    |
 |                       | messages should be    |                       |
 |                       | truncated or not.     |                       |
 |                       | This only affects the |                       |
@@ -2019,31 +2248,31 @@ file. See [TracWorkflow](TracWorkflow) for more details.
 |                       | and can be overriden  |                       |
 |                       | by specific event     |                       |
 |                       | providers, see their  |                       |
-|                       | own documentation.    |                       |
-|                       | (*Since 0.11*)        |                       |
+|                       | own documentation. (  |                       |
+|                       | *Since 0.11* )        |                       |
 +-----------------------+-----------------------+-----------------------+
-| changeset\_collapse\_ | Whether consecutive   | false                 |
-| events                | changesets from the   |                       |
-|                       | same author having    |                       |
+| `         changeset_c | Whether consecutive   | `         false       |
+| ollapse_events        | changesets from the   |   `                   |
+|  `                    | same author having    |                       |
 |                       | exactly the same      |                       |
 |                       | message should be     |                       |
 |                       | presented as one      |                       |
 |                       | event. That event     |                       |
 |                       | will link to the      |                       |
 |                       | range of changesets   |                       |
-|                       | in the log view.      |                       |
-|                       | (*since 0.11*)        |                       |
+|                       | in the log view. (    |                       |
+|                       | *since 0.11* )        |                       |
 +-----------------------+-----------------------+-----------------------+
-| changeset\_long\_mess | Whether               | false                 |
-| ages                  | wiki-formatted        |                       |
+| `         changeset_l | Whether               | `         false       |
+| ong_messages        ` | wiki-formatted        |   `                   |
 |                       | changeset messages    |                       |
 |                       | should be multiline   |                       |
 |                       | or not. If this       |                       |
 |                       | option is not         |                       |
 |                       | specified or is false |                       |
 |                       | and                   |                       |
-|                       | wiki\_format\_message |                       |
-|                       | s                     |                       |
+|                       | `         wiki_format |                       |
+|                       | _messages        `    |                       |
 |                       | is set to true,       |                       |
 |                       | changeset messages    |                       |
 |                       | will be single line   |                       |
@@ -2051,30 +2280,34 @@ file. See [TracWorkflow](TracWorkflow) for more details.
 |                       | formatting (bullet    |                       |
 |                       | points, etc).         |                       |
 +-----------------------+-----------------------+-----------------------+
-| changeset\_show\_file | Number of files to    | 0                     |
-| s                     | show (-1 for          |                       |
-|                       | unlimited, 0 to       |                       |
-|                       | disable). This can    |                       |
-|                       | also be location, for |                       |
-|                       | showing the common    |                       |
-|                       | prefix for the        |                       |
+| `         changeset_s | Number of files to    | `         0        `  |
+| how_files        `    | show (                |                       |
+|                       | `         -1        ` |                       |
+|                       | for unlimited,        |                       |
+|                       | `         0        `  |                       |
+|                       | to disable). This can |                       |
+|                       | also be               |                       |
+|                       | `         location    |                       |
+|                       |      `                |                       |
+|                       | , for showing the     |                       |
+|                       | common prefix for the |                       |
 |                       | changed files. (since |                       |
 |                       | 0.11).                |                       |
 +-----------------------+-----------------------+-----------------------+
-| default\_daysback     | Default number of     | 30                    |
-|                       | days displayed in the |                       |
-|                       | Timeline, in days.    |                       |
-|                       | (*since 0.9.*)        |                       |
+| `         default_day | Default number of     | `         30        ` |
+| sback        `        | days displayed in the |                       |
+|                       | Timeline, in days. (  |                       |
+|                       | *since 0.9.* )        |                       |
 +-----------------------+-----------------------+-----------------------+
-| max\_daysback         | Maximum number of     | 90                    |
-|                       | days (-1 for          |                       |
+| `         max_daysbac | Maximum number of     | `         90        ` |
+| k        `            | days (-1 for          |                       |
 |                       | unlimited)            |                       |
 |                       | displayable in the    |                       |
-|                       | Timeline. (*since     |                       |
-|                       | 0.11*)                |                       |
+|                       | Timeline. ( *since    |                       |
+|                       | 0.11* )               |                       |
 +-----------------------+-----------------------+-----------------------+
-| newticket\_formatter  | Which formatter       | oneliner              |
-|                       | flavor (e.g. \'html\' |                       |
+| `         newticket_f | Which formatter       | `         oneliner    |
+| ormatter        `     | flavor (e.g. \'html\' |      `                |
 |                       | or \'oneliner\')      |                       |
 |                       | should be used when   |                       |
 |                       | presenting the        |                       |
@@ -2083,22 +2316,22 @@ file. See [TracWorkflow](TracWorkflow) for more details.
 |                       | \'oneliner\', the     |                       |
 |                       | \[timeline\]          |                       |
 |                       | abbreviated\_messages |                       |
-|                       | option applies.       |                       |
-|                       | (*since 0.11*).       |                       |
+|                       | option applies. (     |                       |
+|                       | *since 0.11* ).       |                       |
 +-----------------------+-----------------------+-----------------------+
-| ticket\_show\_details | Enable the display of | false                 |
-|                       | all ticket changes in |                       |
+| `         ticket_show | Enable the display of | `         false       |
+| _details        `     | all ticket changes in |   `                   |
 |                       | the timeline, not     |                       |
 |                       | only open / close     |                       |
-|                       | operations (*since    |                       |
-|                       | 0.9*).                |                       |
+|                       | operations ( *since   |                       |
+|                       | 0.9* ).               |                       |
 +-----------------------+-----------------------+-----------------------+
 
-### \[trac\]
+### `      [trac]     ` {#trac-section}
 
 +-----------------------+-----------------------+-----------------------+
-| auth\_cookie\_lifetim | Lifetime of the       | 0                     |
-| e                     | authentication        |                       |
+| `         auth_cookie | Lifetime of the       | `         0        `  |
+| _lifetime        `    | authentication        |                       |
 |                       | cookie, in seconds.   |                       |
 |                       | This value determines |                       |
 |                       | how long the browser  |                       |
@@ -2112,45 +2345,51 @@ file. See [TracWorkflow](TracWorkflow) for more details.
 |                       | value of 0 makes the  |                       |
 |                       | cookie expire at the  |                       |
 |                       | end of the browsing   |                       |
-|                       | session. (*since      |                       |
-|                       | 0.12*)                |                       |
+|                       | session. ( *since     |                       |
+|                       | 0.12* )               |                       |
 +-----------------------+-----------------------+-----------------------+
-| auth\_cookie\_path    | Path for the          | (no default)          |
-|                       | authentication        |                       |
+| `         auth_cookie | Path for the          | (no default)          |
+| _path        `        | authentication        |                       |
 |                       | cookie. Set this to   |                       |
 |                       | the common base path  |                       |
 |                       | of several Trac       |                       |
 |                       | instances if you want |                       |
 |                       | them to share the     |                       |
-|                       | cookie. (*since       |                       |
-|                       | 0.12*)                |                       |
+|                       | cookie. ( *since      |                       |
+|                       | 0.12* )               |                       |
 +-----------------------+-----------------------+-----------------------+
-| authz\_file           | The path to the       | (no default)          |
-|                       | Subversion            |                       |
-|                       | [​authorization       |                       |
-|                       | (authz)               |                       |
+| `         authz_file  | The path to the       | (no default)          |
+|        `              | Subversion [[ ​       |                       |
+|                       | ]{.icon}              |                       |
+|                       | authorization (authz) |                       |
 |                       | file](http://svnbook. |                       |
 |                       | red-bean.com/en/1.5/s |                       |
 |                       | vn.serverconfig.pathb |                       |
-|                       | asedauthz.html).      |                       |
-|                       | To enable authz       |                       |
+|                       | asedauthz.html){.ext- |                       |
+|                       | link}                 |                       |
+|                       | . To enable authz     |                       |
 |                       | permission checking,  |                       |
-|                       | the AuthzSourcePolicy |                       |
+|                       | the                   |                       |
+|                       | `         AuthzSource |                       |
+|                       | Policy        `       |                       |
 |                       | permission policy     |                       |
 |                       | must be added to      |                       |
-|                       | \[trac\]              |                       |
-|                       | permission\_policies. |                       |
+|                       | `         [trac] perm |                       |
+|                       | ission_policies       |                       |
+|                       |   `                   |                       |
+|                       | .                     |                       |
 +-----------------------+-----------------------+-----------------------+
-| authz\_module\_name   | The module prefix     | (no default)          |
-|                       | used in the           |                       |
-|                       | authz\_file for the   |                       |
-|                       | default repository.   |                       |
-|                       | If left empty, the    |                       |
-|                       | global section is     |                       |
-|                       | used.                 |                       |
+| `         authz_modul | The module prefix     | (no default)          |
+| e_name        `       | used in the           |                       |
+|                       | `         authz_file  |                       |
+|                       |        `              |                       |
+|                       | for the default       |                       |
+|                       | repository. If left   |                       |
+|                       | empty, the global     |                       |
+|                       | section is used.      |                       |
 +-----------------------+-----------------------+-----------------------+
-| auto\_preview\_timeou | Inactivity timeout in | 2.0                   |
-| t                     | seconds after which   |                       |
+| `         auto_previe | Inactivity timeout in | `         2.0         |
+| w_timeout        `    | seconds after which   | `                     |
 |                       | the automatic wiki    |                       |
 |                       | preview triggers an   |                       |
 |                       | update. This option   |                       |
@@ -2163,18 +2402,18 @@ file. See [TracWorkflow](TracWorkflow) for more details.
 |                       | this to 0 to disable  |                       |
 |                       | automatic preview.    |                       |
 |                       | The default is 2.0    |                       |
-|                       | seconds. (*since      |                       |
-|                       | 0.12*)                |                       |
+|                       | seconds. ( *since     |                       |
+|                       | 0.12* )               |                       |
 +-----------------------+-----------------------+-----------------------+
-| auto\_reload          | Automatically reload  | false                 |
-|                       | template files after  |                       |
+| `         auto_reload | Automatically reload  | `         false       |
+|         `             | template files after  |   `                   |
 |                       | modification.         |                       |
 +-----------------------+-----------------------+-----------------------+
-| backup\_dir           | Database backup       | db                    |
-|                       | location              |                       |
+| `         backup_dir  | Database backup       | `         db        ` |
+|        `              | location              |                       |
 +-----------------------+-----------------------+-----------------------+
-| base\_url             | Reference URL for the | (no default)          |
-|                       | Trac deployment. This |                       |
+| `         base_url    | Reference URL for the | (no default)          |
+|      `                | Trac deployment. This |                       |
 |                       | is the base URL that  |                       |
 |                       | will be used when     |                       |
 |                       | producing documents   |                       |
@@ -2187,28 +2426,28 @@ file. See [TracWorkflow](TracWorkflow) for more details.
 |                       | resources in          |                       |
 |                       | notification e-mails. |                       |
 +-----------------------+-----------------------+-----------------------+
-| check\_auth\_ip       | Whether the IP        | false                 |
-|                       | address of the user   |                       |
+| `         check_auth_ | Whether the IP        | `         false       |
+| ip        `           | address of the user   |   `                   |
 |                       | should be checked for |                       |
-|                       | authentication        |                       |
-|                       | (*since 0.9*).        |                       |
+|                       | authentication (      |                       |
+|                       | *since 0.9* ).        |                       |
 +-----------------------+-----------------------+-----------------------+
-| database              | Database connection   | sqlite:db/trac.db     |
-|                       | [string](TracEnvironm |                       |
+| `         database    | Database connection   | `         sqlite:db/t |
+|      `                | [string](TracEnvironm | rac.db        `       |
 |                       | ent#DatabaseConnectio |                       |
-|                       | nStrings)             |                       |
+|                       | nStrings){.wiki}      |                       |
 |                       | for this project      |                       |
 +-----------------------+-----------------------+-----------------------+
-| debug\_sql            | Show the SQL queries  | false                 |
-|                       | in the Trac log, at   |                       |
+| `         debug_sql   | Show the SQL queries  | `         false       |
+|       `               | in the Trac log, at   |   `                   |
 |                       | DEBUG level. *(Since  |                       |
 |                       | 0.11.5)*              |                       |
 +-----------------------+-----------------------+-----------------------+
-| default\_charset      | Charset to be used    | utf-8                 |
-|                       | when in doubt.        |                       |
+| `         default_cha | Charset to be used    | `         utf-8       |
+| rset        `         | when in doubt.        |   `                   |
 +-----------------------+-----------------------+-----------------------+
-| default\_date\_format | The date format.      | (no default)          |
-|                       | Valid options are     |                       |
+| `         default_dat | The date format.      | (no default)          |
+| e_format        `     | Valid options are     |                       |
 |                       | \'iso8601\' for       |                       |
 |                       | selecting ISO 8601    |                       |
 |                       | format, or leave it   |                       |
@@ -2216,44 +2455,59 @@ file. See [TracWorkflow](TracWorkflow) for more details.
 |                       | default date format   |                       |
 |                       | will be inferred from |                       |
 |                       | the browser\'s        |                       |
-|                       | default language.     |                       |
-|                       | (*since 1.0*)         |                       |
+|                       | default language. (   |                       |
+|                       | *since 1.0* )         |                       |
 +-----------------------+-----------------------+-----------------------+
-| default\_dateinfo\_fo | The date information  | relative              |
-| rmat                  | format. Valid options |                       |
+| `         default_dat | The date information  | `         relative    |
+| einfo_format        ` | format. Valid options |      `                |
 |                       | are \'relative\' for  |                       |
 |                       | displaying relative   |                       |
 |                       | format and            |                       |
 |                       | \'absolute\' for      |                       |
 |                       | displaying absolute   |                       |
-|                       | format. (*since 1.0*) |                       |
+|                       | format. ( *since 1.0* |                       |
+|                       | )                     |                       |
 +-----------------------+-----------------------+-----------------------+
-| default\_handler      | Name of the component | WikiModule            |
-|                       | that handles requests |                       |
+| `         default_han | Name of the component | `         WikiModule  |
+| dler        `         | that handles requests |        `              |
 |                       | to the base URL.      |                       |
 |                       | Options include       |                       |
-|                       | TimelineModule,       |                       |
-|                       | RoadmapModule,        |                       |
-|                       | BrowserModule,        |                       |
-|                       | QueryModule,          |                       |
-|                       | ReportModule,         |                       |
-|                       | TicketModule and      |                       |
-|                       | WikiModule. The       |                       |
-|                       | default is            |                       |
-|                       | WikiModule. (*since   |                       |
-|                       | 0.9*)                 |                       |
+|                       | `         TimelineMod |                       |
+|                       | ule        `          |                       |
+|                       | ,                     |                       |
+|                       | `         RoadmapModu |                       |
+|                       | le        `           |                       |
+|                       | ,                     |                       |
+|                       | `         BrowserModu |                       |
+|                       | le        `           |                       |
+|                       | ,                     |                       |
+|                       | `         QueryModule |                       |
+|                       |         `             |                       |
+|                       | ,                     |                       |
+|                       | `         ReportModul |                       |
+|                       | e        `            |                       |
+|                       | ,                     |                       |
+|                       | `         TicketModul |                       |
+|                       | e        `            |                       |
+|                       | and                   |                       |
+|                       | `         WikiModule  |                       |
+|                       |        `              |                       |
+|                       | . The default is      |                       |
+|                       | `         WikiModule  |                       |
+|                       |        `              |                       |
+|                       | . ( *since 0.9* )     |                       |
 +-----------------------+-----------------------+-----------------------+
-| default\_language     | The preferred         | (no default)          |
-|                       | language to use if no |                       |
+| `         default_lan | The preferred         | (no default)          |
+| guage        `        | language to use if no |                       |
 |                       | user preference has   |                       |
-|                       | been set. (*since     |                       |
-|                       | 0.12.1*)              |                       |
+|                       | been set. ( *since    |                       |
+|                       | 0.12.1* )             |                       |
 +-----------------------+-----------------------+-----------------------+
-| default\_timezone     | The default timezone  | (no default)          |
-|                       | to use                |                       |
+| `         default_tim | The default timezone  | (no default)          |
+| ezone        `        | to use                |                       |
 +-----------------------+-----------------------+-----------------------+
-| genshi\_cache\_size   | The maximum number of | 128                   |
-|                       | templates that the    |                       |
+| `         genshi_cach | The maximum number of | `         128         |
+| e_size        `       | templates that the    | `                     |
 |                       | template loader will  |                       |
 |                       | cache in memory. The  |                       |
 |                       | default value is 128. |                       |
@@ -2267,28 +2521,30 @@ file. See [TracWorkflow](TracWorkflow) for more details.
 |                       | reduce it if you are  |                       |
 |                       | short on memory.      |                       |
 +-----------------------+-----------------------+-----------------------+
-| htdocs\_location      | Base URL for serving  | (no default)          |
-|                       | the core static       |                       |
+| `         htdocs_loca | Base URL for serving  | (no default)          |
+| tion        `         | the core static       |                       |
 |                       | resources below       |                       |
-|                       | /chrome/common/. It   |                       |
-|                       | can be left empty,    |                       |
-|                       | and Trac will simply  |                       |
-|                       | serve those resources |                       |
-|                       | itself. Advanced      |                       |
-|                       | users can use this    |                       |
-|                       | together with         |                       |
-|                       | [trac-admin \...      |                       |
+|                       | `         /chrome/com |                       |
+|                       | mon/        `         |                       |
+|                       | . It can be left      |                       |
+|                       | empty, and Trac will  |                       |
+|                       | simply serve those    |                       |
+|                       | resources itself.     |                       |
+|                       | Advanced users can    |                       |
+|                       | use this together     |                       |
+|                       | with [trac-admin \... |                       |
 |                       | deploy                |                       |
 |                       | \<deploydir\>](TracAd |                       |
-|                       | min)                  |                       |
+|                       | min){.wiki}           |                       |
 |                       | to allow serving the  |                       |
 |                       | static resources for  |                       |
 |                       | Trac directly from    |                       |
 |                       | the web server. Note  |                       |
 |                       | however that this     |                       |
 |                       | only applies to the   |                       |
-|                       | \<deploydir\>/htdocs/ |                       |
-|                       | common                |                       |
+|                       | `         <deploydir> |                       |
+|                       | /htdocs/common        |                       |
+|                       |  `                    |                       |
 |                       | directory, the other  |                       |
 |                       | deployed resources    |                       |
 |                       | (i.e. those from      |                       |
@@ -2299,13 +2555,13 @@ file. See [TracWorkflow](TracWorkflow) for more details.
 |                       | needed in the web     |                       |
 |                       | server.               |                       |
 +-----------------------+-----------------------+-----------------------+
-| ignore\_auth\_case    | Whether login names   | false                 |
-|                       | should be converted   |                       |
-|                       | to lower case (*since |                       |
-|                       | 0.9*).                |                       |
+| `         ignore_auth | Whether login names   | `         false       |
+| _case        `        | should be converted   |   `                   |
+|                       | to lower case (       |                       |
+|                       | *since 0.9* ).        |                       |
 +-----------------------+-----------------------+-----------------------+
-| jquery\_location      | Location of the       | (no default)          |
-|                       | jQuery JavaScript     |                       |
+| `         jquery_loca | Location of the       | (no default)          |
+| tion        `         | jQuery JavaScript     |                       |
 |                       | library (version      |                       |
 |                       | 1.7.2). An empty      |                       |
 |                       | value loads jQuery    |                       |
@@ -2314,29 +2570,32 @@ file. See [TracWorkflow](TracWorkflow) for more details.
 |                       | Alternatively, jQuery |                       |
 |                       | could be loaded from  |                       |
 |                       | a CDN, for example:   |                       |
-|                       | [​http://code.jquery. |                       |
+|                       | [[ ​ ]{.icon}         |                       |
+|                       | http://code.jquery.co |                       |
+|                       | m/jquery-1.7.2.min.js |                       |
+|                       | ](http://code.jquery. |                       |
 |                       | com/jquery-1.7.2.min. |                       |
-|                       | js](http://code.jquer |                       |
-|                       | y.com/jquery-1.7.2.mi |                       |
-|                       | n.js),                |                       |
-|                       | [​http://ajax.aspnetc |                       |
-|                       | dn.com/ajax/jQuery/jq |                       |
-|                       | uery-1.7.2.min.js](ht |                       |
-|                       | tp://ajax.aspnetcdn.c |                       |
-|                       | om/ajax/jQuery/jquery |                       |
-|                       | -1.7.2.min.js)        |                       |
-|                       | or                    |                       |
-|                       | [​https://ajax.google |                       |
-|                       | apis.com/ajax/libs/jq |                       |
-|                       | uery/1.7.2/jquery.min |                       |
-|                       | .js](https://ajax.goo |                       |
-|                       | gleapis.com/ajax/libs |                       |
-|                       | /jquery/1.7.2/jquery. |                       |
-|                       | min.js).              |                       |
-|                       | (*since 1.0*)         |                       |
+|                       | js){.ext-link}        |                       |
+|                       | , [[ ​ ]{.icon}       |                       |
+|                       | http://ajax.aspnetcdn |                       |
+|                       | .com/ajax/jQuery/jque |                       |
+|                       | ry-1.7.2.min.js](http |                       |
+|                       | ://ajax.aspnetcdn.com |                       |
+|                       | /ajax/jQuery/jquery-1 |                       |
+|                       | .7.2.min.js){.ext-lin |                       |
+|                       | k}                    |                       |
+|                       | or [[ ​ ]{.icon}      |                       |
+|                       | https://ajax.googleap |                       |
+|                       | is.com/ajax/libs/jque |                       |
+|                       | ry/1.7.2/jquery.min.j |                       |
+|                       | s](https://ajax.googl |                       |
+|                       | eapis.com/ajax/libs/j |                       |
+|                       | query/1.7.2/jquery.mi |                       |
+|                       | n.js){.ext-link}      |                       |
+|                       | . ( *since 1.0* )     |                       |
 +-----------------------+-----------------------+-----------------------+
-| jquery\_ui\_location  | Location of the       | (no default)          |
-|                       | jQuery UI JavaScript  |                       |
+| `         jquery_ui_l | Location of the       | (no default)          |
+| ocation        `      | jQuery UI JavaScript  |                       |
 |                       | library (version      |                       |
 |                       | 1.8.21). An empty     |                       |
 |                       | value loads jQuery UI |                       |
@@ -2345,27 +2604,29 @@ file. See [TracWorkflow](TracWorkflow) for more details.
 |                       | Alternatively, jQuery |                       |
 |                       | UI could be loaded    |                       |
 |                       | from a CDN, for       |                       |
-|                       | example:              |                       |
-|                       | [​https://ajax.google |                       |
-|                       | apis.com/ajax/libs/jq |                       |
-|                       | ueryui/1.8.21/jquery- |                       |
-|                       | ui.min.js](https://aj |                       |
-|                       | ax.googleapis.com/aja |                       |
-|                       | x/libs/jqueryui/1.8.2 |                       |
-|                       | 1/jquery-ui.min.js)   |                       |
-|                       | or                    |                       |
-|                       | [​http://ajax.aspnetc |                       |
-|                       | dn.com/ajax/jquery.ui |                       |
-|                       | /1.8.21/jquery-ui.min |                       |
-|                       | .js](http://ajax.aspn |                       |
-|                       | etcdn.com/ajax/jquery |                       |
-|                       | .ui/1.8.21/jquery-ui. |                       |
-|                       | min.js).              |                       |
-|                       | (*since 1.0*)         |                       |
+|                       | example: [[ ​         |                       |
+|                       | ]{.icon}              |                       |
+|                       | https://ajax.googleap |                       |
+|                       | is.com/ajax/libs/jque |                       |
+|                       | ryui/1.8.21/jquery-ui |                       |
+|                       | .min.js](https://ajax |                       |
+|                       | .googleapis.com/ajax/ |                       |
+|                       | libs/jqueryui/1.8.21/ |                       |
+|                       | jquery-ui.min.js){.ex |                       |
+|                       | t-link}               |                       |
+|                       | or [[ ​ ]{.icon}      |                       |
+|                       | http://ajax.aspnetcdn |                       |
+|                       | .com/ajax/jquery.ui/1 |                       |
+|                       | .8.21/jquery-ui.min.j |                       |
+|                       | s](http://ajax.aspnet |                       |
+|                       | cdn.com/ajax/jquery.u |                       |
+|                       | i/1.8.21/jquery-ui.mi |                       |
+|                       | n.js){.ext-link}      |                       |
+|                       | . ( *since 1.0* )     |                       |
 +-----------------------+-----------------------+-----------------------+
-| jquery\_ui\_theme\_lo | Location of the theme | (no default)          |
-| cation                | to be used with the   |                       |
-|                       | jQuery UI JavaScript  |                       |
+| `         jquery_ui_t | Location of the theme | (no default)          |
+| heme_location         | to be used with the   |                       |
+| `                     | jQuery UI JavaScript  |                       |
 |                       | library (version      |                       |
 |                       | 1.8.21). An empty     |                       |
 |                       | value loads the       |                       |
@@ -2375,117 +2636,133 @@ file. See [TracWorkflow](TracWorkflow) for more details.
 |                       | Alternatively, a      |                       |
 |                       | jQuery UI theme could |                       |
 |                       | be loaded from a CDN, |                       |
-|                       | for example:          |                       |
-|                       | [​https://ajax.google |                       |
-|                       | apis.com/ajax/libs/jq |                       |
-|                       | ueryui/1.8.21/themes/ |                       |
-|                       | start/jquery-ui.css]( |                       |
+|                       | for example: [[ ​     |                       |
+|                       | ]{.icon}              |                       |
 |                       | https://ajax.googleap |                       |
 |                       | is.com/ajax/libs/jque |                       |
 |                       | ryui/1.8.21/themes/st |                       |
-|                       | art/jquery-ui.css)    |                       |
-|                       | or                    |                       |
-|                       | [​http://ajax.aspnetc |                       |
-|                       | dn.com/ajax/jquery.ui |                       |
-|                       | /1.8.21/themes/start/ |                       |
-|                       | jquery-ui.css](http:/ |                       |
-|                       | /ajax.aspnetcdn.com/a |                       |
-|                       | jax/jquery.ui/1.8.21/ |                       |
-|                       | themes/start/jquery-u |                       |
-|                       | i.css).               |                       |
-|                       | (*since 1.0*)         |                       |
+|                       | art/jquery-ui.css](ht |                       |
+|                       | tps://ajax.googleapis |                       |
+|                       | .com/ajax/libs/jquery |                       |
+|                       | ui/1.8.21/themes/star |                       |
+|                       | t/jquery-ui.css){.ext |                       |
+|                       | -link}                |                       |
+|                       | or [[ ​ ]{.icon}      |                       |
+|                       | http://ajax.aspnetcdn |                       |
+|                       | .com/ajax/jquery.ui/1 |                       |
+|                       | .8.21/themes/start/jq |                       |
+|                       | uery-ui.css](http://a |                       |
+|                       | jax.aspnetcdn.com/aja |                       |
+|                       | x/jquery.ui/1.8.21/th |                       |
+|                       | emes/start/jquery-ui. |                       |
+|                       | css){.ext-link}       |                       |
+|                       | . ( *since 1.0* )     |                       |
 +-----------------------+-----------------------+-----------------------+
-| mainnav               | Order of the items to | wiki, timeline,       |
-|                       | display in the        | roadmap, browser,     |
-|                       | mainnav navigation    | tickets, newticket,   |
-|                       | bar, listed by IDs.   | search                |
-|                       | See also              |                       |
+| `         mainnav     | Order of the items to | `         wiki, timel |
+|     `                 | display in the        | ine, roadmap, browser |
+|                       | `         mainnav     | , tickets, newticket, |
+|                       |     `                 |  search        `      |
+|                       | navigation bar,       |                       |
+|                       | listed by IDs. See    |                       |
+|                       | also                  |                       |
 |                       | [TracNavigation](Trac |                       |
-|                       | Navigation).          |                       |
+|                       | Navigation){.wiki}    |                       |
+|                       | .                     |                       |
 +-----------------------+-----------------------+-----------------------+
-| metanav               | Order of the items to | login, logout, prefs, |
-|                       | display in the        | help, about           |
-|                       | metanav navigation    |                       |
-|                       | bar, listed by IDs.   |                       |
-|                       | See also              |                       |
+| `         metanav     | Order of the items to | `         login, logo |
+|     `                 | display in the        | ut, prefs, help, abou |
+|                       | `         metanav     | t        `            |
+|                       |     `                 |                       |
+|                       | navigation bar,       |                       |
+|                       | listed by IDs. See    |                       |
+|                       | also                  |                       |
 |                       | [TracNavigation](Trac |                       |
-|                       | Navigation).          |                       |
+|                       | Navigation){.wiki}    |                       |
+|                       | .                     |                       |
 +-----------------------+-----------------------+-----------------------+
-| mysqldump\_path       | Location of mysqldump | mysqldump             |
-|                       | for MySQL database    |                       |
+| `         mysqldump_p | Location of mysqldump | `         mysqldump   |
+| ath        `          | for MySQL database    |       `               |
 |                       | backups               |                       |
 +-----------------------+-----------------------+-----------------------+
-| never\_obfuscate\_mai | Never obfuscate       | false                 |
-| lto                   | mailto: links         |                       |
-|                       | explicitly written in |                       |
-|                       | the wiki, even if     |                       |
-|                       | show\_email\_addresse |                       |
-|                       | s                     |                       |
+| `         never_obfus | Never obfuscate       | `         false       |
+| cate_mailto        `  | `         mailto:     |   `                   |
+|                       |     `                 |                       |
+|                       | links explicitly      |                       |
+|                       | written in the wiki,  |                       |
+|                       | even if               |                       |
+|                       | `         show_email_ |                       |
+|                       | addresses        `    |                       |
 |                       | is false or the user  |                       |
 |                       | has not the           |                       |
 |                       | EMAIL\_VIEW           |                       |
-|                       | permission (*since    |                       |
-|                       | 0.11.6*).             |                       |
+|                       | permission ( *since   |                       |
+|                       | 0.11.6* ).            |                       |
 +-----------------------+-----------------------+-----------------------+
-| permission\_policies  | List of components    | DefaultPermissionPoli |
-|                       | implementing          | cy,                   |
-|                       | IPermissionPolicy, in | LegacyAttachmentPolic |
-|                       | the order in which    | y                     |
-|                       | they will be applied. |                       |
-|                       | These components      |                       |
-|                       | manage fine-grained   |                       |
-|                       | access control to     |                       |
-|                       | Trac resources.       |                       |
-|                       | Defaults to the       |                       |
+| `         permission_ | List of components    | `         DefaultPerm |
+| policies        `     | implementing          | issionPolicy, LegacyA |
+|                       | `         IPermission | ttachmentPolicy       |
+|                       | Policy        `       |   `                   |
+|                       | , in the order in     |                       |
+|                       | which they will be    |                       |
+|                       | applied. These        |                       |
+|                       | components manage     |                       |
+|                       | fine-grained access   |                       |
+|                       | control to Trac       |                       |
+|                       | resources. Defaults   |                       |
+|                       | to the                |                       |
 |                       | [DefaultPermissionPol |                       |
 |                       | icy?](DefaultPermissi |                       |
-|                       | onPolicy)             |                       |
-|                       | (pre-0.11 behavior)   |                       |
-|                       | and                   |                       |
+|                       | onPolicy){.missing    |                       |
+|                       | .wiki} (pre-0.11      |                       |
+|                       | behavior) and         |                       |
 |                       | [LegacyAttachmentPoli |                       |
 |                       | cy?](LegacyAttachment |                       |
-|                       | Policy)               |                       |
-|                       | (map ATTACHMENT\_\*   |                       |
+|                       | Policy){.missing      |                       |
+|                       | .wiki} (map           |                       |
+|                       | ATTACHMENT\_\*        |                       |
 |                       | permissions to realm  |                       |
 |                       | specific ones)        |                       |
 +-----------------------+-----------------------+-----------------------+
-| permission\_store     | Name of the component | DefaultPermissionStor |
-|                       | implementing          | e                     |
-|                       | IPermissionStore,     |                       |
-|                       | which is used for     |                       |
+| `         permission_ | Name of the component | `         DefaultPerm |
+| store        `        | implementing          | issionStore        `  |
+|                       | `         IPermission |                       |
+|                       | Store        `        |                       |
+|                       | , which is used for   |                       |
 |                       | managing user and     |                       |
 |                       | group permissions.    |                       |
 +-----------------------+-----------------------+-----------------------+
-| pg\_dump\_path        | Location of pg\_dump  | pg\_dump              |
-|                       | for Postgres database |                       |
+| `         pg_dump_pat | Location of pg\_dump  | `         pg_dump     |
+| h        `            | for Postgres database |     `                 |
 |                       | backups               |                       |
 +-----------------------+-----------------------+-----------------------+
-| repository\_dir       | Path to the default   | (no default)          |
-|                       | repository. This can  |                       |
+| `         repository_ | Path to the default   | (no default)          |
+| dir        `          | repository. This can  |                       |
 |                       | also be a relative    |                       |
-|                       | path (*since 0.11*).  |                       |
-|                       | This option is        |                       |
+|                       | path ( *since 0.11*   |                       |
+|                       | ). This option is     |                       |
 |                       | deprecated, and       |                       |
 |                       | repositories should   |                       |
 |                       | be defined in the     |                       |
 |                       | [repositories](http:/ |                       |
 |                       | /trac.sasview.org/wik |                       |
 |                       | i/TracIni#repositorie |                       |
-|                       | s-section)            |                       |
+|                       | s-section){.wiki}     |                       |
 |                       | section, or using the |                       |
 |                       | \"Repositories\"      |                       |
-|                       | admin panel. (*since  |                       |
-|                       | 0.12*)                |                       |
+|                       | admin panel. ( *since |                       |
+|                       | 0.12* )               |                       |
 +-----------------------+-----------------------+-----------------------+
-| repository\_sync\_per | List of repositories  | (default)             |
-| \_request             | that should be        |                       |
-|                       | synchronized on every |                       |
+| `         repository_ | List of repositories  | `         (default)   |
+| sync_per_request      | that should be        |       `               |
+|    `                  | synchronized on every |                       |
 |                       | page request. Leave   |                       |
 |                       | this option empty if  |                       |
 |                       | you have set up       |                       |
 |                       | post-commit hooks     |                       |
-|                       | calling trac-admin    |                       |
-|                       | \$ENV changeset added |                       |
+|                       | calling               |                       |
+|                       | `         trac-admin  |                       |
+|                       | $ENV changeset added  |                       |
+|                       |        `              |                       |
 |                       | on all your           |                       |
 |                       | repositories          |                       |
 |                       | (recommended).        |                       |
@@ -2504,12 +2781,12 @@ file. See [TracWorkflow](TracWorkflow) for more details.
 |                       | synchronize the       |                       |
 |                       | default repository,   |                       |
 |                       | for backward          |                       |
-|                       | compatibility.        |                       |
-|                       | (*since 0.12*)        |                       |
+|                       | compatibility. (      |                       |
+|                       | *since 0.12* )        |                       |
 +-----------------------+-----------------------+-----------------------+
-| repository\_type      | Default repository    | svn                   |
-|                       | connector type.       |                       |
-|                       | (*since 0.10*) This   |                       |
+| `         repository_ | Default repository    | `         svn         |
+| type        `         | connector type. (     | `                     |
+|                       | *since 0.10* ) This   |                       |
 |                       | is also used as the   |                       |
 |                       | default repository    |                       |
 |                       | type for repositories |                       |
@@ -2520,56 +2797,61 @@ file. See [TracWorkflow](TracWorkflow) for more details.
 |                       | trac.sasview.org/wiki |                       |
 |                       | /TracIni#repositories |                       |
 |                       | -section%20repositori |                       |
-|                       | es)                   |                       |
+|                       | es){.wiki}            |                       |
 |                       | or using the          |                       |
 |                       | \"Repositories\"      |                       |
-|                       | admin panel. (*since  |                       |
-|                       | 0.12*)                |                       |
+|                       | admin panel. ( *since |                       |
+|                       | 0.12* )               |                       |
 +-----------------------+-----------------------+-----------------------+
-| request\_filters      | Ordered list of       | (no default)          |
-|                       | filters to apply to   |                       |
-|                       | all requests (*since  |                       |
-|                       | 0.10*).               |                       |
+| `         request_fil | Ordered list of       | (no default)          |
+| ters        `         | filters to apply to   |                       |
+|                       | all requests ( *since |                       |
+|                       | 0.10* ).              |                       |
 +-----------------------+-----------------------+-----------------------+
-| resizable\_textareas  | Make \<textarea\>     | true                  |
+| `         resizable_t | Make                  | `         true        |
+| extareas        `     | `         <textarea>  |  `                    |
+|                       |        `              |                       |
 |                       | fields resizable.     |                       |
 |                       | Requires JavaScript.  |                       |
-|                       | (*since 0.12*)        |                       |
+|                       | ( *since 0.12* )      |                       |
 +-----------------------+-----------------------+-----------------------+
-| secure\_cookies       | Restrict cookies to   | false                 |
-|                       | HTTPS connections.    |                       |
+| `         secure_cook | Restrict cookies to   | `         false       |
+| ies        `          | HTTPS connections.    |   `                   |
 |                       | When true, set the    |                       |
-|                       | secure flag on all    |                       |
-|                       | cookies so that they  |                       |
-|                       | are only sent to the  |                       |
-|                       | server on HTTPS       |                       |
-|                       | connections. Use this |                       |
-|                       | if your Trac instance |                       |
-|                       | is only accessible    |                       |
-|                       | through HTTPS.        |                       |
-|                       | (*since 0.11.2*)      |                       |
+|                       | `         secure      |                       |
+|                       |    `                  |                       |
+|                       | flag on all cookies   |                       |
+|                       | so that they are only |                       |
+|                       | sent to the server on |                       |
+|                       | HTTPS connections.    |                       |
+|                       | Use this if your Trac |                       |
+|                       | instance is only      |                       |
+|                       | accessible through    |                       |
+|                       | HTTPS. ( *since       |                       |
+|                       | 0.11.2* )             |                       |
 +-----------------------+-----------------------+-----------------------+
-| show\_email\_addresse | Show email addresses  | false                 |
-| s                     | instead of usernames. |                       |
+| `         show_email_ | Show email addresses  | `         false       |
+| addresses        `    | instead of usernames. |   `                   |
 |                       | If false, we          |                       |
 |                       | obfuscate email       |                       |
-|                       | addresses. (*since    |                       |
-|                       | 0.11*)                |                       |
+|                       | addresses. ( *since   |                       |
+|                       | 0.11* )               |                       |
 +-----------------------+-----------------------+-----------------------+
-| show\_ip\_addresses   | Show IP addresses for | false                 |
-|                       | resource edits (e.g.  |                       |
-|                       | wiki). (*since        |                       |
-|                       | 0.11.3*)              |                       |
+| `         show_ip_add | Show IP addresses for | `         false       |
+| resses        `       | resource edits (e.g.  |   `                   |
+|                       | wiki). ( *since       |                       |
+|                       | 0.11.3* )             |                       |
 +-----------------------+-----------------------+-----------------------+
-| timeout               | Timeout value for     | 20                    |
-|                       | database connection,  |                       |
+| `         timeout     | Timeout value for     | `         20        ` |
+|     `                 | database connection,  |                       |
 |                       | in seconds. Use \'0\' |                       |
 |                       | to specify *no        |                       |
-|                       | timeout*. *(Since     |                       |
+|                       | timeout* . *(Since    |                       |
 |                       | 0.11)*                |                       |
 +-----------------------+-----------------------+-----------------------+
-| use\_base\_url\_for\_ | Optionally use        | false                 |
-| redirect              | \[trac\] base\_url    |                       |
+| `         use_base_ur | Optionally use        | `         false       |
+| l_for_redirect        | `         [trac] base |   `                   |
+|  `                    | _url        `         |                       |
 |                       | for redirects. In     |                       |
 |                       | some configurations,  |                       |
 |                       | usually involving     |                       |
@@ -2581,7 +2863,9 @@ file. See [TracWorkflow](TracWorkflow) for more details.
 |                       | access it. You may    |                       |
 |                       | need to use this      |                       |
 |                       | option to force Trac  |                       |
-|                       | to use the base\_url  |                       |
+|                       | to use the            |                       |
+|                       | `         base_url    |                       |
+|                       |      `                |                       |
 |                       | setting also for      |                       |
 |                       | redirects. This       |                       |
 |                       | introduces the        |                       |
@@ -2594,27 +2878,30 @@ file. See [TracWorkflow](TracWorkflow) for more details.
 |                       | frequently used.      |                       |
 |                       | *(since 0.10.5)*      |                       |
 +-----------------------+-----------------------+-----------------------+
-| use\_xsendfile        | When true, send a     | false                 |
-|                       | X-Sendfile header and |                       |
-|                       | no content when       |                       |
-|                       | sending files from    |                       |
-|                       | the filesystem, so    |                       |
-|                       | that the web server   |                       |
-|                       | handles the content.  |                       |
-|                       | This requires a web   |                       |
-|                       | server that knows how |                       |
-|                       | to handle such a      |                       |
-|                       | header, like Apache   |                       |
-|                       | with mod\_xsendfile   |                       |
-|                       | or lighttpd. (*since  |                       |
-|                       | 1.0*)                 |                       |
+| `         use_xsendfi | When true, send a     | `         false       |
+| le        `           | `         X-Sendfile  |   `                   |
+|                       |        `              |                       |
+|                       | header and no content |                       |
+|                       | when sending files    |                       |
+|                       | from the filesystem,  |                       |
+|                       | so that the web       |                       |
+|                       | server handles the    |                       |
+|                       | content. This         |                       |
+|                       | requires a web server |                       |
+|                       | that knows how to     |                       |
+|                       | handle such a header, |                       |
+|                       | like Apache with      |                       |
+|                       | `         mod_xsendfi |                       |
+|                       | le        `           |                       |
+|                       | or lighttpd. ( *since |                       |
+|                       | 1.0* )                |                       |
 +-----------------------+-----------------------+-----------------------+
 
-### \[tracmath\]
+### `      [tracmath]     ` {#tracmath-section}
 
 +-----------------------+-----------------------+-----------------------+
-| cache\_dir            | The directory that    | tmcache               |
-|                       | will be used to cache |                       |
+| `         cache_dir   | The directory that    | `         tmcache     |
+|       `               | will be used to cache |     `                 |
 |                       | the generated images. |                       |
 |                       | If not given as an    |                       |
 |                       | absolute path, the    |                       |
@@ -2623,65 +2910,63 @@ file. See [TracWorkflow](TracWorkflow) for more details.
 |                       | environment\'s        |                       |
 |                       | directory.            |                       |
 +-----------------------+-----------------------+-----------------------+
-| gs\_cmd               | Full path to the gs   | /usr/bin/gs           |
-|                       | program (including    |                       |
+| `         gs_cmd      | Full path to the gs   | `         /usr/bin/gs |
+|    `                  | program (including    |         `             |
 |                       | the filename).        |                       |
 +-----------------------+-----------------------+-----------------------+
-| invalid\_commands     |                       | \\newcommand,         |
-|                       |                       | \\providecommand,     |
-|                       |                       | \\renewcommand,       |
-|                       |                       | \\input, \\def,       |
-|                       |                       | \\edef, \\gdef,       |
-|                       |                       | \\xdef, \\loop,       |
-|                       |                       | \\csname, \\catcode,  |
-|                       |                       | \\output, \\everycr,  |
-|                       |                       | \\everypar,           |
-|                       |                       | \\everymath,          |
-|                       |                       | \\everyhbox,          |
-|                       |                       | \\everyvbox,          |
-|                       |                       | \\everyjob, \\openin, |
-|                       |                       | \\read, \\openout,    |
-|                       |                       | \\write, \^\^         |
+| `         invalid_com |                       | `         \newcommand |
+| mands        `        |                       | , \providecommand, \r |
+|                       |                       | enewcommand, \input,  |
+|                       |                       | \def, \edef, \gdef, \ |
+|                       |                       | xdef, \loop, \csname, |
+|                       |                       |  \catcode, \output, \ |
+|                       |                       | everycr, \everypar, \ |
+|                       |                       | everymath, \everyhbox |
+|                       |                       | , \everyvbox, \everyj |
+|                       |                       | ob, \openin, \read, \ |
+|                       |                       | openout, \write, ^^   |
+|                       |                       |       `               |
 +-----------------------+-----------------------+-----------------------+
-| max\_png              | The maximum number of | 500                   |
-|                       | files that the cache  |                       |
+| `         max_png     | The maximum number of | `         500         |
+|     `                 | files that the cache  | `                     |
 |                       | should contain.       |                       |
 +-----------------------+-----------------------+-----------------------+
-| pdflatex\_cmd         | Full path to the      | /usr/bin/pdflatex     |
-|                       | pdflatex program      |                       |
+| `         pdflatex_cm | Full path to the      | `         /usr/bin/pd |
+| d        `            | pdflatex program      | flatex        `       |
 |                       | (including the        |                       |
 |                       | filename).            |                       |
 +-----------------------+-----------------------+-----------------------+
-| png\_resolution       | PNG resolution when   | 110                   |
-|                       | rendering.            |                       |
+| `         png_resolut | PNG resolution when   | `         110         |
+| ion        `          | rendering.            | `                     |
 +-----------------------+-----------------------+-----------------------+
-| use\_dollars          | Should support for    | false                 |
-|                       | dollar wiki syntax be |                       |
+| `         use_dollars | Should support for    | `         false       |
+|         `             | dollar wiki syntax be |   `                   |
 |                       | enabled.              |                       |
 +-----------------------+-----------------------+-----------------------+
 
-### \[tracwysiwyg\]
+### `      [tracwysiwyg]     ` {#tracwysiwyg-section}
 
 +-----------------------+-----------------------+-----------------------+
-| templates             | List of template      | (no default)          |
-|                       | names that the plugin |                       |
+| `         templates   | List of template      | (no default)          |
+|       `               | names that the plugin |                       |
 |                       | will show a WYSIWYG   |                       |
 |                       | editor on each        |                       |
-|                       | [TracWiki](TracWiki)  |                       |
+|                       | [TracWiki](TracWiki){ |                       |
+|                       | .wiki}                |                       |
 |                       | textarea. The plugin  |                       |
 |                       | shows on all pages by |                       |
 |                       | default.              |                       |
 +-----------------------+-----------------------+-----------------------+
-| wysiwyg\_stylesheets  | Add stylesheets to    | (no default)          |
-|                       | the WYSIWYG editor    |                       |
+| `         wysiwyg_sty | Add stylesheets to    | (no default)          |
+| lesheets        `     | the WYSIWYG editor    |                       |
 +-----------------------+-----------------------+-----------------------+
 
-### \[versioncontrol\]
+### `      [versioncontrol]     ` {#versioncontrol-section}
 
 +-----------------------+-----------------------+-----------------------+
-| allowed\_repository\_ | Comma-separated list  | (no default)          |
-| dir\_prefixes         | of allowed prefixes   |                       |
-|                       | for repository        |                       |
+| `         allowed_rep | Comma-separated list  | (no default)          |
+| ository_dir_prefixes  | of allowed prefixes   |                       |
+|        `              | for repository        |                       |
 |                       | directories when      |                       |
 |                       | adding and editing    |                       |
 |                       | repositories in the   |                       |
@@ -2689,74 +2974,87 @@ file. See [TracWorkflow](TracWorkflow) for more details.
 |                       | panel. If the list is |                       |
 |                       | empty, all repository |                       |
 |                       | directories are       |                       |
-|                       | allowed. (*since      |                       |
-|                       | 0.12.1*)              |                       |
+|                       | allowed. ( *since     |                       |
+|                       | 0.12.1* )             |                       |
 +-----------------------+-----------------------+-----------------------+
 
-### \[wiki\]
+### `      [wiki]     ` {#wiki-section}
 
 +-----------------------+-----------------------+-----------------------+
-| ignore\_missing\_page | Enable/disable        | false                 |
-| s                     | highlighting          |                       |
+| `         ignore_miss | Enable/disable        | `         false       |
+| ing_pages        `    | highlighting          |   `                   |
 |                       | [CamelCase](CamelCase |                       |
-|                       | )                     |                       |
+|                       | ){.wiki}              |                       |
 |                       | links to missing      |                       |
-|                       | pages (*since 0.9*).  |                       |
+|                       | pages ( *since 0.9*   |                       |
+|                       | ).                    |                       |
 +-----------------------+-----------------------+-----------------------+
-| max\_size             | Maximum allowed wiki  | 262144                |
-|                       | page size in bytes.   |                       |
-|                       | (*since 0.11.2*)      |                       |
+| `         max_size    | Maximum allowed wiki  | `         262144      |
+|      `                | page size in bytes. ( |    `                  |
+|                       | *since 0.11.2* )      |                       |
 +-----------------------+-----------------------+-----------------------+
-| render\_unsafe\_conte | Enable/disable the    | false                 |
-| nt                    | use of unsafe HTML    |                       |
+| `         render_unsa | Enable/disable the    | `         false       |
+| fe_content        `   | use of unsafe HTML    |   `                   |
 |                       | tags such as          |                       |
-|                       | \<script\> or         |                       |
-|                       | \<embed\> with the    |                       |
-|                       | HTML                  |                       |
+|                       | `         <script>    |                       |
+|                       |      `                |                       |
+|                       | or                    |                       |
+|                       | `         <embed>     |                       |
+|                       |     `                 |                       |
+|                       | with the HTML         |                       |
 |                       | [WikiProcessor](WikiP |                       |
-|                       | rocessors)            |                       |
-|                       | (*since 0.10.4*). For |                       |
-|                       | public sites where    |                       |
-|                       | anonymous users can   |                       |
-|                       | edit the wiki it is   |                       |
-|                       | recommended to leave  |                       |
-|                       | this option disabled  |                       |
-|                       | (which is the         |                       |
-|                       | default).             |                       |
+|                       | rocessors){.wiki}     |                       |
+|                       | ( *since 0.10.4* ).   |                       |
+|                       | For public sites      |                       |
+|                       | where anonymous users |                       |
+|                       | can edit the wiki it  |                       |
+|                       | is recommended to     |                       |
+|                       | leave this option     |                       |
+|                       | disabled (which is    |                       |
+|                       | the default).         |                       |
 +-----------------------+-----------------------+-----------------------+
-| safe\_schemes         | List of URI schemes   | cvs, file, ftp, git,  |
-|                       | considered \"safe\",  | irc, http, https,     |
-|                       | that will be rendered | news, sftp, smb, ssh, |
-|                       | as external links     | svn, svn+ssh          |
-|                       | even if \[wiki\]      |                       |
-|                       | render\_unsafe\_conte |                       |
-|                       | nt                    |                       |
-|                       | is false. (*since     |                       |
-|                       | 0.11.8*)              |                       |
+| `         safe_scheme | List of URI schemes   | `         cvs, file,  |
+| s        `            | considered \"safe\",  | ftp, git, irc, http,  |
+|                       | that will be rendered | https, news, sftp, sm |
+|                       | as external links     | b, ssh, svn, svn+ssh  |
+|                       | even if               |        `              |
+|                       | `         [wiki] rend |                       |
+|                       | er_unsafe_content     |                       |
+|                       |     `                 |                       |
+|                       | is                    |                       |
+|                       | `         false       |                       |
+|                       |   `                   |                       |
+|                       | . ( *since 0.11.8* )  |                       |
 +-----------------------+-----------------------+-----------------------+
-| split\_page\_names    | Enable/disable        | false                 |
-|                       | splitting the         |                       |
+| `         split_page_ | Enable/disable        | `         false       |
+| names        `        | splitting the         |   `                   |
 |                       | [WikiPageNames](WikiP |                       |
-|                       | ageNames)             |                       |
+|                       | ageNames){.wiki}      |                       |
 |                       | with space characters |                       |
-|                       | (*since 0.10*).       |                       |
+|                       | ( *since 0.10* ).     |                       |
 +-----------------------+-----------------------+-----------------------+
 
-### \[wikiextras\]
+### `      [wikiextras]     ` {#wikiextras-section}
 
 +-----------------------+-----------------------+-----------------------+
-| done\_phrases         | Analogous to          | DONE, DEBUGGED,       |
-|                       | FIXME-phrases, but    | FIXED, REVIEWED       |
+| `         done_phrase | Analogous to          | `         DONE, DEBUG |
+| s        `            | `         FIXME       | GED, FIXED, REVIEWED  |
+|                       |   `                   |        `              |
+|                       | -phrases, but         |                       |
 |                       | presentation is less  |                       |
 |                       | eye-catching.         |                       |
 +-----------------------+-----------------------+-----------------------+
-| fixme\_phrases        | A list of attentional | BUG, FIXME            |
-|                       | phrases or single     |                       |
+| `         fixme_phras | A list of attentional | `         BUG, FIXME  |
+| es        `           | phrases or single     |        `              |
 |                       | words, separated by   |                       |
-|                       | comma (,) that will   |                       |
-|                       | be highlighted to     |                       |
-|                       | catch attention. Any  |                       |
-|                       | delimiter ():\<\>     |                       |
+|                       | comma (               |                       |
+|                       | `         ,        `  |                       |
+|                       | ) that will be        |                       |
+|                       | highlighted to catch  |                       |
+|                       | attention. Any        |                       |
+|                       | delimiter             |                       |
+|                       | `         ():<>       |                       |
+|                       |   `                   |                       |
 |                       | adjacent to a phrase  |                       |
 |                       | will not be           |                       |
 |                       | presented. (i.e. do   |                       |
@@ -2765,80 +3063,104 @@ file. See [TracWorkflow](TracWorkflow) for more details.
 |                       | this list). This      |                       |
 |                       | makes it possible to  |                       |
 |                       | naturally write, for  |                       |
-|                       | example, FIXME: in a  |                       |
-|                       | wiki text, but view   |                       |
-|                       | the phrase            |                       |
+|                       | example,              |                       |
+|                       | `         FIXME:      |                       |
+|                       |    `                  |                       |
+|                       | in a wiki text, but   |                       |
+|                       | view the phrase       |                       |
 |                       | highlighted without   |                       |
-|                       | the colon (:) which   |                       |
-|                       | would not look        |                       |
-|                       | natural. Use the      |                       |
-|                       | ShowPhrases macro to  |                       |
-|                       | show a list of        |                       |
-|                       | currently defined     |                       |
+|                       | the colon (           |                       |
+|                       | `         :        `  |                       |
+|                       | ) which would not     |                       |
+|                       | look natural. Use the |                       |
+|                       | `         ShowPhrases |                       |
+|                       |         `             |                       |
+|                       | macro to show a list  |                       |
+|                       | of currently defined  |                       |
 |                       | phrases.              |                       |
 +-----------------------+-----------------------+-----------------------+
-| icon\_limit           | To prevent exhaustive | 32                    |
-|                       | network traffic,      |                       |
+| `         icon_limit  | To prevent exhaustive | `         32        ` |
+|        `              | network traffic,      |                       |
 |                       | limit the maximum     |                       |
 |                       | number of icons       |                       |
 |                       | generated by the      |                       |
-|                       | macro Icon. Set to 0  |                       |
-|                       | for unlimited number  |                       |
-|                       | of icons (this will   |                       |
+|                       | macro                 |                       |
+|                       | `         Icon        |                       |
+|                       |  `                    |                       |
+|                       | . Set to 0 for        |                       |
+|                       | unlimited number of   |                       |
+|                       | icons (this will      |                       |
 |                       | produce exhaustive    |                       |
 |                       | network traffic---you |                       |
 |                       | have been warned!)    |                       |
 +-----------------------+-----------------------+-----------------------+
-| lbox\_width           | Width of left aligned | 300                   |
-|                       | boxes (defaults to    |                       |
-|                       | rbox\_width).         |                       |
+| `         lbox_width  | Width of left aligned | `         300         |
+|        `              | boxes (defaults to    | `                     |
+|                       | `         rbox_width  |                       |
+|                       |        `              |                       |
+|                       | ).                    |                       |
 +-----------------------+-----------------------+-----------------------+
-| rbox\_width           | Width of right        | 300                   |
-|                       | aligned boxes.        |                       |
+| `         rbox_width  | Width of right        | `         300         |
+|        `              | aligned boxes.        | `                     |
 +-----------------------+-----------------------+-----------------------+
-| shadowless\_boxes     | Use shadowless boxes. | false                 |
+| `         shadowless_ | Use shadowless boxes. | `         false       |
+| boxes        `        |                       |   `                   |
 +-----------------------+-----------------------+-----------------------+
-| shadowless\_icons     | Use shadowless icons. | false                 |
+| `         shadowless_ | Use shadowless icons. | `         false       |
+| icons        `        |                       |   `                   |
 +-----------------------+-----------------------+-----------------------+
-| showicons\_limit      | To prevent exhaustive | 96                    |
-|                       | network traffic,      |                       |
+| `         showicons_l | To prevent exhaustive | `         96        ` |
+| imit        `         | network traffic,      |                       |
 |                       | limit the maximum     |                       |
 |                       | number of icons       |                       |
 |                       | generated by the      |                       |
-|                       | macro ShowIcons. Set  |                       |
-|                       | to 0 for unlimited    |                       |
-|                       | number of icons (this |                       |
-|                       | will produce          |                       |
-|                       | exhaustive network    |                       |
-|                       | traffic---you have    |                       |
-|                       | been warned!)         |                       |
+|                       | macro                 |                       |
+|                       | `         ShowIcons   |                       |
+|                       |       `               |                       |
+|                       | . Set to 0 for        |                       |
+|                       | unlimited number of   |                       |
+|                       | icons (this will      |                       |
+|                       | produce exhaustive    |                       |
+|                       | network traffic---you |                       |
+|                       | have been warned!)    |                       |
 +-----------------------+-----------------------+-----------------------+
-| todo\_phrases         | Analogous to          | REVIEW, TODO          |
-|                       | FIXME-phrases, but    |                       |
+| `         todo_phrase | Analogous to          | `         REVIEW, TOD |
+| s        `            | `         FIXME       | O        `            |
+|                       |   `                   |                       |
+|                       | -phrases, but         |                       |
 |                       | presentation is less  |                       |
 |                       | eye-catching.         |                       |
 +-----------------------+-----------------------+-----------------------+
-| wide\_toc             | Right aligned boxes   | false                 |
-|                       | with table of         |                       |
+| `         wide_toc    | Right aligned boxes   | `         false       |
+|      `                | with table of         |   `                   |
 |                       | contents, produced by |                       |
-|                       | the PageOutline       |                       |
+|                       | the                   |                       |
+|                       | `         PageOutline |                       |
+|                       |         `             |                       |
 |                       | macro, are either as  |                       |
 |                       | wide as ordinary      |                       |
-|                       | right aligned boxes   |                       |
-|                       | (true) or narrow      |                       |
-|                       | (false).              |                       |
+|                       | right aligned boxes ( |                       |
+|                       | `         true        |                       |
+|                       |  `                    |                       |
+|                       | ) or narrow (         |                       |
+|                       | `         false       |                       |
+|                       |   `                   |                       |
+|                       | ).                    |                       |
 +-----------------------+-----------------------+-----------------------+
 
-### \[wikiextras-custom-phrases\]
+### `      [wikiextras-custom-phrases]     ` {#wikiextras-custom-phrases-section}
 
 Custom phrases are configurable by providing associations between a CSS
 class and the list of phrases separated by comma.
 
 Example:
 
-    [wikiextras-custom-phrases] nice = NICE, COOL 
+::: {.code}
+    [wikiextras-custom-phrases]
+    nice = NICE, COOL
+:::
 
-### \[wikiextras-smileys\]
+### `      [wikiextras-smileys]     ` {#wikiextras-smileys-section}
 
 The set of smileys is configurable by providing associations between
 icon names and wiki keywords. A default set of icons and keywords is
@@ -2847,31 +3169,47 @@ defined, which can be revoked one-by-one (\_remove) or all at once
 
 Example:
 
-    [wikiextras-smileys] _remove_defaults = true _remove = :-( :( smiley = :-) :) smiley-wink = ;-) ;) clock = (CLOCK) (TIME) calendar-month = (CALENDAR) (DATE) chart = (CHART) document-excel = (EXCEL) document-word = (WORD) eye = (EYE) new = (NEW) tick = (TICK) 
+``` {.wiki}
+[wikiextras-smileys]
+_remove_defaults = true
+_remove = :-( :(
+smiley = :-) :)
+smiley-wink = ;-) ;)
+clock = (CLOCK) (TIME)
+calendar-month = (CALENDAR) (DATE)
+chart = (CHART)
+document-excel = (EXCEL)
+document-word = (WORD)
+eye = (EYE)
+new = (NEW)
+tick = (TICK)
+```
 
 Keywords are space-separated!
 
 A smiley can also be removed by associating its icon with nothing:
 
-    smiley = 
+``` {.wiki}
+smiley =
+```
 
-Use the ShowSmileys macro to find out the current set of icons and
-keywords.
+Use the `      ShowSmileys     ` macro to find out the current set of
+icons and keywords.
 
 +-----------------------+-----------------------+-----------------------+
-| \_remove              | Space-separated(!)    | (no default)          |
-|                       | list of keywords that |                       |
+| `         _remove     | Space-separated(!)    | (no default)          |
+|     `                 | list of keywords that |                       |
 |                       | shall not be          |                       |
 |                       | interpreted as        |                       |
 |                       | smileys (even if      |                       |
 |                       | defined in this       |                       |
 |                       | section).             |                       |
 +-----------------------+-----------------------+-----------------------+
-| \_remove\_defaults    | Set to true to remove | false                 |
-|                       | all default smileys.  |                       |
+| `         _remove_def | Set to true to remove | `         false       |
+| aults        `        | all default smileys.  |   `                   |
 +-----------------------+-----------------------+-----------------------+
 
-### \[wikiextras-symbols\]
+### `      [wikiextras-symbols]     ` {#wikiextras-symbols-section}
 
 The set of symbols is configurable by providing associations between
 symbols and wiki keywords. A default set of symbols and keywords is
@@ -2880,31 +3218,42 @@ defined, which can be revoked one-by-one (\_remove) or all at once
 
 Example:
 
-    [wikiextras-symbols] _remove_defaults = true _remove = <- -> &laquo; = << &raquo; = >> &sum; = (SUM) &hearts; = <3 
+``` {.wiki}
+[wikiextras-symbols]
+_remove_defaults = true
+_remove = <- ->
+&laquo; = <<
+&raquo; = >>
+&sum; = (SUM)
+&hearts; = <3
+```
 
 Keywords are space-separated!
 
 A symbol can also be removed by associating it with no keyword:
 
-    &larr; = 
+``` {.wiki}
+&larr; =
+```
 
-Use the ShowSymbols macro to find out the current set of symbols and
-keywords.
+Use the `      ShowSymbols     ` macro to find out the current set of
+symbols and keywords.
 
 +-----------------------+-----------------------+-----------------------+
-| \_remove              | Space-separated(!)    | (no default)          |
-|                       | list of keywords that |                       |
+| `         _remove     | Space-separated(!)    | (no default)          |
+|     `                 | list of keywords that |                       |
 |                       | shall not be          |                       |
 |                       | interpreted as        |                       |
 |                       | symbols (even if      |                       |
 |                       | defined in this       |                       |
 |                       | section).             |                       |
 +-----------------------+-----------------------+-----------------------+
-| \_remove\_defaults    | Set to true to remove | false                 |
-|                       | all default symbols.  |                       |
+| `         _remove_def | Set to true to remove | `         false       |
+| aults        `        | all default symbols.  |   `                   |
 +-----------------------+-----------------------+-----------------------+
+:::
 
 ------------------------------------------------------------------------
 
-See also: [TracGuide](TracGuide), [TracAdmin](TracAdmin),
-[TracEnvironment](TracEnvironment)
+See also: [TracGuide](TracGuide){.wiki} , [TracAdmin](TracAdmin){.wiki}
+, [TracEnvironment](TracEnvironment){.wiki}

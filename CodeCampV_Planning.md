@@ -1,7 +1,7 @@
-Code Camp V Planning
+Code Camp V Planning {#CodeCampVPlanning}
 ====================
 
-Dates
+Dates {#Dates}
 -----
 
 The fifth SasView Code Camp will be held at the Spallation Neutron
@@ -10,14 +10,15 @@ Source, Oak Ridge, Tennessee from 4th to 11th October, 2016
 The meeting will start on the morning of Tuesday October 4th and run
 through the end of the day on October 11th.
 
-Schedule
+Schedule {#Schedule}
 --------
 
-[Tickets to be addressed at code camp](CodeCampV_Planning_Tickets)
+[Tickets to be addressed at code
+camp](CodeCampV_Planning_Tickets){.wiki}
 
-[Work done at the code camp](CodeCampV_Planning_WorkDone)
+[Work done at the code camp](CodeCampV_Planning_WorkDone){.wiki}
 
-[Code Camp Working Groups](CodeCampV_Planning_WorkingGroups)
+[Code Camp Working Groups](CodeCampV_Planning_WorkingGroups){.wiki}
 
 Tuesday 4
 
@@ -32,7 +33,7 @@ Tuesday 4
     -   ANSTO
     -   ILL
     -   DUT
--   10:15 short coffee break
+-   10:15 [ short ]{.underline} coffee break
 -   10:30 git basics and coding rules of engagement (Piotr and Andrew)
 -   11:30 work plan - v4.1 goals and working groups (Andrew & Paul B)
 -   12:00 set up computers
@@ -88,30 +89,33 @@ Tuesday 11
 -   12:30 Lunch and depart (for some)
 -   13:30 Post camp wrap up
 
-Travel and Accommodation
+Travel and Accommodation {#TravelandAccommodation}
 ------------------------
 
 -   The distance from Oak Ridge to the lab is about 20 min drive. It is
     recommended that a number of participants have rental cars during
     the code camp.
 
-### Hotel Suggestion
+### Hotel Suggestion {#HotelSuggestion}
 
--   We suggest staying at the
-    [​DoubleTree](http://doubletree3.hilton.com/en/hotels/tennessee/doubletree-by-hilton-hotel-oak-ridge-knoxville-ORKDTDT/index.html)
+-   We suggest staying at the [[ ​ ]{.icon}
+    DoubleTree](http://doubletree3.hilton.com/en/hotels/tennessee/doubletree-by-hilton-hotel-oak-ridge-knoxville-ORKDTDT/index.html){.ext-link}
     in Oak Ridge.
--   Hotel reservation link: use group name [​SASVIEW Code Camp
-    V](http://doubletree.hilton.com/en/dt/groups/personalized/O/ORKDTDT-SCC-20161004/index.jhtml?WT.mc_id=POG)
+-   Hotel reservation link: use group name [[ ​ ]{.icon} SASVIEW Code
+    Camp
+    V](http://doubletree.hilton.com/en/dt/groups/personalized/O/ORKDTDT-SCC-20161004/index.jhtml?WT.mc_id=POG){.ext-link}
 
-### Getting to the Hotel and the SNS
+### Getting to the Hotel and the SNS {#GettingtotheHotelandtheSNS}
 
--   The hotel is about 30 minutes aways from [​McGhee Tyson
-    Airport](http://www.flyknoxville.com/) in Knoxville. See
-    [​directions](https://goo.gl/maps/CJiFZA8JJD72).
--   SNS is a [​short drive](https://goo.gl/maps/zcEetJzYXwq) away from
-    the hotel.
+-   The hotel is about 30 minutes aways from [[ ​ ]{.icon} McGhee Tyson
+    Airport](http://www.flyknoxville.com/){.ext-link} in Knoxville. See
+    [[ ​ ]{.icon}
+    directions](https://goo.gl/maps/CJiFZA8JJD72){.ext-link} .
+-   SNS is a [[ ​ ]{.icon} short
+    drive](https://goo.gl/maps/zcEetJzYXwq){.ext-link} away from the
+    hotel.
 
-Contact Information
+Contact Information {#ContactInformation}
 -------------------
 
 +-----------------------+-----------------------+-----------------------+
@@ -122,7 +126,7 @@ Contact Information
 | USA                   |                       | 574-7399              |
 +-----------------------+-----------------------+-----------------------+
 
-Participants
+Participants {#Participants}
 ------------
 
 +-----------+-----------+-----------+-----------+-----------+-----------+

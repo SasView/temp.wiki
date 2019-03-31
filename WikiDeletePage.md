@@ -1,9 +1,10 @@
-Deleting a Wiki Page
+Deleting a Wiki Page {#DeletingaWikiPage}
 ====================
 
 Existing wiki pages can be completely deleted using the *Delete Page* or
 the *Delete this Version* buttons at the bottom of the wiki page. These
-buttons are only visible for users with WIKI\_DELETE permissions.
+buttons are only visible for users with `     WIKI_DELETE    `
+permissions.
 
 **Note:** Deleting a wiki page is an irreversible operation.
 
@@ -14,7 +15,7 @@ it, as to not frustrate the visitor with broken links when coming to the
 site from a search engine.
 
 In this situation, chances are that you actually wanted to
-[rename](WikiNewPage#renaming) the page instead of doing a copy +
+[rename](WikiNewPage#renaming){.wiki} the page instead of doing a copy +
 delete. The *Rename* operation also offers you the possibility to create
 a redirection page. A redirection page is a short page that contains a
 link such as "See SomeOtherPage".
@@ -24,4 +25,5 @@ sense to remove spam or other abusive submissions.
 
 ------------------------------------------------------------------------
 
-See also: [TracWiki](TracWiki), [TracPermissions](TracPermissions)
+See also: [TracWiki](TracWiki){.wiki} ,
+[TracPermissions](TracPermissions){.wiki}

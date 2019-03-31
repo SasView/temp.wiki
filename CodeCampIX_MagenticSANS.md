@@ -1,4 +1,4 @@
-Magnetic SANS
+Magnetic SANS {#MagneticSANS}
 =============
 
 Working group page for efforts on magnetic SANS.

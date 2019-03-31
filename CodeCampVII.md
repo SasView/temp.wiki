@@ -1,7 +1,7 @@
-Code Camp VII Planning
+Code Camp VII Planning {#CodeCampVIIPlanning}
 ======================
 
-Dates
+Dates {#Dates}
 -----
 
 The seventh SasView Code Camp will held at ESS/DMSC in Copenhagen from
@@ -9,29 +9,29 @@ The seventh SasView Code Camp will held at ESS/DMSC in Copenhagen from
 till Sunday afternoon (half day). People are encouraged to arrive on the
 22nd and leave late on the 29th or on the 30th
 
-Travel and Accommodation
+Travel and Accommodation {#TravelandAccommodation}
 ------------------------
 
-### Hotel Suggestion
+### Hotel Suggestion {#HotelSuggestion}
 
-The code camp hotel is Kong Arthur
-[​http://www.arthurhotels.dk/dk/hotel-kong-arthur/](http://www.arthurhotels.dk/dk/hotel-kong-arthur/)
+The code camp hotel is Kong Arthur [[ ​ ]{.icon}
+http://www.arthurhotels.dk/dk/hotel-kong-arthur/](http://www.arthurhotels.dk/dk/hotel-kong-arthur/){.ext-link}
 
-### Getting to ESS DMSC
+### Getting to ESS DMSC {#GettingtoESSDMSC}
 
 -   The DMSC is located in Cobis at Ole Maaløes Vej 3, 2200 Copenhagen
     N, Denmark. **Please note: DMSC location\'s changed since the last
     code camp held by ESS**
--   You can find directions to Cobis in the PDF [​DMSC
-    Directions](https://europeanspallationsource.se/sites/default/files/downloads/2017/09/Directions%20to%20DMSC%20in%20Copenhagen.pdf)
+-   You can find directions to Cobis in the PDF [[ ​ ]{.icon} DMSC
+    Directions](https://europeanspallationsource.se/sites/default/files/downloads/2017/09/Directions%20to%20DMSC%20in%20Copenhagen.pdf){.ext-link}
 
-Entrance to the Cobis
+Entrance to the Cobis {#EntrancetotheCobis}
 ---------------------
 
 Entrance token needed during the weekend, otherwise entrance through
 reception desk. The code camp room is M10A
 
-### Tickets
+### Tickets {#Tickets}
 
 -   Unles you plan to walk to Cobis, you can buy a 7 day flex card
     (260DKK). With this card, you will be able to travel freely in zones
@@ -48,7 +48,7 @@ reception desk. The code camp room is M10A
     buying tickets from the bus driver. Single trip is 24 DKK
 -   Lastly one can use DOT Mobilbilletter app
 
-Meals
+Meals {#Meals}
 -----
 
 We will have a lunch in nearby cantine(s) (there are a few in the
@@ -81,12 +81,12 @@ Restaurants near Hotel Kong Arthur (No recommendations -- just a list)
 -   Haché Gourmet Burgers Rømersgade 20
 -   La Petanque (French, including Crepes/Galettes) Rømersgade 9
 
-Contact Information
+Contact Information {#ContactInformation}
 -------------------
 
 Wojtek Potrzebowski (phone +45 25 50 39 18)
 
-Participants (tentative)
+Participants (tentative) {#Participantstentative}
 ------------------------
 
 In the last column please indicate if you want to use an external screen

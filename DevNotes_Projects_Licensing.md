@@ -1,26 +1,29 @@
-License Compliance Project
+License Compliance Project {#LicenseComplianceProject}
 ==========================
 
-Package Licenses
+Package Licenses {#PackageLicenses}
 ----------------
 
--   Python - PSF
-    [​https://docs.python.org/2/license.html](https://docs.python.org/2/license.html)
+-   Python - PSF [[ ​ ]{.icon}
+    https://docs.python.org/2/license.html](https://docs.python.org/2/license.html){.ext-link}
 -   wxPython (wxWidgets, wxWindows) - L-GPL with exception that user can
-    do whatever on redistribute
-    [​http://www.wxwidgets.org/about/licence/](http://www.wxwidgets.org/about/licence/)
+    do whatever on redistribute [[ ​ ]{.icon}
+    http://www.wxwidgets.org/about/licence/](http://www.wxwidgets.org/about/licence/){.ext-link}
 -   matplot lib "uses BSD compatible code, and its license is based on
     the PSF license"
--   SciPy - Free to do as we like as long as copyright is included
-    [​http://www.scipy.org/scipylib/license.html](http://www.scipy.org/scipylib/license.html)
+-   SciPy - Free to do as we like as long as copyright is included [[ ​
+    ]{.icon}
+    http://www.scipy.org/scipylib/license.html](http://www.scipy.org/scipylib/license.html){.ext-link}
 -   lxml - BSD
--   NumPy - Free to do as we like as long as copyright is included
-    [​http://docs.scipy.org/doc/numpy/license.html](http://docs.scipy.org/doc/numpy/license.html)
+-   NumPy - Free to do as we like as long as copyright is included [[ ​
+    ]{.icon}
+    http://docs.scipy.org/doc/numpy/license.html](http://docs.scipy.org/doc/numpy/license.html){.ext-link}
 -   PyParsing - MIT license
--   Pisa - Apache License 2.0 see
-    [​http://www.apache.org/licenses/LICENSE-2.0.html](http://www.apache.org/licenses/LICENSE-2.0.html)
--   html5lib - Free to do as we like as long as copyright is included
-    [​https://github.com/html5lib/html5lib-python/blob/master/LICENSE](https://github.com/html5lib/html5lib-python/blob/master/LICENSE)
+-   Pisa - Apache License 2.0 see [[ ​ ]{.icon}
+    http://www.apache.org/licenses/LICENSE-2.0.html](http://www.apache.org/licenses/LICENSE-2.0.html){.ext-link}
+-   html5lib - Free to do as we like as long as copyright is included [[
+    ​ ]{.icon}
+    https://github.com/html5lib/html5lib-python/blob/master/LICENSE](https://github.com/html5lib/html5lib-python/blob/master/LICENSE){.ext-link}
 -   reportlab - BSD
 -   PIL - Python (MIT style)
 -   setuptools - PSF or ZPL (Zope PL)
@@ -33,6 +36,9 @@ Package Licenses
 -   Py2App - PSF or MIT (bootstrap code is shipped as part of the Mac OS
     X app)
 -   six - MIT
+
+<!-- -->
+
 -   perodictables - Public Domain
     -   numpy, matplotlib, pyparsing
     -   cromer-mann - BSD © Columbia University
@@ -45,11 +51,12 @@ Package Licenses
     -   pyopencl - MIT, BSD and Apache
     -   tinycc - LGPL
     -   xmlrunner - BSD
-    -   cephes - BSD, depending on where we get it
-        [​https://lists.debian.org/debian-legal/2004/12/msg00295.html](https://lists.debian.org/debian-legal/2004/12/msg00295.html)
-    -   numerical \... - Henrik Vestermark License
-        [​http://hvks.com](http://hvks.com) - free for non-commercial
-        use (used in models/c\_extension/libigor/2Y\_cpoly.cpp)
+    -   cephes - BSD, depending on where we get it [[ ​ ]{.icon}
+        https://lists.debian.org/debian-legal/2004/12/msg00295.html](https://lists.debian.org/debian-legal/2004/12/msg00295.html){.ext-link}
+    -   numerical ... - Henrik Vestermark License [[ ​ ]{.icon}
+        http://hvks.com](http://hvks.com){.ext-link} - free for
+        non-commercial use (used in
+        models/c\_extension/libigor/2Y\_cpoly.cpp)
 -   bumps - Public Domain
     -   numpy, scipy, matplotlib, six
     -   mpi4py - two clause BSD
@@ -63,27 +70,31 @@ Package Licenses
     -   BFGS - MIT © U. Maryland
     -   dill - MIT © CalTech
 
-Licenses in sasview code
+Licenses in sasview code {#Licensesinsasviewcode}
 ------------------------
 
 -   Source Forge site: BSD
 -   setup.py = PSF (Python Softwre Foundation)
 -   data\_utils/odict.py = BSD
 -   DANSE stuff
-    -   Check on Caltech vs UTK license
-        [​http://danse.us/trac/all/wiki/license](http://danse.us/trac/all/wiki/license)
+    -   Check on Caltech vs UTK license [[ ​ ]{.icon}
+        http://danse.us/trac/all/wiki/license](http://danse.us/trac/all/wiki/license){.ext-link}
     -   is there a UTK License?
     -   Add at beginning the DMR and use of danse code (see danse
         license above)
 
-unix/mac/git-bash expression for finding imports
+unix/mac/git-bash expression for finding imports {#unixmacgit-bashexpressionforfindingimports}
 ================================================
 
-    grep import *.py | sed -e 's/^[^:]*: *from *\([^.]*\)\([.].*\)\{0,1\} import.*$/\1/' | sed -e 's/^[^:]*: *import *\([a-zA-Z0-9]*\)\([. ][^,]*\)\{0,1\}$/\1/' | sort | uniq 
+``` {.wiki}
+grep import *.py | sed -e 's/^[^:]*: *from  *\([^.]*\)\([.].*\)\{0,1\} import.*$/\1/' | sed -e 's/^[^:]*: *import  *\([a-zA-Z0-9]*\)\([. ][^,]*\)\{0,1\}$/\1/' | sort | uniq
+```
 
 Much longer version for the sasview tree:
 
-    find src -name "*.py" | xargs grep import | sed 's/^M//' | sed 's/#.*$//' | sed 's/^[^:]*: *$//' | sed -e 's/^[^:]*: *from *\([^.]*\)\([.].*\)\{0,1\} import.*$/\1/' | sed -e 's/^[^:]*: *import *\([a-zA-Z0-9_]*\)\([. ][^,]*\)\{0,1\} *$/\1/' | sort | uniq 
+``` {.wiki}
+find src -name "*.py" | xargs grep import | sed 's/^M//' | sed 's/#.*$//' | sed 's/^[^:]*: *$//' | sed -e 's/^[^:]*: *from  *\([^.]*\)\([.].*\)\{0,1\} import.*$/\1/' | sed -e 's/^[^:]*: *import  *\([a-zA-Z0-9_]*\)\([. ][^,]*\)\{0,1\} *$/\1/' | sort | uniq
+```
 
 Note: some sasview files end with CR LF, hence the \^M early in the
 stream. This is not caret+M, this is an actual carriage return inserted

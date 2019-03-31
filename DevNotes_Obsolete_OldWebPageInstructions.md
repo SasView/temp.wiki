@@ -6,7 +6,9 @@ can be done with
     credentials. In principle this is not required for check out but
     will make checking in much simpler. for this type:
 
-        svn co https://svn.code.sf.net/p/sasview/code/web 
+    ``` {.wiki}
+    svn co  https://svn.code.sf.net/p/sasview/code/web
+    ```
 
 Once the changes are made the changes must be checked back in (this
 requires having write access). It can be done either with
@@ -16,11 +18,16 @@ requires having write access). It can be done either with
     about the working copy) --- the following will automatically commit
     back to where it was checked out from)
 
-        svn ci 
+    ``` {.wiki}
+    svn ci
+    ```
 
 Finally you need to log into the sasview.org machine which currently is
 at danse.chem.utk.edu then go to directory where the web pages resides
 and the update the local copy from the repository. Finally update the
 copy using
 
-    cd /var/www/sasview svn update
+``` {.wiki}
+cd /var/www/sasview
+svn update
+```

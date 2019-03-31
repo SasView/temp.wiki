@@ -1,4 +1,4 @@
-Discussion on Implementing TOF Resolution
+Discussion on Implementing TOF Resolution {#DiscussiononImplementingTOFResolution}
 =========================================
 
 Agreement on representing the resolution function numerically. Number of

@@ -1,91 +1,70 @@
-Work Plan for Code Camp VI
+Work Plan for Code Camp VI {#WorkPlanforCodeCampVI}
 ==========================
 
 The primary work plan consists of the tickets that the team have [marked
 as blocker or critical for
-release](http://trac.sasview.org/wiki/CodeCampVI/Planning/Tickets#TicketsMarkedCriticalorBlockerforRelease4.2)
+release](http://trac.sasview.org/wiki/CodeCampVI/Planning/Tickets#TicketsMarkedCriticalorBlockerforRelease4.2){.wiki}
 and [SESANS sub-project
-tasks](CodeCampVI_Planning_Tickets#SESANSIntegrationTickets). Also by
-start of code camp (and during the camp) some bugs in 4.1.0 were
+tasks](CodeCampVI_Planning_Tickets#SESANSIntegrationTickets){.wiki} .
+Also by start of code camp (and during the camp) some bugs in 4.1.0 were
 identified which can and should be fixed for a patch release 4.1.1. This
 patch release should come out shortly after the code camp.
 
 Once all the [4.1.1
-tickets](http://trac.sasview.org/wiki/CodeCampVI/Planning/Tickets#TicketsMarkedforRelease4.1.1)
+tickets](http://trac.sasview.org/wiki/CodeCampVI/Planning/Tickets#TicketsMarkedforRelease4.1.1){.wiki}
 and [critical/blocker
-tickets](http://trac.sasview.org/wiki/CodeCampVI/Planning/Tickets#TicketsMarkedCriticalorBlockerforRelease4.2)
+tickets](http://trac.sasview.org/wiki/CodeCampVI/Planning/Tickets#TicketsMarkedCriticalorBlockerforRelease4.2){.wiki}
 have been addressed, [other
-issues](http://trac.sasview.org/wiki/CodeCampVI/Planning/Tickets#OtherTicketsforRelease4.2)
+issues](http://trac.sasview.org/wiki/CodeCampVI/Planning/Tickets#OtherTicketsforRelease4.2){.wiki}
 can be looked at.
 
 As tickets are closed or updated during the Code Camp they will appear
-on the [work done list](CodeCampVI_Planning_WorkDone).
+on the [work done list](CodeCampVI_Planning_WorkDone){.wiki} .
 
-Tickets Marked for Release 4.1.1
+Tickets Marked for Release 4.1.1 {#TicketsMarkedforRelease4.1.1}
 --------------------------------
 
-+-------------+-------------+-------------+-------------+-------------+
-| [Ticket](ht | [Summary](h | [Owner](htt | [Reporter]( | [Work       |
-| tp://trac.s | ttp://trac. | p://trac.sa | http://trac | Package](ht |
-| asview.org/ | sasview.org | sview.org/q | .sasview.or | tp://trac.s |
-| query?statu | /query?stat | uery?status | g/query?sta | asview.org/ |
-| s=!closed&m | us=!closed& | =!closed&mi | tus=!closed | query?statu |
-| ilestone=Sa | milestone=S | lestone=Sas | &milestone= | s=!closed&m |
-| sView+4.1.1 | asView+4.1. | View+4.1.1& | SasView+4.1 | ilestone=Sa |
-| &max=0&col= | 1&max=0&col | max=0&col=i | .1&max=0&co | sView+4.1.1 |
-| id&col=summ | =id&col=sum | d&col=summa | l=id&col=su | &max=0&col= |
-| ary&col=own | mary&col=ow | ry&col=owne | mmary&col=o | id&col=summ |
-| er&col=repo | ner&col=rep | r&col=repor | wner&col=re | ary&col=own |
-| rter&col=wo | orter&col=w | ter&col=wor | porter&col= | er&col=repo |
-| rkpackage&o | orkpackage& | kpackage&or | workpackage | rter&col=wo |
-| rder=id "So | order=summa | der=owner " | &order=repo | rkpackage&o |
-| rt by Ticke | ry "Sort by | Sort by Own | rter "Sort  | rder=workpa |
-| t (ascendin |  Summary (a | er (ascendi | by Reporter | ckage "Sort |
-| g)")        | scending)") | ng)")       |  (ascending |  by Work Pa |
-|             |             |             | )")         | ckage (asce |
-|             |             |             |             | nding)")    |
-+=============+=============+=============+=============+=============+
-| No tickets  |             |             |             |             |
-| found       |             |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
+::: {xmlns="http://www.w3.org/1999/xhtml"}
+[Ticket](http://trac.sasview.org/query?status=!closed&milestone=SasView+4.1.1&max=0&col=id&col=summary&col=owner&col=reporter&col=workpackage&order=id "Sort by Ticket (ascending)")
+:::
 
-Tickets Marked Critical or Blocker for Release 4.2
+[Summary](http://trac.sasview.org/query?status=!closed&milestone=SasView+4.1.1&max=0&col=id&col=summary&col=owner&col=reporter&col=workpackage&order=summary "Sort by Summary (ascending)")
+
+[Owner](http://trac.sasview.org/query?status=!closed&milestone=SasView+4.1.1&max=0&col=id&col=summary&col=owner&col=reporter&col=workpackage&order=owner "Sort by Owner (ascending)")
+
+[Reporter](http://trac.sasview.org/query?status=!closed&milestone=SasView+4.1.1&max=0&col=id&col=summary&col=owner&col=reporter&col=workpackage&order=reporter "Sort by Reporter (ascending)")
+
+[Work
+Package](http://trac.sasview.org/query?status=!closed&milestone=SasView+4.1.1&max=0&col=id&col=summary&col=owner&col=reporter&col=workpackage&order=workpackage "Sort by Work Package (ascending)")
+
+No tickets found
+
+Tickets Marked Critical or Blocker for Release 4.2 {#TicketsMarkedCriticalorBlockerforRelease4.2}
 --------------------------------------------------
 
-+-------------+-------------+-------------+-------------+-------------+
-| [Ticket](ht | [Summary](h | [Owner](htt | [Reporter]( | [Work       |
-| tp://trac.s | ttp://trac. | p://trac.sa | http://trac | Package](ht |
-| asview.org/ | sasview.org | sview.org/q | .sasview.or | tp://trac.s |
-| query?prior | /query?prio | uery?priori | g/query?pri | asview.org/ |
-| ity=blocker | rity=blocke | ty=blocker& | ority=block | query?prior |
-| &priority=c | r&priority= | priority=cr | er&priority | ity=blocker |
-| ritical&sta | critical&st | itical&stat | =critical&s | &priority=c |
-| tus=!closed | atus=!close | us=!closed& | tatus=!clos | ritical&sta |
-| &milestone= | d&milestone | milestone=S | ed&mileston | tus=!closed |
-| SasView+4.2 | =SasView+4. | asView+4.2. | e=SasView+4 | &milestone= |
-| .0&max=0&co | 2.0&max=0&c | 0&max=0&col | .2.0&max=0& | SasView+4.2 |
-| l=id&col=su | ol=id&col=s | =id&col=sum | col=id&col= | .0&max=0&co |
-| mmary&col=o | ummary&col= | mary&col=ow | summary&col | l=id&col=su |
-| wner&col=re | owner&col=r | ner&col=rep | =owner&col= | mmary&col=o |
-| porter&col= | eporter&col | orter&col=w | reporter&co | wner&col=re |
-| workpackage | =workpackag | orkpackage& | l=workpacka | porter&col= |
-| &order=id " | e&order=sum | order=owner | ge&order=re | workpackage |
-| Sort by Tic | mary "Sort  |  "Sort by O | porter "Sor | &order=work |
-| ket (ascend | by Summary  | wner (ascen | t by Report | package "So |
-| ing)")      | (ascending) | ding)")     | er (ascendi | rt by Work  |
-|             | ")          |             | ng)")       | Package (as |
-|             |             |             |             | cending)")  |
-+=============+=============+=============+=============+=============+
-| No tickets  |             |             |             |             |
-| found       |             |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
+::: {xmlns="http://www.w3.org/1999/xhtml"}
+[Ticket](http://trac.sasview.org/query?priority=blocker&priority=critical&status=!closed&milestone=SasView+4.2.0&max=0&col=id&col=summary&col=owner&col=reporter&col=workpackage&order=id "Sort by Ticket (ascending)")
+:::
 
-SESANS Integration Tickets Progress:
+[Summary](http://trac.sasview.org/query?priority=blocker&priority=critical&status=!closed&milestone=SasView+4.2.0&max=0&col=id&col=summary&col=owner&col=reporter&col=workpackage&order=summary "Sort by Summary (ascending)")
+
+[Owner](http://trac.sasview.org/query?priority=blocker&priority=critical&status=!closed&milestone=SasView+4.2.0&max=0&col=id&col=summary&col=owner&col=reporter&col=workpackage&order=owner "Sort by Owner (ascending)")
+
+[Reporter](http://trac.sasview.org/query?priority=blocker&priority=critical&status=!closed&milestone=SasView+4.2.0&max=0&col=id&col=summary&col=owner&col=reporter&col=workpackage&order=reporter "Sort by Reporter (ascending)")
+
+[Work
+Package](http://trac.sasview.org/query?priority=blocker&priority=critical&status=!closed&milestone=SasView+4.2.0&max=0&col=id&col=summary&col=owner&col=reporter&col=workpackage&order=workpackage "Sort by Work Package (ascending)")
+
+No tickets found
+
+SESANS Integration Tickets Progress: {#SESANSIntegrationTicketsProgress:}
 ------------------------------------
 
 Progress: [SESANS
-Analysis?](http://trac.sasview.org/wiki/CodeCampVI/Planning/SESANS%20Analysis)
+Analysis?](http://trac.sasview.org/wiki/CodeCampVI/Planning/SESANS%20Analysis){.missing
+.wiki}
 
+::: {xmlns="http://www.w3.org/1999/xhtml"}
 +-------------+-------------+-------------+-------------+-------------+
 | [Ticket](ht | [Summary](h | [Owner](htt | [Reporter]( | [Work       |
 | tp://trac.s | ttp://trac. | p://trac.sa | http://trac | Package](ht |
@@ -109,7 +88,7 @@ Analysis?](http://trac.sasview.org/wiki/CodeCampVI/Planning/SESANS%20Analysis)
 | [\#541](/ti | [Uncertaint |             | awashington | SESANS      |
 | cket/541 "V | ies         |             |             | Integration |
 | iew ticket" | for Fits    |             |             |             |
-| )           | from Bumps  |             |             |             |
+| ){.closed}  | from Bumps  |             |             |             |
 |             | CLI](/ticke |             |             |             |
 |             | t/541 "View |             |             |             |
 |             |  ticket")   |             |             |             |
@@ -117,7 +96,7 @@ Analysis?](http://trac.sasview.org/wiki/CodeCampVI/Planning/SESANS%20Analysis)
 | [\#340](/ti | [add        |             | pkienzle    | SESANS      |
 | cket/340 "V | support for |             |             | Integration |
 | iew ticket" | sesans to   |             |             |             |
-| )           | sasmodels]( |             |             |             |
+| ){.closed}  | sasmodels]( |             |             |             |
 |             | /ticket/340 |             |             |             |
 |             |  "View tick |             |             |             |
 |             | et")        |             |             |             |
@@ -125,7 +104,7 @@ Analysis?](http://trac.sasview.org/wiki/CodeCampVI/Planning/SESANS%20Analysis)
 | [\#341](/ti | [add SESANS |             | butler      | SESANS      |
 | cket/341 "V | reader](/ti |             |             | Integration |
 | iew ticket" | cket/341 "V |             |             |             |
-| )           | iew ticket" |             |             |             |
+| ){.closed}  | iew ticket" |             |             |             |
 |             | )           |             |             |             |
 +-------------+-------------+-------------+-------------+-------------+
 | [\#342](/ti | [analytical |             | pkienzle    | SESANS      |
@@ -138,20 +117,20 @@ Analysis?](http://trac.sasview.org/wiki/CodeCampVI/Planning/SESANS%20Analysis)
 | [\#343](/ti | [SESANS     |             | pkienzle    | SESANS      |
 | cket/343 "V | data        |             |             | Integration |
 | iew ticket" | loader](/ti |             |             |             |
-| )           | cket/343 "V |             |             |             |
+| ){.closed}  | cket/343 "V |             |             |             |
 |             | iew ticket" |             |             |             |
 |             | )           |             |             |             |
 +-------------+-------------+-------------+-------------+-------------+
 | [\#344](/ti | [Hankel     |             | pkienzle    | SESANS      |
 | cket/344 "V | transform]( |             |             | Integration |
 | iew ticket" | /ticket/344 |             |             |             |
-| )           |  "View tick |             |             |             |
+| ){.closed}  |  "View tick |             |             |             |
 |             | et")        |             |             |             |
 +-------------+-------------+-------------+-------------+-------------+
 | [\#345](/ti | [BUMPS fit  |             | pkienzle    | SESANS      |
 | cket/345 "V | of          |             |             | Integration |
 | iew ticket" | SESANS](/ti |             |             |             |
-| )           | cket/345 "V |             |             |             |
+| ){.closed}  | cket/345 "V |             |             |             |
 |             | iew ticket" |             |             |             |
 |             | )           |             |             |             |
 +-------------+-------------+-------------+-------------+-------------+
@@ -190,7 +169,7 @@ Analysis?](http://trac.sasview.org/wiki/CodeCampVI/Planning/SESANS%20Analysis)
 | [\#728](/ti | [Direct     | wimbouwman  | wimbouwman  | SESANS      |
 | cket/728 "V | SESANS      |             |             | Integration |
 | iew ticket" | model solid |             |             |             |
-| )           | dilute      |             |             |             |
+| ){.closed}  | dilute      |             |             |             |
 |             | sphere](/ti |             |             |             |
 |             | cket/728 "V |             |             |             |
 |             | iew ticket" |             |             |             |
@@ -199,7 +178,7 @@ Analysis?](http://trac.sasview.org/wiki/CodeCampVI/Planning/SESANS%20Analysis)
 | [\#743](/ti | [Consider   | wimbouwman  | wimbouwman  | SESANS      |
 | cket/743 "V | revising    |             |             | Integration |
 | iew ticket" | the SESANS  |             |             |             |
-| )           | data format |             |             |             |
+| ){.closed}  | data format |             |             |             |
 |             | read by     |             |             |             |
 |             | SasView](/t |             |             |             |
 |             | icket/743 " |             |             |             |
@@ -222,7 +201,7 @@ Analysis?](http://trac.sasview.org/wiki/CodeCampVI/Planning/SESANS%20Analysis)
 | [\#701](/ti | [Update     | wimbouwman  | wimbouwman  | SESANS      |
 | cket/701 "V | documentati |             |             | Integration |
 | iew ticket" | on          |             |             |             |
-| )           | of data     |             |             |             |
+| ){.closed}  | of data     |             |             |             |
 |             | formats to  |             |             |             |
 |             | Include     |             |             |             |
 |             | SESANS](/ti |             |             |             |
@@ -233,7 +212,7 @@ Analysis?](http://trac.sasview.org/wiki/CodeCampVI/Planning/SESANS%20Analysis)
 | [\#704](/ti | [Add        | wimbouwman  | wimbouwman  | SESANS      |
 | cket/704 "V | documentati |             |             | Integration |
 | iew ticket" | on          |             |             |             |
-| )           | on Hankel   |             |             |             |
+| ){.closed}  | on Hankel   |             |             |             |
 |             | transformat |             |             |             |
 |             | ion         |             |             |             |
 |             | for         |             |             |             |
@@ -242,35 +221,22 @@ Analysis?](http://trac.sasview.org/wiki/CodeCampVI/Planning/SESANS%20Analysis)
 |             | iew ticket" |             |             |             |
 |             | )           |             |             |             |
 +-------------+-------------+-------------+-------------+-------------+
+:::
 
-Other Tickets for Release 4.2
+Other Tickets for Release 4.2 {#OtherTicketsforRelease4.2}
 -----------------------------
 
-+-------------+-------------+-------------+-------------+-------------+
-| [Ticket](ht | [Summary](h | [Owner](htt | [Reporter]( | [Work       |
-| tp://trac.s | ttp://trac. | p://trac.sa | http://trac | Package](ht |
-| asview.org/ | sasview.org | sview.org/q | .sasview.or | tp://trac.s |
-| query?prior | /query?prio | uery?priori | g/query?pri | asview.org/ |
-| ity=!blocke | rity=!block | ty=!blocker | ority=!bloc | query?prior |
-| r&priority= | er&priority | &priority=! | ker&priorit | ity=!blocke |
-| !critical&s | =!critical& | critical&st | y=!critical | r&priority= |
-| tatus=!clos | status=!clo | atus=!close | &status=!cl | !critical&s |
-| ed&mileston | sed&milesto | d&milestone | osed&milest | tatus=!clos |
-| e=SasView+4 | ne=SasView+ | =SasView+4. | one=SasView | ed&mileston |
-| .2.0&max=0& | 4.2.0&max=0 | 2.0&max=0&c | +4.2.0&max= | e=SasView+4 |
-| col=id&col= | &col=id&col | ol=id&col=s | 0&col=id&co | .2.0&max=0& |
-| summary&col | =summary&co | ummary&col= | l=summary&c | col=id&col= |
-| =owner&col= | l=owner&col | owner&col=r | ol=owner&co | summary&col |
-| reporter&co | =reporter&c | eporter&col | l=reporter& | =owner&col= |
-| l=workpacka | ol=workpack | =workpackag | col=workpac | reporter&co |
-| ge&order=id | age&order=s | e&order=own | kage&order= | l=workpacka |
-|  "Sort by T | ummary "Sor | er "Sort by | reporter "S | ge&order=wo |
-| icket (asce | t by Summar |  Owner (asc | ort by Repo | rkpackage " |
-| nding)")    | y (ascendin | ending)")   | rter (ascen | Sort by Wor |
-|             | g)")        |             | ding)")     | k Package ( |
-|             |             |             |             | ascending)" |
-|             |             |             |             | )           |
-+=============+=============+=============+=============+=============+
-| No tickets  |             |             |             |             |
-| found       |             |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
+::: {xmlns="http://www.w3.org/1999/xhtml"}
+[Ticket](http://trac.sasview.org/query?priority=!blocker&priority=!critical&status=!closed&milestone=SasView+4.2.0&max=0&col=id&col=summary&col=owner&col=reporter&col=workpackage&order=id "Sort by Ticket (ascending)")
+:::
+
+[Summary](http://trac.sasview.org/query?priority=!blocker&priority=!critical&status=!closed&milestone=SasView+4.2.0&max=0&col=id&col=summary&col=owner&col=reporter&col=workpackage&order=summary "Sort by Summary (ascending)")
+
+[Owner](http://trac.sasview.org/query?priority=!blocker&priority=!critical&status=!closed&milestone=SasView+4.2.0&max=0&col=id&col=summary&col=owner&col=reporter&col=workpackage&order=owner "Sort by Owner (ascending)")
+
+[Reporter](http://trac.sasview.org/query?priority=!blocker&priority=!critical&status=!closed&milestone=SasView+4.2.0&max=0&col=id&col=summary&col=owner&col=reporter&col=workpackage&order=reporter "Sort by Reporter (ascending)")
+
+[Work
+Package](http://trac.sasview.org/query?priority=!blocker&priority=!critical&status=!closed&milestone=SasView+4.2.0&max=0&col=id&col=summary&col=owner&col=reporter&col=workpackage&order=workpackage "Sort by Work Package (ascending)")
+
+No tickets found

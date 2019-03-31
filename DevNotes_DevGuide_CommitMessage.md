@@ -1,4 +1,4 @@
-How to link commits with Trac ticket actions
+How to link commits with Trac ticket actions {#HowtolinkcommitswithTracticketactions}
 ============================================
 
 To refer to trac tickets in commit messages the basic syntax is of the
@@ -10,14 +10,25 @@ given below.
 
 To close a ticket from a commit message:
 
-    closes #ticketno fixes #ticketno e.g. this closes #10 
+``` {.wiki}
+closes #ticketno
+fixes #ticketno
+e.g. this closes #10
+```
 
 To reference a ticket in a commit message:
 
-    addresses #ticketno re #ticketno references #ticketno refs #ticketno see #ticketno e.g. this addresses #10 and #25 
+``` {.wiki}
+addresses #ticketno
+re #ticketno
+references #ticketno
+refs #ticketno
+see #ticketno
+e.g. this addresses #10 and #25
+```
 
 A bare reference to a ticket (e.g. \#48) will not trigger a ticket
 update on trac.
 
-More info on how to use is in the docs:
-​[​https://trac.edgewall.org/wiki/CommitTicketUpdater\#Usage](https://trac.edgewall.org/wiki/CommitTicketUpdater#Usage)
+More info on how to use is in the docs: ​ [[ ​ ]{.icon}
+https://trac.edgewall.org/wiki/CommitTicketUpdater\#Usage](https://trac.edgewall.org/wiki/CommitTicketUpdater#Usage){.ext-link}

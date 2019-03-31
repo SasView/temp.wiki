@@ -1,4 +1,4 @@
-Sasmodels Enhancement Discussion
+Sasmodels Enhancement Discussion {#SasmodelsEnhancementDiscussion}
 --------------------------------
 
 -   From Roadmap
@@ -13,8 +13,8 @@ Sasmodels Enhancement Discussion
         -   Structure factors that include the form factor directly
         -   How/who? resources?
     -   scatter 2D modeling of crystal structures
-        -   Stephan Forster Scatter
-            -[​http://www.esrf.eu/UsersAndScience/Experiments/CRG/BM26/SaxsWaxs/DataAnalysis/Scatter](http://www.esrf.eu/UsersAndScience/Experiments/CRG/BM26/SaxsWaxs/DataAnalysis/Scatter)
+        -   Stephan Forster Scatter - [[ ​ ]{.icon}
+            http://www.esrf.eu/UsersAndScience/Experiments/CRG/BM26/SaxsWaxs/DataAnalysis/Scatter](http://www.esrf.eu/UsersAndScience/Experiments/CRG/BM26/SaxsWaxs/DataAnalysis/Scatter){.ext-link}
         -   How/who?
     -   1D oriented data (i.e. 1D cuts through anisotropic data)
         -   Do we bother?
@@ -33,10 +33,10 @@ Sasmodels Enhancement Discussion
         -   Use cases covering broad base of different **types** of
             problems
 
-Minutes
+Minutes {#Minutes}
 -------
 
-### Reparameterisation of models
+### Reparameterisation of models {#Reparameterisationofmodels}
 
 -   Use Cases:
     -   Amounts of water in outer layer vs SLD of layer
@@ -71,7 +71,7 @@ Minutes
     -   Start with a simple test, then maybe talk to Paul Kienzle
     -   Think about GUI
 
-### Include more complex structure factors
+### Include more complex structure factors {#Includemorecomplexstructurefactors}
 
 -   Discussion of the implementation of F(Q)
     -   We don't have complex amplitudes
@@ -80,9 +80,10 @@ Minutes
 -   Beta
 -   Locally monodisperse
 -   More ways of dealing with structure factors \*pyPRISM - will be
-    implemented in [SasView?](CodeCampIX_SasView) by Tyler Martin
--   Discussion of [SasFit?](CodeCampIX_SasFit) /
-    [SasView?](CodeCampIX_SasView)
+    implemented in [SasView?](CodeCampIX_SasView){.missing .wiki} by
+    Tyler Martin
+-   Discussion of [SasFit?](CodeCampIX_SasFit){.missing .wiki} /
+    [SasView?](CodeCampIX_SasView){.missing .wiki}
 -   Models
 -   OZ Solver
 -   More ways of dealing with polydispersity
@@ -99,51 +100,55 @@ so need complex amplitudes
 
 ALL - AGREED last point
 
-### Include material from Scatter
+### Include material from Scatter {#IncludematerialfromScatter}
 
 Andrew has had student working on it. Difficult. Needs hypergeometric
 functions. MLZ have been working on it too - a few simple models. They
 have some proof of concept in Born Again Need to work out API to work
-with [SasView?](CodeCampIX_SasView) Plan for this \... Aim for next Code
-Camp to have [BornAgain?](CodeCampIX_BornAgain) team integrate their
-code. Check [SasFit?](CodeCampIX_SasFit) - Joachim may have implemented
-already.
+with [SasView?](CodeCampIX_SasView){.missing .wiki} Plan for this ...
+Aim for next Code Camp to have
+[BornAgain?](CodeCampIX_BornAgain){.missing .wiki} team integrate their
+code. Check [SasFit?](CodeCampIX_SasFit){.missing .wiki} - Joachim may
+have implemented already.
 
-### 1D oriented data \...
+### 1D oriented data ... {#a1Dorienteddata}
 
 How to fit a slice from a 2D dataset Do we do it? How? Make special 1D
-models? Or cut 2D models? Speed \... ? Need to look at the speed \...=
-User interface \... ? How to show the slicer options to the user?
-Narayan / Sylvain to find some example data. Maybe start with simulation
-and treat as real data to test process AJJ to make some simulated data
-and share with everyone.
+models? Or cut 2D models? Speed ... ? Need to look at the speed ...=
+User interface ... ? How to show the slicer options to the user? Narayan
+/ Sylvain to find some example data. Maybe start with simulation and
+treat as real data to test process AJJ to make some simulated data and
+share with everyone.
 
-### Project to do benchmarking of optimisers
+### Project to do benchmarking of optimisers {#Projecttodobenchmarkingofoptimisers}
 
 -   Wojciech : Idea is that there is a summer student at ISIS working
     with Anders
 
 Mantid have been testing their optimisers seeing how they perform on
 different classes of problems. Want to do something similar for
-[SasView?](CodeCampIX_SasView)
+[SasView?](CodeCampIX_SasView){.missing .wiki}
 
--   Test [SasView?](CodeCampIX_SasView) optimisers against their defined
-    problems
+-   Test [SasView?](CodeCampIX_SasView){.missing .wiki} optimisers
+    against their defined problems
 -   Identify classes of problems that would be representative for the
     SANS community
+
+<!-- -->
+
 -   AJJ - need to know the answer?
 -   AJJ - how is SANS mathematically different from other test cases?
 -   RKH - What about things where we have models that have multiple
     possible simulations?
 
-### Computation speed and integration options and approaches
+### Computation speed and integration options and approaches {#Computationspeedandintegrationoptionsandapproaches}
 
 -   Ingo : Suggestion - improve the integrations inside models.
     -   Get rid of nested integrals
     -   Use lebchev(?) Integrals? - some unrolled already- but other
         would require balancing competing requirements?
     -   How to include with GPU code ?
-    -   Testing already \... some models have numerical integration
+    -   Testing already ... some models have numerical integration
         problems. Work underway.
     -   Richard - will always have convergence issues for large
         particles. Or at least with particles that have one dimension

@@ -1,4 +1,4 @@
-Lab 1 Report
+Lab 1 Report {#Lab1Report}
 ============
 
 The lab report consists of writing up some of the results you have
@@ -12,36 +12,40 @@ questions that ask you to vary a parameter and comment on the changes
 you should formulate your answer with two or three plots as appropriate
 and wording something like the following:
 
-    The radius of the sphere was varied, using values of 20, 30, 40, 50 A. The figure above shows the results for 20 and 50 A. Looking at the scattering curves, I observe that ... 
+``` {.wiki}
+The radius of the sphere was varied, using values of 20, 30, 40, 50 A. 
+The figure above shows the results for 20 and 50 A. Looking at the scattering curves, I observe that ...
+```
 
-You should write up the following tasks from [Lab 1A](KEMM37_Lab1A) and
-[Lab 1B](KEMM37_Lab1B)
+You should write up the following tasks from [Lab
+1A](KEMM37_Lab1A){.wiki} and [Lab 1B](KEMM37_Lab1B){.wiki}
 
-### Scattering Models
+### Scattering Models {#ScatteringModels}
 
-Include your plot results from tasks [5](KEMM37_Lab1A#task5) and
-[7](KEMM37_Lab1A#task7) and answer the questions there.
+Include your plot results from tasks [5](KEMM37_Lab1A#task5){.wiki} and
+[7](KEMM37_Lab1A#task7){.wiki} and answer the questions there.
 
-### Polydispersity and Resolution
+### Polydispersity and Resolution {#PolydispersityandResolution}
 
-Include your plot results from tasks [8](KEMM37_Lab1A#task8) and
-[9](KEMM37_Lab1A#task9). Answer the questions there and compare the
-effects of polydispersity and resolution on the data.
+Include your plot results from tasks [8](KEMM37_Lab1A#task8){.wiki} and
+[9](KEMM37_Lab1A#task9){.wiki} . Answer the questions there and compare
+the effects of polydispersity and resolution on the data.
 
-### SLD Calculation
+### SLD Calculation {#SLDCalculation}
 
 Calculate SLD by hand and using one other method from the list in task
-[12](KEMM37_Lab1B#task12). Show your working for the hand calculation.
+[12](KEMM37_Lab1B#task12){.wiki} . Show your working for the hand
+calculation.
 
-### Data Processing
+### Data Processing {#DataProcessing}
 
 Include your plot from task 14 and answer the questions there.
 
-### Data Analysis
+### Data Analysis {#DataAnalysis}
 
 Include your plot from task 17. Answer the questions in tasks
-[18](KEMM37_Lab1B#task18), [20](KEMM37_Lab1B#task20) &
-[21](KEMM37_Lab1B#task21).
+[18](KEMM37_Lab1B#task18){.wiki} , [20](KEMM37_Lab1B#task20){.wiki} &
+[21](KEMM37_Lab1B#task21){.wiki} .
 
 In writing up this section, you should describe your approach to fitting
 - which parameters you allowed to be free and which were fixed, which
