@@ -1,10 +1,9 @@
-Tickets {#Tickets}
+Tickets
 =======
 
-Owned Tickets {#OwnedTickets}
+Owned Tickets
 -------------
 
-::: {xmlns="http://www.w3.org/1999/xhtml"}
 +-------------+-------------+-------------+-------------+-------------+
 | [Ticket](ht | [Summary](h | [Owner](htt | [Reporter]( | [Work       |
 | tp://trac.s | ttp://trac. | p://trac.sa | http://trac | Package](ht |
@@ -104,12 +103,10 @@ Owned Tickets {#OwnedTickets}
 |             | View ticket |             |             |             |
 |             | ")          |             |             |             |
 +-------------+-------------+-------------+-------------+-------------+
-:::
 
-Tickets Closed at Code Camp {#TicketsClosedatCodeCamp}
+Tickets Closed at Code Camp
 ---------------------------
 
-::: {xmlns="http://www.w3.org/1999/xhtml"}
 +-------------+-------------+-------------+-------------+-------------+
 | [Ticket](ht | [Resolution | [Summary](h | [Owner](htt | [Reporter]( |
 | tp://trac.s | ](http://tr | ttp://trac. | p://trac.sa | http://trac |
@@ -140,7 +137,7 @@ Tickets Closed at Code Camp {#TicketsClosedatCodeCamp}
 | [\#955](/ti | fixed       | [Consider   | ajj         | smk78       |
 | cket/955 "V |             | releasing   |             |             |
 | iew ticket" |             | new         |             |             |
-| ){.closed}  |             | tutorial in |             |             |
+| )           |             | tutorial in |             |             |
 |             |             | 4.1.1](/tic |             |             |
 |             |             | ket/955 "Vi |             |             |
 |             |             | ew ticket") |             |             |
@@ -148,7 +145,7 @@ Tickets Closed at Code Camp {#TicketsClosedatCodeCamp}
 | [\#952](/ti | fixed       | [pearl\_nec | ajj         | richardh    |
 | cket/952 "V |             | klace       |             |             |
 | iew ticket" |             | - check     |             |             |
-| ){.closed}  |             | equation in |             |             |
+| )           |             | equation in |             |             |
 |             |             | documentati |             |             |
 |             |             | on](/ticket |             |             |
 |             |             | /952 "View  |             |             |
@@ -157,7 +154,7 @@ Tickets Closed at Code Camp {#TicketsClosedatCodeCamp}
 | [\#947](/ti | fixed       | [Include    | ajj         | ajj         |
 | cket/947 "V |             | sasmodels   |             |             |
 | iew ticket" |             | api docs in |             |             |
-| ){.closed}  |             | sasview     |             |             |
+| )           |             | sasview     |             |             |
 |             |             | developer   |             |             |
 |             |             | documentati |             |             |
 |             |             | on](/ticket |             |             |
@@ -167,7 +164,7 @@ Tickets Closed at Code Camp {#TicketsClosedatCodeCamp}
 | [\#934](/ti | fixed       | [Slurp      | ajj         | smk78       |
 | cket/934 "V |             | tutorial    |             |             |
 | iew ticket" |             | repo for    |             |             |
-| ){.closed}  |             | tutorials]( |             |             |
+| )           |             | tutorials]( |             |             |
 |             |             | /ticket/934 |             |             |
 |             |             |  "View tick |             |             |
 |             |             | et")        |             |             |
@@ -175,7 +172,7 @@ Tickets Closed at Code Camp {#TicketsClosedatCodeCamp}
 | [\#932](/ti | fixed       | [Need to    | ajj         | butler      |
 | cket/932 "V |             | fix upload  |             |             |
 | iew ticket" |             | of data     |             |             |
-| ){.closed}  |             | files to    |             |             |
+| )           |             | files to    |             |             |
 |             |             | marketplace |             |             |
 |             |             | ](/ticket/9 |             |             |
 |             |             | 32 "View ti |             |             |
@@ -184,7 +181,7 @@ Tickets Closed at Code Camp {#TicketsClosedatCodeCamp}
 | [\#931](/ti | fixed       | [Allow      | ajj         | ajj         |
 | cket/931 "V |             | admins to   |             |             |
 | iew ticket" |             | edit all    |             |             |
-| ){.closed}  |             | models and  |             |             |
+| )           |             | models and  |             |             |
 |             |             | upload data |             |             |
 |             |             | etc on      |             |             |
 |             |             | marketplace |             |             |
@@ -195,7 +192,7 @@ Tickets Closed at Code Camp {#TicketsClosedatCodeCamp}
 | [\#925](/ti | fixed       | [Marketplac | ajj         | butler      |
 | cket/925 "V |             | e           |             |             |
 | iew ticket" |             | Admin Panel |             |             |
-| ){.closed}  |             | issues](/ti |             |             |
+| )           |             | issues](/ti |             |             |
 |             |             | cket/925 "V |             |             |
 |             |             | iew ticket" |             |             |
 |             |             | )           |             |             |
@@ -203,7 +200,7 @@ Tickets Closed at Code Camp {#TicketsClosedatCodeCamp}
 | [\#921](/ti | fixed       | [Improve    | ajj         | ajj         |
 | cket/921 "V |             | developer   |             |             |
 | iew ticket" |             | communicati |             |             |
-| ){.closed}  |             | on          |             |             |
+| )           |             | on          |             |             |
 |             |             | methods](/t |             |             |
 |             |             | icket/921 " |             |             |
 |             |             | View ticket |             |             |
@@ -212,7 +209,7 @@ Tickets Closed at Code Camp {#TicketsClosedatCodeCamp}
 | [\#912](/ti | fixed       | [About box  | ajj         | smk78       |
 | cket/912 "V |             | points to   |             |             |
 | iew ticket" |             | misleading  |             |             |
-| ){.closed}  |             | contributor |             |             |
+| )           |             | contributor |             |             |
 |             |             | s           |             |             |
 |             |             | page on     |             |             |
 |             |             | Github](/ti |             |             |
@@ -223,7 +220,7 @@ Tickets Closed at Code Camp {#TicketsClosedatCodeCamp}
 | [\#874](/ti | fixed       | [Fix link   | ajj         | ajj         |
 | cket/874 "V |             | between git |             |             |
 | iew ticket" |             | commit      |             |             |
-| ){.closed}  |             | messages    |             |             |
+| )           |             | messages    |             |             |
 |             |             | and         |             |             |
 |             |             | trac](/tick |             |             |
 |             |             | et/874 "Vie |             |             |
@@ -232,30 +229,28 @@ Tickets Closed at Code Camp {#TicketsClosedatCodeCamp}
 | [\#759](/ti | fixed       | [Generate   | ajj         | ajj         |
 | cket/759 "V |             | PDFs of     |             |             |
 | iew ticket" |             | Roadmap](/t |             |             |
-| ){.closed}  |             | icket/759 " |             |             |
+| )           |             | icket/759 " |             |             |
 |             |             | View ticket |             |             |
 |             |             | ")          |             |             |
 +-------------+-------------+-------------+-------------+-------------+
 | [\#731](/ti | fixed       | [Bring      | ajj         | butler      |
 | cket/731 "V |             | roadmap     |             |             |
 | iew ticket" |             | uptdodate]( |             |             |
-| ){.closed}  |             | /ticket/731 |             |             |
+| )           |             | /ticket/731 |             |             |
 |             |             |  "View tick |             |             |
 |             |             | et")        |             |             |
 +-------------+-------------+-------------+-------------+-------------+
 | [\#685](/ti | fixed       | [Fix data   | ajj         | smk78       |
 | cket/685 "V |             | upload to   |             |             |
 | iew ticket" |             | marketplace |             |             |
-| ){.closed}  |             | ](/ticket/6 |             |             |
+| )           |             | ](/ticket/6 |             |             |
 |             |             | 85 "View ti |             |             |
 |             |             | cket")      |             |             |
 +-------------+-------------+-------------+-------------+-------------+
-:::
 
-Reported Tickets {#ReportedTickets}
+Reported Tickets
 ----------------
 
-::: {xmlns="http://www.w3.org/1999/xhtml"}
 +-------------+-------------+-------------+-------------+-------------+
 | [Ticket](ht | [Summary](h | [Owner](htt | [Reporter]( | [Work       |
 | tp://trac.s | ttp://trac. | p://trac.sa | http://trac | Package](ht |
@@ -438,7 +433,6 @@ Reported Tickets {#ReportedTickets}
 |             | View ticket |             |             |             |
 |             | ")          |             |             |             |
 +-------------+-------------+-------------+-------------+-------------+
-:::
 
-Notes {#Notes}
+Notes
 =====

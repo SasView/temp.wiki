@@ -1,10 +1,10 @@
-Code Camp VI Initial Working Groups {#CodeCampVIInitialWorkingGroups}
+Code Camp VI Initial Working Groups
 ===================================
 
-Top priority for Release 4.2 {#ToppriorityforRelease4.2}
+Top priority for Release 4.2
 ----------------------------
 
-### Orientation (sasmodels) {#Orientationsasmodels}
+### Orientation (sasmodels)
 
 +-----------------------------------+-----------------------------------+
 | -   Orientation - propose and     | -   Paul Kienzle                  |
@@ -13,7 +13,7 @@ Top priority for Release 4.2 {#ToppriorityforRelease4.2}
 | -   Polarized/magnetic scattering |                                   |
 +-----------------------------------+-----------------------------------+
 
-### sasmodels cleanup {#sasmodelscleanup}
+### sasmodels cleanup
 
 +-----------------------------------+-----------------------------------+
 | -   Complete the separation of    | -   Paul Kienzle                  |
@@ -22,7 +22,7 @@ Top priority for Release 4.2 {#ToppriorityforRelease4.2}
 | -   sum and product models        |                                   |
 +-----------------------------------+-----------------------------------+
 
-### sasview and sascalc enhancements {#sasviewandsascalcenhancements}
+### sasview and sascalc enhancements
 
 +-----------------------------------+-----------------------------------+
 | -   Batch slicer                  | -   Jeff Krzywon                  |
@@ -32,10 +32,10 @@ Top priority for Release 4.2 {#ToppriorityforRelease4.2}
 |     (Tim)                         |                                   |
 +-----------------------------------+-----------------------------------+
 
-High long term priority (for a later release) {#Highlongtermpriorityforalaterrelease}
+High long term priority (for a later release)
 ---------------------------------------------
 
-### New GUI {#NewGUI}
+### New GUI
 
 +-----------------------------------+-----------------------------------+
 | -   Introduce new gui to all      | -   Piotr Rozyczko                |
@@ -45,7 +45,7 @@ High long term priority (for a later release) {#Highlongtermpriorityforalaterrel
 | -   Approach to non-desktop GUIs  |                                   |
 +-----------------------------------+-----------------------------------+
 
-### SasFit {#SasFit}
+### SasFit
 
 +-----------------------------------+-----------------------------------+
 | -   Integration / collaboration   | -   Wojciech Potrzebowski         |
@@ -54,10 +54,10 @@ High long term priority (for a later release) {#Highlongtermpriorityforalaterrel
 |                                   | -   Paul Kienzle                  |
 |                                   | -   [Andrew                       |
 |                                   |     Jackson](CodeCampVI_Planning_ |
-|                                   | WorkingGroups_AJJNotes){.wiki}    |
+|                                   | WorkingGroups_AJJNotes)           |
 +-----------------------------------+-----------------------------------+
 
-### Documentation & Training {#DocumentationTraining}
+### Documentation & Training
 
 +-----------------------------------+-----------------------------------+
 | -   Tutorial - what style? How to | -   Steve King                    |
@@ -68,15 +68,14 @@ High long term priority (for a later release) {#Highlongtermpriorityforalaterrel
 |                                   |                                   |
 | Documentation [Rework             |                                   |
 | Proposal](http://trac.sasview.org |                                   |
-| /wiki/Rework%20Proposal){.wiki}   |                                   |
+| /wiki/Rework%20Proposal)          |                                   |
 |                                   |                                   |
 | Model [Documentation              |                                   |
 | Checks](http://trac.sasview.org/w |                                   |
-| iki/Documentation%20Checks){.wiki |                                   |
-| }                                 |                                   |
+| iki/Documentation%20Checks)       |                                   |
 +-----------------------------------+-----------------------------------+
 
-### [SESANS?](http://trac.sasview.org/wiki/CodeCampVI/Planning/SESANS%20Analysis){.missing .wiki} {#SESANS}
+### [SESANS?](http://trac.sasview.org/wiki/CodeCampVI/Planning/SESANS%20Analysis)
 
 +-----------------------------------+-----------------------------------+
 | -   Data format (discuss Nexus    | -   Wim Bouwman                   |
@@ -88,12 +87,12 @@ High long term priority (for a later release) {#Highlongtermpriorityforalaterrel
 |     paper?)                       |                                   |
 +-----------------------------------+-----------------------------------+
 
-### Admin and Ops {#AdminandOps}
+### Admin and Ops
 
 +-----------------------------------+-----------------------------------+
 | -   Plan for migration from trac  | -   [Andrew                       |
 |     to Github Issues - how? pros? |     Jackson](CodeCampVI_Planning_ |
-|     cons?                         | WorkingGroups_AJJNotes){.wiki}    |
+|     cons?                         | WorkingGroups_AJJNotes)           |
 | -   Marketplace functioning       | -   Miguel Gonzalez               |
 |     properly (server issues)      |                                   |
 | -   Server admin issues (e.g.     |                                   |
@@ -104,10 +103,10 @@ High long term priority (for a later release) {#Highlongtermpriorityforalaterrel
 |     saved projects to load        |                                   |
 +-----------------------------------+-----------------------------------+
 
-Release 4.2 {#Release4.2}
+Release 4.2
 -----------
 
-### Model checking and validation (sasmodels) {#Modelcheckingandvalidationsasmodels}
+### Model checking and validation (sasmodels)
 
 +-----------------------------------+-----------------------------------+
 | -   Checking models for           | -   Richard Heenan                |
@@ -117,7 +116,7 @@ Release 4.2 {#Release4.2}
 | -   Limiting cases                |                                   |
 +-----------------------------------+-----------------------------------+
 
-### sasmodels enhancements {#sasmodelsenhancements}
+### sasmodels enhancements
 
 +-----------------------------------+-----------------------------------+
 | -   Constraints                   | -   Wojciech Potrzebowski         |
@@ -125,20 +124,20 @@ Release 4.2 {#Release4.2}
 | -   Execution model on remote     | -   Tim Snow                      |
 |     resources - multi-CPU,        | -   [Andrew                       |
 |     multi-GPU                     |     Jackson](CodeCampVI_Planning_ |
-| -   OpenCL optimisation (Tim)     | WorkingGroups_AJJNotes){.wiki}    |
+| -   OpenCL optimisation (Tim)     | WorkingGroups_AJJNotes)           |
 | -   Adaptive integration          |                                   |
 +-----------------------------------+-----------------------------------+
 
-### sasmodels new models {#sasmodelsnewmodels}
+### sasmodels new models
 
 +-----------------------------------+-----------------------------------+
 | -   Implement new models          | -   Sylvain Prevost               |
-|                                   |     ![(?)](http://trac.sasview.or |
-|                                   | g/chrome/wikiextras-icons-16/ques |
-|                                   | tion.png)                         |
+|                                   |     ![](http://trac.sasview.org/c |
+|                                   | hrome/wikiextras-icons-16/questio |
+|                                   | n.png)                            |
 |                                   | -   Lionel Porcar                 |
-|                                   |     ![(?)](http://trac.sasview.or |
-|                                   | g/chrome/wikiextras-icons-16/ques |
-|                                   | tion.png)                         |
+|                                   |     ![](http://trac.sasview.org/c |
+|                                   | hrome/wikiextras-icons-16/questio |
+|                                   | n.png)                            |
 |                                   | -   Paavo Penttila                |
 +-----------------------------------+-----------------------------------+

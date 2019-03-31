@@ -1,11 +1,11 @@
-Code Camp Planning Page {#CodeCampPlanningPage}
+Code Camp Planning Page
 =======================
 
 In order to be more productive we need to commit to at least one of not
 two code camp locations and dates ahead. This page serves as a
 repository of information for the planning thereof.
 
-Requirements {#Requirements}
+Requirements
 ------------
 
 Basic Requirements (as workshop gets larger will need to grow the number
@@ -31,7 +31,7 @@ Other considerations
 -   Interesting location to visit
 -   Costs should be kept as low as reasonably achievable with above
 
-Potential Sites {#PotentialSites}
+Potential Sites
 ---------------
 
 Potential sites can be locations where there is an existing or potential
@@ -40,9 +40,8 @@ This latter being more suitable for focusing on the core development
 while the former is helpful to promote the dual purpose of advancing the
 development with developing and engaging the broader community.
 
--   Pasadena (Caltech was the birthplace of [SasView?](SasView){.missing
-    .wiki}\'s precursor .. maybe nice for the Xth code camp
-    anniversary?)
+-   Pasadena (Caltech was the birthplace of [SasView?](SasView)\'s
+    precursor .. maybe nice for the Xth code camp anniversary?)
 -   Munich (or Freisling?)
 -   Cologne (magnetic focus?)
 -   Knoxville (University of TN) - smokeys nearby. Nice renovated
@@ -62,6 +61,6 @@ development with developing and engaging the broader community.
 -   Brookhaven
 -   Berkeley
 
-### Boot camps {#Bootcamps}
+### Boot camps
 
 [http://trac.sasview.org/wiki/BootCamp](BootCamp)

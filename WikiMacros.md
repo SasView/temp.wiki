@@ -1,7 +1,6 @@
-Trac Macros {#TracMacros}
+Trac Macros
 ===========
 
-::: {.wiki-toc}
 1.  [Trac Macros](#TracMacros)
     1.  [Using Macros](#UsingMacros)
         1.  [Getting Detailed Help](#GettingDetailedHelp)
@@ -11,48 +10,45 @@ Trac Macros {#TracMacros}
     4.  [Developing Custom Macros](#DevelopingCustomMacros)
         1.  [Macro without arguments](#Macrowithoutarguments)
         2.  [Macro with arguments](#Macrowitharguments)
-:::
 
 Trac macros are plugins to extend the Trac engine with custom
 \'functions\' written in Python. A macro inserts dynamic HTML data in
-any context supporting [WikiFormatting](WikiFormatting){.wiki}. Its
-syntax is `[[macro-name(optional-arguments)]]`.
+any context supporting [WikiFormatting](WikiFormatting). Its syntax is
+\[\[macro-name(optional-arguments)\]\].
 
-The [WikiProcessors](WikiProcessors){.wiki} are another kind of macros.
-They typically deal with alternate markup formats and transformation of
+The [WikiProcessors](WikiProcessors) are another kind of macros. They
+typically deal with alternate markup formats and transformation of
 larger \"blocks\" of information (like source code highlighting). They
-are used for processing the multiline `{{{#!wiki-processor-name ... }}}`
+are used for processing the multiline {{{\#!wiki-processor-name \... }}}
 blocks.
 
-Using Macros {#UsingMacros}
+Using Macros
 ------------
 
 Macro calls are enclosed in two *square brackets*. Like Python
 functions, macros can also have arguments, a comma separated list within
 parentheses.
 
-### Getting Detailed Help {#GettingDetailedHelp}
+### Getting Detailed Help
 
 The list of available macros and the full help can be obtained using the
-MacroList macro, as seen [below](WikiMacros#AvailableMacros){.wiki}.
+MacroList macro, as seen [below](WikiMacros#AvailableMacros).
 
-A brief list can be obtained via `[[MacroList(*)]]` or `[[?]]`.
+A brief list can be obtained via \[\[MacroList(\*)\]\] or \[\[?\]\].
 
 Detailed help on a specific macro can be obtained by passing it as an
-argument to MacroList, e.g. `[[MacroList(MacroList)]]`, or, more
-conveniently, by appending a question mark (`?`) to the macro\'s name,
-like in `[[MacroList?]]`.
+argument to MacroList, e.g. \[\[MacroList(MacroList)\]\], or, more
+conveniently, by appending a question mark (?) to the macro\'s name,
+like in \[\[MacroList?\]\].
 
-### Example {#Example}
+### Example
 
 A list of 3 most recently changed wiki pages starting with \'Trac\':
 
 +-----------------------------------+-----------------------------------+
 | Wiki Markup                       | Display                           |
 +===================================+===================================+
-| ``` {.wiki}                       | <div>                             |
-| [[RecentChanges(Trac,3)]]         |                                   |
-| ```                               | ### Oct 5, 2016                   |
+|     [[RecentChanges(Trac,3)]]     | ### Oct 5, 2016                   |
 |                                   |                                   |
 |                                   | -   [TracNavigation](TracNavigati |
 |                                   | on)                               |
@@ -68,12 +64,8 @@ A list of 3 most recently changed wiki pages starting with \'Trac\':
 |                                   |     ([diff](http://trac.sasview.o |
 |                                   | rg/wiki/TracModPython?action=diff |
 |                                   | &version=3))                      |
-|                                   |                                   |
-|                                   | </div>                            |
 +-----------------------------------+-----------------------------------+
-| ``` {.wiki}                       | ::: {.trac-macrolist}             |
-| [[RecentChanges?(Trac,3)]]        | ### `[[RecentChanges]]` {#RecentC |
-| ```                               | hanges-macro}                     |
+|     [[RecentChanges?(Trac,3)]]    | ### \[\[RecentChanges\]\]         |
 |                                   |                                   |
 |                                   | List all pages that have recently |
 |                                   | been modified, ordered by the     |
@@ -97,283 +89,231 @@ A list of 3 most recently changed wiki pages starting with \'Trac\':
 |                                   | maximum number of pages to        |
 |                                   | include in the list.              |
 |                                   |                                   |
-|                                   | The `group` parameter determines  |
+|                                   | The group parameter determines    |
 |                                   | how the list is presented:        |
 |                                   |                                   |
-|                                   | `group=date`                      |
-|                                   | :   The pages are presented in    |
-|                                   |     bulleted lists that are       |
-|                                   |     grouped by date (default).    |
-|                                   |                                   |
-|                                   | `group=none`                      |
-|                                   | :   The pages are presented in a  |
-|                                   |     single bulleted list.         |
+|                                   | group=dateThe pages are presented |
+|                                   | in bulleted lists that are        |
+|                                   | grouped by date (default).        |
+|                                   | group=noneThe pages are presented |
+|                                   | in a single bulleted list.        |
 |                                   |                                   |
 |                                   | Tip: if you only want to specify  |
 |                                   | a maximum number of entries and   |
 |                                   | don\'t want to filter by prefix,  |
 |                                   | specify an empty first parameter, |
 |                                   | e.g.                              |
-|                                   | `[[RecentChanges(,10,group=none)] |
-|                                   | ]`.                               |
-|                                   | :::                               |
+|                                   | \[\[RecentChanges(,10,group=none) |
+|                                   | \]\].                             |
 +-----------------------------------+-----------------------------------+
-| ``` {.wiki}                       | ::: {.trac-macrolist style="font- |
-| [[?]]                             | size: 80%"}                       |
-| ```                               | ### `[[Image]]`                   |
+|     [[?]]                         | ### \[\[Image\]\]                 |
 |                                   |                                   |
 |                                   | Embed an image in wiki-formatted  |
 |                                   | text. The first argument is the   |
-|                                   | file ...                          |
+|                                   | file \...                         |
 |                                   |                                   |
-|                                   | ### `[[InterTrac]]`               |
+|                                   | ### \[\[InterTrac\]\]             |
 |                                   |                                   |
 |                                   | Provide a list of known           |
-|                                   | [InterTrac](/wiki/InterTrac){.wik |
-|                                   | i}                                |
+|                                   | [InterTrac](/wiki/InterTrac)      |
 |                                   | prefixes.                         |
 |                                   |                                   |
-|                                   | ### `[[InterWiki]]`               |
+|                                   | ### \[\[InterWiki\]\]             |
 |                                   |                                   |
 |                                   | Provide a description list for    |
 |                                   | the known                         |
-|                                   | [InterWiki](/wiki/InterWiki){.wik |
-|                                   | i}                                |
+|                                   | [InterWiki](/wiki/InterWiki)      |
 |                                   | prefixes.                         |
 |                                   |                                   |
-|                                   | ### `[[KnownMimeTypes]]`          |
+|                                   | ### \[\[KnownMimeTypes\]\]        |
 |                                   |                                   |
 |                                   | List all known mime-types which   |
 |                                   | can be used as                    |
 |                                   | [WikiProcessors](/wiki/WikiProces |
-|                                   | sors){.wiki}.                     |
-|                                   | Can be ...                        |
-|                                   | :::                               |
+|                                   | sors).                            |
+|                                   | Can be \...                       |
 |                                   |                                   |
 |                                   | etc.                              |
 +-----------------------------------+-----------------------------------+
 
-Available Macros {#AvailableMacros}
+Available Macros
 ----------------
 
 *Note that the following list will only contain the macro documentation
-if you\'ve not enabled `-OO` optimizations, or not set the
-`PythonOptimize` option for [mod\_python](TracModPython){.wiki}.*
+if you\'ve not enabled -OO optimizations, or not set the PythonOptimize
+option for [mod\_python](TracModPython).*
 
-::: {.trac-macrolist}
-### `[[AboutWikiBoxes]]` {#AboutWikiBoxes-macro}
+### \[\[AboutWikiBoxes\]\]
 
 Display a wiki page on how to use boxes.
 
-### `[[AboutWikiIcons]]` {#AboutWikiIcons-macro}
+### \[\[AboutWikiIcons\]\]
 
 Display a wiki page on how to use icons.
 
-### `[[AboutWikiPhrases]]` {#AboutWikiPhrases-macro}
+### \[\[AboutWikiPhrases\]\]
 
 Display a wiki page on how to use attentional phrases.
 
-### `[[CiteCode]]` {#CiteCode-macro}
+### \[\[CiteCode\]\]
 
 *Sorry, no documentation found*
 
-### `[[Color]]` {#Color-macro}
+### \[\[Color\]\]
 
 Decorate text with colors.
 
 Syntax:
 
-``` {.wiki}
-[[Color(text, fg/bg/size)]]
-```
+    [[Color(text, fg/bg/size)]] 
 
 where
 
--   `text` is the text to decorate. Enter a leading and/or trailing
-    space character to surround the text with a decorated space.
--   `fg/bg/size` defines the foreground and background colors, and a
-    font size. All parameters are optional and separated by slash
-    character (`/`).
+-   text is the text to decorate. Enter a leading and/or trailing space
+    character to surround the text with a decorated space.
+-   fg/bg/size defines the foreground and background colors, and a font
+    size. All parameters are optional and separated by slash character
+    (/).
 
 Colors may be specified as an RGB triplet in hexadecimal format (a hex
-triplet; e.g. `#000` or `#000000` for black); they may also be specified
+triplet; e.g. \#000 or \#000000 for black); they may also be specified
 according to their common English names (e.g. red, green, blue etc.).
-See [[​]{.icon}here](http://en.wikipedia.org/wiki/Web_colors){.ext-link}
-for details.
+See [​here](http://en.wikipedia.org/wiki/Web_colors) for details.
 
 Examples:
 
-``` {.wiki}
-[[Color(Large red on yellow, red/yellow/150%)]]
-[[Color(Red on yellow, red/yellow)]]
-[[Color(Yellow background, /yellow)]]
-[[Color(Large red, #f00/2em)]]
-[[Color(Large on yellow, /yellow/20px)]]
-[[Color(Text, can, have, commas, /yellow)]]
-[[Color( Surrounding space is also decorated , white/red)]]
-```
+    [[Color(Large red on yellow, red/yellow/150%)]] [[Color(Red on yellow, red/yellow)]] [[Color(Yellow background, /yellow)]] [[Color(Large red, #f00/2em)]] [[Color(Large on yellow, /yellow/20px)]] [[Color(Text, can, have, commas, /yellow)]] [[Color( Surrounding space is also decorated , white/red)]] 
 
 To set the foreground color for a larger block, the processor variant
 can be used *(background color and font size may not display as expected
 due to the mechanisms of cascading style sheets, be advised and use the*
 color *parameter only)*:
 
-``` {.wiki}
-{{{#!Color color=green
-...
-}}}
-```
+    {{{#!Color color=green ... }}} 
 
-### `[[CommitTicketReference]]` {#CommitTicketReference-macro}
+### \[\[CommitTicketReference\]\]
 
 Insert a changeset message into the output.
 
 This macro must be called using wiki processor syntax as follows:
 
-``` {.wiki}
-{{{
-#!CommitTicketReference repository="reponame" revision="rev"
-}}}
-```
+    {{{ #!CommitTicketReference repository="reponame" revision="rev" }}} 
 
 where the arguments are the following:
 
--   `repository`: the repository containing the changeset
--   `revision`: the revision of the desired changeset
+-   repository: the repository containing the changeset
+-   revision: the revision of the desired changeset
 
-### `[[Icon]]` {#Icon-macro}
+### \[\[Icon\]\]
 
 Shows a named icon that can be in line with text.
 
 Syntax:
 
-``` {.wiki}
-[[Icon(name, size)]]
-```
+    [[Icon(name, size)]] 
 
 where
 
--   `name` is the name of the icon. When `name` contains a pattern
-    character (`*` or `?`), a 2-column preview of matching icons is
-    presented, which should mainly be used for finding and selecting an
-    icon during wiki page editing in side-by-side mode (however, no more
-    than 32 icons are presented to prevent exhaustive network traffic.)
--   `size` is optionally one of `small`, `medium` or `large` or an
-    abbreviation thereof (defaults `small`).
+-   name is the name of the icon. When name contains a pattern character
+    (\* or ?), a 2-column preview of matching icons is presented, which
+    should mainly be used for finding and selecting an icon during wiki
+    page editing in side-by-side mode (however, no more than 32 icons
+    are presented to prevent exhaustive network traffic.)
+-   size is optionally one of small, medium or large or an abbreviation
+    thereof (defaults small).
 
 Example:
 
-``` {.wiki}
-[[Icon(smiley)]]
-```
+    [[Icon(smiley)]] 
 
-Use `ShowIcons` for static presentation of available icons. Smileys like
-`:-)` are automatically rendered as icons. Use `ShowSmileys` to se all
+Use ShowIcons for static presentation of available icons. Smileys like
+:-) are automatically rendered as icons. Use ShowSmileys to se all
 available smileys.
 
 Following wiki markup is equivalent to using this macro:
 
-``` {.wiki}
-(|name, size|)
-```
+    (|name, size|) 
 
-### `[[Image]]` {#Image-macro}
+### \[\[Image\]\]
 
 Embed an image in wiki-formatted text.
 
 The first argument is the file specification. The file specification may
 reference attachments in three ways:
 
--   `module:id:file`, where module can be either **wiki** or **ticket**,
+-   module:id:file, where module can be either **wiki** or **ticket**,
     to refer to the attachment named *file* of the specified wiki page
     or ticket.
--   `id:file`: same as above, but id is either a ticket shorthand or a
+-   id:file: same as above, but id is either a ticket shorthand or a
     Wiki page name.
--   `file` to refer to a local attachment named \'file\'. This only
-    works from within that wiki page or a ticket.
+-   file to refer to a local attachment named \'file\'. This only works
+    from within that wiki page or a ticket.
 
 Also, the file specification may refer to repository files, using the
-`source:file` syntax (`source:file@rev` works also).
+source:file syntax (source:file\@rev works also).
 
-Files can also be accessed with a direct URLs; `/file` for a
-project-relative, `//file` for a server-relative, or
-`http://server/file` for absolute location of the file.
+Files can also be accessed with a direct URLs; /file for a
+project-relative, //file for a server-relative, or http://server/file
+for absolute location of the file.
 
 The remaining arguments are optional and allow configuring the
-attributes and style of the rendered `<img>` element:
+attributes and style of the rendered \<img\> element:
 
 -   digits and unit are interpreted as the size (ex. 120, 25%) for the
     image
--   `right`, `left`, `center`, `top`, `bottom` and `middle` are
-    interpreted as the alignment for the image (alternatively, the first
-    three can be specified using `align=...` and the last three using
-    `valign=...`)
--   `link=some TracLinks...` replaces the link to the image source by
-    the one specified using a [TracLinks](TracLinks){.wiki}. If no value
-    is specified, the link is simply removed.
--   `nolink` means without link to image source (deprecated, use
-    `link=`)
--   `key=value` style are interpreted as HTML attributes or CSS style
+-   right, left, center, top, bottom and middle are interpreted as the
+    alignment for the image (alternatively, the first three can be
+    specified using align=\... and the last three using valign=\...)
+-   link=some TracLinks\... replaces the link to the image source by the
+    one specified using a [TracLinks](TracLinks). If no value is
+    specified, the link is simply removed.
+-   nolink means without link to image source (deprecated, use link=)
+-   key=value style are interpreted as HTML attributes or CSS style
     indications for the image. Valid keys are:
     -   align, valign, border, width, height, alt, title, longdesc,
         class, margin, margin-(left,right,top,bottom), id and usemap
-    -   `border`, `margin`, and `margin-`\* can only be a single number
-    -   `margin` is superseded by `center` which uses auto margins
+    -   border, margin, and margin-\* can only be a single number
+    -   margin is superseded by center which uses auto margins
 
 Examples:
 
-``` {.wiki}
-    [[Image(photo.jpg)]]                           # simplest
-    [[Image(photo.jpg, 120px)]]                    # with image width size
-    [[Image(photo.jpg, right)]]                    # aligned by keyword
-    [[Image(photo.jpg, nolink)]]                   # without link to source
-    [[Image(photo.jpg, align=right)]]              # aligned by attribute
-```
+     [[Image(photo.jpg)]] # simplest [[Image(photo.jpg, 120px)]] # with image width size [[Image(photo.jpg, right)]] # aligned by keyword [[Image(photo.jpg, nolink)]] # without link to source [[Image(photo.jpg, align=right)]] # aligned by attribute 
 
 You can use image from other page, other ticket or other module.
 
-``` {.wiki}
-    [[Image(OtherPage:foo.bmp)]]    # if current module is wiki
-    [[Image(base/sub:bar.bmp)]]     # from hierarchical wiki page
-    [[Image(#3:baz.bmp)]]           # if in a ticket, point to #3
-    [[Image(ticket:36:boo.jpg)]]
-    [[Image(source:/images/bee.jpg)]] # straight from the repository!
-    [[Image(htdocs:foo/bar.png)]]   # image file in project htdocs dir.
-```
+     [[Image(OtherPage:foo.bmp)]] # if current module is wiki [[Image(base/sub:bar.bmp)]] # from hierarchical wiki page [[Image(#3:baz.bmp)]] # if in a ticket, point to #3 [[Image(ticket:36:boo.jpg)]] [[Image(source:/images/bee.jpg)]] # straight from the repository! [[Image(htdocs:foo/bar.png)]] # image file in project htdocs dir. 
 
 *Adapted from the Image.py macro created by Shun-ichi Goto
-\<[[​]{.icon}gotoh\@taiyo.co.jp](mailto:gotoh@taiyo.co.jp){.mail-link}\>*
+\<[​gotoh\@taiyo.co.jp](mailto:gotoh@taiyo.co.jp)\>*
 
-### `[[InterTrac]]` {#InterTrac-macro}
+### \[\[InterTrac\]\]
 
-Provide a list of known [InterTrac](InterTrac){.wiki} prefixes.
+Provide a list of known [InterTrac](InterTrac) prefixes.
 
-### `[[InterWiki]]` {#InterWiki-macro}
+### \[\[InterWiki\]\]
 
-Provide a description list for the known [InterWiki](InterWiki){.wiki}
+Provide a description list for the known [InterWiki](InterWiki)
 prefixes.
 
-### `[[KnownMimeTypes]]` {#KnownMimeTypes-macro}
+### \[\[KnownMimeTypes\]\]
 
 List all known mime-types which can be used as
-[WikiProcessors](WikiProcessors){.wiki}.
+[WikiProcessors](WikiProcessors).
 
 Can be given an optional argument which is interpreted as mime-type
 filter.
 
-### `[[ListTagged]]` {#ListTagged-macro}
+### \[\[ListTagged\]\]
 
 List tagged resources.
 
-> Usage:
+Usage:
 
-``` {.wiki}
-[[ListTagged(query)]]
-```
+    [[ListTagged(query)]] 
 
-> See tags documentation for the query syntax.
+See tags documentation for the query syntax.
 
-### `[[MacroList]]` {#MacroList-macro}
+### \[\[MacroList\]\]
 
 Display a list of all installed Wiki macros, including documentation if
 available.
@@ -382,9 +322,9 @@ Optionally, the name of a specific macro can be provided as an argument.
 In that case, only the documentation for that macro will be rendered.
 
 Note that this macro will not be able to display the documentation of
-macros if the `PythonOptimize` option is enabled for mod\_python!
+macros if the PythonOptimize option is enabled for mod\_python!
 
-### `[[PageOutline]]` {#PageOutline-macro}
+### \[\[PageOutline\]\]
 
 Display a structural outline of the current wiki page, each item in the
 outline being a link to the corresponding heading.
@@ -400,15 +340,15 @@ This macro accepts four optional parameters:
 -   The second parameter can be used to specify a custom title (the
     default is no title).
 -   The third parameter selects the style of the outline. This can be
-    either `inline` or `pullout` (the latter being the default). The
-    `inline` style renders the outline as normal part of the content,
-    while `pullout` causes the outline to be rendered in a box that is
-    by default floated to the right side of the other content.
+    either inline or pullout (the latter being the default). The inline
+    style renders the outline as normal part of the content, while
+    pullout causes the outline to be rendered in a box that is by
+    default floated to the right side of the other content.
 -   The fourth parameter specifies whether the outline is numbered or
-    not. It can be either `numbered` or `unnumbered` (the former being
-    the default). This parameter only has an effect in `inline` style.
+    not. It can be either numbered or unnumbered (the former being the
+    default). This parameter only has an effect in inline style.
 
-### `[[RecentChanges]]` {#RecentChanges-macro}
+### \[\[RecentChanges\]\]
 
 List all pages that have recently been modified, ordered by the time
 they were last modified.
@@ -423,132 +363,108 @@ this parameter is omitted, all pages are included in the list.
 The second parameter is the maximum number of pages to include in the
 list.
 
-The `group` parameter determines how the list is presented:
+The group parameter determines how the list is presented:
 
-`group=date`
-:   The pages are presented in bulleted lists that are grouped by date
-    (default).
-
-`group=none`
-:   The pages are presented in a single bulleted list.
+group=dateThe pages are presented in bulleted lists that are grouped by
+date (default). group=noneThe pages are presented in a single bulleted
+list.
 
 Tip: if you only want to specify a maximum number of entries and don\'t
 want to filter by prefix, specify an empty first parameter, e.g.
-`[[RecentChanges(,10,group=none)]]`.
+\[\[RecentChanges(,10,group=none)\]\].
 
-### `[[RepositoryIndex]]` {#RepositoryIndex-macro}
+### \[\[RepositoryIndex\]\]
 
 Display the list of available repositories.
 
 Can be given the following named arguments:
 
-*format*
-:   Select the rendering format:
-    -   *compact* produces a comma-separated list of repository prefix
-        names (default)
-    -   *list* produces a description list of repository prefix names
-    -   *table* produces a table view, similar to the one visible in the
-        *Browse View* page
+*format* Select the rendering format:
 
-*glob*
-:   Do a glob-style filtering on the repository names (defaults to
-    \'\*\')
+-   *compact* produces a comma-separated list of repository prefix names
+    (default)
+-   *list* produces a description list of repository prefix names
+-   *table* produces a table view, similar to the one visible in the
+    *Browse View* page
 
-*order*
-:   Order repositories by the given column (one of \"name\", \"date\" or
-    \"author\")
-
-*desc*
-:   When set to 1, order by descending order
+*glob* Do a glob-style filtering on the repository names (defaults to
+\'\*\') *order* Order repositories by the given column (one of \"name\",
+\"date\" or \"author\") *desc* When set to 1, order by descending order
 
 (*since 0.12*)
 
-### `[[ShowEntities]]` {#ShowEntities-macro}
+### \[\[ShowEntities\]\]
 
 Renders in a table the list of HTML entities. Optional argument is the
 number of columns in the table (defaults 3).
 
-### `[[ShowIcons]]` {#ShowIcons-macro}
+### \[\[ShowIcons\]\]
 
 Renders in a table a list of available icons. No more than 96 icons are
 displayed to prevent exhaustive network traffic.
 
 Syntax:
 
-``` {.wiki}
-[[ShowIcons(cols, name-pattern, size, header, limit)]]
-```
+    [[ShowIcons(cols, name-pattern, size, header, limit)]] 
 
 where
 
--   `cols` is optionally the number of columns in the table (defaults
-    3).
--   `name-pattern` selects which icons to list (use `*` and `?`).
--   `size` is optionally one of `small`, `medium` or `large` or an
-    abbreviation thereof (defaults `small`).
--   `header` is optionally one of `header` and `noheader` or an
-    abbreviation thereof (header is displayed by default)
--   `limit` specifies an optional upper limit of number of displayed
-    icons (however, no more than 96 will be displayed).
+-   cols is optionally the number of columns in the table (defaults 3).
+-   name-pattern selects which icons to list (use \* and ?).
+-   size is optionally one of small, medium or large or an abbreviation
+    thereof (defaults small).
+-   header is optionally one of header and noheader or an abbreviation
+    thereof (header is displayed by default)
+-   limit specifies an optional upper limit of number of displayed icons
+    (however, no more than 96 will be displayed).
 
-The last three optional parameters (`size`, `header` and `limit`) can be
+The last three optional parameters (size, header and limit) can be
 stated in any order.
 
 Example:
 
-``` {.wiki}
-[[ShowIcons(smile*)]]              # all small icons matching smile*
-[[ShowIcons(4, smile*)]]           # four columns
-[[ShowIcons(smile*, 10)]]          # limit to 10 icons
-[[ShowIcons(smile*, 10, nohead)]]  # no header
-[[ShowIcons(smile*, m)]]           # medium-size
-```
+    [[ShowIcons(smile*)]] # all small icons matching smile* [[ShowIcons(4, smile*)]] # four columns [[ShowIcons(smile*, 10)]] # limit to 10 icons [[ShowIcons(smile*, 10, nohead)]] # no header [[ShowIcons(smile*, m)]] # medium-size 
 
-### `[[ShowPhrases]]` {#ShowPhrases-macro}
+### \[\[ShowPhrases\]\]
 
 Renders in a table the list of known phrases that are highlighted to
 catch attention.
 
-Comment: Any delimiter `():<>` adjacent to a phrase will not be
-presented. This makes it possible to naturally write `FIXME:`, for
-example, but view the phrase highlighted without the colon (`:`) which
-would not look natural. Prefixing a phrase with `!` prevents it from
-being highlighted.
+Comment: Any delimiter ():\<\> adjacent to a phrase will not be
+presented. This makes it possible to naturally write FIXME:, for
+example, but view the phrase highlighted without the colon (:) which
+would not look natural. Prefixing a phrase with ! prevents it from being
+highlighted.
 
-### `[[ShowSmileys]]` {#ShowSmileys-macro}
+### \[\[ShowSmileys\]\]
 
 Renders in a table the list of available smileys. Optional argument is
 the number of columns in the table (defaults 3).
 
-Comment: Prefixing a character sequence with `!` prevents it from being
+Comment: Prefixing a character sequence with ! prevents it from being
 interpreted as a smiley.
 
-### `[[ShowSymbols]]` {#ShowSymbols-macro}
+### \[\[ShowSymbols\]\]
 
 Renders in a table the list of known symbols. Optional argument is the
 number of columns in the table (defaults 3).
 
-### `[[TagCloud]]` {#TagCloud-macro}
+### \[\[TagCloud\]\]
 
 Display a tag cloud.
 
-> Show a tag cloud for all tags on resources matching query.
+Show a tag cloud for all tags on resources matching query.
 
-> Usage:
+Usage:
 
-``` {.wiki}
-[[TagCloud(query,caseless_sort=<bool>,mincount=<n>)]]
-```
+    [[TagCloud(query,caseless_sort=<bool>,mincount=<n>)]] 
 
-caseless\_sort
-:   Whether the tag cloud should be sorted case-sensitive.
+caseless\_sort Whether the tag cloud should be sorted case-sensitive.
+mincount Optional integer threshold to hide tags with smaller count.
 
-mincount
-:   Optional integer threshold to hide tags with smaller count.
+See tags documentation for the query syntax.
 
-> See tags documentation for the query syntax.
-
-### `[[TicketQuery]]` {#TicketQuery-macro}
+### \[\[TicketQuery\]\]
 
 Wiki macro listing tickets that match certain criteria.
 
@@ -557,18 +473,18 @@ form \"key=value\".
 
 If the key is the name of a field, the value must use the syntax of a
 filter specifier as defined in
-[TracQuery\#QueryLanguage](TracQuery#QueryLanguage){.wiki}. Note that
-this is *not* the same as the simplified URL syntax used for `query:`
-links starting with a `?` character. Commas (`,`) can be included in
-field values by escaping them with a backslash (`\`).
+[TracQuery\#QueryLanguage](TracQuery#QueryLanguage). Note that this is
+*not* the same as the simplified URL syntax used for query: links
+starting with a ? character. Commas (,) can be included in field values
+by escaping them with a backslash (\\).
 
 Groups of field constraints to be OR-ed together can be separated by a
-litteral `or` argument.
+litteral or argument.
 
 In addition to filters, several other named parameters can be used to
 control how the results are presented. All of them are optional.
 
-The `format` parameter determines how the list of tickets is presented:
+The format parameter determines how the list of tickets is presented:
 
 -   **list** --- the default presentation is to list the ticket ID next
     to the summary, with each ticket on a separate line.
@@ -579,562 +495,384 @@ The `format` parameter determines how the list of tickets is presented:
     the controls)
 -   **progress** --- a view similar to the milestone progress bars
 
-The `max` parameter can be used to limit the number of tickets shown
+The max parameter can be used to limit the number of tickets shown
 (defaults to **0**, i.e. no maximum).
 
-The `order` parameter sets the field used for ordering tickets (defaults
+The order parameter sets the field used for ordering tickets (defaults
 to **id**).
 
-The `desc` parameter indicates whether the order of the tickets should
-be reversed (defaults to **false**).
+The desc parameter indicates whether the order of the tickets should be
+reversed (defaults to **false**).
 
-The `group` parameter sets the field used for grouping tickets (defaults
+The group parameter sets the field used for grouping tickets (defaults
 to not being set).
 
-The `groupdesc` parameter indicates whether the natural display order of
+The groupdesc parameter indicates whether the natural display order of
 the groups should be reversed (defaults to **false**).
 
-The `verbose` parameter can be set to a true value in order to get the
+The verbose parameter can be set to a true value in order to get the
 description for the listed tickets. For **table** format only.
-*deprecated in favor of the `rows` parameter*
+*deprecated in favor of the rows parameter*
 
-The `rows` parameter can be used to specify which field(s) should be
-viewed as a row, e.g. `rows=description|summary`
+The rows parameter can be used to specify which field(s) should be
+viewed as a row, e.g. rows=description|summary
 
 For compatibility with Trac 0.10, if there\'s a last positional
-parameter given to the macro, it will be used to specify the `format`.
-Also, using \"&\" as a field separator still works (except for `order`)
+parameter given to the macro, it will be used to specify the format.
+Also, using \"&\" as a field separator still works (except for order)
 but is deprecated.
 
-### `[[TitleIndex]]` {#TitleIndex-macro}
+### \[\[TitleIndex\]\]
 
 Insert an alphabetic list of all wiki pages into the output.
 
 Accepts a prefix string as parameter: if provided, only pages with names
 that start with the prefix are included in the resulting list. If this
 parameter is omitted, all pages are listed. If the prefix is specified,
-a second argument of value `hideprefix` can be given as well, in order
-to remove that prefix from the output.
+a second argument of value hideprefix can be given as well, in order to
+remove that prefix from the output.
 
-Alternate `format` and `depth` named parameters can be specified:
+Alternate format and depth named parameters can be specified:
 
--   `format=compact`: The pages are displayed as comma-separated links.
--   `format=group`: The list of pages will be structured in groups
-    according to common prefix. This format also supports a `min=n`
-    argument, where `n` is the minimal number of pages for a group.
--   `format=hierarchy`: The list of pages will be structured according
-    to the page name path hierarchy. This format also supports a `min=n`
-    argument, where higher `n` flatten the display hierarchy
--   `depth=n`: limit the depth of the pages to list. If set to 0, only
+-   format=compact: The pages are displayed as comma-separated links.
+-   format=group: The list of pages will be structured in groups
+    according to common prefix. This format also supports a min=n
+    argument, where n is the minimal number of pages for a group.
+-   format=hierarchy: The list of pages will be structured according to
+    the page name path hierarchy. This format also supports a min=n
+    argument, where higher n flatten the display hierarchy
+-   depth=n: limit the depth of the pages to list. If set to 0, only
     toplevel pages will be shown, if set to 1, only immediate children
     pages will be shown, etc. If not set, or set to -1, all pages in the
     hierarchy will be shown.
--   `include=page1:page*2`: include only pages that match an item in the
+-   include=page1:page\*2: include only pages that match an item in the
     colon-separated list of pages. If the list is empty, or if no
-    `include` argument is given, include all pages.
--   `exclude=page1:page*2`: exclude pages that match an item in the
+    include argument is given, include all pages.
+-   exclude=page1:page\*2: exclude pages that match an item in the
     colon- separated list of pages.
 
-The `include` and `exclude` lists accept shell-style patterns.
+The include and exclude lists accept shell-style patterns.
 
-### `[[TracAdminHelp]]` {#TracAdminHelp-macro}
+### \[\[TracAdminHelp\]\]
 
 Display help for trac-admin commands.
 
 Examples:
 
-``` {.wiki}
-[[TracAdminHelp]]               # all commands
-[[TracAdminHelp(wiki)]]         # all wiki commands
-[[TracAdminHelp(wiki export)]]  # the "wiki export" command
-[[TracAdminHelp(upgrade)]]      # the upgrade command
-```
+    [[TracAdminHelp]] # all commands [[TracAdminHelp(wiki)]] # all wiki commands [[TracAdminHelp(wiki export)]] # the "wiki export" command [[TracAdminHelp(upgrade)]] # the upgrade command 
 
-### `[[TracGuideToc]]` {#TracGuideToc-macro}
+### \[\[TracGuideToc\]\]
 
 Display a table of content for the Trac guide.
 
 This macro shows a quick and dirty way to make a table-of-contents for
-the [Help/Guide?](Help_Guide){.missing .wiki}. The table of contents
-will contain the Trac\* and [WikiFormatting](WikiFormatting){.wiki}
-pages, and can\'t be customized. Search for
-[TocMacro?](TocMacro){.missing .wiki} for a a more customizable table of
-contents.
+the [Help/Guide?](Help_Guide). The table of contents will contain the
+Trac\* and [WikiFormatting](WikiFormatting) pages, and can\'t be
+customized. Search for [TocMacro?](TocMacro) for a a more customizable
+table of contents.
 
-### `[[TracIni]]` {#TracIni-macro}
+### \[\[TracIni\]\]
 
 Produce documentation for the Trac configuration file.
 
-Typically, this will be used in the [TracIni](TracIni){.wiki} page.
-Optional arguments are a configuration section filter, and a
-configuration option name filter: only the configuration options whose
-section and name start with the filters are output.
+Typically, this will be used in the [TracIni](TracIni) page. Optional
+arguments are a configuration section filter, and a configuration option
+name filter: only the configuration options whose section and name start
+with the filters are output.
 
-### `[[Workflow]]` {#Workflow-macro}
+### \[\[Workflow\]\]
 
 Render a workflow graph.
 
-This macro accepts a [TracWorkflow](TracWorkflow){.wiki} configuration
-and renders the states and transitions as a directed graph. If no
-parameters are given, the current ticket workflow is rendered. In
-[WikiProcessors](WikiProcessors){.wiki} mode the `width` and `height`
-arguments can be specified.
+This macro accepts a [TracWorkflow](TracWorkflow) configuration and
+renders the states and transitions as a directed graph. If no parameters
+are given, the current ticket workflow is rendered. In
+[WikiProcessors](WikiProcessors) mode the width and height arguments can
+be specified.
 
-(Defaults: `width = 800` and `heigth = 600`)
+(Defaults: width = 800 and heigth = 600)
 
 Examples:
 
-``` {.wiki}
-    [[Workflow()]]
+     [[Workflow()]] [[Workflow(go = here -> there; return = there -> here)]] {{{ #!Workflow width=700 height=700 leave = * -> * leave.operations = leave_status leave.default = 1 accept = new,assigned,accepted,reopened -> accepted accept.permissions = TICKET_MODIFY accept.operations = set_owner_to_self resolve = new,assigned,accepted,reopened -> closed resolve.permissions = TICKET_MODIFY resolve.operations = set_resolution reassign = new,assigned,accepted,reopened -> assigned reassign.permissions = TICKET_MODIFY reassign.operations = set_owner reopen = closed -> reopened reopen.permissions = TICKET_CREATE reopen.operations = del_resolution }}} 
 
-    [[Workflow(go = here -> there; return = there -> here)]]
-
-    {{{
-    #!Workflow width=700 height=700
-    leave = * -> *
-    leave.operations = leave_status
-    leave.default = 1
-
-    accept = new,assigned,accepted,reopened -> accepted
-    accept.permissions = TICKET_MODIFY
-    accept.operations = set_owner_to_self
-
-    resolve = new,assigned,accepted,reopened -> closed
-    resolve.permissions = TICKET_MODIFY
-    resolve.operations = set_resolution
-
-    reassign = new,assigned,accepted,reopened -> assigned
-    reassign.permissions = TICKET_MODIFY
-    reassign.operations = set_owner
-
-    reopen = closed -> reopened
-    reopen.permissions = TICKET_CREATE
-    reopen.operations = del_resolution
-    }}}
-```
-
-### `[[box]]` {#box-macro}
+### \[\[box\]\]
 
 View wiki text in a box.
 
 Syntax:
 
-``` {.wiki}
-{{{#!box type align=... width=...
-wiki text
-}}}
-```
+    {{{#!box type align=... width=... wiki text }}} 
 
 or preferably when content is short:
 
-``` {.wiki}
-[[box(wiki text, type=..., align=..., width=...)]]
-```
+    [[box(wiki text, type=..., align=..., width=...)]] 
 
 where
 
--   `type` is an optional flag, or parameter, to call for attention
-    depending on type of matter. When `type` is set, the box is
-    decorated with an icon (except for `news`) and colored, depending on
-    what *urgency* the type represents:
+-   type is an optional flag, or parameter, to call for attention
+    depending on type of matter. When type is set, the box is decorated
+    with an icon (except for news) and colored, depending on what
+    *urgency* the type represents:
 
-> > +-----------------------------------+-----------------------------------+
-> > | Urgency *(box color)*             | type                              |
-> > +===================================+===================================+
-> > | warn *(red)*                      | `bug`, `critical`, `error`,       |
-> > |                                   | `important`, `stop`, `warning`    |
-> > +-----------------------------------+-----------------------------------+
-> > | highlight *(yellow)*              | `help`, `information`, `note`,    |
-> > |                                   | `question`, `tips`                |
-> > +-----------------------------------+-----------------------------------+
-> > | elaborate *(blue)*                | `bad`, `chat`, `comment`,         |
-> > |                                   | `discussion`, `good`, `no`,       |
-> > |                                   | `nok`, `ok`, `talk`, `yes`        |
-> > +-----------------------------------+-----------------------------------+
-> > | news *(green)*                    | `news`                            |
-> > +-----------------------------------+-----------------------------------+
-> > | normal *(white)*                  | `configuration`, `configure`,     |
-> > |                                   | `details`, `look`, `magnifier`,   |
-> > |                                   | `tool`                            |
-> > +-----------------------------------+-----------------------------------+
-> >
-> > `type` may be abbreviated as long as the abbreviation is unique for
-> > one of the keywords above.
++-----------------------------------+-----------------------------------+
+| Urgency *(box color)*             | type                              |
++===================================+===================================+
+| warn *(red)*                      | bug, critical, error, important,  |
+|                                   | stop, warning                     |
++-----------------------------------+-----------------------------------+
+| highlight *(yellow)*              | help, information, note,          |
+|                                   | question, tips                    |
++-----------------------------------+-----------------------------------+
+| elaborate *(blue)*                | bad, chat, comment, discussion,   |
+|                                   | good, no, nok, ok, talk, yes      |
++-----------------------------------+-----------------------------------+
+| news *(green)*                    | news                              |
++-----------------------------------+-----------------------------------+
+| normal *(white)*                  | configuration, configure,         |
+|                                   | details, look, magnifier, tool    |
++-----------------------------------+-----------------------------------+
 
--   `align` is optionally one of `right`, `left` or `center`. The `rbox`
-    macro is an alias for `align=right`.
--   `width` is optional and sets the width of the box (defaults `auto`
-    except for right aligned boxes which defaults a fixed width).
-    `width` should be set when `align=center` for proper results.
+type may be abbreviated as long as the abbreviation is unique for one of
+the keywords above.
+
+-   align is optionally one of right, left or center. The rbox macro is
+    an alias for align=right.
+-   width is optional and sets the width of the box (defaults auto
+    except for right aligned boxes which defaults a fixed width). width
+    should be set when align=center for proper results.
 
 Examples:
 
-``` {.wiki}
-{{{#!box warn
-= Warning
-Beware of the bugs
-}}}
+    {{{#!box warn = Warning Beware of the bugs }}} [[box(Beware of the bugs, type=warn)]] 
 
-[[box(Beware of the bugs, type=warn)]]
-```
+A style parameter is also accepted, to allow for custom styling of the
+box. See also the rbox, newsbox and imagebox macros (processors).
 
-A `style` parameter is also accepted, to allow for custom styling of the
-box. See also the `rbox`, `newsbox` and `imagebox` macros (processors).
-
-### `[[imagebox]]` {#imagebox-macro}
+### \[\[imagebox\]\]
 
 Present a centered box suitable for one image.
 
 Syntax:
 
-``` {.wiki}
-{{{#!imagebox
-wiki text
-}}}
-```
+    {{{#!imagebox wiki text }}} 
 
-This box is typically used together with the `Image` macro:
+This box is typically used together with the Image macro:
 
-``` {.wiki}
-{{{#!imagebox
-[[Image(file)]]
+    {{{#!imagebox [[Image(file)]] Caption }}} 
 
-Caption
-}}}
-```
-
-Note that the `size` parameter of the `Image` macro may not behave as
-expected when using relative sizes (`%`).
+Note that the size parameter of the Image macro may not behave as
+expected when using relative sizes (%).
 
 The following parameters are also accepted:
 
--   `align` --- One of `right`, `left` or `center` (defaults `center`).
--   `width` --- Set the width of the box (defaults `auto` except for
-    right aligned boxes which defaults a fixed width).
--   `style` --- Custom styling of the box.
+-   align --- One of right, left or center (defaults center).
+-   width --- Set the width of the box (defaults auto except for right
+    aligned boxes which defaults a fixed width).
+-   style --- Custom styling of the box.
 
-See also the `box`, `rbox` and `newsbox` macros (processors).
+See also the box, rbox and newsbox macros (processors).
 
-### `[[latex]]` {#latex-macro}
+### \[\[latex\]\]
 
-> This plugin allows embedded equations in Trac markup. Basically a port
-> of
-> [[​]{.icon}http://www.amk.ca/python/code/mt-math](http://www.amk.ca/python/code/mt-math){.ext-link}
-> to Trac.
+This plugin allows embedded equations in Trac markup. Basically a port
+of
+[​http://www.amk.ca/python/code/mt-math](http://www.amk.ca/python/code/mt-math)
+to Trac.
 
-> Simply use
->
-> ``` {.wiki}
->   {{{
->   #!latex
->   [latex code]
->   }}}
-> ```
->
-> for a block of LaTeX code.
+Simply use
 
-> If `use_dollars` is enabled in `trac.ini`, then you can also use
-> `$[latex formula]$` for inline math or `$$[latex formula]$$` for
-> display math.
+     {{{ #!latex [latex code] }}} 
 
-### `[[lbox]]` {#lbox-macro}
+for a block of LaTeX code.
 
-View a left-aligned box. (This is a shorthand for `box align=left`)
+If use\_dollars is enabled in trac.ini, then you can also use \$\[latex
+formula\]\$ for inline math or \$\$\[latex formula\]\$\$ for display
+math.
+
+### \[\[lbox\]\]
+
+View a left-aligned box. (This is a shorthand for box align=left)
 
 Syntax:
 
-``` {.wiki}
-{{{#!lbox type width=...
-wiki text
-}}}
-```
+    {{{#!lbox type width=... wiki text }}} 
 
 or preferably when content is short:
 
-``` {.wiki}
-[[lbox(wiki text, type=..., width=...)]]
-```
+    [[lbox(wiki text, type=..., width=...)]] 
 
 where
 
--   `type` is an optional flag, or parameter, to call for attention
-    depending on type of matter. When `type` is set, the box is
-    decorated with an icon (except for `news`) and colored, depending on
-    what *urgency* the type represents:
+-   type is an optional flag, or parameter, to call for attention
+    depending on type of matter. When type is set, the box is decorated
+    with an icon (except for news) and colored, depending on what
+    *urgency* the type represents:
 
-> > +-----------------------------------+-----------------------------------+
-> > | Urgency *(box color)*             | type                              |
-> > +===================================+===================================+
-> > | warn *(red)*                      | `bug`, `critical`, `error`,       |
-> > |                                   | `important`, `stop`, `warning`    |
-> > +-----------------------------------+-----------------------------------+
-> > | highlight *(yellow)*              | `help`, `information`, `note`,    |
-> > |                                   | `question`, `tips`                |
-> > +-----------------------------------+-----------------------------------+
-> > | elaborate *(blue)*                | `bad`, `chat`, `comment`,         |
-> > |                                   | `discussion`, `good`, `no`,       |
-> > |                                   | `nok`, `ok`, `talk`, `yes`        |
-> > +-----------------------------------+-----------------------------------+
-> > | news *(green)*                    | `news`                            |
-> > +-----------------------------------+-----------------------------------+
-> > | normal *(white)*                  | `configuration`, `configure`,     |
-> > |                                   | `details`, `look`, `magnifier`,   |
-> > |                                   | `tool`                            |
-> > +-----------------------------------+-----------------------------------+
-> >
-> > `type` may be abbreviated as long as the abbreviation is unique for
-> > one of the keywords above.
++-----------------------------------+-----------------------------------+
+| Urgency *(box color)*             | type                              |
++===================================+===================================+
+| warn *(red)*                      | bug, critical, error, important,  |
+|                                   | stop, warning                     |
++-----------------------------------+-----------------------------------+
+| highlight *(yellow)*              | help, information, note,          |
+|                                   | question, tips                    |
++-----------------------------------+-----------------------------------+
+| elaborate *(blue)*                | bad, chat, comment, discussion,   |
+|                                   | good, no, nok, ok, talk, yes      |
++-----------------------------------+-----------------------------------+
+| news *(green)*                    | news                              |
++-----------------------------------+-----------------------------------+
+| normal *(white)*                  | configuration, configure,         |
+|                                   | details, look, magnifier, tool    |
++-----------------------------------+-----------------------------------+
 
--   `width` is optional and sets the width of the box (defaults a fixed
-    width). Use `width=auto` for an automatically sized box.
+type may be abbreviated as long as the abbreviation is unique for one of
+the keywords above.
+
+-   width is optional and sets the width of the box (defaults a fixed
+    width). Use width=auto for an automatically sized box.
 
 Examples:
 
-``` {.wiki}
-{{{#!lbox warn
-= Warning
-Beware of the bugs
-}}}
+    {{{#!lbox warn = Warning Beware of the bugs }}} [[lbox(Beware of the bugs, type=warn)]] 
 
-[[lbox(Beware of the bugs, type=warn)]]
-```
+A style parameter is also accepted, to allow for custom styling of the
+box. See also the box, newsbox and imagebox macros (processors).
 
-A `style` parameter is also accepted, to allow for custom styling of the
-box. See also the `box`, `newsbox` and `imagebox` macros (processors).
+### \[\[newsbox\]\]
 
-### `[[newsbox]]` {#newsbox-macro}
-
-Present a news box to the right. (This is a shorthand for `rbox news`)
+Present a news box to the right. (This is a shorthand for rbox news)
 
 Syntax:
 
-``` {.wiki}
-{{{#!newsbox
-wiki text
-}}}
-```
+    {{{#!newsbox wiki text }}} 
 
 The following parameters are also accepted:
 
--   `width` --- Set the width of the box (defaults a fixed width).
--   `style` --- Custom styling of the box.
+-   width --- Set the width of the box (defaults a fixed width).
+-   style --- Custom styling of the box.
 
-See also the `box`, `rbox` and `imagebox` macros (processors).
-*(Comment: This box corresponds to the well-known* `NewsFlash` *macro.)*
+See also the box, rbox and imagebox macros (processors). *(Comment: This
+box corresponds to the well-known* NewsFlash *macro.)*
 
-### `[[rbox]]` {#rbox-macro}
+### \[\[rbox\]\]
 
-View a right-aligned box. (This is a shorthand for `box align=right`)
+View a right-aligned box. (This is a shorthand for box align=right)
 
 Syntax:
 
-``` {.wiki}
-{{{#!rbox type width=...
-wiki text
-}}}
-```
+    {{{#!rbox type width=... wiki text }}} 
 
 or preferably when content is short:
 
-``` {.wiki}
-[[rbox(wiki text, type=..., width=...)]]
-```
+    [[rbox(wiki text, type=..., width=...)]] 
 
 where
 
--   `type` is an optional flag, or parameter, to call for attention
-    depending on type of matter. When `type` is set, the box is
-    decorated with an icon (except for `news`) and colored, depending on
-    what *urgency* the type represents:
+-   type is an optional flag, or parameter, to call for attention
+    depending on type of matter. When type is set, the box is decorated
+    with an icon (except for news) and colored, depending on what
+    *urgency* the type represents:
 
-> > +-----------------------------------+-----------------------------------+
-> > | Urgency *(box color)*             | type                              |
-> > +===================================+===================================+
-> > | warn *(red)*                      | `bug`, `critical`, `error`,       |
-> > |                                   | `important`, `stop`, `warning`    |
-> > +-----------------------------------+-----------------------------------+
-> > | highlight *(yellow)*              | `help`, `information`, `note`,    |
-> > |                                   | `question`, `tips`                |
-> > +-----------------------------------+-----------------------------------+
-> > | elaborate *(blue)*                | `bad`, `chat`, `comment`,         |
-> > |                                   | `discussion`, `good`, `no`,       |
-> > |                                   | `nok`, `ok`, `talk`, `yes`        |
-> > +-----------------------------------+-----------------------------------+
-> > | news *(green)*                    | `news`                            |
-> > +-----------------------------------+-----------------------------------+
-> > | normal *(white)*                  | `configuration`, `configure`,     |
-> > |                                   | `details`, `look`, `magnifier`,   |
-> > |                                   | `tool`                            |
-> > +-----------------------------------+-----------------------------------+
-> >
-> > `type` may be abbreviated as long as the abbreviation is unique for
-> > one of the keywords above.
++-----------------------------------+-----------------------------------+
+| Urgency *(box color)*             | type                              |
++===================================+===================================+
+| warn *(red)*                      | bug, critical, error, important,  |
+|                                   | stop, warning                     |
++-----------------------------------+-----------------------------------+
+| highlight *(yellow)*              | help, information, note,          |
+|                                   | question, tips                    |
++-----------------------------------+-----------------------------------+
+| elaborate *(blue)*                | bad, chat, comment, discussion,   |
+|                                   | good, no, nok, ok, talk, yes      |
++-----------------------------------+-----------------------------------+
+| news *(green)*                    | news                              |
++-----------------------------------+-----------------------------------+
+| normal *(white)*                  | configuration, configure,         |
+|                                   | details, look, magnifier, tool    |
++-----------------------------------+-----------------------------------+
 
--   `width` is optional and sets the width of the box (defaults a fixed
-    width). Use `width=auto` for an automatically sized box.
+type may be abbreviated as long as the abbreviation is unique for one of
+the keywords above.
+
+-   width is optional and sets the width of the box (defaults a fixed
+    width). Use width=auto for an automatically sized box.
 
 Examples:
 
-``` {.wiki}
-{{{#!rbox warn
-= Warning
-Beware of the bugs
-}}}
+    {{{#!rbox warn = Warning Beware of the bugs }}} [[rbox(Beware of the bugs, type=warn)]] 
 
-[[rbox(Beware of the bugs, type=warn)]]
-```
+A style parameter is also accepted, to allow for custom styling of the
+box. See also the box, newsbox and imagebox macros (processors).
 
-A `style` parameter is also accepted, to allow for custom styling of the
-box. See also the `box`, `newsbox` and `imagebox` macros (processors).
-:::
-
-Macros from around the world {#Macrosfromaroundtheworld}
+Macros from around the world
 ----------------------------
 
-The [[​]{.icon}Trac Hacks](http://trac-hacks.org/){.ext-link} site
-provides a wide collection of macros and other Trac
-[plugins](TracPlugins){.wiki} contributed by the Trac community. If
-you\'re looking for new macros, or have written one that you\'d like to
-share with the world, please don\'t hesitate to visit that site.
+The [​Trac Hacks](http://trac-hacks.org/) site provides a wide
+collection of macros and other Trac [plugins](TracPlugins) contributed
+by the Trac community. If you\'re looking for new macros, or have
+written one that you\'d like to share with the world, please don\'t
+hesitate to visit that site.
 
-Developing Custom Macros {#DevelopingCustomMacros}
+Developing Custom Macros
 ------------------------
 
-Macros, like Trac itself, are written in the [[​]{.icon}Python
-programming language](http://python.org/){.ext-link} and are developed
-as part of [TracPlugins](TracPlugins){.wiki}.
+Macros, like Trac itself, are written in the [​Python programming
+language](http://python.org/) and are developed as part of
+[TracPlugins](TracPlugins).
 
-For more information about developing macros, see the
-[[​]{.icon}development
-resources](http://trac.edgewall.org/intertrac/TracDev "TracDev in Trac project trac"){.ext-link}
+For more information about developing macros, see the [​development
+resources](http://trac.edgewall.org/intertrac/TracDev "TracDev in Trac project trac")
 on the main project site.
 
 Here are 2 simple examples showing how to create a Macro with Trac 0.11.
 
 Also, have a look at
-[[​]{.icon}Timestamp.py](http://trac.edgewall.org/intertrac/source%3Atags/trac-0.11/sample-plugins/Timestamp.py "source:tags/trac-0.11/sample-plugins/Timestamp.py in Trac project trac"){.ext-link}
+[​Timestamp.py](http://trac.edgewall.org/intertrac/source%3Atags/trac-0.11/sample-plugins/Timestamp.py "source:tags/trac-0.11/sample-plugins/Timestamp.py in Trac project trac")
 for an example that shows the difference between old style and new style
 macros and at the
-[[​]{.icon}macros/README](http://trac.edgewall.org/intertrac/source%3Atags/trac-0.11/wiki-macros/README "source:tags/trac-0.11/wiki-macros/README in Trac project trac"){.ext-link}
+[​macros/README](http://trac.edgewall.org/intertrac/source%3Atags/trac-0.11/wiki-macros/README "source:tags/trac-0.11/wiki-macros/README in Trac project trac")
 which provides a little more insight about the transition.
 
-### Macro without arguments {#Macrowithoutarguments}
+### Macro without arguments
 
 To test the following code, you should saved it in a
-`timestamp_sample.py` file located in the
-[TracEnvironment](TracEnvironment){.wiki}\'s `plugins/` directory.
+timestamp\_sample.py file located in the
+[TracEnvironment](TracEnvironment)\'s plugins/ directory.
 
-::: {.code}
-    from datetime import datetime
-    # Note: since Trac 0.11, datetime objects are used internally
+    from datetime import datetime # Note: since Trac 0.11, datetime objects are used internally from genshi.builder import tag from trac.util.datefmt import format_datetime, utc from trac.wiki.macros import WikiMacroBase class TimeStampMacro(WikiMacroBase): """Inserts the current time (in seconds) into the wiki page.""" revision = "$Rev$" url = "$URL$" def expand_macro(self, formatter, name, text): t = datetime.now(utc) return tag.b(format_datetime(t, '%c')) 
 
-    from genshi.builder import tag
-
-    from trac.util.datefmt import format_datetime, utc
-    from trac.wiki.macros import WikiMacroBase
-
-    class TimeStampMacro(WikiMacroBase):
-        """Inserts the current time (in seconds) into the wiki page."""
-
-        revision = "$Rev$"
-        url = "$URL$"
-
-        def expand_macro(self, formatter, name, text):
-            t = datetime.now(utc)
-            return tag.b(format_datetime(t, '%c'))
-:::
-
-### Macro with arguments {#Macrowitharguments}
+### Macro with arguments
 
 To test the following code, you should saved it in a
-`helloworld_sample.py` file located in the
-[TracEnvironment](TracEnvironment){.wiki}\'s `plugins/` directory.
+helloworld\_sample.py file located in the
+[TracEnvironment](TracEnvironment)\'s plugins/ directory.
 
-::: {.code}
-    from genshi.core import Markup
+    from genshi.core import Markup from trac.wiki.macros import WikiMacroBase class HelloWorldMacro(WikiMacroBase): """Simple HelloWorld macro. Note that the name of the class is meaningful: - it must end with "Macro" - what comes before "Macro" ends up being the macro name The documentation of the class (i.e. what you're reading) will become the documentation of the macro, as shown by the !MacroList macro (usually used in the WikiMacros page). """ revision = "$Rev$" url = "$URL$" def expand_macro(self, formatter, name, text, args): """Return some output that will be displayed in the Wiki content. `name` is the actual name of the macro (no surprise, here it'll be `'HelloWorld'`), `text` is the text enclosed in parenthesis at the call of the macro. Note that if there are ''no'' parenthesis (like in, e.g. [[HelloWorld]]), then `text` is `None`. `args` are the arguments passed when HelloWorld is called using a `#!HelloWorld` code block. """ return 'Hello World, text = %s, args = %s' % \ (Markup.escape(text), Markup.escape(repr(args))) 
 
-    from trac.wiki.macros import WikiMacroBase
-
-    class HelloWorldMacro(WikiMacroBase):
-        """Simple HelloWorld macro.
-
-        Note that the name of the class is meaningful:
-         - it must end with "Macro"
-         - what comes before "Macro" ends up being the macro name
-
-        The documentation of the class (i.e. what you're reading)
-        will become the documentation of the macro, as shown by
-        the !MacroList macro (usually used in the WikiMacros page).
-        """
-
-        revision = "$Rev$"
-        url = "$URL$"
-
-        def expand_macro(self, formatter, name, text, args):
-            """Return some output that will be displayed in the Wiki content.
-
-            `name` is the actual name of the macro (no surprise, here it'll be
-            `'HelloWorld'`),
-            `text` is the text enclosed in parenthesis at the call of the macro.
-              Note that if there are ''no'' parenthesis (like in, e.g.
-              [[HelloWorld]]), then `text` is `None`.
-            `args` are the arguments passed when HelloWorld is called using a
-            `#!HelloWorld` code block.
-            """
-            return 'Hello World, text = %s, args = %s' % \
-                (Markup.escape(text), Markup.escape(repr(args)))
-:::
-
-Note that `expand_macro` optionally takes a 4^th^ parameter *`args`*.
-When the macro is called as a [WikiProcessor](WikiProcessors){.wiki},
-it\'s also possible to pass `key=value` [processor
-parameters](WikiProcessors#UsingProcessors){.wiki}. If given, those are
-stored in a dictionary and passed in this extra `args` parameter. On the
-contrary, when called as a macro, `args` is `None`. (*since 0.12*).
+Note that expand\_macro optionally takes a 4^th^ parameter *args*. When
+the macro is called as a [WikiProcessor](WikiProcessors), it\'s also
+possible to pass key=value [processor
+parameters](WikiProcessors#UsingProcessors). If given, those are stored
+in a dictionary and passed in this extra args parameter. On the
+contrary, when called as a macro, args is None. (*since 0.12*).
 
 For example, when writing:
 
-``` {.wiki}
-{{{#!HelloWorld style="polite" -silent verbose
-<Hello World!>
-}}}
-
-{{{#!HelloWorld
-<Hello World!>
-}}}
-
-[[HelloWorld(<Hello World!>)]]
-```
+    {{{#!HelloWorld style="polite" -silent verbose <Hello World!> }}} {{{#!HelloWorld <Hello World!> }}} [[HelloWorld(<Hello World!>)]] 
 
 One should get:
 
-``` {.wiki}
-Hello World, text = <Hello World!> , args = {'style': u'polite', 'silent': False, 'verbose': True}
-Hello World, text = <Hello World!> , args = {}
-Hello World, text = <Hello World!> , args = None
-```
+    Hello World, text = <Hello World!> , args = {'style': u'polite', 'silent': False, 'verbose': True} Hello World, text = <Hello World!> , args = {} Hello World, text = <Hello World!> , args = None 
 
-Note that the return value of `expand_macro` is **not** HTML escaped.
+Note that the return value of expand\_macro is **not** HTML escaped.
 Depending on the expected result, you should escape it by yourself
-(using `return Markup.escape(result)`) or, if this is indeed HTML, wrap
-it in a Markup object (`return Markup(result)`) with `Markup` coming
-from Genshi, (`from genshi.core import Markup`).
+(using return Markup.escape(result)) or, if this is indeed HTML, wrap it
+in a Markup object (return Markup(result)) with Markup coming from
+Genshi, (from genshi.core import Markup).
 
-You can also recursively use a wiki Formatter
-(`from trac.wiki import Formatter`) to process the `text` as wiki
-markup, for example by doing:
+You can also recursively use a wiki Formatter (from trac.wiki import
+Formatter) to process the text as wiki markup, for example by doing:
 
-::: {.code}
-    from genshi.core import Markup
-    from trac.wiki.macros import WikiMacroBase
-    from trac.wiki import Formatter
-    import StringIO
-
-    class HelloWorldMacro(WikiMacroBase):
-            def expand_macro(self, formatter, name, text, args):
-                    text = "whatever '''wiki''' markup you want, even containing other macros"
-                    # Convert Wiki markup to HTML, new style
-                    out = StringIO.StringIO()
-                    Formatter(self.env, formatter.context).format(text, out)
-                    return Markup(out.getvalue())
-:::
+    from genshi.core import Markup from trac.wiki.macros import WikiMacroBase from trac.wiki import Formatter import StringIO class HelloWorldMacro(WikiMacroBase): def expand_macro(self, formatter, name, text, args): text = "whatever '''wiki''' markup you want, even containing other macros" # Convert Wiki markup to HTML, new style out = StringIO.StringIO() Formatter(self.env, formatter.context).format(text, out) return Markup(out.getvalue())

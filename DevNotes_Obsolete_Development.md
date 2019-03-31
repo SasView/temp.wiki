@@ -1,4 +1,4 @@
-DEVELOPING SASVIEW \< 3.1 WITH ECLIPSE and SVN {#DEVELOPINGSASVIEW3.1WITHECLIPSEandSVN}
+DEVELOPING SASVIEW \< 3.1 WITH ECLIPSE and SVN
 ==============================================
 
 Steve King, March 2014, Rev 6.1
@@ -9,38 +9,28 @@ These may still be useful if trying to edit source code from versions
 prior to 3.1 which are on sourceforge SVN. For instructions on setting
 up a developer environment with the current code visit the [Easy
 Developer Setup on Windows Using
-Anaconda](DevNotes_Obsolete_AnacondaSetup){.wiki} page
+Anaconda](DevNotes_Obsolete_AnacondaSetup) page
 
-Installation & Setup {#InstallationSetup}
+Installation & Setup
 --------------------
 
 Download & install the Eclipse SDK (eg, eclipse-SDK-4.3.2-win32) to a
 folder of your choice Eclipse name their versions:
 
-4.3.1
-:   Ganymede
-
-4.3.2
-:   Kepler
-
-4.4
-:   Luna
+4.3.1Ganymede 4.3.2Kepler 4.4Luna
 
 Do not install a version of Eclipse earlier than 4.3.1 Note that there
 are some subtle variations in the menu trees between versions! Most of
 this document was originally written whilst using Ganymede.
 
-### Setting Proxy {#SettingProxy}
+### Setting Proxy
 
 If your internet access is normally via a proxy server, locate and edit
-your C:\\Users\\userid\\[AppData?](DevNotes_Obsolete_AppData){.missing
-.wiki}\\Roaming\\Subversion\\servers file and add under the \"global\"
-section:
+your
+C:\\Users\\userid\\[AppData?](DevNotes_Obsolete_AppData)\\Roaming\\Subversion\\servers
+file and add under the \"global\" section:
 
-``` {.wiki}
-http-proxy-host = site_proxy_server_address
-http-proxy-port = site_proxy_server_port
-```
+    http-proxy-host = site_proxy_server_address http-proxy-port = site_proxy_server_port 
 
 To see if you use a proxy server, and to get it's address, open Internet
 Explorer, then go Tools → Internet Options → Connections → LAN Settings
@@ -48,9 +38,9 @@ and look to see if you are using an automatic configuration script. If
 so it will probably be configured to use port 8080. If in doubt, contact
 your IT Support.
 
-### Installing PyDev {#InstallingPyDev}
+### Installing PyDev
 
-Start Eclipse and open: File → Switch Workspace → Other... → Select a
+Start Eclipse and open: File → Switch Workspace → Other\... → Select a
 workspace (the default is drive:\\path\\Eclipse\_workspace)
 
 Window → Open Perspective → Other → PyDev
@@ -58,26 +48,26 @@ Window → Open Perspective → Other → PyDev
 If PyDev is not listed as a perspective it will be necessary to install
 it:
 
-Help → Install New Software... and in the Work With: drop-down select
-the [PyDev?](DevNotes_Obsolete_PyDev){.missing .wiki} Update Site. Let
-the list of available software refresh.
+Help → Install New Software\... and in the Work With: drop-down select
+the [PyDev?](DevNotes_Obsolete_PyDev) Update Site. Let the list of
+available software refresh.
 
 Check the box next to PyDev and click Next. The plug-in will install.
 
 If this doesn't work:
 
 Download the PyDev certificate from
-[[​]{.icon}http://pydev.org/pydev\_certificate.cer](http://pydev.org/pydev_certificate.cer){.ext-link}
+[​http://pydev.org/pydev\_certificate.cer](http://pydev.org/pydev_certificate.cer)
 and install it (in Windows, just right-click and select Install
 certificate)
 
 Now get PyDev from
-[[​]{.icon}http://sourceforge.net/projects/pydev/files/](http://sourceforge.net/projects/pydev/files/){.ext-link}
+[​http://sourceforge.net/projects/pydev/files/](http://sourceforge.net/projects/pydev/files/)
 
 If you have Java 7 installed, you must install PyDev 3.4.1 or later.
 Extract the zip file to the Eclipse dropins folder and re-start Eclipse
 
-### Installing Subversive {#InstallingSubversive}
+### Installing Subversive
 
 For SVN access it is necessary for Eclipse to have the Subversive
 plug-in installed. Earlier versions of Eclipse (e.g. 4.3.1) seemingly
@@ -86,7 +76,7 @@ incorporated an SVN plug-in in the default distribution. Later versions
 
 To install Subversive:
 
--   (Help → Install New Software... and in the Work With drop-down
+-   (Help → Install New Software\... and in the Work With drop-down
     select the site for the Eclipse
 
 release you are using. Let the list of available software refresh.
@@ -95,49 +85,31 @@ release you are using. Let the list of available software refresh.
     Team Provider Sources (or similar). Check the box next to it and
     click Next. The plug-in will install.
 -   Restart Eclipse.
-
-<!-- -->
-
 -   Window → Preferences → Team → SVN → SVN Connector
-
-<!-- -->
-
 -   Check the drop-down. If present, select JavaHL (for Windows x86). If
     this is not present it will be necessary to install the connector.
 
 To install the Subversive Connector:
 
 -   Help → Install New Software
-
-<!-- -->
-
 -   Alongside the Work With drop-down, click Add and enter a URL in the
     Location box, e.g:
-    [[​]{.icon}http://community.polarion.com/projects/subversive/download/eclipse/3.0/kepler-site/](http://community.polarion.com/projects/subversive/download/eclipse/3.0/kepler-site/){.ext-link}
+    [​http://community.polarion.com/projects/subversive/download/eclipse/3.0/kepler-site/](http://community.polarion.com/projects/subversive/download/eclipse/3.0/kepler-site/)
     (or visit
-    [[​]{.icon}http://www.polarion.com/products/svn/subversive/download.php](http://www.polarion.com/products/svn/subversive/download.php){.ext-link}
+    [​http://www.polarion.com/products/svn/subversive/download.php](http://www.polarion.com/products/svn/subversive/download.php)
     for links to earlier versions of Subversive for Eclipse)
-
-<!-- -->
-
 -   Let the list of available software refresh.
-
-<!-- -->
-
 -   Scroll down the list of available software and locate a JavaHL
     Binaries plug-in appropriate to your OS. Check the box next to it
     and click Next. The plug-in will install.
-
-<!-- -->
-
 -   Restart Eclipse.
 
-### Checking out Sasview Trunk {#CheckingoutSasviewTrunk}
+### Checking out Sasview Trunk
 
 File → Import → SVN → Checkout Projects from SVN → Next
 
 IF no\_SVN\_repository\_shown: Check 'Create a new repository location'
-→ Next → Enter a URL for a SVN repository → Next
+→ Next → Enter a URL for a SVN repository → Next
 
 If Eclipse fails to download the trunk, try repeating the import process
 but this time using an existing repository (see below).
@@ -146,7 +118,7 @@ ELSE: Check 'Use existing repository location' → Select a SVN repository
 from the list shown → Next
 
 The SasView SVN repository is hosted by SourceForge at:
-[[​]{.icon}https://svn.code.sf.net/p/sasview/code](https://svn.code.sf.net/p/sasview/code){.ext-link}
+[​https://svn.code.sf.net/p/sasview/code](https://svn.code.sf.net/p/sasview/code)
 
 For commit access aspiring developers need (read-only checkout is
 public):
@@ -155,11 +127,10 @@ public):
 2.  authorised by Paul Butler
 
 Eclipse will attempt to download the trunk. In the process it may be
-necessary to enter your
-[SourceForge?](DevNotes_Obsolete_SourceForge){.missing .wiki} login
-details several times (because you are required to authenticate at each
-level of the repository) so check the 'Save details' box to speed up the
-authentication process.
+necessary to enter your [SourceForge?](DevNotes_Obsolete_SourceForge)
+login details several times (because you are required to authenticate at
+each level of the repository) so check the 'Save details' box to speed
+up the authentication process.
 
 Enter a Workspace Location
 
@@ -172,8 +143,8 @@ change any of the other default settings on this dialog box!
 
 Click OK
 
-Preparing to Build [SasView?](DevNotes_Obsolete_SasView){.missing .wiki} {#PreparingtoBuildSasView}
-------------------------------------------------------------------------
+Preparing to Build [SasView?](DevNotes_Obsolete_SasView)
+--------------------------------------------------------
 
 NB: THIS MAY NOT WORK PROPERLY IF YOU ARE BEHIND A FIREWALL BECAUSE THE
 BUILD MAKES USE OF PYTHON EASY\_INSTALL WHICH DYNAMICALLY DOWNLOADS
@@ -193,7 +164,7 @@ Check 'Show line numbers'
 
 Click OK
 
-### Installing Python {#InstallingPython}
+### Installing Python
 
 The official version of Python for building SasView is 2.7
 
@@ -206,8 +177,8 @@ installation!
 
 Window → Preferences → PyDev → Interpreter -- Python
 
-If no Python interpreter is shown, click 'New...', enter a name for your
-Python installation and 'Browse...' to its python.exe file
+If no Python interpreter is shown, click 'New\...', enter a name for
+your Python installation and 'Browse\...' to its python.exe file
 
 Click OK
 
@@ -236,9 +207,9 @@ IF no\_launch\_configuration shown:
     the box marked 'Program arguments'
 -   Click OK
 
-### Building [SasView?](DevNotes_Obsolete_SasView){.missing .wiki} the First Time {#BuildingSasViewtheFirstTime}
+### Building [SasView?](DevNotes_Obsolete_SasView) the First Time
 
-Right-click on setup.py → Run As → Run Configurations...
+Right-click on setup.py → Run As → Run Configurations\...
 
 Or highlight your\_trunk\_project setup.py and then choose Run → Run As
 → Python Run
@@ -251,7 +222,7 @@ If you get an error about msvcr90.dll or msvcr90d.dll not being found,
 copy these from the Visual C++ Redistributable installation (if present)
 or from a reputable website and put in your MinGW/bin folder.
 
-### Re-building [SasView?](DevNotes_Obsolete_SasView){.missing .wiki} after Development {#Re-buildingSasViewafterDevelopment}
+### Re-building [SasView?](DevNotes_Obsolete_SasView) after Development
 
 Navigate to the setup.py within the trunk
 
@@ -263,7 +234,7 @@ The locally-built version of SasView should appear in
 drive:\\path\\Eclipse\_workspace\\workspace\_location\\dist as something
 similar to sasview-3.0.0\_r0-py2.7-win32.egg
 
-### Running [SasView?](DevNotes_Obsolete_SasView){.missing .wiki} from Eclipse {#RunningSasViewfromEclipse}
+### Running [SasView?](DevNotes_Obsolete_SasView) from Eclipse
 
 Navigate to the run.py within the trunk
 
@@ -278,7 +249,7 @@ NB: If you run SasView at this point it may stop an Installer
 application from building, so if you want an Installer application,
 create that first (see below)!
 
-### Creating a SasView Installer Package {#CreatingaSasViewInstallerPackage}
+### Creating a SasView Installer Package
 
 NB: You would not normally need to do this because that is the function
 of the Build Server! Navigate to the sansview folder within the trunk
@@ -295,7 +266,7 @@ Click the green 'play' button to build a SasView installer
 This should create a file setupSasView.exe in the sansview\\Output
 folder of the trunk
 
-### Running Unit Tests {#RunningUnitTests}
+### Running Unit Tests
 
 Locate an appropriate unit test in your\_trunk\_project\\module\\test
 
@@ -312,7 +283,7 @@ easy\_install unittest\_xml\_reporting)
 
 Also see the section on 'Checking the Build Server Tests' below
 
-### Committing Code Changes to the SVN Server {#CommittingCodeChangestotheSVNServer}
+### Committing Code Changes to the SVN Server
 
 NB: run appropriate unit tests first!
 
@@ -325,11 +296,11 @@ Right-click on file.py → Team → Commit
 
 Add a comment to describe your changes
 
-#### To See/Compare Code Changes {#ToSeeCompareCodeChanges}
+To See/Compare Code Changes
 
 Either:
 
-Right-click on file.py → Compare with → Revision... / Local History...
+Right-click on file.py → Compare with → Revision\... / Local History\...
 
 Or:
 
@@ -342,13 +313,13 @@ Projects → SasView → Code
 NB: if you haven't been coding for a while, right-click on the top level
 of the trunk and do Team → Update
 
-### Checking the Build Server Tests {#CheckingtheBuildServerTests}
+### Checking the Build Server Tests
 
 The Build Server automatically runs the unit tests as part of the build
 process, and reports the success/failure
 
 See, for example:
-[[​]{.icon}http://build.sasview.org/job/SasView\_Ubuntu12.04\_Py2.7/](http://build.sasview.org/job/SasView_Ubuntu12.04_Py2.7/){.ext-link}
+[​http://build.sasview.org/job/SasView\_Ubuntu12.04\_Py2.7/](http://build.sasview.org/job/SasView_Ubuntu12.04_Py2.7/)
 
 If a build has failed unit tests the 'ball' will be red
 
@@ -357,7 +328,7 @@ changes were committed to that build and what tests failed
 
 Click on a failed test link to see more detail about why a test failed
 
-### Branches {#Branches}
+### Branches
 
 Long-term code development projects, or modifications carrying a
 significant risk of breaking the code, should not be committed to the
@@ -366,17 +337,9 @@ is not simply a sub-folder of trunk
 
 The top-level of the SasView code repository contains:
 
-Web
-:   the sasview.org web pages
-
-Trunk
-:   the code in the current development build
-
-Releases
-:   the code in the current official release build
-
-Branches
-:   copies of trunk being used for special development projects
+Webthe sasview.org web pages Trunkthe code in the current development
+build Releasesthe code in the current official release build
+Branchescopies of trunk being used for special development projects
 
 Only when branches are debugged, working and tested should they be
 merged back into the trunk.
@@ -401,6 +364,6 @@ To work with a different branch:
 
 -   In PyDev view, right-click on the top-level of the current trunk →
     Team → Switch to another
--   Branch/Tag/Revision...
+-   Branch/Tag/Revision\...
 -   Modify the URL shown to point to the appropriate branch
 -   Click OK

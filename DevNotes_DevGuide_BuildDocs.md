@@ -1,4 +1,4 @@
-Building the Help Docs {#BuildingtheHelpDocs}
+Building the Help Docs
 ----------------------
 
 The process for building the help docs has been steadily evolving as we
@@ -13,15 +13,11 @@ To build the model help docs:
 
 Open a command window and *cd* to \\sasmodels\\doc
 
-``` {.wiki}
- make html
-```
+     make html 
 
 or (optionally)
 
-``` {.wiki}
- make clean html
-```
+     make clean html 
 
 This should populate the \\sasmodels\\doc\\\_build folder with a html
 folder containing html doc files, and copy these and their images to
@@ -29,9 +25,7 @@ folder containing html doc files, and copy these and their images to
 
 Now *cd* to \\sasview\\docs\\sphinx-docs
 
-``` {.wiki}
- python build_sphinx.py
-```
+     python build_sphinx.py 
 
 This should populate the \\sasview\\docs\\build folder with an html
 folder containing the integrated *SasView* and *sasmodels* html doc

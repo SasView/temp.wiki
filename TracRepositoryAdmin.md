@@ -1,10 +1,9 @@
-Repository Administration {#RepositoryAdministration}
+Repository Administration
 =========================
 
-::: {.wiki-toc}
 1.  [Quick start](#QuickStart)
 2.  [Specifying repositories](#Repositories)
-    1.  [In `trac.ini`](#ReposTracIni)
+    1.  [In trac.ini](#ReposTracIni)
     2.  [In the database](#ReposDatabase)
 3.  [Repository synchronization](#Synchronization)
     1.  [Mercurial Repositories](#MercurialRepositories)
@@ -16,33 +15,32 @@ Repository Administration {#RepositoryAdministration}
 6.  [Troubleshooting](#Troubleshooting)
     1.  [My trac-post-commit-hook doesn\'t work
         anymore](#trac-post-commit-hook)
-:::
 
-Quick start {#QuickStart}
+Quick start
 -----------
 
 -   Manage repositories in the \"Repository\" admin panel, with
-    `trac-admin` or in the `[repositories]` section of
-    [trac.ini](http://trac.sasview.org/wiki/TracIni#repositories-section){.wiki}.
--   Set up a call to `trac-admin $ENV changeset added $REPO $REV` in the
-    post-commit hook of each repository. Additionally, add a call to
-    `trac-admin $ENV changeset modified $REPO $REV` in the
+    trac-admin or in the \[repositories\] section of
+    [trac.ini](http://trac.sasview.org/wiki/TracIni#repositories-section).
+-   Set up a call to trac-admin \$ENV changeset added \$REPO \$REV in
+    the post-commit hook of each repository. Additionally, add a call to
+    trac-admin \$ENV changeset modified \$REPO \$REV in the
     post-revprop-change hook of repositories allowing revision property
     changes.
--   Set the `[trac] repository_sync_per_request` option to an empty
+-   Set the \[trac\] repository\_sync\_per\_request option to an empty
     value to disable per-request syncing.
 -   Make sure the user under which your Subversion hooks are run has
-    write access to the Trac environment, or use a tool like `sudo` to
+    write access to the Trac environment, or use a tool like sudo to
     temporarily elevate privileges.
 
-Specifying repositories {#Repositories}
+Specifying repositories
 -----------------------
 
 Starting with 0.12, Trac can handle more than one repository per
 environment. The pre-0.12 way of specifying the repository with the
-`repository_dir` and `repository_type` options in the `[trac]` section
-of [trac.ini](TracIni){.wiki} is still supported, but two new mechanisms
-allow including additional repositories into an environment.
+repository\_dir and repository\_type options in the \[trac\] section of
+[trac.ini](TracIni) is still supported, but two new mechanisms allow
+including additional repositories into an environment.
 
 It is also possible to define aliases of repositories, that act as
 \"pointers\" to real repositories. This can be useful when renaming a
@@ -54,55 +52,53 @@ the source browser. The following attributes are supported:
 
 +-----------------------------------+-----------------------------------+
 | **Attribute**                     | **Description**                   |
-+:==================================+:==================================+
-| `alias`                           | A repository having an `alias`    |
++===================================+===================================+
+| alias                             | A repository having an alias      |
 |                                   | attribute is an alias to a real   |
 |                                   | repository. All                   |
-|                                   | [TracLinks](TracLinks){.wiki}     |
+|                                   | [TracLinks](TracLinks)            |
 |                                   | referencing the alias resolve to  |
 |                                   | the aliased repository. Note that |
 |                                   | multiple indirection is not       |
 |                                   | supported, so an alias must       |
 |                                   | always point to a real            |
-|                                   | repository. The `alias` and `dir` |
+|                                   | repository. The alias and dir     |
 |                                   | attributes are mutually           |
 |                                   | exclusive.                        |
 +-----------------------------------+-----------------------------------+
-| `description`                     | The text specified in the         |
-|                                   | `description` attribute is        |
+| description                       | The text specified in the         |
+|                                   | description attribute is          |
 |                                   | displayed below the top-level     |
 |                                   | entry for the repository in the   |
 |                                   | source browser. It supports       |
-|                                   | [WikiFormatting](WikiFormatting){ |
-|                                   | .wiki}.                           |
+|                                   | [WikiFormatting](WikiFormatting). |
 +-----------------------------------+-----------------------------------+
-| `dir`                             | The `dir` attribute specifies the |
+| dir                               | The dir attribute specifies the   |
 |                                   | location of the repository in the |
 |                                   | filesystem. It corresponds to the |
 |                                   | value previously specified in the |
-|                                   | option `[trac] repository_dir`.   |
-|                                   | The `alias` and `dir` attributes  |
-|                                   | are mutually exclusive.           |
+|                                   | option \[trac\] repository\_dir.  |
+|                                   | The alias and dir attributes are  |
+|                                   | mutually exclusive.               |
 +-----------------------------------+-----------------------------------+
-| `hidden`                          | When set to `true`, the           |
-|                                   | repository is hidden from the     |
-|                                   | repository index page in the      |
-|                                   | source browser. Browsing the      |
-|                                   | repository is still possible, and |
-|                                   | links referencing the repository  |
-|                                   | remain valid.                     |
+| hidden                            | When set to true, the repository  |
+|                                   | is hidden from the repository     |
+|                                   | index page in the source browser. |
+|                                   | Browsing the repository is still  |
+|                                   | possible, and links referencing   |
+|                                   | the repository remain valid.      |
 +-----------------------------------+-----------------------------------+
-| `type`                            | The `type` attribute sets the     |
-|                                   | type of version control system    |
-|                                   | used by the repository. Trac      |
-|                                   | supports Subversion and Git       |
+| type                              | The type attribute sets the type  |
+|                                   | of version control system used by |
+|                                   | the repository. Trac supports     |
+|                                   | Subversion and Git                |
 |                                   | out-of-the-box, and plugins add   |
 |                                   | support for many other systems.   |
-|                                   | If `type` is not specified, it    |
+|                                   | If type is not specified, it      |
 |                                   | defaults to the value of the      |
-|                                   | `[trac] repository_type` option.  |
+|                                   | \[trac\] repository\_type option. |
 +-----------------------------------+-----------------------------------+
-| `url`                             | The `url` attribute specifies the |
+| url                               | The url attribute specifies the   |
 |                                   | root URL to be used for checking  |
 |                                   | out from the repository. When     |
 |                                   | specified, a \"Repository URL\"   |
@@ -113,97 +109,70 @@ the source browser. The following attributes are supported:
 |                                   | working copy.                     |
 +-----------------------------------+-----------------------------------+
 
-A repository `name` and one of `alias` or `dir` attributes are
-mandatory. All others are optional.
+A repository name and one of alias or dir attributes are mandatory. All
+others are optional.
 
 After adding a repository, the cache for that repository must be
-re-synchronized once with the `trac-admin $ENV repository resync`
+re-synchronized once with the trac-admin \$ENV repository resync
 command.
 
-`repository resync <repos>`
-:   Re-synchronize Trac with a repository.
+repository resync \<repos\> Re-synchronize Trac with a repository.
 
-### In `trac.ini` {#ReposTracIni}
+### In trac.ini
 
 Repositories and repository attributes can be specified in the
-`[repositories]` section of
-[trac.ini](http://trac.sasview.org/wiki/TracIni#repositories-section){.wiki}.
-Every attribute consists of a key structured as `{name}.{attribute}` and
-the corresponding value separated with an equal sign (`=`). The name of
+\[repositories\] section of
+[trac.ini](http://trac.sasview.org/wiki/TracIni#repositories-section).
+Every attribute consists of a key structured as {name}.{attribute} and
+the corresponding value separated with an equal sign (=). The name of
 the default repository is empty.
 
-The main advantage of specifying repositories in `trac.ini` is that they
+The main advantage of specifying repositories in trac.ini is that they
 can be inherited from a global configuration (see the [global
-configuration](TracIni#GlobalConfiguration){.wiki} section of
-[TracIni](TracIni){.wiki}). One drawback is that, due to limitations in
-the `ConfigParser` class used to parse `trac.ini`, the repository name
-is always all-lowercase.
+configuration](TracIni#GlobalConfiguration) section of
+[TracIni](TracIni)). One drawback is that, due to limitations in the
+ConfigParser class used to parse trac.ini, the repository name is always
+all-lowercase.
 
-The following example defines two Subversion repositories named
-`project` and `lib`, and an alias to `project` as the default
-repository. This is a typical use case where a Trac environment
-previously had a single repository (the `project` repository), and was
-converted to multiple repositories. The alias ensures that links
-predating the change continue to resolve to the `project` repository.
+The following example defines two Subversion repositories named project
+and lib, and an alias to project as the default repository. This is a
+typical use case where a Trac environment previously had a single
+repository (the project repository), and was converted to multiple
+repositories. The alias ensures that links predating the change continue
+to resolve to the project repository.
 
-::: {.code}
-    [repositories]
-    project.dir = /var/repos/project
-    project.description = This is the ''main'' project repository.
-    project.type = svn
-    project.url = http://example.com/svn/project
-    project.hidden = true
+    [repositories] project.dir = /var/repos/project project.description = This is the ''main'' project repository. project.type = svn project.url = http://example.com/svn/project project.hidden = true lib.dir = /var/repos/lib lib.description = This is the secondary library code. lib.type = svn lib.url = http://example.com/svn/lib .alias = project 
 
-    lib.dir = /var/repos/lib
-    lib.description = This is the secondary library code.
-    lib.type = svn
-    lib.url = http://example.com/svn/lib
+Note that name.alias = target makes name an alias for the target repo,
+not the other way around.
 
-    .alias = project
-:::
-
-Note that `name.alias = target` makes `name` an alias for the `target`
-repo, not the other way around.
-
-### In the database {#ReposDatabase}
+### In the database
 
 Repositories can also be specified in the database, using either the
 \"Repositories\" admin panel under \"Version Control\", or the
-`trac-admin $ENV repository` commands.
+trac-admin \$ENV repository commands.
 
 The admin panel shows the list of all repositories defined in the Trac
 environment. It allows adding repositories and aliases, editing
 repository attributes and removing repositories. Note that repositories
-defined in `trac.ini` are displayed but cannot be edited.
+defined in trac.ini are displayed but cannot be edited.
 
-The following [trac-admin](TracAdmin){.wiki} commands can be used to
-perform repository operations from the command line.
+The following [trac-admin](TracAdmin) commands can be used to perform
+repository operations from the command line.
 
-`repository add <repos> <dir> [type]`
-:   Add a repository `<repos>` located at `<dir>`, and optionally
-    specify its type.
-
-<!-- -->
-
-`repository alias <name> <target>`
-:   Create an alias `<name>` for the repository `<target>`.
-
-<!-- -->
-
-`repository remove <repos>`
-:   Remove the repository `<repos>`.
-
-<!-- -->
-
-`repository set <repos> <key> <value>`
-:   Set the attribute `<key>` to `<value>` for the repository `<repos>`.
+repository add \<repos\> \<dir\> \[type\] Add a repository \<repos\>
+located at \<dir\>, and optionally specify its type. repository alias
+\<name\> \<target\> Create an alias \<name\> for the repository
+\<target\>. repository remove \<repos\> Remove the repository \<repos\>.
+repository set \<repos\> \<key\> \<value\> Set the attribute \<key\> to
+\<value\> for the repository \<repos\>.
 
 Note that the default repository has an empty name, so it will likely
-need to be quoted when running `trac-admin` from a shell. Alternatively,
-the name \"`(default)`\" can be used instead, for example when running
-`trac-admin` in interactive mode.
+need to be quoted when running trac-admin from a shell. Alternatively,
+the name \"(default)\" can be used instead, for example when running
+trac-admin in interactive mode.
 
-Repository synchronization {#Synchronization}
+Repository synchronization
 --------------------------
 
 Prior to 0.12, Trac synchronized its cache with the repository on every
@@ -216,198 +185,155 @@ extension point *(IRepositoryChangeListener)* that is triggered by the
 post-commit hook when a changeset is added or modified, and can be used
 by plugins to perform actions on commit.
 
-### Mercurial Repositories {#MercurialRepositories}
+### Mercurial Repositories
 
 Please note that at the time of writing, no initial resynchronization or
 any hooks are necessary for Mercurial repositories - see
-[[​]{.icon}\#9485](http://trac.edgewall.org/intertrac/%239485 "#9485 in Trac project trac"){.ext-link}
+[​\#9485](http://trac.edgewall.org/intertrac/%239485 "#9485 in Trac project trac")
 for more information.
 
-### Explicit synchronization {#ExplicitSync}
+### Explicit synchronization
 
 This is the preferred method of repository synchronization. It requires
-setting the `[trac]  repository_sync_per_request` option in
-[trac.ini](http://trac.sasview.org/wiki/TracIni#trac-section){.wiki} to
-an empty value, and adding a call to `trac-admin` in the post-commit
-hook of each repository. Additionally, if a repository allows changing
-revision metadata, a call to `trac-admin` must be added to the
-post-revprop-change hook as well.
+setting the \[trac\] repository\_sync\_per\_request option in
+[trac.ini](http://trac.sasview.org/wiki/TracIni#trac-section) to an
+empty value, and adding a call to trac-admin in the post-commit hook of
+each repository. Additionally, if a repository allows changing revision
+metadata, a call to trac-admin must be added to the post-revprop-change
+hook as well.
 
-`changeset added <repos> <rev> […]`
-:   Notify Trac that one or more changesets have been added to a
-    repository.
+changeset added \<repos\> \<rev\> \[\...\] Notify Trac that one or more
+changesets have been added to a repository. changeset modified \<repos\>
+\<rev\> \[\...\] Notify Trac that metadata on one or more changesets in
+a repository has been modified.
 
-<!-- -->
-
-`changeset modified <repos> <rev> […]`
-:   Notify Trac that metadata on one or more changesets in a repository
-    has been modified.
-
-The `<repos>` argument can be either a repository name (use
-\"`(default)`\" for the default repository) or the path to the
-repository.
+The \<repos\> argument can be either a repository name (use
+\"(default)\" for the default repository) or the path to the repository.
 
 Note that you may have to set the environment variable
 PYTHON\_EGG\_CACHE to the same value as was used for the web server
 configuration before calling trac-admin, if you changed it from its
-default location. See [Trac Plugins](TracPlugins){.wiki} for more
-information.
+default location. See [Trac Plugins](TracPlugins) for more information.
 
 The following examples are complete post-commit and post-revprop-change
 scripts for Subversion. They should be edited for the specific
 environment, marked executable (where applicable) and placed in the
-`hooks` directory of each repository. On Unix (`post-commit`):
+hooks directory of each repository. On Unix (post-commit):
 
-::: {.code}
-    #!/bin/sh
-    export PYTHON_EGG_CACHE="/path/to/dir"
-    /usr/bin/trac-admin /path/to/env changeset added "$1" "$2"
-:::
+    #!/bin/sh export PYTHON_EGG_CACHE="/path/to/dir" /usr/bin/trac-admin /path/to/env changeset added "$1" "$2" 
 
 Note: Ubuntu doesn\'t seem to like /usr/bin/trac-admin, so just use:
 
-::: {.code}
-    #!/bin/sh
-    export PYTHON_EGG_CACHE="/path/to/dir"
-    trac-admin /path/to/env/ changeset added "$1" "$2"
-:::
+    #!/bin/sh export PYTHON_EGG_CACHE="/path/to/dir" trac-admin /path/to/env/ changeset added "$1" "$2" 
 
-On Windows (`post-commit.cmd`):
+On Windows (post-commit.cmd):
 
-::: {.code}
-    @C:\Python26\Scripts\trac-admin.exe C:\path\to\env changeset added "%1" "%2"
-:::
+    @C:\Python26\Scripts\trac-admin.exe C:\path\to\env changeset added "%1" "%2" 
 
 The post-revprop-change hook for Subversion is very similar. On Unix
-(`post-revprop-change`):
+(post-revprop-change):
 
-::: {.code}
-    #!/bin/sh
-    export PYTHON_EGG_CACHE="/path/to/dir"
-    /usr/bin/trac-admin /path/to/env changeset modified "$1" "$2"
-:::
+    #!/bin/sh export PYTHON_EGG_CACHE="/path/to/dir" /usr/bin/trac-admin /path/to/env changeset modified "$1" "$2" 
 
-On Windows (`post-revprop-change.cmd`):
+On Windows (post-revprop-change.cmd):
 
-::: {.code}
-    @C:\Python26\Scripts\trac-admin.exe C:\path\to\env changeset modified "%1" "%2"
-:::
+    @C:\Python26\Scripts\trac-admin.exe C:\path\to\env changeset modified "%1" "%2" 
 
 The Unix variants above assume that the user running the Subversion
 commit has write access to the Trac environment, which is the case in
 the standard configuration where both the repository and Trac are served
 by the web server. If you access the repository through another means,
-for example `svn+ssh://`, you may have to run `trac-admin` with
-different privileges, for example by using `sudo`.
+for example svn+ssh://, you may have to run trac-admin with different
+privileges, for example by using sudo.
 
-Note that calling `trac-admin` in your Subversion hooks can slow down
-the commit and log editing operations on the client side. You might want
-to use the
-[[​]{.icon}contrib/trac-svn-hook](http://trac.edgewall.org/intertrac/source%3Atrunk/contrib/trac-svn-hook "source:trunk/contrib/trac-svn-hook in Trac project trac"){.ext-link}
-script which starts `trac-admin` in an asynchronous way. The script also
+Note that calling trac-admin in your Subversion hooks can slow down the
+commit and log editing operations on the client side. You might want to
+use the
+[​contrib/trac-svn-hook](http://trac.edgewall.org/intertrac/source%3Atrunk/contrib/trac-svn-hook "source:trunk/contrib/trac-svn-hook in Trac project trac")
+script which starts trac-admin in an asynchronous way. The script also
 comes with a number of safety checks and usage advices which should make
 it easier to set up and test your hooks. There\'s no equivalent
-`trac-svn-hook.bat` for Windows yet, but the script can be run by
+trac-svn-hook.bat for Windows yet, but the script can be run by
 Cygwin\'s bash.
 
-See the [[​]{.icon}section about
-hooks](http://svnbook.red-bean.com/en/1.5/svn.reposadmin.create.html#svn.reposadmin.create.hooks){.ext-link}
+See the [​section about
+hooks](http://svnbook.red-bean.com/en/1.5/svn.reposadmin.create.html#svn.reposadmin.create.hooks)
 in the Subversion book for more information. Other repository types will
 require different hook setups.
 
 Git hooks can be used in the same way for explicit syncing of git
-repositories. Add the following to `.git/hooks/post-commit`:
+repositories. Add the following to .git/hooks/post-commit:
 
-::: {.code}
-    REV=$(git rev-parse HEAD)
-    trac-admin /path/to/env changeset added <my-repository> $REV
-:::
+    REV=$(git rev-parse HEAD) trac-admin /path/to/env changeset added <my-repository> $REV 
 
-For Mercurial, add the following entries to the `.hgrc` file of each
+For Mercurial, add the following entries to the .hgrc file of each
 repository accessed by Trac (if
-[[​]{.icon}TracMercurial](http://trac.edgewall.org/intertrac/TracMercurial "TracMercurial in Trac project trac"){.ext-link}
-is installed in a Trac `plugins` directory, download
-[[​]{.icon}hooks.py](http://trac.edgewall.org/intertrac/source%3Amercurial-plugin/tracext/hg/hooks.py "source:mercurial-plugin/tracext/hg/hooks.py in Trac project trac"){.ext-link}
+[​TracMercurial](http://trac.edgewall.org/intertrac/TracMercurial "TracMercurial in Trac project trac")
+is installed in a Trac plugins directory, download
+[​hooks.py](http://trac.edgewall.org/intertrac/source%3Amercurial-plugin/tracext/hg/hooks.py "source:mercurial-plugin/tracext/hg/hooks.py in Trac project trac")
 and place it somewhere accessible):
 
-::: {.code}
-    [hooks]
-    ; If mercurial-plugin is installed globally
-    commit = python:tracext.hg.hooks.add_changesets
-    changegroup = python:tracext.hg.hooks.add_changesets
+    [hooks] ; If mercurial-plugin is installed globally commit = python:tracext.hg.hooks.add_changesets changegroup = python:tracext.hg.hooks.add_changesets ; If mercurial-plugin is installed in a Trac plugins directory commit = python:/path/to/hooks.py:add_changesets changegroup = python:/path/to/hooks.py:add_changesets [trac] env = /path/to/env trac-admin = /path/to/trac-admin 
 
-    ; If mercurial-plugin is installed in a Trac plugins directory
-    commit = python:/path/to/hooks.py:add_changesets
-    changegroup = python:/path/to/hooks.py:add_changesets
-
-    [trac]
-    env = /path/to/env
-    trac-admin = /path/to/trac-admin
-:::
-
-### Per-request synchronization {#PerRequestSync}
+### Per-request synchronization
 
 If the post-commit hooks are not available, the environment can be set
-up for per-request synchronization. In that case, the
-`[trac] repository_sync_per_request` option in
-[trac.ini](http://trac.sasview.org/wiki/TracIni#trac-section){.wiki}
-must be set to a comma-separated list of repository names to be
-synchronized.
+up for per-request synchronization. In that case, the \[trac\]
+repository\_sync\_per\_request option in
+[trac.ini](http://trac.sasview.org/wiki/TracIni#trac-section) must be
+set to a comma-separated list of repository names to be synchronized.
 
 Note that in this case, the changeset listener extension point is not
 called, and therefore plugins using it will not work correctly.
 
-Migration from a single-repository setup (Subversion) {#Migration}
+Migration from a single-repository setup (Subversion)
 -----------------------------------------------------
 
 The following procedure illustrates a typical migration from a
 Subversion single-repository setup to multiple repositories.
 
-1.  Remove the default repository specification from the
-    `[trac] repository_dir` option.
+1.  Remove the default repository specification from the \[trac\]
+    repository\_dir option.
 2.  Add the main repository as a named repository.
 3.  Re-synchronize the main repository.
 4.  Set up post-commit and post-revprop-change hooks on the \"main\"
-    repository, and set `[trac] repository_sync_per_request` to an empty
-    value.
+    repository, and set \[trac\] repository\_sync\_per\_request to an
+    empty value.
 5.  Add an alias to the main repository as the default repository (by
-    leaving out the the `name`, e.g. `.alias = main`). This ensures that
-    all links predating the migration still resolve to the main
-    repository.
+    leaving out the the name, e.g. .alias = main). This ensures that all
+    links predating the migration still resolve to the main repository.
 6.  Repeat steps 2, 3 and 4 to add other \"named\" repositories as
     needed.
 
-Migration from a single-repository setup (Mercurial) {#MigrationMercurial}
+Migration from a single-repository setup (Mercurial)
 ----------------------------------------------------
 
 The following procedure illustrates a typical migration from a Mercurial
 single-repository setup to multiple repositories. Please note that at
 the time of writing, no initial resynchronization or any hooks are
 necessary for Mercurial repositories - see
-[[​]{.icon}\#9485](http://trac.edgewall.org/intertrac/ticket%3A9485 "ticket:9485 in Trac project trac"){.ext-link}
+[​\#9485](http://trac.edgewall.org/intertrac/ticket%3A9485 "ticket:9485 in Trac project trac")
 for more information.
 
-1.  Upgrade to the latest version of the
-    [TracMercurial?](TracMercurial){.missing .wiki} plugin.
-2.  Remove the default repository specification from the
-    `[trac] repository_dir` option.
+1.  Upgrade to the latest version of the [TracMercurial?](TracMercurial)
+    plugin.
+2.  Remove the default repository specification from the \[trac\]
+    repository\_dir option.
 3.  Add the main repository as a named repository.
 4.  Add an alias to the main repository as the default repository (by
-    leaving out the the `name`, e.g. `.alias = main`). This ensures that
-    all links predating the migration still resolve to the main
-    repository.
+    leaving out the the name, e.g. .alias = main). This ensures that all
+    links predating the migration still resolve to the main repository.
 5.  Repeat step 3 to add other \"named\" repositories as needed.
 
-Troubleshooting {#Troubleshooting}
+Troubleshooting
 ---------------
 
-### My trac-post-commit-hook doesn\'t work anymore {#trac-post-commit-hook}
+### My trac-post-commit-hook doesn\'t work anymore
 
 You must now use the optional components from
-`tracopt.ticket.commit_updater.*`, which you can activate through the
+tracopt.ticket.commit\_updater.\*, which you can activate through the
 Plugins panel in the Administrative part of the web interface, or by
 directly modifying the
-[\[components\]](http://trac.sasview.org/wiki/TracIni#components-section){.wiki}
+[\[components\]](http://trac.sasview.org/wiki/TracIni#components-section)
 section in the trac.ini. Be sure to use [explicit
-synchronization](TracRepositoryAdmin#ExplicitSync){.wiki} as explained
-above.
+synchronization](TracRepositoryAdmin#ExplicitSync) as explained above.

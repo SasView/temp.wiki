@@ -1,4 +1,4 @@
-### GOALS: {#GOALS:}
+### GOALS:
 
 Become aware of and familiar with all aspects of contributing and
 developing to the SasView project
@@ -9,7 +9,7 @@ developing to the SasView project
 -   Where to go to get started. Where to find information, who to talk
     to etc.
 
-### OUTLINE {#OUTLINE}
+### OUTLINE
 
 2h 45 min + 15 min of final question and discussion
 
@@ -18,7 +18,7 @@ Paul Butler - 25 min + 5 min questions
 -   Welcome and intro = All the areas are important (hard core coding,
     documentation, checking math, testing that we get the right answers,
     testing usability and against crashes, responding to help
-    requests)...
+    requests)\...
 -   goals and outline
 -   Demo of existing functionality - going through all the menu items
     and buttons
@@ -59,7 +59,7 @@ Stephen King and Paul Butler - 20 min + 5 min questions
         -   Each section has an RST file (and images as appropriate)
         -   Models = the first doc string in the file is scraped to go
             into model documentation
-        -   1 min - Tutorial .... Need a new one - **Needs:** *help
+        -   1 min - Tutorial \.... Need a new one - **Needs:** *help
             developing tutorial materials*
 -   Questions/discussion
 
@@ -74,8 +74,8 @@ Andrew Jackson and Wojciech Potrzebowski - 40 min + 5 min questions
             code review
         -   Setting notifications etc
     -   "show me the code"- **Needs:** *developers of all stripes =
-        architecture, GPU, math whiz, sysadmins, ...*
-        -   Git code repos (all of them), branches, stats... and CODE
+        architecture, GPU, math whiz, sysadmins, \...*
+        -   Git code repos (all of them), branches, stats\... and CODE
         -   Compiling/run.py and local environment
         -   Py2exe and Ino → installer
         -   CI - eventually NOT local environment - real test is final
@@ -106,17 +106,16 @@ FEEDBACK FROM AUDIENCE
     calculation **- NOT CURRENTLY CONSIDERED, but would be a very good
     idea if we put effort on G. scatterring.**
 -   Chain fitting does not all sorting the order of the files making it
-    not very useful **- [BUG]{.wikiextras .phrase .fixme}**
+    not very useful **- BUG**
 -   Generate PDF file from sasmodels docs **- WIP**
 -   For some applications one needs to use the complex contrast **- NOT
     CURRENTLY SUPPORTED - in discussion**
 -   q vector out of detector plane (out of Ewald sphere): is this
     treated correctly? **- NOT CURRENTLY SUPPORTED**
 -   Perform all operations where the value is independent of the q
-    values before going into the loop computing Iqs - **A LOT IS
-    [DONE]{.wikiextras .phrase .done} --- more could be**
--   Simulation code to be removed **- TO BE [DONE]{.wikiextras .phrase
-    .done} .. not top priority**
+    values before going into the loop computing Iqs - **A LOT IS DONE
+    --- more could be**
+-   Simulation code to be removed **- TO BE DONE .. not top priority**
 -   Supply ascii file of test date used in the sasmodel documentation
     png file as part of model documentation. **- SHOULD BE LOW HANGING
     FRUIT?**

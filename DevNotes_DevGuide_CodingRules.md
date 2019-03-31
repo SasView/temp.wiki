@@ -1,53 +1,45 @@
-SasView Coding Rules and Practices {#SasViewCodingRulesandPractices}
+SasView Coding Rules and Practices
 ==================================
 
 The coding rules are based on few already existing rules of SasView and
 other programs available from SINE2020 project (primarily Mantid
-[[​]{.icon}http://www.mantidproject.org/Coding\_Standards](http://www.mantidproject.org/Coding_Standards){.ext-link}).
+[​http://www.mantidproject.org/Coding\_Standards](http://www.mantidproject.org/Coding_Standards)).
 The idea is to implement the coding rules at ESS and then potentially
 suggest the guideline for future developers within SasView community.
 
 The following document is divided into subsections (Some of these needs
 to be written)
 
--   [Golden Rule](DevNotes_DevGuide_CodingRules#point1){.wiki}
--   [Coding Standards](DevNotes_DevGuide_CodingRules#point2){.wiki}
-    -   [Docstring](DevNotes_DevGuide_CodingRules#point3){.wiki}
-    -   [Naming](DevNotes_DevGuide_CodingRules#point4){.wiki}
-    -   [Imports](DevNotes_DevGuide_CodingRules#point5){.wiki}
-    -   [Exception
-        Handling](DevNotes_DevGuide_CodingRules#point6){.wiki}
-    -   [Coding Style](DevNotes_DevGuide_CodingRules#point7){.wiki}
-
-<!-- -->
-
--   [Testing](DevNotes_DevGuide_CodingRules#point8){.wiki}
--   [GIT](DevNotes_DevGuide_CodingRules#point9){.wiki}
--   [Code reviews](DevNotes_DevGuide_CodingRules#point10){.wiki}
--   [Code Editors](DevNotes_DevGuide_CodingRules#point11){.wiki}
--   [API interface](DevNotes_DevGuide_CodingRules#point12){.wiki}
+-   [Golden Rule](DevNotes_DevGuide_CodingRules#point1)
+-   [Coding Standards](DevNotes_DevGuide_CodingRules#point2)
+    -   [Docstring](DevNotes_DevGuide_CodingRules#point3)
+    -   [Naming](DevNotes_DevGuide_CodingRules#point4)
+    -   [Imports](DevNotes_DevGuide_CodingRules#point5)
+    -   [Exception Handling](DevNotes_DevGuide_CodingRules#point6)
+    -   [Coding Style](DevNotes_DevGuide_CodingRules#point7)
+-   [Testing](DevNotes_DevGuide_CodingRules#point8)
+-   [GIT](DevNotes_DevGuide_CodingRules#point9)
+-   [Code reviews](DevNotes_DevGuide_CodingRules#point10)
+-   [Code Editors](DevNotes_DevGuide_CodingRules#point11)
+-   [API interface](DevNotes_DevGuide_CodingRules#point12)
 -   [GUI guidelines (to be included in the
-    future)](DevNotes_DevGuide_CodingRules#point13){.wiki}
+    future)](DevNotes_DevGuide_CodingRules#point13)
 
-[]{#point1 .wikianchor}
-
-Golden Rule: {#GoldenRule:}
+Golden Rule:
 ------------
 
-> **The committed code should NEVER break the build.** **If you do break
-> the build - the no. 1 priority is to fix it IMMEDIATELY.**
+**The committed code should NEVER break the build. If you do break the
+build - the no. 1 priority is to fix it IMMEDIATELY.**
 
-[]{#point2 .wikianchor}
-
-Coding Standards {#CodingStandards}
+Coding Standards
 ----------------
 
-[]{#point3 .wikianchor} Docstring
+Docstring
 
-> When in doubt, the best is to follow PEP 257
-> ([[​]{.icon}https://www.python.org/dev/peps/pep-0257/](https://www.python.org/dev/peps/pep-0257/){.ext-link}).
-> A few rules that are particularly recommended to follow are mentioned
-> below:
+When in doubt, the best is to follow PEP 257
+([​https://www.python.org/dev/peps/pep-0257/](https://www.python.org/dev/peps/pep-0257/)).
+A few rules that are particularly recommended to follow are mentioned
+below:
 
 -   All modules should normally have docstrings, and all functions and
     classes exported by a module should also have docstrings.
@@ -65,7 +57,7 @@ Coding Standards {#CodingStandards}
     by the module, with a one-line summary of each. (These summaries
     generally give less detail than the summary line in the object\'s
     docstring.) The docstring for a package (i.e., the docstring of the
-    package\'s ` __init__.py ` module) should also list the modules and
+    package\'s \_\_init\_\_.py module) should also list the modules and
     subpackages exported by the package.
 -   The docstring for a function or method should summarize its behavior
     and document its arguments, return value(s), side effects,
@@ -77,13 +69,10 @@ Coding Standards {#CodingStandards}
     be subclassed, and has an additional interface for subclasses, this
     interface should be listed separately (in the docstring). The class
     constructor should be documented in the docstring for its
-    ` __init__ ` method. Individual methods should be documented by
+    \_\_init\_\_ method. Individual methods should be documented by
     their own docstring.
 -   Docstrings are processed by sphinx, and should use ReStructuredText
     formatting conventions.
-
-<!-- -->
-
 -   Models: when adding a new model the .py file starts with an r (for
     raw) and three sets of quotes to start the doc string and ends with
     a second set of 3 quotes.
@@ -100,38 +89,29 @@ Coding Standards {#CodingStandards}
     appropriately named, and that the relationship between equation
     variables and model parameters are obvious.
 
-[]{#point4 .wikianchor} Naming
+Naming
 
 -   Use CamelCase for class names
 -   Use box\_car with underscores separating words for variable and
     method names.
 -   Use box\_car with underscores for namespaces & directories
--   Use ` _box_car ` with a leading underscore for non-public methods
-    and \_CamelCase with a leading underscore for non-public classes.
--   Never use ` __box_car__ ` with leading and trailing double
+-   Use \_box\_car with a leading underscore for non-public methods and
+    \_CamelCase with a leading underscore for non-public classes.
+-   Never use \_\_box\_car\_\_ with leading and trailing double
     underscores
 -   Avoid one-letter variable names (unless is acceptable one letter
     variable name or it is justified by the math in the paper)
 -   Don\'t make long variable names just to keep lint happy:
-    ::: {.wikipage style="font-size: 80%"}
-    ::: {.code}
-        [(value, key) for key, value in translation_dictionary.items()]
-    :::
-    :::
+
+        [(value, key) for key, value in translation_dictionary.items()] 
 
     is no better than:
-    ::: {.wikipage style="font-size: 80%"}
-    ::: {.code}
-        [(v, k) for k, v in translation_dictionary.items()]
-    :::
-    :::
+
+        [(v, k) for k, v in translation_dictionary.items()] 
 
     but the following is:
-    ::: {.wikipage style="font-size: 80%"}
-    ::: {.code}
-        [(latin, english) for english, latin in translation_dictionary.keys()]
-    :::
-    :::
+
+        [(latin, english) for english, latin in translation_dictionary.keys()] 
 
 -   Models: for adding a new model no capitalization and thus no
     CamelCase in model names. If necessary use underscore to separate
@@ -141,30 +121,20 @@ Coding Standards {#CodingStandards}
 -   Models: When defining parameters use radius\_core, sld\_core names
     not core\_radius and core\_sld
 
-[]{#point5 .wikianchor} Imports
+Imports
 
 -   Import only one module per line:
-    ::: {.wikipage style="font-size: 80%"}
-    ::: {.code}
-        import sascalc
-        import sasmodels
-    :::
-    :::
+
+        import sascalc import sasmodels 
 
     not
-    ::: {.wikipage style="font-size: 80%"}
-    ::: {.code}
-        import sasmodels, sascalc
-    :::
-    :::
+
+        import sasmodels, sascalc 
 
 -   It is OK to import multiple classes and/or methods from the same
     module on the same line:
-    ::: {.wikipage style="font-size: 80%"}
-    ::: {.code}
-        from sasmodels import barbell, cylinder
-    :::
-    :::
+
+        from sasmodels import barbell, cylinder 
 
 -   Avoid importing \* from any module. This is a typically a waste of
     time and memory. This leads to bugs as well when for example you
@@ -172,18 +142,15 @@ Coding Standards {#CodingStandards}
     same file and then decide to reorder them. It also makes for harder
     to understand code since you don\'t know where the symbols are
     coming from.
--   ` from module import *` is acceptable in ` __init__.py ` if
-    ` module.__all__ ` defines the set of names being exported.
-
-<!-- -->
-
+-   from module import \* is acceptable in \_\_init\_\_.py if
+    module.\_\_all\_\_ defines the set of names being exported.
 -   Imports should be grouped in the following order:
     1.  standard library imports
     2.  related third party imports
     3.  local application/library specific imports
 -   Put a blank line between each group of imports.
 
-[]{#point6 .wikianchor} Exception Handling
+Exception Handling
 
 -   Use if and try/except block to test for errors that could happen in
     normal program operation
@@ -195,10 +162,10 @@ Coding Standards {#CodingStandards}
 -   Never use a blank except: statement since it interferes with
     KeyboardInterrupt. At a minimum, use except Exception:.
 
-[]{#point7 .wikianchor} Coding Style
+Coding Style
 
 When in doubt - follow PEP 8
-([[​]{.icon}https://www.python.org/dev/peps/pep-0008/](https://www.python.org/dev/peps/pep-0008/){.ext-link})
+([​https://www.python.org/dev/peps/pep-0008/](https://www.python.org/dev/peps/pep-0008/))
 
 Indentation
 
@@ -211,26 +178,19 @@ Spaces in Expressions & Statements
 -   Do not put spaces before commas, colons, or semicolons.
 -   Put one space around operators.
 -   However one can use no spaces with operators of higher priority,
-    e.g., ` y = a*x**2 + b*x + c`.
+    e.g., y = a\*x\*\*2 + b\*x + c.
 
 Miscellaneous
 
 -   Limit lines to a maximum of 79 characters.
 -   Do not put semicolons at the end of lines.
 -   Avoid using magic numbers Use:
-    ::: {.wikipage style="font-size: 80%"}
-    ::: {.code}
-        MAX_BINS = 7
-        if i < MAX_BINS:
-    :::
-    :::
+
+        MAX_BINS = 7 if i < MAX_BINS: 
 
     Not:
-    ::: {.wikipage style="font-size: 80%"}
-    ::: {.code}
-        if i < 7
-    :::
-    :::
+
+        if i < 7 
 
 Comments in the code
 
@@ -239,9 +199,7 @@ Comments in the code
     comments.
 -   Use inline comments (sparingly) to clarify confusing lines.
 
-[]{#point8 .wikianchor}
-
-Testing {#Testing}
+Testing
 -------
 
 -   Unit tests should test one method only. This allows you to easily
@@ -263,18 +221,13 @@ Testing {#Testing}
     These function names are displayed when a test fails, and should be
     as descriptive as possible.
 -   Attributes of a good test: Fast, Clear, Isolated, Reliable
-
-<!-- -->
-
 -   Models: Include at least one test for each model and PLEASE make
     sure that the answer value is correct (i.e. don\'t blindly use the
     function return value to set the test results; instead check against
     the paper or another program).
 -   Models: Remember to test a model for critical values (e.g. q=0)
 
-[]{#point9 .wikianchor}
-
-GIT {#GIT}
+GIT
 ---
 
 -   Remember to add files using git add before committing your changes.
@@ -289,14 +242,11 @@ GIT {#GIT}
     a backup).
 -   Name branches after a ticket number where appropriate, such as
     ticket-835 for ticket
-    [\#835](http://trac.sasview.org/ticket/835 "defect: Fractal model not useable with dQ data due to being undefined for negative ... (closed: fixed)"){.closed
-    .ticket}.
+    [\#835](http://trac.sasview.org/ticket/835 "defect: Fractal model not useable with dQ data due to being undefined for negative ... (closed: fixed)").
 -   When merging a branch with multiple commits use ---squash or
     interactively rebase before pushing to master.
 
-[]{#point10 .wikianchor}
-
-Code Reviews {#CodeReviews}
+Code Reviews
 ------------
 
 -   Code reviews by another developer are encouraged for minor
@@ -325,9 +275,7 @@ Code Reviews {#CodeReviews}
         the code.
     7.  Verify that the defects are actually fixed
 
-[]{#point11 .wikianchor}
-
-Code Editors {#CodeEditors}
+Code Editors
 ------------
 
 -   Tips and tricks of how to make your life easier when developing code
@@ -336,62 +284,42 @@ Code Editors {#CodeEditors}
     1.  vi
     2.  PyCharm
     3.  Visual Studio with PTVS
-
-<!-- -->
-
 -   Both PyCharm and VS allow source level debugging both of
     self-spawned processes and by attaching to an already running
     process.
 
-[]{#point12 .wikianchor}
-
-API {#API}
+API
 ---
 
 The proposed access to the core functionality should be consistent for
 all perspectives and straightforward to use.
 
--   All known input arguments should be set in `__init__`, during
+-   All known input arguments should be set in \_\_init\_\_, during
     instantiation, with proper checks
 -   Additional input data can be set directly through the \@property
     decorator
 
-::: {.wikipage style="font-size: 80%"}
 Getters:
 
-::: {.code}
-    @property
-    def intensity(self):
-        return self.wave.intensity
-:::
-:::
+    @property def intensity(self): return self.wave.intensity 
 
-::: {.wikipage style="font-size: 80%"}
 Setters:
 
-::: {.code}
-    @intensity.setter
-    def intensity(self, value):
-        self.wave.set_intensity(intensity)
-:::
-:::
+    @intensity.setter def intensity(self, value): self.wave.set_intensity(intensity) 
 
 -   All user accessible input/output data should be available through
-    getters ` __getattr__` and `__setattr__` should be avoided.
+    getters \_\_getattr\_\_ and \_\_setattr\_\_ should be avoided.
 -   Main functionality should be exposed as a method with easy to
     understand name, e.g. calculate() and should return the results
     object/structure
 -   When defining the interface, type hints are an important part of the
     definition. Type hints are described in PEP-484
-    [[​]{.icon}https://www.python.org/dev/peps/pep-0484](https://www.python.org/dev/peps/pep-0484){.ext-link}
+    [​https://www.python.org/dev/peps/pep-0484](https://www.python.org/dev/peps/pep-0484)
     and should be added for all API methods.
 
-::: {.wikipage style="font-size: 80%"}
-::: {.code}
-    def fit(self, msg_q=None, q=None, handler=None, curr_thread=None, ftol=1.49012e-8, reset_flag=False):
-           # type: (CalcThread.queue, CalcThread.queue, FitHandler, CalcThread, float, bool) -> Union[CalcThread.queue, FResult]
-:::
-:::
+<!-- -->
+
+    def fit(self, msg_q=None, q=None, handler=None, curr_thread=None, ftol=1.49012e-8, reset_flag=False): # type: (CalcThread.queue, CalcThread.queue, FitHandler, CalcThread, float, bool) -> Union[CalcThread.queue, FResult] 
 
 -   In cases where several pieces of information are calculated at the
     same time, a list of outputs, a dictionary, or an output object that

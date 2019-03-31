@@ -1,41 +1,39 @@
-Viewing Revision Logs {#ViewingRevisionLogs}
+Viewing Revision Logs
 =====================
 
-::: {.wiki-toc}
-#### Table of Contents
+Table of Contents
 
--   [Index](TracGuide){.False}
--   [Installation](TracInstall){.False}
--   [Customization](TracInterfaceCustomization){.False}
--   [Plugins](TracPlugins){.False}
--   [Upgrading](TracUpgrade){.False}
--   [Configuration](TracIni){.False}
--   [Administration](TracAdmin){.False}
--   [Backup](TracBackup){.False}
--   [Logging](TracLogging){.False}
--   [Permissions](TracPermissions){.False}
--   [The Wiki](TracWiki){.False}
--   [Wiki Formatting](WikiFormatting){.False}
--   [Timeline](TracTimeline){.False}
--   [Repository Browser](TracBrowser){.False}
--   [Revision Log](TracRevisionLog){.False}
--   [Changesets](TracChangeset){.False}
--   [Tickets](TracTickets){.False}
--   [Workflow](TracWorkflow){.False}
--   [Roadmap](TracRoadmap){.False}
--   [Ticket Queries](TracQuery){.False}
--   [Batch Modify](TracBatchModify){.False}
--   [Reports](TracReports){.False}
--   [RSS Support](TracRss){.False}
--   [Notification](TracNotification){.False}
-:::
+-   [Index](TracGuide)
+-   [Installation](TracInstall)
+-   [Customization](TracInterfaceCustomization)
+-   [Plugins](TracPlugins)
+-   [Upgrading](TracUpgrade)
+-   [Configuration](TracIni)
+-   [Administration](TracAdmin)
+-   [Backup](TracBackup)
+-   [Logging](TracLogging)
+-   [Permissions](TracPermissions)
+-   [The Wiki](TracWiki)
+-   [Wiki Formatting](WikiFormatting)
+-   [Timeline](TracTimeline)
+-   [Repository Browser](TracBrowser)
+-   [Revision Log](TracRevisionLog)
+-   [Changesets](TracChangeset)
+-   [Tickets](TracTickets)
+-   [Workflow](TracWorkflow)
+-   [Roadmap](TracRoadmap)
+-   [Ticket Queries](TracQuery)
+-   [Batch Modify](TracBatchModify)
+-   [Reports](TracReports)
+-   [RSS Support](TracRss)
+-   [Notification](TracNotification)
 
 When you browse the repository, it\'s always possible to query the
 *Revision Log* view corresponding to the path you\'re currently seeing.
 This will display a list of the most recent changesets in which the
 current path or any other path below it has been modified.
 
-The Revision Log Form {#TheRevisionLogForm}
+The Revision Log Form
 ---------------------
 
 It\'s possible to set the revision at which the revision log should
@@ -72,7 +70,7 @@ Finally, there\'s also a checkbox *Show full log messages*, which
 controls whether the full content of the commit log message should be
 displayed for each change, or only a shortened version of it.
 
-The Revision Log Information {#TheRevisionLogInformation}
+The Revision Log Information
 ----------------------------
 
 For each revision log entry, there are 7 columns:
@@ -80,17 +78,17 @@ For each revision log entry, there are 7 columns:
 1.  The first column contains a pair of radio buttons and should be used
     for selecting the *old* and the *new* revisions that will be used
     for [viewing the actual
-    changes](TracRevisionLog#viewingtheactualchanges){.wiki}.
+    changes](TracRevisionLog#viewingtheactualchanges).
 2.  A color code (similar to the one used for the
-    [changesets](TracChangeset#ChangesetHeader){.wiki}) indicating kind
-    of change. Clicking on this column refreshes the revision log so
-    that it restarts with this change.
-3.  The **Revision** number, displayed as `@xyz`. This is a link to the
-    [TracBrowser](TracBrowser){.wiki}, using the displayed revision as
-    the base line. Next to it, you can see a little \"wheel\" icon
-    [![changeset.png](http://trac.sasview.org/chrome/site/../common/changeset.png "changeset.png")](http://trac.sasview.org/chrome/site/../common/changeset.png),
-    which is clickable and leads to the
-    [TracChangeset](TracChangeset){.wiki} view for that revision.
+    [changesets](TracChangeset#ChangesetHeader)) indicating kind of
+    change. Clicking on this column refreshes the revision log so that
+    it restarts with this change.
+3.  The **Revision** number, displayed as \@xyz. This is a link to the
+    [TracBrowser](TracBrowser), using the displayed revision as the base
+    line. Next to it, you can see a little \"wheel\" icon
+    [![](http://trac.sasview.org/chrome/site/../common/changeset.png)](http://trac.sasview.org/chrome/site/../common/changeset.png),
+    which is clickable and leads to the [TracChangeset](TracChangeset)
+    view for that revision.
 4.  The **Date** at which the change was made. The date is displayed as
     the time elapsed from the date of the revision. The time elapsed is
     displayed as the number of hours, days, weeks, months, or years.
@@ -99,14 +97,14 @@ For each revision log entry, there are 7 columns:
     commit log message, depending on the value of the *Show full log
     messages* checkbox in the form above.
 
-Inspecting Changes Between Revisions {#InspectingChangesBetweenRevisions}
+Inspecting Changes Between Revisions
 ------------------------------------
 
-The *View changes...* buttons (placed above and below the list of
+The *View changes\...* buttons (placed above and below the list of
 changes, on the left side) will show the set of differences
 corresponding to the aggregated changes starting from the *old* revision
 (first radio-button) to the *new* revision (second radio-button), in the
-[TracChangeset](TracChangeset){.wiki} view.
+[TracChangeset](TracChangeset) view.
 
 Note that the *old* revision doesn\'t need to be actually *older* than
 the *new* revision: it simply gives a base for the diff. It\'s therefore
@@ -116,24 +114,24 @@ what has been done in the given range of revisions.
 Finally, if the two revisions are identical, the corresponding changeset
 will be shown (same effect as clicking on the ChangeSet number).
 
-Alternative Formats {#AlternativeFormats}
+Alternative Formats
 -------------------
 
-### The ChangeLog Text {#TheChangeLogText}
+### The ChangeLog Text
 
 At the bottom of the page, there\'s a *ChangeLog* link that will show
 the range of revisions as currently shown, but as a simple text,
 matching the usual conventions for ChangeLog files.
 
-### RSS Support {#RSSSupport}
+### RSS Support
 
 The revision log also provides a RSS feed to monitor the changes. To
 subscribe to a RSS feed for a file or directory, open its revision log
 in the browser and click the orange \'XML\' icon at the bottom of the
 page. For more information on RSS support in Trac, see
-[TracRss](TracRss){.wiki}.
+[TracRss](TracRss).
 
 ------------------------------------------------------------------------
 
-See also: [TracBrowser](TracBrowser){.wiki},
-[TracChangeset](TracChangeset){.wiki}, [TracGuide](TracGuide){.wiki}
+See also: [TracBrowser](TracBrowser), [TracChangeset](TracChangeset),
+[TracGuide](TracGuide)

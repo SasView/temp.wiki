@@ -1,4 +1,4 @@
-Code Camp IX Future and Roadmap Discussion {#CodeCampIXFutureandRoadmapDiscussion}
+Code Camp IX Future and Roadmap Discussion
 ==========================================
 
 -   Brief reminder of SasView history, background and overall status -

@@ -1,29 +1,14 @@
 -   [Link here to some ideas from Richard, now sent to
-    tickets](CodeCampV_Planning_WorkingGroups_Richard){.wiki}
-
-<!-- -->
-
+    tickets](CodeCampV_Planning_WorkingGroups_Richard)
 -   Novice users should not \"need to know hidden features\", e.g. for
     saving their fits, changing fit methods etc
-
-<!-- -->
-
 -   \"fit pages\" have compute & fit buttons, could also have \"save
     fit\" and \"report\" buttons, even \"save model\".
-
-<!-- -->
-
 -   \"save fit\" could put up a list of \"fit, P(Q), S(Q), unsmeared,
     etc\" to choose which to save. \[FISH does this\]
-
-<!-- -->
-
 -   Propose that all form factor models have both \"rescale\" and
     \"volfraction\" as parameters, where rescale defaults to 1.0
     (correct for neutron SANS data in absolute units).
-
-<!-- -->
-
 -   We could have two versions of each S(Q), one as now, with
     radius\_effective in S(Q) constrained to the geometric parameters in
     the form factor, and a second where a radius\_effective parameter
@@ -40,9 +25,6 @@ constrained.
     Page\" tabs rather than within a single \"Fit Page\" tab, which as a
     general feature would have consequences for polydispersity
     integrations.
-
-<!-- -->
-
 -   Constraints within a single \"Fit Page\" tab become particularly
     usful if there is a way to rapdily introduce an extra parameter.
 
@@ -50,7 +32,7 @@ e.g. I want a new parameter R\_ratio =(radius\_core +
 thick\_shell)/radius\_core but don\'t want to write a re-parametrised
 model to fit, or more likely fix, the value of R\_ratio. We may decide
 that in sasview the only good way to do this is actually to have to
-write a new model..... (sigh).
+write a new model\..... (sigh).
 
 -   Introduce a system in the models to flag an issue if too many scale
     parameters being asked to adjust simultaneously. e.g. \"Fit One

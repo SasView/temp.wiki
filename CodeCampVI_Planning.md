@@ -1,21 +1,20 @@
-Code Camp VI Planning {#CodeCampVIPlanning}
+Code Camp VI Planning
 =====================
 
-Dates {#Dates}
+Dates
 -----
 
 The sixth SasView Code Camp was held at the ESRF and the Institut Laue
 Langevin (ILL) in Grenoble, France from 4th to 11th April 2017.
 
-Schedule {#Schedule}
+Schedule
 --------
 
-[Tickets to be addressed at code
-camp](CodeCampVI_Planning_Tickets){.wiki}
+[Tickets to be addressed at code camp](CodeCampVI_Planning_Tickets)
 
-[Work done at the code camp](CodeCampVI_Planning_WorkDone){.wiki}
+[Work done at the code camp](CodeCampVI_Planning_WorkDone)
 
-[Code Camp Working Groups](CodeCampVI_Planning_WorkingGroups){.wiki}
+[Code Camp Working Groups](CodeCampVI_Planning_WorkingGroups)
 
 **ESRF MD 1.21**
 
@@ -30,16 +29,16 @@ Tuesday 4
 -   9:00 Welcome and admin orientations (Miguel/Claudio)
 -   9:15 **Brief** introductions round the table
 -   9:45 ESS GUI project update - Piotr
--   10:15 [short]{.underline} coffee break
+-   10:15 short coffee break
 -   10:45 work plan discussion - v4.2 goals and working groups and rules
     of engagement (AJJ, PDB, SMK)
 -   12:00 Lunch - cantine
--   13:00 [Parallel Session I](DevIntroTutorial){.wiki} - New
-    Contributor Introduction to SasView (PDB,AJJ,SMK,WP) in MD 1.21
+-   13:00 [Parallel Session I](DevIntroTutorial) - New Contributor
+    Introduction to SasView (PDB,AJJ,SMK,WP) in MD 1.21
     -   Git Introduction :
-        [[​]{.icon}http://rogerdudler.github.io/git-guide/](http://rogerdudler.github.io/git-guide/){.ext-link}
+        [​http://rogerdudler.github.io/git-guide/](http://rogerdudler.github.io/git-guide/)
     -   Git Cheat Sheet :
-        [[​]{.icon}http://rogerdudler.github.io/git-guide/files/git\_cheat\_sheet.pdf](http://rogerdudler.github.io/git-guide/files/git_cheat_sheet.pdf){.ext-link}
+        [​http://rogerdudler.github.io/git-guide/files/git\_cheat\_sheet.pdf](http://rogerdudler.github.io/git-guide/files/git_cheat_sheet.pdf)
 -   13:00 Parallel Session II - Coding and design team meetings in SB401
     and SB030
 -   16:00 short break
@@ -91,13 +90,13 @@ Tuesday 11
 -   12:30 Lunch
 -   13:30 Final work for those with late flights/next day flights
 
-Travel and Accommodation {#TravelandAccommodation}
+Travel and Accommodation
 ------------------------
 
-### Hotel Suggestion {#HotelSuggestion}
+### Hotel Suggestion
 
 The code camp hotel is Royal Hotel
-([[​]{.icon}http://www.royalhotelgrenoble.com](http://www.royalhotelgrenoble.com){.ext-link}).
+([​http://www.royalhotelgrenoble.com](http://www.royalhotelgrenoble.com)).
 
 The hotel is near the train station. The rate is 65.90 euros/night,
 breakfast included. Free wifi. While the lobby is small, in the evening
@@ -112,7 +111,7 @@ Please confirm your reservation individually by emailing the hotel
 soon as possible, in particular if your incoming or departure dates are
 different, and in any case no later than March 15th.
 
-### Getting to/from the Hotel and the Polygone Scientifique {#GettingtofromtheHotelandthePolygoneScientifique}
+### Getting to/from the Hotel and the Polygone Scientifique
 
 The hotel is situated at 2 rue Gabriel Peri, just 20 meters from the
 Avenue Alsace-Lorraine. The easiest way to get to the ILL is to take the
@@ -122,23 +121,22 @@ Presqu\'ile. You get off at the last stop and walk about 500 m heading
 North along the Avenue des Martyrs until reaching the entrance of the
 EPN (ILL-ESRF-EMBL-IBS) campus to your left.
 
-Contact Information {#ContactInformation}
+Contact Information
 -------------------
 
 Miguel A. Gonzalez (phone +33 476 20 71 66 / +33 606 41 13 87)
 
 Secretary: Brigitte Dubouloz (phone +33 476 20 72 26)
 
-Entrance to the ILL {#EntrancetotheILL}
+Entrance to the ILL
 -------------------
 
 Please check if you have an account in the ILL User Club
-([[​]{.icon}http://userclub.ill.eu](http://userclub.ill.eu){.ext-link}).
-If not, create one in order to be added to the ILL database, so that we
-can request your entrance permission. Bring your passport when you
-arrive to the ILL.
+([​http://userclub.ill.eu](http://userclub.ill.eu)). If not, create one
+in order to be added to the ILL database, so that we can request your
+entrance permission. Bring your passport when you arrive to the ILL.
 
-Participants (tentative) {#Participantstentative}
+Participants (tentative)
 ------------------------
 
 +-----------+-----------+-----------+-----------+-----------+-----------+

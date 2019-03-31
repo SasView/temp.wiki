@@ -1,7 +1,7 @@
-The Sandbox {#TheSandbox}
+The Sandbox
 ===========
 
 This is just a page to practice and learn
-[WikiFormatting](WikiFormatting){.wiki}.
+[WikiFormatting](WikiFormatting).
 
 Go ahead, edit it freely.

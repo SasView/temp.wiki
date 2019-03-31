@@ -1,23 +1,21 @@
-Wiki Page Templates {#WikiPageTemplates}
+Wiki Page Templates
 ===================
 
-> *(since
-> [[​]{.icon}0.11](http://trac.edgewall.org/milestone/0.11){.ext-link})*
+*(since [​0.11](http://trac.edgewall.org/milestone/0.11))*
 
 The default content for a new wiki page can be chosen from a list of
 page templates.
 
 That list is generated from all the wiki pages having a name starting
-with *[PageTemplates/](PageTemplates){.wiki}*. The initial content of a
-new page will simply be the content of the chosen template page, or a
-blank page if the special *(blank page)* entry is selected. When there
-are no wiki pages with the *[PageTemplates/](PageTemplates){.wiki}*
-prefix, the initial content will always be the blank page and the list
-selector will not be shown (i.e. this matches the behavior we had up to
-now).
+with *[PageTemplates/](PageTemplates)*. The initial content of a new
+page will simply be the content of the chosen template page, or a blank
+page if the special *(blank page)* entry is selected. When there are no
+wiki pages with the *[PageTemplates/](PageTemplates)* prefix, the
+initial content will always be the blank page and the list selector will
+not be shown (i.e. this matches the behavior we had up to now).
 
 To create a new template, simply create a new page having a name
-starting with *[PageTemplates/](PageTemplates){.wiki}*.
+starting with *[PageTemplates/](PageTemplates)*.
 
 (Hint: one could even create a *PageTemplates/Template* for facilitating
 the creation of new templates!)
@@ -30,9 +28,6 @@ button. The default selection will be *blank page*, or *DefaultPage* if
 
 Available templates:
 
-::: {.titleindex}
-:::
-
 ------------------------------------------------------------------------
 
-See also: [TracWiki](TracWiki){.wiki}
+See also: [TracWiki](TracWiki)

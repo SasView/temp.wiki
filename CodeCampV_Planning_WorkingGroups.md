@@ -1,7 +1,7 @@
-Code Camp V Initial Working Groups {#CodeCampVInitialWorkingGroups}
+Code Camp V Initial Working Groups
 ==================================
 
-New GUI {#NewGUI}
+New GUI
 -------
 
 -   Introduce new gui to all developers.
@@ -9,13 +9,13 @@ New GUI {#NewGUI}
 -   Identify existing tickets best developed in new GUI
 -   Approach to non-desktop GUIs
 
-### Team {#Team}
+### Team
 
 -   Piotr Rozyczko
 -   David Mannicke
 
-[Sasmodels](CodeCampV_Planning_SasmodelsWG){.wiki} {#Sasmodels}
---------------------------------------------------
+[Sasmodels](CodeCampV_Planning_SasmodelsWG)
+-------------------------------------------
 
 -   Addressing sasmodels issues and tickets
 -   Key enhancements from ticket list
@@ -23,69 +23,69 @@ New GUI {#NewGUI}
 -   Sasmodels API and pipeline integration
 -   Execution model on remote resources - multi-CPU, multi-GPU
 
-### Team {#Team1}
+### Team
 
 -   Wojciech Potrzebowski
 -   Dirk Honecker
 -   Richard Heenan
 
-SasView {#SasView}
+SasView
 -------
 
 -   Saving project and analysis
 -   SasView internals issues - e.g. excessive running of models
 -   Key enhancements from ticket list
 
-### Team {#Team2}
+### Team
 
 -   Jeff Kryzwon
 -   Mathieu Doucet
 -   Ricardo Leal
 -   Paul Butler
 
-Sasmodels integration / build {#Sasmodelsintegrationbuild}
+Sasmodels integration / build
 -----------------------------
 
--   ~~Get release 4.0 actually released~~
--   ~~merge remaining pull requests (corefunc?)~~
+-   Get release 4.0 actually released
+-   merge remaining pull requests (corefunc?)
 -   Marketplace functioning properly (server issues)
 -   bundle mathjax with build
 -   Deployment of sasview/models on e.g. AWS
 -   Doc build tools e.g. PDF generation
 -   Server admin issues (e.g. Trac problems)
 
-### Team {#Team3}
+### Team
 
 -   Andrew Jackson
 
-Documentation & Training {#DocumentationTraining}
+Documentation & Training
 ------------------------
 
 -   Tutorial - what style? How to write?
 -   Creating a \"manual\"
 -   Dealing with documentation tickets
 
-### Team {#Team4}
+### Team
 
 -   Steve King
 -   Richard Heenan
 -   Paul Butler
 
 Documentation [Rework
-Proposal](http://trac.sasview.org/wiki/Rework%20Proposal){.wiki}
+Proposal](http://trac.sasview.org/wiki/Rework%20Proposal)
 
 Model [Documentation
-Checks](http://trac.sasview.org/wiki/Documentation%20Checks){.wiki}
+Checks](http://trac.sasview.org/wiki/Documentation%20Checks)
 
-SESANS {#SESANS}
+SESANS
 ------
 
 -   Finish design for UI - requirements and sketches
 -   Start coding work on UI
 
-### Team {#Team5}
+### Team
 
 -   Wim Bouwman
 -   Jurrian Bakker
 
-[SESANSAnalysis](SESANSAnalysis){.wiki}
+[SESANSAnalysis](SESANSAnalysis)

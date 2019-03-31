@@ -1,6 +1,4 @@
-**[Index by Title](TitleIndex){.wiki}** | **Index by Date**
-
-<div>
+**[Index by Title](TitleIndex)** | **Index by Date**
 
 ### Mar 31, 2019
 
@@ -514,5 +512,3 @@
 ### Dec 16, 2008
 
 -   [InterMapTxt](InterMapTxt)
-
-</div>

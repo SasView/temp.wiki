@@ -17,12 +17,12 @@ function calls.
 The first step in this was to transition the models in Sansview that
 were written in C++ in to Python. This was done to two models,
 \\texttt{DABModel} and
-\\texttt{[TeubnerStrey?](DevNotes_Obsolete_TeubnerStrey){.missing
-.wiki}}. However, upon attempting to do the same to a third model it
-turned out the wrapping process wasn\'t complex enough to handle some
-models that include a \'multifactor\' selection. I updated the wrapping
-process to take this into account using a \\texttt{MULT\\\_FACTOR} tag
-in the C++ header files.
+\\texttt{[TeubnerStrey?](DevNotes_Obsolete_TeubnerStrey)}. However, upon
+attempting to do the same to a third model it turned out the wrapping
+process wasn\'t complex enough to handle some models that include a
+\'multifactor\' selection. I updated the wrapping process to take this
+into account using a \\texttt{MULT\\\_FACTOR} tag in the C++ header
+files.
 
 It soon became apparent that this project was huge, and probably
 warranted a summer of its own. Transitioning all the Sansview models to

@@ -1,30 +1,29 @@
-Code Camp IV Planning {#CodeCampIVPlanning}
+Code Camp IV Planning
 =====================
 
-Dates {#Dates}
+Dates
 -----
 
 The fourth SasView Code Camp will be hosted by the Reactor Instituut
 Delft from March 15th to 23rd 2016
 
-Travel and Accommodation {#TravelandAccommodation}
+Travel and Accommodation
 ------------------------
 
-### Hotel Suggestion {#HotelSuggestion}
+### Hotel Suggestion
 
--   We recommend the Hotel
-    [[​]{.icon}Leeuwenbrug](http://www.leeuwenbrug.nl){.ext-link}. It is
-    a very pleasant hotel in the centre of Delft with good connections
-    and wifi. The best way to make a reservation is to send an e-mail to
-    : \[sales(at)leeuwenbrug.nl\] and mention that you are coming for
-    the "codecamp SASVIEW" to get a 10% reduction off the room price. It
-    is important to make the reservations as soon as possible. They have
-    plenty of rooms now, but it is a small hotel and later it will be
-    more difficult to be sure to get a place. We could not make an
-    collective reservation.
+-   We recommend the Hotel [​Leeuwenbrug](http://www.leeuwenbrug.nl). It
+    is a very pleasant hotel in the centre of Delft with good
+    connections and wifi. The best way to make a reservation is to send
+    an e-mail to : \[sales(at)leeuwenbrug.nl\] and mention that you are
+    coming for the "codecamp SASVIEW" to get a 10% reduction off the
+    room price. It is important to make the reservations as soon as
+    possible. They have plenty of rooms now, but it is a small hotel and
+    later it will be more difficult to be sure to get a place. We could
+    not make an collective reservation.
 -   Or any other by your own choice.
 
-### Getting to Hotel Leeuwenbrug {#GettingtoHotelLeeuwenbrug}
+### Getting to Hotel Leeuwenbrug
 
 When you arrive at Amsterdam Airport, we advise that you do the
 following: Take the direct train to station Delft. Every 16 and 46
@@ -32,21 +31,19 @@ minutes after the hour a direct train is going, usually from platform 5
 or 6, but please check this. Alternatively you can take the train every
 27 and 57 minutes after the hour with a change over at Leiden Centraal,
 where you have to go to the diagonally other side of the platform. For
-more information check
-[[​]{.icon}http://www.ns.nl/en](http://www.ns.nl/en){.ext-link}.\
+more information check [​http://www.ns.nl/en](http://www.ns.nl/en).\
 
 In Delft, take the main exit on the east side and walk to the hotel in 7
-minutes.
-[[​]{.icon}https://goo.gl/c3Q0XZ](https://goo.gl/c3Q0XZ){.ext-link}
+minutes. [​https://goo.gl/c3Q0XZ](https://goo.gl/c3Q0XZ)
 
-### Getting from the Hotel to the Reactor Institute {#GettingfromtheHoteltotheReactorInstitute}
+### Getting from the Hotel to the Reactor Institute
 
 Important: always take your passport with you. Without your passport you
 can not enter the building. You can rent a bicycle at the hotel or walk
 to the reactor. (Wojtek\'s comment: The bikes can be rented out in the
 store nearby called Halfords. It costs 7.50euro/day or 40euro/week. The
 store is open from 9:30 to 6pm). Fast walking will be some 35 minutes
-[[​]{.icon}https://goo.gl/5ZXSna](https://goo.gl/5ZXSna){.ext-link}
+[​https://goo.gl/5ZXSna](https://goo.gl/5ZXSna)
 
 You could also take bus 40, 69 or 174 from Zuidpoort (the big square
 some 500 m south from the hotel) to the reactor (TU Kluyverpark) in 8
@@ -54,9 +51,9 @@ minutes (5 stops). It is the most convenient and least expensive if you
 buy an electronic public transport card at the trainstation. You will
 have some money left on it in the end, but it is less expensive than
 buying single tickets.
-[[​]{.icon}https://www.ov-chipkaart.nl/apply-1/anonymous-ovchipkaart.htm](https://www.ov-chipkaart.nl/apply-1/anonymous-ovchipkaart.htm){.ext-link}
+[​https://www.ov-chipkaart.nl/apply-1/anonymous-ovchipkaart.htm](https://www.ov-chipkaart.nl/apply-1/anonymous-ovchipkaart.htm)
 
-Contact Information {#ContactInformation}
+Contact Information
 -------------------
 
 +-----------------------+-----------------------+-----------------------+
@@ -68,7 +65,7 @@ Contact Information {#ContactInformation}
 |                       |                       |     86814             |
 +-----------------------+-----------------------+-----------------------+
 
-Confirmed participants {#Confirmedparticipants}
+Confirmed participants
 ----------------------
 
 -   Steve King (ISIS). Arrive (afternoon) 14 Mar - Depart (late) 21 Mar.
@@ -97,21 +94,20 @@ Confirmed participants {#Confirmedparticipants}
     Leeuwenbrug.
 -   Adam Washington (Sheffield).
 
-Schedule {#Schedule}
+Schedule
 --------
 
-[Tickets to be addressed at code
-camp](CodeCampIV_Planning_Tickets){.wiki}
+[Tickets to be addressed at code camp](CodeCampIV_Planning_Tickets)
 
-[Work done at the code camp](CodeCampIV_Planning_WorkDone){.wiki}
+[Work done at the code camp](CodeCampIV_Planning_WorkDone)
 
-[Code Camp Working Groups](CodeCampIV_Planning_WorkingGroups){.wiki}
+[Code Camp Working Groups](CodeCampIV_Planning_WorkingGroups)
 
 Tuesday 15
 
 -   9.00 arrive set up computers & safety training
 -   10:15 Welcome and introductions (Wim & Steve K)
--   10:30 [short]{.underline} coffee break
+-   10:30 short coffee break
 -   10:45 Brief update from partners (Paul B) :
     -   [ESS -
         SINE2020](http://trac.sasview.org/attachment/wiki/CodeCampIVPlanning/CodeCamp4.pdf)
@@ -160,52 +156,44 @@ Monday 21
 
 Tuesday 22 - Post code camp wrap up as appropriate (optional)
 
-Restaurants {#Restaurants}
+Restaurants
 -----------
 
-Moodz:
-[[​]{.icon}http://www.moodzdelft.nl/](http://www.moodzdelft.nl/){.ext-link}\
+Moodz: [​http://www.moodzdelft.nl/](http://www.moodzdelft.nl/)\
 Sevenhills:
-[[​]{.icon}http://www.sevenhillsdelft.nl/](http://www.sevenhillsdelft.nl/){.ext-link}\
-La Cubanita:
-[[​]{.icon}http://www.lacubanita.nl/](http://www.lacubanita.nl/){.ext-link}\
-Mekhong:
-[[​]{.icon}http://mekhongdelft.nl/](http://mekhongdelft.nl/){.ext-link}\
-La Fontanella:
-[[​]{.icon}http://www.fontanella.nl/](http://www.fontanella.nl/){.ext-link}\
+[​http://www.sevenhillsdelft.nl/](http://www.sevenhillsdelft.nl/)\
+La Cubanita: [​http://www.lacubanita.nl/](http://www.lacubanita.nl/)\
+Mekhong: [​http://mekhongdelft.nl/](http://mekhongdelft.nl/)\
+La Fontanella: [​http://www.fontanella.nl/](http://www.fontanella.nl/)\
 Toros Santiago:
-[[​]{.icon}http://www.torossantiago.nl/](http://www.torossantiago.nl/){.ext-link}\
+[​http://www.torossantiago.nl/](http://www.torossantiago.nl/)\
 Matties:
-[[​]{.icon}http://www.restaurantmatties.nl/](http://www.restaurantmatties.nl/){.ext-link}\
+[​http://www.restaurantmatties.nl/](http://www.restaurantmatties.nl/)\
 De Kromme:
-[[​]{.icon}http://www.restaurantdekromme.nl/](http://www.restaurantdekromme.nl/){.ext-link}\
-De Kurk:
-[[​]{.icon}http://www.dekurk.nl/](http://www.dekurk.nl/){.ext-link}\
-De Waag:
-[[​]{.icon}http://www.de-waag.nl/](http://www.de-waag.nl/){.ext-link}\
+[​http://www.restaurantdekromme.nl/](http://www.restaurantdekromme.nl/)\
+De Kurk: [​http://www.dekurk.nl/](http://www.dekurk.nl/)\
+De Waag: [​http://www.de-waag.nl/](http://www.de-waag.nl/)\
 Het
-Postkantoor:[[​]{.icon}http://www.postkantoordelft.nl/](http://www.postkantoordelft.nl/){.ext-link}\
-Redjeki:
-[[​]{.icon}http://www.redjeki.com/](http://www.redjeki.com/){.ext-link}\
+Postkantoor:[​http://www.postkantoordelft.nl/](http://www.postkantoordelft.nl/)\
+Redjeki: [​http://www.redjeki.com/](http://www.redjeki.com/)\
 Het gulden ABC:
-[[​]{.icon}http://www.hetguldenabc.nl/](http://www.hetguldenabc.nl/){.ext-link}\
+[​http://www.hetguldenabc.nl/](http://www.hetguldenabc.nl/)\
 Stadskoffyhuis:
-[[​]{.icon}http://stads-koffyhuis.nl/](http://stads-koffyhuis.nl/){.ext-link}\
+[​http://stads-koffyhuis.nl/](http://stads-koffyhuis.nl/)\
 University canteen:
-[[​]{.icon}http://www.tudelft.nl/en/about-tu-delft/contact-and-accessibility/housing-tu-delft/accessibility/building-20/](http://www.tudelft.nl/en/about-tu-delft/contact-and-accessibility/housing-tu-delft/accessibility/building-20/){.ext-link}
+[​http://www.tudelft.nl/en/about-tu-delft/contact-and-accessibility/housing-tu-delft/accessibility/building-20/](http://www.tudelft.nl/en/about-tu-delft/contact-and-accessibility/housing-tu-delft/accessibility/building-20/)
 
-Useful links {#Usefullinks}
+Useful links
 ------------
 
 Way to Reactor Institute Delft:
-[[​]{.icon}http://www.tnw.tudelft.nl/en/cooperation/facilities/reactor-instituut-delft/accessibility/](http://www.tnw.tudelft.nl/en/cooperation/facilities/reactor-instituut-delft/accessibility/){.ext-link}\
-Trains: [[​]{.icon}http://www.ns.nl/en](http://www.ns.nl/en){.ext-link}\
-Public transport:
-[[​]{.icon}http://9292.nl/en\#](http://9292.nl/en#){.ext-link}\
+[​http://www.tnw.tudelft.nl/en/cooperation/facilities/reactor-instituut-delft/accessibility/](http://www.tnw.tudelft.nl/en/cooperation/facilities/reactor-instituut-delft/accessibility/)\
+Trains: [​http://www.ns.nl/en](http://www.ns.nl/en)\
+Public transport: [​http://9292.nl/en\#](http://9292.nl/en#)\
 Delft tourism:
-[[​]{.icon}http://delft.nl/delften/Tourists](http://delft.nl/delften/Tourists){.ext-link}\
+[​http://delft.nl/delften/Tourists](http://delft.nl/delften/Tourists)\
 Precipitation forecast:
-[[​]{.icon}http://www.buienradar.nl/](http://www.buienradar.nl/){.ext-link}
+[​http://www.buienradar.nl/](http://www.buienradar.nl/)
 
-FAQ {#FAQ}
+FAQ
 ---

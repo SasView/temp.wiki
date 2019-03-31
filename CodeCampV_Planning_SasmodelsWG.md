@@ -1,14 +1,14 @@
-CodeCampV Working Group Sasmodels {#CodeCampVWorkingGroupSasmodels}
+CodeCampV Working Group Sasmodels
 ---------------------------------
 
-### Team {#Team}
+### Team
 
 -   Wojciech Potrzebowski
 -   Dirk Honecker
 -   Richard Heenan
 -   Mathieu Doucet
 
-Tickets {#Tickets}
+Tickets
 -------
 
 [\#548](http://trac.sasview.org/ticket/548)

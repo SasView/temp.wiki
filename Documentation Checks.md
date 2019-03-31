@@ -1,4 +1,4 @@
-Model Documentation Checks {#ModelDocumentationChecks}
+Model Documentation Checks
 ==========================
 
 All models added to SasView need to be properly documented. This means
@@ -7,9 +7,6 @@ there should be (in order):
 a **model name**:
 
 -   this is the *name* string in the *.py* file
-
-<!-- -->
-
 -   titles should be:
     -   all in *lower* case
     -   without spaces (use underscores to separate words instead)
@@ -22,18 +19,12 @@ a **short description**:
 
 -   this is the *title* string in the *.py* file: this becomes a tooltip
     in the GUI
-
-<!-- -->
-
 -   the *.py* file also contains a *description* string: this becomes
     the short description of the model in the GUI
 
 a model **parameter table**:
 
 -   this will be auto-generated from the *parameters* in the *.py* file
-
-<!-- -->
-
 -   *scale* and *background* are implicit to all models, they do not
     need to be added separately
 -   **parameter names should follow the mathematical convention; eg,
@@ -44,9 +35,6 @@ a model **parameter table**:
 -   model parameter names should be consistent between different models,
     so *sld\_solvent*, for example, should have exactly the same name in
     every model
-
-<!-- -->
-
 -   every parameter should have units (or the word *None*)
 -   units should be properly formatted; ie, using sub-/super-scripts and
     using negative exponents rather than / operators
@@ -54,9 +42,6 @@ a model **parameter table**:
     sasmodels/generate.py
 -   if necessary, add new units to RST\_UNITS, use the macros defined in
     doc/rst\_prolog, or add your own
-
-<!-- -->
-
 -   every parameter must have a default value
 
 a **long description**:
@@ -71,15 +56,12 @@ a **definition** of the model:
 a **formula** defining the function the model calculates:
 
 -   as part of the **long description**
-
-<!-- -->
-
 -   images of math functions should be replaced with Latex equivalents:
     -   use the live demo Mathjax page (
-        [[​]{.icon}http://www.mathjax.org/](http://www.mathjax.org/){.ext-link})
-        to make sure the equation looks as expected
+        [​http://www.mathjax.org/](http://www.mathjax.org/)) to make
+        sure the equation looks as expected
     -   or copy the Latex code from Paul Kienzle\'s document (
-        [[​]{.icon}http://sasview.org/attachment/wiki/SasModels%20Work%20Package/Equations.docx.pdf](http://sasview.org/attachment/wiki/SasModels%20Work%20Package/Equations.docx.pdf){.ext-link})
+        [​http://sasview.org/attachment/wiki/SasModels%20Work%20Package/Equations.docx.pdf](http://sasview.org/attachment/wiki/SasModels%20Work%20Package/Equations.docx.pdf))
 
 an **explanation of the parameters**:
 
@@ -102,12 +84,9 @@ at least one **reference**:
 -   specifying where the reader can obtain more information about the
     model
 
-the **name of the author **
+the **name of the author**
 
 -   as part of the **long description**
-
-<!-- -->
-
 -   the *.py* file should also contain a comment identifying *who*
     converted/created the model file
 
@@ -119,8 +98,8 @@ above rules (Y = compliant / . = status pending):**
 <table>
 <thead>
 <tr class="header">
-<th style="text-align: left;">SasView name</th>
-<th style="text-align: left;">sasmodels name</th>
+<th>SasView name</th>
+<th>sasmodels name</th>
 <th>short_desc</th>
 <th>param_table</th>
 <th>long_desc</th>
@@ -135,8 +114,8 @@ above rules (Y = compliant / . = status pending):**
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">HayterMSAStructure</td>
-<td style="text-align: left;">hayter_msa</td>
+<td>HayterMSAStructure</td>
+<td>hayter_msa</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -149,8 +128,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">BarBellModel</td>
-<td style="text-align: left;">barbell</td>
+<td>BarBellModel</td>
+<td>barbell</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -163,8 +142,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">BCCrystalModel</td>
-<td style="text-align: left;">bcc_paracrystal</td>
+<td>BCCrystalModel</td>
+<td>bcc_paracrystal</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -177,8 +156,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">BEPolyelectrolyte</td>
-<td style="text-align: left;">be_polyelectrolyte</td>
+<td>BEPolyelectrolyte</td>
+<td>be_polyelectrolyte</td>
 <td>Y</td>
 <td>x</td>
 <td>Y</td>
@@ -191,8 +170,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">BroadPeakModel</td>
-<td style="text-align: left;">broad_peak</td>
+<td>BroadPeakModel</td>
+<td>broad_peak</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -205,8 +184,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">CappedCylinderModel</td>
-<td style="text-align: left;">capped_cylinder</td>
+<td>CappedCylinderModel</td>
+<td>capped_cylinder</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -219,8 +198,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">CoreShellBicelleModel</td>
-<td style="text-align: left;">core_shell_bicelle</td>
+<td>CoreShellBicelleModel</td>
+<td>core_shell_bicelle</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -233,8 +212,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">CoreShellCylinderModel</td>
-<td style="text-align: left;">core_shell_cylinder</td>
+<td>CoreShellCylinderModel</td>
+<td>core_shell_cylinder</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -247,8 +226,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">CoreShellEllipsoidModel</td>
-<td style="text-align: left;">core_shell_ellipsoid</td>
+<td>CoreShellEllipsoidModel</td>
+<td>core_shell_ellipsoid</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -261,8 +240,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">CoreShellEllipsoidXTModel</td>
-<td style="text-align: left;">core_shell_ellipsoid_xt</td>
+<td>CoreShellEllipsoidXTModel</td>
+<td>core_shell_ellipsoid_xt</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -275,8 +254,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">CoreShellModel</td>
-<td style="text-align: left;">core_shell_sphere</td>
+<td>CoreShellModel</td>
+<td>core_shell_sphere</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -289,8 +268,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">CorrLength</td>
-<td style="text-align: left;">correlation_length</td>
+<td>CorrLength</td>
+<td>correlation_length</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -303,8 +282,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">CSParallelepipedModel</td>
-<td style="text-align: left;">core_shell_parallelepiped</td>
+<td>CSParallelepipedModel</td>
+<td>core_shell_parallelepiped</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -317,8 +296,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">CylinderModel</td>
-<td style="text-align: left;">cylinder</td>
+<td>CylinderModel</td>
+<td>cylinder</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -331,8 +310,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">DABModel</td>
-<td style="text-align: left;">dab</td>
+<td>DABModel</td>
+<td>dab</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -345,8 +324,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">EllipsoidModel</td>
-<td style="text-align: left;">ellipsoid</td>
+<td>EllipsoidModel</td>
+<td>ellipsoid</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -359,8 +338,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">EllipticalCylinderModel</td>
-<td style="text-align: left;">elliptical_cylinder</td>
+<td>EllipticalCylinderModel</td>
+<td>elliptical_cylinder</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -373,8 +352,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">FCCrystalModel</td>
-<td style="text-align: left;">fcc_paracrystal</td>
+<td>FCCrystalModel</td>
+<td>fcc_paracrystal</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -387,8 +366,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">FlexibleCylinderModel</td>
-<td style="text-align: left;">flexible_cylinder</td>
+<td>FlexibleCylinderModel</td>
+<td>flexible_cylinder</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -401,8 +380,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">FlexCylEllipXModel</td>
-<td style="text-align: left;">flexible_cylinder_elliptical</td>
+<td>FlexCylEllipXModel</td>
+<td>flexible_cylinder_elliptical</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -415,8 +394,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">FractalCoreShell</td>
-<td style="text-align: left;">fractal_core_shell</td>
+<td>FractalCoreShell</td>
+<td>fractal_core_shell</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -429,8 +408,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">FuzzySphereModel</td>
-<td style="text-align: left;">fuzzy_sphere</td>
+<td>FuzzySphereModel</td>
+<td>fuzzy_sphere</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -443,8 +422,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">PeakGaussModel</td>
-<td style="text-align: left;">gaussian_peak</td>
+<td>PeakGaussModel</td>
+<td>gaussian_peak</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -457,8 +436,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">GaussLorentzGel</td>
-<td style="text-align: left;">gauss_lorentz_gel</td>
+<td>GaussLorentzGel</td>
+<td>gauss_lorentz_gel</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -471,8 +450,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">GelFitModel</td>
-<td style="text-align: left;">gel_fit</td>
+<td>GelFitModel</td>
+<td>gel_fit</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -485,8 +464,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Guinier</td>
-<td style="text-align: left;">guinier</td>
+<td>Guinier</td>
+<td>guinier</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -499,8 +478,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">GuinierPorod</td>
-<td style="text-align: left;">guinier_porod</td>
+<td>GuinierPorod</td>
+<td>guinier_porod</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -513,8 +492,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">HardsphereStructure</td>
-<td style="text-align: left;">hardsphere</td>
+<td>HardsphereStructure</td>
+<td>hardsphere</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -527,8 +506,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">HollowCylinderModel</td>
-<td style="text-align: left;">hollow_cylinder</td>
+<td>HollowCylinderModel</td>
+<td>hollow_cylinder</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -541,8 +520,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">LamellarModel</td>
-<td style="text-align: left;">lamellar</td>
+<td>LamellarModel</td>
+<td>lamellar</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -555,8 +534,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">LamellarPSModel</td>
-<td style="text-align: left;">lamellar_stack_caille</td>
+<td>LamellarPSModel</td>
+<td>lamellar_stack_caille</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -569,8 +548,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">LamellarPSHGModel</td>
-<td style="text-align: left;">lamellar_hg_stack_caille</td>
+<td>LamellarPSHGModel</td>
+<td>lamellar_hg_stack_caille</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -583,8 +562,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">LamellarFFHGModel</td>
-<td style="text-align: left;">lamellar_hg</td>
+<td>LamellarFFHGModel</td>
+<td>lamellar_hg</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -597,8 +576,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">LamellarPCrystallModel</td>
-<td style="text-align: left;">lamellar_stack_paracrystal</td>
+<td>LamellarPCrystallModel</td>
+<td>lamellar_stack_paracrystal</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -611,8 +590,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">LineModel</td>
-<td style="text-align: left;">line</td>
+<td>LineModel</td>
+<td>line</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -625,8 +604,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">LinearPearlsModel</td>
-<td style="text-align: left;">linear_pearls</td>
+<td>LinearPearlsModel</td>
+<td>linear_pearls</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -639,8 +618,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Lorentz</td>
-<td style="text-align: left;">lorentz</td>
+<td>Lorentz</td>
+<td>lorentz</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -653,8 +632,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">MassFractalModel</td>
-<td style="text-align: left;">mass_fractal</td>
+<td>MassFractalModel</td>
+<td>mass_fractal</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -667,8 +646,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">MassSurfaceFractal</td>
-<td style="text-align: left;">mass_surface_fractal</td>
+<td>MassSurfaceFractal</td>
+<td>mass_surface_fractal</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -681,8 +660,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">MicelleSphCore</td>
-<td style="text-align: left;">polymer_micelle</td>
+<td>MicelleSphCore</td>
+<td>polymer_micelle</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -695,8 +674,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">MultiShellModel</td>
-<td style="text-align: left;">multi_shell</td>
+<td>MultiShellModel</td>
+<td>multi_shell</td>
 <td>.</td>
 <td>.</td>
 <td>.</td>
@@ -709,8 +688,8 @@ above rules (Y = compliant / . = status pending):**
 <td>.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">ParallelepipedModel</td>
-<td style="text-align: left;">parallelepiped</td>
+<td>ParallelepipedModel</td>
+<td>parallelepiped</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -723,8 +702,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">PeakLorentzModel</td>
-<td style="text-align: left;">peak_lorentz</td>
+<td>PeakLorentzModel</td>
+<td>peak_lorentz</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -737,8 +716,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">PearlNecklaceModel</td>
-<td style="text-align: left;">pearl_necklace</td>
+<td>PearlNecklaceModel</td>
+<td>pearl_necklace</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -751,8 +730,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">PolyExclVolume</td>
-<td style="text-align: left;">polymer_excl_volume</td>
+<td>PolyExclVolume</td>
+<td>polymer_excl_volume</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -765,8 +744,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">PorodModel</td>
-<td style="text-align: left;">porod</td>
+<td>PorodModel</td>
+<td>porod</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -779,8 +758,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">!AbsolutePower_Law</td>
-<td style="text-align: left;">power_law</td>
+<td>!AbsolutePower_Law</td>
+<td>power_law</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -793,8 +772,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">RectangularPrismModel</td>
-<td style="text-align: left;">rectangular_prism</td>
+<td>RectangularPrismModel</td>
+<td>rectangular_prism</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -807,8 +786,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">RectangularHollowPrismModel</td>
-<td style="text-align: left;">hollow_rectangular_prism</td>
+<td>RectangularHollowPrismModel</td>
+<td>hollow_rectangular_prism</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -821,8 +800,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">RectangularHollowPrismInfThinWallsModel</td>
-<td style="text-align: left;">hollow_rectangular_prism_thin_walls</td>
+<td>RectangularHollowPrismInfThinWallsModel</td>
+<td>hollow_rectangular_prism_thin_walls</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -835,8 +814,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">SCCrystalModel</td>
-<td style="text-align: left;">sc_paracrystal</td>
+<td>SCCrystalModel</td>
+<td>sc_paracrystal</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -849,8 +828,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">SphereModel</td>
-<td style="text-align: left;">sphere</td>
+<td>SphereModel</td>
+<td>sphere</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -863,8 +842,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">StackedDisksModel</td>
-<td style="text-align: left;">stacked_disk</td>
+<td>StackedDisksModel</td>
+<td>stacked_disk</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -877,8 +856,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">StarPolymer</td>
-<td style="text-align: left;">star_polymer</td>
+<td>StarPolymer</td>
+<td>star_polymer</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -891,8 +870,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">StickyHSStructure</td>
-<td style="text-align: left;">stickyhardsphere</td>
+<td>StickyHSStructure</td>
+<td>stickyhardsphere</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -905,8 +884,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">SurfaceFractalModel</td>
-<td style="text-align: left;">surface_fractal</td>
+<td>SurfaceFractalModel</td>
+<td>surface_fractal</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -919,8 +898,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">TeubnerStrey</td>
-<td style="text-align: left;">teubner_strey</td>
+<td>TeubnerStrey</td>
+<td>teubner_strey</td>
 <td>.</td>
 <td>.</td>
 <td>.</td>
@@ -933,8 +912,8 @@ above rules (Y = compliant / . = status pending):**
 <td>.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">TriaxialEllipsoidModel</td>
-<td style="text-align: left;">triaxial_ellipsoid</td>
+<td>TriaxialEllipsoidModel</td>
+<td>triaxial_ellipsoid</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -947,8 +926,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">TwoLorentzian</td>
-<td style="text-align: left;">two_lorentzian</td>
+<td>TwoLorentzian</td>
+<td>two_lorentzian</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -961,8 +940,8 @@ above rules (Y = compliant / . = status pending):**
 <td>PDB</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">TwoPowerLaw</td>
-<td style="text-align: left;">two_power_law</td>
+<td>TwoPowerLaw</td>
+<td>two_power_law</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -975,8 +954,8 @@ above rules (Y = compliant / . = status pending):**
 <td>PDB</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">VesicleModel</td>
-<td style="text-align: left;">vesicle</td>
+<td>VesicleModel</td>
+<td>vesicle</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -989,8 +968,8 @@ above rules (Y = compliant / . = status pending):**
 <td>PDB</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">BinaryHSModel</td>
-<td style="text-align: left;">binary_hard_sphere</td>
+<td>BinaryHSModel</td>
+<td>binary_hard_sphere</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -1003,8 +982,8 @@ above rules (Y = compliant / . = status pending):**
 <td>PDB</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Core2ndMomentModel</td>
-<td style="text-align: left;">adsorbed_layer</td>
+<td>Core2ndMomentModel</td>
+<td>adsorbed_layer</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -1017,8 +996,8 @@ above rules (Y = compliant / . = status pending):**
 <td>SMK</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">CoreMultiShellModel</td>
-<td style="text-align: left;">core_multi_shell</td>
+<td>CoreMultiShellModel</td>
+<td>core_multi_shell</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -1031,8 +1010,8 @@ above rules (Y = compliant / . = status pending):**
 <td>.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Debye</td>
-<td style="text-align: left;">mono_gauss_coil</td>
+<td>Debye</td>
+<td>mono_gauss_coil</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -1045,8 +1024,8 @@ above rules (Y = compliant / . = status pending):**
 <td>SMK</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">FractalModel</td>
-<td style="text-align: left;">fractal</td>
+<td>FractalModel</td>
+<td>fractal</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -1059,8 +1038,8 @@ above rules (Y = compliant / . = status pending):**
 <td>PDB</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">MultiplicationModel</td>
-<td style="text-align: left;"></td>
+<td>MultiplicationModel</td>
+<td></td>
 <td>.</td>
 <td>.</td>
 <td>.</td>
@@ -1073,8 +1052,8 @@ above rules (Y = compliant / . = status pending):**
 <td>.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">OnionExpShellModel</td>
-<td style="text-align: left;"></td>
+<td>OnionExpShellModel</td>
+<td></td>
 <td>.</td>
 <td>.</td>
 <td>.</td>
@@ -1087,8 +1066,8 @@ above rules (Y = compliant / . = status pending):**
 <td>.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Poly_GaussCoil</td>
-<td style="text-align: left;">poly_gauss_coil</td>
+<td>Poly_GaussCoil</td>
+<td>poly_gauss_coil</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -1101,8 +1080,8 @@ above rules (Y = compliant / . = status pending):**
 <td>SMK</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">PringleModel</td>
-<td style="text-align: left;">pringle</td>
+<td>PringleModel</td>
+<td>pringle</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -1115,8 +1094,8 @@ above rules (Y = compliant / . = status pending):**
 <td>PDB</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">RaspBerryModel</td>
-<td style="text-align: left;">raspberry</td>
+<td>RaspBerryModel</td>
+<td>raspberry</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -1129,8 +1108,8 @@ above rules (Y = compliant / . = status pending):**
 <td>AJJ</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">ReflectivityModel</td>
-<td style="text-align: left;"></td>
+<td>ReflectivityModel</td>
+<td></td>
 <td>.</td>
 <td>.</td>
 <td>.</td>
@@ -1143,8 +1122,8 @@ above rules (Y = compliant / . = status pending):**
 <td>.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">ReflectivityIIModel</td>
-<td style="text-align: left;"></td>
+<td>ReflectivityIIModel</td>
+<td></td>
 <td>.</td>
 <td>.</td>
 <td>.</td>
@@ -1157,8 +1136,8 @@ above rules (Y = compliant / . = status pending):**
 <td>.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">RPA10Model</td>
-<td style="text-align: left;">rpa [unfinished]</td>
+<td>RPA10Model</td>
+<td>rpa [unfinished]</td>
 <td>.</td>
 <td>.</td>
 <td>.</td>
@@ -1171,8 +1150,8 @@ above rules (Y = compliant / . = status pending):**
 <td>.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">SphericalSLDModel</td>
-<td style="text-align: left;"></td>
+<td>SphericalSLDModel</td>
+<td></td>
 <td>.</td>
 <td>.</td>
 <td>.</td>
@@ -1185,8 +1164,8 @@ above rules (Y = compliant / . = status pending):**
 <td>.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">SquareWellStructure</td>
-<td style="text-align: left;">squarewell</td>
+<td>SquareWellStructure</td>
+<td>squarewell</td>
 <td>Y</td>
 <td>Y</td>
 <td>Y</td>
@@ -1199,8 +1178,8 @@ above rules (Y = compliant / . = status pending):**
 <td>RKH</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">UnifiedPowerRg</td>
-<td style="text-align: left;"></td>
+<td>UnifiedPowerRg</td>
+<td></td>
 <td>.</td>
 <td>.</td>
 <td>.</td>
@@ -1213,8 +1192,8 @@ above rules (Y = compliant / . = status pending):**
 <td>.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">sum_p1_p2</td>
-<td style="text-align: left;"></td>
+<td>sum_p1_p2</td>
+<td></td>
 <td>.</td>
 <td>.</td>
 <td>.</td>
@@ -1227,8 +1206,8 @@ above rules (Y = compliant / . = status pending):**
 <td>.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">sum_Ap1_1_Ap2</td>
-<td style="text-align: left;"></td>
+<td>sum_Ap1_1_Ap2</td>
+<td></td>
 <td>.</td>
 <td>.</td>
 <td>.</td>
@@ -1241,8 +1220,8 @@ above rules (Y = compliant / . = status pending):**
 <td>.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">polynomial5</td>
-<td style="text-align: left;"></td>
+<td>polynomial5</td>
+<td></td>
 <td>.</td>
 <td>.</td>
 <td>.</td>
@@ -1255,8 +1234,8 @@ above rules (Y = compliant / . = status pending):**
 <td>.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">sph_bessel_jn</td>
-<td style="text-align: left;"></td>
+<td>sph_bessel_jn</td>
+<td></td>
 <td>.</td>
 <td>.</td>
 <td>.</td>
@@ -1269,8 +1248,8 @@ above rules (Y = compliant / . = status pending):**
 <td>.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">testmodel</td>
-<td style="text-align: left;"></td>
+<td>testmodel</td>
+<td></td>
 <td>.</td>
 <td>.</td>
 <td>.</td>
@@ -1283,8 +1262,8 @@ above rules (Y = compliant / . = status pending):**
 <td>.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">testmodel_2</td>
-<td style="text-align: left;"></td>
+<td>testmodel_2</td>
+<td></td>
 <td>.</td>
 <td>.</td>
 <td>.</td>

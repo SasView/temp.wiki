@@ -1,6 +1,5 @@
-**Index by Title** | **[Index by Date](RecentChanges){.wiki}**
+**Index by Title** | **[Index by Date](RecentChanges)**
 
-::: {.titleindex}
 -   [BootCamp](BootCamp)
 -   [BoothCamp](BoothCamp)
 -   [CamelCase](CamelCase)
@@ -197,4 +196,3 @@
     -   [Win64Build](Win64Build)
     -   [WinBuild](WinBuild)
     -   [WinBuildDependencies](WinBuildDependencies)
-:::

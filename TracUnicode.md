@@ -1,34 +1,32 @@
-Unicode Support in Trac {#UnicodeSupportinTrac}
+Unicode Support in Trac
 =======================
 
-::: {.wiki-toc}
-#### Table of Contents
+Table of Contents
 
--   [Index](TracGuide){.False}
--   [Installation](TracInstall){.False}
--   [Customization](TracInterfaceCustomization){.False}
--   [Plugins](TracPlugins){.False}
--   [Upgrading](TracUpgrade){.False}
--   [Configuration](TracIni){.False}
--   [Administration](TracAdmin){.False}
--   [Backup](TracBackup){.False}
--   [Logging](TracLogging){.False}
--   [Permissions](TracPermissions){.False}
--   [The Wiki](TracWiki){.False}
--   [Wiki Formatting](WikiFormatting){.False}
--   [Timeline](TracTimeline){.False}
--   [Repository Browser](TracBrowser){.False}
--   [Revision Log](TracRevisionLog){.False}
--   [Changesets](TracChangeset){.False}
--   [Tickets](TracTickets){.False}
--   [Workflow](TracWorkflow){.False}
--   [Roadmap](TracRoadmap){.False}
--   [Ticket Queries](TracQuery){.False}
--   [Batch Modify](TracBatchModify){.False}
--   [Reports](TracReports){.False}
--   [RSS Support](TracRss){.False}
--   [Notification](TracNotification){.False}
-:::
+-   [Index](TracGuide)
+-   [Installation](TracInstall)
+-   [Customization](TracInterfaceCustomization)
+-   [Plugins](TracPlugins)
+-   [Upgrading](TracUpgrade)
+-   [Configuration](TracIni)
+-   [Administration](TracAdmin)
+-   [Backup](TracBackup)
+-   [Logging](TracLogging)
+-   [Permissions](TracPermissions)
+-   [The Wiki](TracWiki)
+-   [Wiki Formatting](WikiFormatting)
+-   [Timeline](TracTimeline)
+-   [Repository Browser](TracBrowser)
+-   [Revision Log](TracRevisionLog)
+-   [Changesets](TracChangeset)
+-   [Tickets](TracTickets)
+-   [Workflow](TracWorkflow)
+-   [Roadmap](TracRoadmap)
+-   [Ticket Queries](TracQuery)
+-   [Batch Modify](TracBatchModify)
+-   [Reports](TracReports)
+-   [RSS Support](TracRss)
+-   [Notification](TracNotification)
 
 Trac stores all text using UTF-8 encoding, including text in tickets and
 wiki pages. Internal processing of text uses true Unicode
@@ -38,157 +36,152 @@ As such, it supports most (all?) commonly used character encodings.
 
 If the default encoding in your source code repository is not UTF-8, you
 can specify it in the
-[trac.ini](http://trac.sasview.org/wiki/TracIni#trac-section){.wiki},
-for example:
+[trac.ini](http://trac.sasview.org/wiki/TracIni#trac-section), for
+example:
 
-``` {.wiki}
-default_charset = gbk
-```
+    default_charset = gbk 
 
-You also must make sure that your [[​]{.icon}database
-backend](http://trac.edgewall.org/intertrac/DatabaseBackend "DatabaseBackend in Trac project trac"){.ext-link}
+You also must make sure that your [​database
+backend](http://trac.edgewall.org/intertrac/DatabaseBackend "DatabaseBackend in Trac project trac")
 stores its data in UTF-8; otherwise strange things will happen.
 
 To convert your database to UTF-8, the easiest way is to dump the
 database, convert the dump into UTF-8 and then import the converted dump
 back into the database.\
 You can use
-[[​]{.icon}iconv](http://www.gnu.org/software/libiconv/documentation/libiconv/iconv.1.html){.ext-link}
+[​iconv](http://www.gnu.org/software/libiconv/documentation/libiconv/iconv.1.html)
 to convert the dump.
 
-Examples {#Examples}
+Examples
 --------
 
-### Arabic {#Arabic}
+### Arabic
 
 تراك يقوم بحفظ كل الكلمات باستخدام صيغة UTF-8، بما في ذلك الكلمات
 المستخدمة في صفحات التيكت والويكي.
 
-### Bulgarian {#Bulgarian}
+### Bulgarian
 
 Българският език работи ли?
 
-### Česky {#Česky}
+### Česky
 
 Čeština v kódování UTF-8, žádný problém.
 
-### Chinese {#Chinese}
+### Chinese
 
-Traditional: 繁體中文, 漢字測試; Simplified: 简体中文，汉字测试
+Traditional: 繁體中文, 漢字測試; Simplified: 简体中文,汉字测试
 
-### Croatian {#Croatian}
+### Croatian
 
 Ako podržava srpski i slovenski mora podržavati i Hrvatski - čćžšđ ČĆŽŠĐ
 
-### English {#English}
+### English
 
 Yes indeed, Trac supports English. Fully.
 
-### Français {#Français}
+### Français
 
-Il est possible d\'écrire en Français : à, ç, û, ...
+Il est possible d\'écrire en Français : à, ç, û, \...
 
-### German {#German}
+### German
 
 Trac-Wiki muß auch deutsche Umlaute richtig anzeigen: ö, ä, ü, Ä, Ö, Ü;
 und das scharfe ß
 
-### Greek {#Greek}
+### Greek
 
 Τα Ελληνικά υποστηρίζονται επαρκώς επίσης.
 
-### Hebrew {#Hebrew}
+### Hebrew
 
 אני יכול לאכול זכוכית וזה לא מזיק לי
 
-### Hindi {#Hindi}
+### Hindi
 
 अब हिन्दी में।
 
-### Hungarian {#Hungarian}
+### Hungarian
 
 Árvíztűrő tükörfúrógép
 
-### Icelandic {#Icelandic}
+### Icelandic
 
 Ævar sagði við ömmu sína: Sjáðu hvað ég er stór!
 
-### Japanese {#Japanese}
+### Japanese
 
-漢字 ひらがな カタカナ ﾊﾝｶｸｶﾅ 日本語試験
+漢字 ひらがな カタカナ ハンカクカナ 日本語試験
 
-### Korean {#Korean}
+### Korean
 
 이번에는 한글로 써보겠습니다. 잘 보이나요? 한글
 
-### Latvian {#Latvian}
+### Latvian
 
 Latviešu valoda arī strādā!
 
-### Lithuanian {#Lithuanian}
+### Lithuanian
 
 Sudalyvaukime ir mes. Ar veikia lietuviškos raidės? ąčęėįšųūž ĄČĘĖĮŠŲŪŽ
 Žinoma, kad veikia
-![:)](http://trac.sasview.org/chrome/wikiextras-icons-16/smiley.png) Kas
+![](http://trac.sasview.org/chrome/wikiextras-icons-16/smiley.png) Kas
 tie mes?
 
-### Persian (Farsi) {#PersianFarsi}
+### Persian (Farsi)
 
 این یک متن فارسی است ولی امکان نوشتن مستقیم فارسی نیست چون حالت متن از
 راست به چپ و جود ندارد برای فارسی نوشتن باید از HTML استفاده کنید.
 
-::: {dir="rtl"}
-:::
-
 این نمونه یک متن از راست به چپ فارسی است که در HTML نوشته شده تا اعداد
 12345 و حروف لاتین ABCDEF در محل خودشان نمایش داده شوند.
 
-### Polish {#Polish}
+### Polish
 
 Pchnąć w tę łódź jeża lub osiem skrzyń fig; Nocna gżegżółka zawsze
 dzienną przekuka.
 
-### Portuguese {#Portuguese}
+### Portuguese
 
 É possível guardar caracteres especias da língua portuguesa, incluindo o
 símbolo da moeda européia \'€\', trema \'ü\', crase \'à\', agudos
 \'áéíóú\', circunflexos \'âêô\', til \'ãõ\', cedilha \'ç\', ordinais
-\'ªº\', grau \'°¹²³\'.
+\'ao\', grau \'°123\'.
 
-### Russian {#Russian}
+### Russian
 
-Проверка русского языка: кажется работает... И буква \"ё\" есть...
+Проверка русского языка: кажется работает\... И буква \"ё\" есть\...
 
-### Serbian {#Serbian}
+### Serbian
 
 Podržan, uprkos činjenici da se za njegovo pisanje koriste чак два
 алфабета.
 
-### Slovenian {#Slovenian}
+### Slovenian
 
 Ta suhi škafec pušča vodo že od nekdaj!
 
-### Spanish {#Spanish}
+### Spanish
 
 Esto es un pequeño texto en Español, donde el veloz murciélago hindú
 comía cardlllo y kiwi
 
-### Swedish {#Swedish}
+### Swedish
 
 Räven raskar över isen med luva på.
 
-### Thai {#Thai}
+### Thai
 
 Trac แสดงภาษาไทยได้อย่างถูกต้อง!
 
-### Ukrainian {#Ukrainian}
+### Ukrainian
 
-Перевірка української мови...
+Перевірка української мови\...
 
-### Urdu {#Urdu}
+### Urdu
 
 ٹریک اردو بھی سپورٹ کرتا ہے۔
 
-### Vietnamese {#Vietnamese}
+### Vietnamese
 
 Viết tiếng Việt cũng được.

@@ -1,7 +1,7 @@
-Code Camp IV Initial Working Groups {#CodeCampIVInitialWorkingGroups}
+Code Camp IV Initial Working Groups
 ===================================
 
-SESANS {#SESANS}
+SESANS
 ------
 
 -   Wim Bouwman
@@ -11,9 +11,9 @@ SESANS {#SESANS}
 -   Jeff Krzywon
 -   Andrew Jackson
 
-[SESANSAnalysis](SESANSAnalysis){.wiki}
+[SESANSAnalysis](SESANSAnalysis)
 
-Sasmodels {#Sasmodels}
+Sasmodels
 ---------
 
 -   Paul Kienzle
@@ -22,28 +22,27 @@ Sasmodels {#Sasmodels}
 -   Miguel Gonzales
 -   Richard Heenan
 
-[Sasmodel
-minutes](CodeCampIV_Planning_WorkingGroups_SasmodelsMinutes){.wiki}
+[Sasmodel minutes](CodeCampIV_Planning_WorkingGroups_SasmodelsMinutes)
 
-[ListofModels](ListofModels){.wiki} for conversion (& status)
+[ListofModels](ListofModels) for conversion (& status)
 
-Sasmodels integration / build {#Sasmodelsintegrationbuild}
+Sasmodels integration / build
 -----------------------------
 
 -   Andrew Jackson
 -   Torben Nielsen
 
 [Build System
-Minutes](http://trac.sasview.org/wiki/CodeCampIV/Planning/WorkingGroups/Build_Minutes_CC4){.wiki}
+Minutes](http://trac.sasview.org/wiki/CodeCampIV/Planning/WorkingGroups/Build_Minutes_CC4)
 
-Documentation & Training {#DocumentationTraining}
+Documentation & Training
 ------------------------
 
 -   Steve King
 -   Paul Butler
 
 Documentation [Rework
-Proposal](http://trac.sasview.org/wiki/Rework%20Proposal){.wiki}
+Proposal](http://trac.sasview.org/wiki/Rework%20Proposal)
 
 Model [Documentation
-Checks](http://trac.sasview.org/wiki/Documentation%20Checks){.wiki}
+Checks](http://trac.sasview.org/wiki/Documentation%20Checks)

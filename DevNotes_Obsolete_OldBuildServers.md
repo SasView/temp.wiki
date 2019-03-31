@@ -1,27 +1,27 @@
-Build Servers {#BuildServers}
+Build Servers
 -------------
 
-Builds of [SasView?](DevNotes_Obsolete_SasView){.missing .wiki}, both
-release and trunk, are automated using Jenkins
-[[​]{.icon}http://www.jenkins-ci.org](http://www.jenkins-ci.org){.ext-link}
-on a number of servers:
+Builds of [SasView?](DevNotes_Obsolete_SasView), both release and trunk,
+are automated using Jenkins
+[​http://www.jenkins-ci.org](http://www.jenkins-ci.org) on a number of
+servers:
 
 -   Windows (XP, Python 2.6) build and installer build hosted at UTK
-    ([[​]{.icon}http://build.sasview.org](http://build.sasview.org){.ext-link})
+    ([​http://build.sasview.org](http://build.sasview.org))
 -   Mac OS (Snow Leopard 10.6, Python 2.6) build and installer build
     hosted at ISIS
-    ([[​]{.icon}http://download.mantidproject.org/jenkins/view/All/job/sasview\_snowleopard\_32bit/](http://download.mantidproject.org/jenkins/view/All/job/sasview_snowleopard_32bit/){.ext-link})
+    ([​http://download.mantidproject.org/jenkins/view/All/job/sasview\_snowleopard\_32bit/](http://download.mantidproject.org/jenkins/view/All/job/sasview_snowleopard_32bit/))
 -   RHEL 6 build and installer build hosted at SNS
-    ([[​]{.icon}https://builds.sns.gov/view/Other%20Software/view/SasView/job/sasview\_rhel6/](https://builds.sns.gov/view/Other%20Software/view/SasView/job/sasview_rhel6/){.ext-link})
+    ([​https://builds.sns.gov/view/Other%20Software/view/SasView/job/sasview\_rhel6/](https://builds.sns.gov/view/Other%20Software/view/SasView/job/sasview_rhel6/))
 -   Ubuntu (10.04, Python 2.6) egg build hosted at UTK
-    ([[​]{.icon}http://build.sasview.org](http://build.sasview.org){.ext-link})
+    ([​http://build.sasview.org](http://build.sasview.org))
 -   Ubuntu (12.04, Python 2.7) egg build hosted at UTK
-    ([[​]{.icon}http://build.sasview.org](http://build.sasview.org){.ext-link})
+    ([​http://build.sasview.org](http://build.sasview.org))
 
-Access {#Access}
+Access
 ------
 
-### Jenkins {#Jenkins}
+### Jenkins
 
 -   UTK hosted - talk to Andrew, Mathieu, Tobias or Peter. You can have
     a Jenkins account if you need one for setting up jobs, configuring
@@ -29,7 +29,7 @@ Access {#Access}
 -   SNS hosted - talk to Mathieu
 -   ISIS hosted - talk to Peter
 
-### Windows Builds {#WindowsBuilds}
+### Windows Builds
 
 The windows builds are done on a virtualbox VM running on
 danse2.chem.utk.edu.
@@ -39,17 +39,15 @@ Andrew). You can then connect to the VM as follows:
 
 Set up an ssh tunnel to the server. The command line approach is
 
-``` {.wiki}
-$ ssh -LXXXX:danse2.chem.utk.edu:3389 username@danse.chem.utk.edu
-```
+    $ ssh -LXXXX:danse2.chem.utk.edu:3389 username@danse.chem.utk.edu 
 
-where `XXXX` is the local port you wish to use (e.g. 3389) and
-`username` is your username.
+where XXXX is the local port you wish to use (e.g. 3389) and username is
+your username.
 
-Then connect your RDP client (Remote Desktop) to `localhost` on the port
+Then connect your RDP client (Remote Desktop) to localhost on the port
 you chose (e.g. 3389).
 
-Future Plans {#FuturePlans}
+Future Plans
 ------------
 
 Move all builds to servers at ESS data centre in Denmark.

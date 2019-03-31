@@ -1,4 +1,4 @@
-Code Refactoring {#CodeRefactoring}
+Code Refactoring
 ================
 
 **NOTE:** This page is likely to be superseded by the Roadmapping
@@ -22,7 +22,7 @@ goals:
 The following approach is thought to be the most practical given the
 level of effort involved and the resources available.
 
-### Suggested Approach (Medium-Term Goals) {#SuggestedApproachMedium-TermGoals}
+### Suggested Approach (Medium-Term Goals)
 
 -   Follow a progressive refactoring approach rather than a complete
     re-write.
@@ -34,7 +34,7 @@ level of effort involved and the resources available.
     the new API. Refactor the UI to use the newly refactored code.
 -   Release a new version of SasView once this work is completed.
 
-### Long-Term Goals {#Long-TermGoals}
+### Long-Term Goals
 
 -   Building on the work described above, we can then consider moving to
     PyQt and/or building a web application version of SasView.
@@ -44,7 +44,7 @@ level of effort involved and the resources available.
     located at labs, but could alternatively use services like Amazon
     AWS.
 
-### Comments thoughts on proceeding including use cases {#Commentsthoughtsonproceedingincludingusecases}
+### Comments thoughts on proceeding including use cases
 
 -   Batch slicing of 2D data (slicer automation)
 -   Loading image data including conversion to q space from command line
