@@ -1,50 +1,65 @@
-Model Documentation Checks
+Model Documentation Checks {#ModelDocumentationChecks}
 ==========================
 
 All models added to SasView need to be properly documented. This means
 there should be (in order):
 
-a **model name** :
+a **model name**:
 
 -   this is the *name* string in the *.py* file
+
+<!-- -->
+
 -   titles should be:
     -   all in *lower* case
     -   without spaces (use underscores to separate words instead)
     -   without any capitalization or CamelCase
     -   without incorporating the word \'model\'
-    -   examples: *barbell* **not** *BarBell* ; *broad\_peak* **not**
-        *BroadPeak* ; *barbell* **not** *BarBellModel*
+    -   examples: *barbell* **not** *BarBell*; *broad\_peak* **not**
+        *BroadPeak*; *barbell* **not** *BarBellModel*
 
-a **short description** :
+a **short description**:
 
 -   this is the *title* string in the *.py* file: this becomes a tooltip
     in the GUI
+
+<!-- -->
+
 -   the *.py* file also contains a *description* string: this becomes
     the short description of the model in the GUI
 
-a model **parameter table** :
+a model **parameter table**:
 
 -   this will be auto-generated from the *parameters* in the *.py* file
+
+<!-- -->
+
 -   *scale* and *background* are implicit to all models, they do not
     need to be added separately
 -   **parameter names should follow the mathematical convention; eg,
-    *radius\_core* not *core\_radius* , or *sld\_solvent* not
+    *radius\_core* not *core\_radius*, or *sld\_solvent* not
     *solvent\_sld***
 -   use *python -m sasmodels.list\_pars* to see all the parameter names
     currently in use: *re-use* as many as possible!!!
 -   model parameter names should be consistent between different models,
-    so *sld\_solvent* , for example, should have exactly the same name
-    in every model
--   every parameter should have units (or the word *None* )
+    so *sld\_solvent*, for example, should have exactly the same name in
+    every model
+
+<!-- -->
+
+-   every parameter should have units (or the word *None*)
 -   units should be properly formatted; ie, using sub-/super-scripts and
     using negative exponents rather than / operators
 -   fancy units markup are contained in the variable RST\_UNITS in
     sasmodels/generate.py
 -   if necessary, add new units to RST\_UNITS, use the macros defined in
     doc/rst\_prolog, or add your own
+
+<!-- -->
+
 -   every parameter must have a default value
 
-a **long description** :
+a **long description**:
 
 -   this is the RST text enclosed between the r\"\"\" and \"\"\"
     delimiters in the *.py* file
@@ -56,15 +71,17 @@ a **definition** of the model:
 a **formula** defining the function the model calculates:
 
 -   as part of the **long description**
+
+<!-- -->
+
 -   images of math functions should be replaced with Latex equivalents:
     -   use the live demo Mathjax page (
-        [​http://www.mathjax.org/](http://www.mathjax.org/) ) to make
-        sure the equation looks as expected
+        [[​]{.icon}http://www.mathjax.org/](http://www.mathjax.org/){.ext-link})
+        to make sure the equation looks as expected
     -   or copy the Latex code from Paul Kienzle\'s document (
-        [​http://sasview.org/attachment/wiki/SasModels%20Work%20Package/Equations.docx.pdf](http://sasview.org/attachment/wiki/SasModels%20Work%20Package/Equations.docx.pdf)
-        )
+        [[​]{.icon}http://sasview.org/attachment/wiki/SasModels%20Work%20Package/Equations.docx.pdf](http://sasview.org/attachment/wiki/SasModels%20Work%20Package/Equations.docx.pdf){.ext-link})
 
-an **explanation of the parameters** :
+an **explanation of the parameters**:
 
 -   as part of the **long description**
 -   explaining how the symbols in the formula map to the model
@@ -74,20 +91,23 @@ a **plot** of the function
 
 -   using the default parameters
 
-a **figure caption** :
+a **figure caption**:
 
 -   as part of the **long description**
 -   the figure number is auto-generated
 
-at least one **reference** :
+at least one **reference**:
 
 -   as part of the **long description**
 -   specifying where the reader can obtain more information about the
     model
 
-the **name of the author**
+the **name of the author **
 
 -   as part of the **long description**
+
+<!-- -->
+
 -   the *.py* file should also contain a comment identifying *who*
     converted/created the model file
 
@@ -96,9 +116,1188 @@ the **name of the author**
 **This table indicates the status of documentation compliance with the
 above rules (Y = compliant / . = status pending):**
 
-  ------------------------------------------------------------------------------------------------------------------------------ ---------------------------------------------------------- -------------------------------------------- ------------------------------------------------------- ----------------------------------------------------------------------------------------- ------------------------------------------------------ ------------------------------------------------------------ ------------------------------------------------------------------ ------------------------------------------------------------------------ ------------------------------------------------------------------------ ------------------------------------------------------------------------------ ---------------------------------------------------------- ------------------------------------------------------ ------------------------------------------------------------------------- ---------------------------------------------------- ------------------------------------ ------------------------------------------------ -------------------------------------------------------------------- ------------------------------------------------------- ---------------------------------------------------------------- ------------------------------------------------------------------------- ------------------------------------------------------------- ------------------------------------------------------ ------------------------------------------------------- ----------------------------------------------------------- -------------------------------------------- --------------------------------------- --------------------------------------------------- ---------------------------------------------------------- ---------------------------------------------------------------- ------------------------------------------------ ----------------------------------------------------------------- ----------------------------------------------------------------------- -------------------------------------------------------- ----------------------------------------------------------------------------- ------------------------------------------ -------------------------------------------------------- --------------------------------------- ------------------------------------------------------ ----------------------------------------------------------------- ----------------------------------------------------------------------------- -------------------------------------------------- ---------------------------------------------------------- ------------------------------------------------------ ---------------------------------------------------------- ------------------------------------------------------------ ------------------------------------------ ------------------------------------------------------ ---------------------------------------------------------------- ------------------------------------------------------------------------------ ------------------------------------------------------------------------------------------------------- ------------------------------------------------------ ------------------------------------------ ------------------------------------------------------- ------------------------------------------------------------------------- -------------------------------------------------------------- ------------------------------------------------------------ ------------------------------------------------- ----------------------------------------------------------------------------------- ----------------------------------------------------- --------------------------------------------------- -------------------------------------------- ----------------------------------------------------------- ---------------------------------------------------------- ------------------------------------------------------------ ----------------------------------------------- -------------------------------------------- --------------------------------------- ---------------------------------------- --------------------------------------------------------- -------------------------------------------- ------------------------------------------------ --------------------------------------- ----------------------------------------- --------------------------------------------------- --------------------------------------- ---------------------------------------------------------- ------------------------------------ --------------------------------- -------------------------------------- --------------------------------- ------------------------------------- ------------------------------- ----------------------------------
-  SasView name sasmodels name short\_desc param\_table long\_desc definition formula param\_desc plot ref attribution Assigned   HayterMSAStructure hayter\_msa Y Y Y Y n/a Y . Y n/a RKH   BarBellModel barbell Y Y Y Y Y Y Y Y Y RKH   BCCrystalModel bcc\_paracrystal Y Y Y Y Y Y Y Y Y RKH   BEPolyelectrolyte be\_polyelectrolyte Y x Y Y Y Y Y Y . RKH investigate contrast factor   BroadPeakModel broad\_peak Y Y Y Y Y Y Y n/a n/a RKH   CappedCylinderModel capped\_cylinder Y Y Y Y Y Y Y Y Y RKH   CoreShellBicelleModel core\_shell\_bicelle Y Y Y Y Y Y Y Y Y RKH   CoreShellCylinderModel core\_shell\_cylinder Y Y Y Y n/a Y . Y n/a RKH   CoreShellEllipsoidModel core\_shell\_ellipsoid Y Y Y Y Y Y . Y n/a RKH   CoreShellEllipsoidXTModel core\_shell\_ellipsoid\_xt Y Y Y Y Y Y . Y n/a RKH   CoreShellModel core\_shell\_sphere Y Y Y Y Y Y Y Y Y RKH   CorrLength correlation\_length Y Y Y Y Y Y Y Y . RKH   CSParallelepipedModel core\_shell\_parallelepiped Y Y Y Y Y Y Y Y Y RKH   CylinderModel cylinder Y Y Y Y n/a Y . n/a n/a RKH   DABModel dab Y Y Y Y Y Y Y Y Y RKH   EllipsoidModel ellipsoid Y Y Y Y Y Y Y Y Y RKH   EllipticalCylinderModel elliptical\_cylinder Y Y Y Y Y Y Y Y Y RKH   FCCrystalModel fcc\_paracrystal Y Y Y Y Y Y Y Y Y RKH   FlexibleCylinderModel flexible\_cylinder Y Y Y Y Y Y Y Y Y RKH   FlexCylEllipXModel flexible\_cylinder\_elliptical Y Y Y Y Y Y Y Y Y RKH   FractalCoreShell fractal\_core\_shell Y Y Y Y Y Y Y Y Y RKH   FuzzySphereModel fuzzy\_sphere Y Y Y Y Y Y Y Y . RKH   PeakGaussModel gaussian\_peak Y Y Y Y Y Y n/a Y . RKH   GaussLorentzGel gauss\_lorentz\_gel Y Y Y Y Y Y Y Y . RKH   GelFitModel gel\_fit Y Y Y Y Y Y Y Y . RKH   Guinier guinier Y Y Y Y Y Y Y Y . RKH   GuinierPorod guinier\_porod Y Y Y Y Y Y Y Y . RKH   HardsphereStructure hardsphere Y Y Y Y n/a Y . Y n/a RKH   HollowCylinderModel hollow\_cylinder Y Y Y Y n/a Y . Y n/a RKH   LamellarModel lamellar Y Y Y Y Y Y . Y n/a RKH   LamellarPSModel lamellar\_stack\_caille Y Y Y Y Y Y . Y n/a RKH   LamellarPSHGModel lamellar\_hg\_stack\_caille Y Y Y Y Y Y . Y n/a RKH   LamellarFFHGModel lamellar\_hg Y Y Y Y Y Y . Y n/a RKH   LamellarPCrystallModel lamellar\_stack\_paracrystal Y Y Y Y Y Y . Y n/a RKH   LineModel line Y Y Y Y Y Y Y n/a n/a RKH   LinearPearlsModel linear\_pearls Y Y Y Y Y Y Y Y Y RKH   Lorentz lorentz Y Y Y Y Y Y Y Y Y RKH   MassFractalModel mass\_fractal Y Y Y Y Y Y Y Y . RKH   MassSurfaceFractal mass\_surface\_fractal Y Y Y Y Y Y Y Y . RKH   MicelleSphCore polymer\_micelle Y Y Y x x x Y Y x RKH - needs investigation   MultiShellModel multi\_shell . . . . . . . . . .   ParallelepipedModel parallelepiped Y Y Y Y Y Y Y Y . RKH   PeakLorentzModel peak\_lorentz Y Y Y Y Y Y Y Y . RKH   PearlNecklaceModel pearl\_necklace Y Y Y Y Y Y Y Y . RKH   PolyExclVolume polymer\_excl\_volume Y Y Y Y Y Y Y Y . RKH   PorodModel porod Y Y Y Y Y Y Y n/a Y RKH   !AbsolutePower\_Law power\_law Y Y Y Y Y Y Y x Y RKH   RectangularPrismModel rectangular\_prism Y Y Y Y Y Y Y Y . RKH   RectangularHollowPrismModel hollow\_rectangular\_prism Y Y Y Y Y Y Y Y . RKH   RectangularHollowPrismInfThinWallsModel hollow\_rectangular\_prism\_thin\_walls Y Y Y Y Y Y Y Y . RKH   SCCrystalModel sc\_paracrystal Y Y Y Y Y Y Y Y Y RKH   SphereModel sphere Y Y Y Y Y Y Y Y . RKH   StackedDisksModel stacked\_disk Y Y Y Y Y Y Y Y Y RKH   StarPolymer star\_polymer Y Y Y Y Y Y Y Y . RKH issues at extreme low Q   StickyHSStructure stickyhardsphere Y Y Y Y n/a Y . Y n/a RKH   SurfaceFractalModel surface\_fractal Y Y Y Y Y Y Y Y . RKH   TeubnerStrey teubner\_strey . . . . . . . . . .   TriaxialEllipsoidModel triaxial\_ellipsoid Y Y Y Y Y Y Y Y . RKH check linked fig   TwoLorentzian two\_lorentzian Y Y Y Y Y Y Y Y Y PDB   TwoPowerLaw two\_power\_law Y Y Y Y Y Y Y Y Y PDB   VesicleModel vesicle Y Y Y Y Y Y Y Y Y PDB   BinaryHSModel binary\_hard\_sphere Y Y Y Y \* Y Y Y Y PDB   Core2ndMomentModel adsorbed\_layer Y Y Y Y Y Y Y Y Y SMK   CoreMultiShellModel core\_multi\_shell Y Y Y Y . . . . . .   Debye mono\_gauss\_coil Y Y Y Y Y Y Y Y Y SMK   FractalModel fractal Y Y Y Y Y Y Y Y Y PDB   MultiplicationModel . . . . . . . . .   OnionExpShellModel . . . . . . . . . .   Poly\_GaussCoil poly\_gauss\_coil Y Y Y Y Y Y Y Y Y SMK   PringleModel pringle Y Y Y Y Y Y Y Y Y PDB   RaspBerryModel raspberry Y Y Y Y Y Y Y Y Y AJJ   ReflectivityModel . . . . . . . . . .   ReflectivityIIModel . . . . . . . . . .   RPA10Model rpa \[unfinished\] . . . . . . . . . .   SphericalSLDModel . . . . . . . . . .   SquareWellStructure squarewell Y Y Y Y n/a Y . Y n/a RKH   UnifiedPowerRg . . . . . . . . . .   sum\_p1\_p2 . . . . . . . . . .   sum\_Ap1\_1\_Ap2 . . . . . . . . . .   polynomial5 . . . . . . . . . .   sph\_bessel\_jn . . . . . . . . . .   testmodel . . . . . . . . . .   testmodel\_2 . . . . . . . . . .
-  ------------------------------------------------------------------------------------------------------------------------------ ---------------------------------------------------------- -------------------------------------------- ------------------------------------------------------- ----------------------------------------------------------------------------------------- ------------------------------------------------------ ------------------------------------------------------------ ------------------------------------------------------------------ ------------------------------------------------------------------------ ------------------------------------------------------------------------ ------------------------------------------------------------------------------ ---------------------------------------------------------- ------------------------------------------------------ ------------------------------------------------------------------------- ---------------------------------------------------- ------------------------------------ ------------------------------------------------ -------------------------------------------------------------------- ------------------------------------------------------- ---------------------------------------------------------------- ------------------------------------------------------------------------- ------------------------------------------------------------- ------------------------------------------------------ ------------------------------------------------------- ----------------------------------------------------------- -------------------------------------------- --------------------------------------- --------------------------------------------------- ---------------------------------------------------------- ---------------------------------------------------------------- ------------------------------------------------ ----------------------------------------------------------------- ----------------------------------------------------------------------- -------------------------------------------------------- ----------------------------------------------------------------------------- ------------------------------------------ -------------------------------------------------------- --------------------------------------- ------------------------------------------------------ ----------------------------------------------------------------- ----------------------------------------------------------------------------- -------------------------------------------------- ---------------------------------------------------------- ------------------------------------------------------ ---------------------------------------------------------- ------------------------------------------------------------ ------------------------------------------ ------------------------------------------------------ ---------------------------------------------------------------- ------------------------------------------------------------------------------ ------------------------------------------------------------------------------------------------------- ------------------------------------------------------ ------------------------------------------ ------------------------------------------------------- ------------------------------------------------------------------------- -------------------------------------------------------------- ------------------------------------------------------------ ------------------------------------------------- ----------------------------------------------------------------------------------- ----------------------------------------------------- --------------------------------------------------- -------------------------------------------- ----------------------------------------------------------- ---------------------------------------------------------- ------------------------------------------------------------ ----------------------------------------------- -------------------------------------------- --------------------------------------- ---------------------------------------- --------------------------------------------------------- -------------------------------------------- ------------------------------------------------ --------------------------------------- ----------------------------------------- --------------------------------------------------- --------------------------------------- ---------------------------------------------------------- ------------------------------------ --------------------------------- -------------------------------------- --------------------------------- ------------------------------------- ------------------------------- ----------------------------------
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">SasView name</th>
+<th style="text-align: left;">sasmodels name</th>
+<th>short_desc</th>
+<th>param_table</th>
+<th>long_desc</th>
+<th>definition</th>
+<th>formula</th>
+<th>param_desc</th>
+<th>plot</th>
+<th>ref</th>
+<th>attribution</th>
+<th>Assigned</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">HayterMSAStructure</td>
+<td style="text-align: left;">hayter_msa</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>n/a</td>
+<td>Y</td>
+<td>.</td>
+<td>Y</td>
+<td>n/a</td>
+<td>RKH</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">BarBellModel</td>
+<td style="text-align: left;">barbell</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>RKH</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">BCCrystalModel</td>
+<td style="text-align: left;">bcc_paracrystal</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>RKH</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">BEPolyelectrolyte</td>
+<td style="text-align: left;">be_polyelectrolyte</td>
+<td>Y</td>
+<td>x</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>.</td>
+<td>RKH</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">BroadPeakModel</td>
+<td style="text-align: left;">broad_peak</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>n/a</td>
+<td>n/a</td>
+<td>RKH</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">CappedCylinderModel</td>
+<td style="text-align: left;">capped_cylinder</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>RKH</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">CoreShellBicelleModel</td>
+<td style="text-align: left;">core_shell_bicelle</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>RKH</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">CoreShellCylinderModel</td>
+<td style="text-align: left;">core_shell_cylinder</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>n/a</td>
+<td>Y</td>
+<td>.</td>
+<td>Y</td>
+<td>n/a</td>
+<td>RKH</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">CoreShellEllipsoidModel</td>
+<td style="text-align: left;">core_shell_ellipsoid</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>.</td>
+<td>Y</td>
+<td>n/a</td>
+<td>RKH</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">CoreShellEllipsoidXTModel</td>
+<td style="text-align: left;">core_shell_ellipsoid_xt</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>.</td>
+<td>Y</td>
+<td>n/a</td>
+<td>RKH</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">CoreShellModel</td>
+<td style="text-align: left;">core_shell_sphere</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>RKH</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">CorrLength</td>
+<td style="text-align: left;">correlation_length</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>.</td>
+<td>RKH</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">CSParallelepipedModel</td>
+<td style="text-align: left;">core_shell_parallelepiped</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>RKH</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">CylinderModel</td>
+<td style="text-align: left;">cylinder</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>n/a</td>
+<td>Y</td>
+<td>.</td>
+<td>n/a</td>
+<td>n/a</td>
+<td>RKH</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">DABModel</td>
+<td style="text-align: left;">dab</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>RKH</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">EllipsoidModel</td>
+<td style="text-align: left;">ellipsoid</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>RKH</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">EllipticalCylinderModel</td>
+<td style="text-align: left;">elliptical_cylinder</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>RKH</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">FCCrystalModel</td>
+<td style="text-align: left;">fcc_paracrystal</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>RKH</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">FlexibleCylinderModel</td>
+<td style="text-align: left;">flexible_cylinder</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>RKH</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">FlexCylEllipXModel</td>
+<td style="text-align: left;">flexible_cylinder_elliptical</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>RKH</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">FractalCoreShell</td>
+<td style="text-align: left;">fractal_core_shell</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>RKH</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">FuzzySphereModel</td>
+<td style="text-align: left;">fuzzy_sphere</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>.</td>
+<td>RKH</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">PeakGaussModel</td>
+<td style="text-align: left;">gaussian_peak</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>n/a</td>
+<td>Y</td>
+<td>.</td>
+<td>RKH</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">GaussLorentzGel</td>
+<td style="text-align: left;">gauss_lorentz_gel</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>.</td>
+<td>RKH</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">GelFitModel</td>
+<td style="text-align: left;">gel_fit</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>.</td>
+<td>RKH</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Guinier</td>
+<td style="text-align: left;">guinier</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>.</td>
+<td>RKH</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">GuinierPorod</td>
+<td style="text-align: left;">guinier_porod</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>.</td>
+<td>RKH</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">HardsphereStructure</td>
+<td style="text-align: left;">hardsphere</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>n/a</td>
+<td>Y</td>
+<td>.</td>
+<td>Y</td>
+<td>n/a</td>
+<td>RKH</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">HollowCylinderModel</td>
+<td style="text-align: left;">hollow_cylinder</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>n/a</td>
+<td>Y</td>
+<td>.</td>
+<td>Y</td>
+<td>n/a</td>
+<td>RKH</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">LamellarModel</td>
+<td style="text-align: left;">lamellar</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>.</td>
+<td>Y</td>
+<td>n/a</td>
+<td>RKH</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">LamellarPSModel</td>
+<td style="text-align: left;">lamellar_stack_caille</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>.</td>
+<td>Y</td>
+<td>n/a</td>
+<td>RKH</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">LamellarPSHGModel</td>
+<td style="text-align: left;">lamellar_hg_stack_caille</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>.</td>
+<td>Y</td>
+<td>n/a</td>
+<td>RKH</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">LamellarFFHGModel</td>
+<td style="text-align: left;">lamellar_hg</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>.</td>
+<td>Y</td>
+<td>n/a</td>
+<td>RKH</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">LamellarPCrystallModel</td>
+<td style="text-align: left;">lamellar_stack_paracrystal</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>.</td>
+<td>Y</td>
+<td>n/a</td>
+<td>RKH</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">LineModel</td>
+<td style="text-align: left;">line</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>n/a</td>
+<td>n/a</td>
+<td>RKH</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">LinearPearlsModel</td>
+<td style="text-align: left;">linear_pearls</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>RKH</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Lorentz</td>
+<td style="text-align: left;">lorentz</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>RKH</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">MassFractalModel</td>
+<td style="text-align: left;">mass_fractal</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>.</td>
+<td>RKH</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">MassSurfaceFractal</td>
+<td style="text-align: left;">mass_surface_fractal</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>.</td>
+<td>RKH</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">MicelleSphCore</td>
+<td style="text-align: left;">polymer_micelle</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>x</td>
+<td>x</td>
+<td>x</td>
+<td>Y</td>
+<td>Y</td>
+<td>x</td>
+<td>RKH</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">MultiShellModel</td>
+<td style="text-align: left;">multi_shell</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ParallelepipedModel</td>
+<td style="text-align: left;">parallelepiped</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>.</td>
+<td>RKH</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">PeakLorentzModel</td>
+<td style="text-align: left;">peak_lorentz</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>.</td>
+<td>RKH</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">PearlNecklaceModel</td>
+<td style="text-align: left;">pearl_necklace</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>.</td>
+<td>RKH</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">PolyExclVolume</td>
+<td style="text-align: left;">polymer_excl_volume</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>.</td>
+<td>RKH</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">PorodModel</td>
+<td style="text-align: left;">porod</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>n/a</td>
+<td>Y</td>
+<td>RKH</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">!AbsolutePower_Law</td>
+<td style="text-align: left;">power_law</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>x</td>
+<td>Y</td>
+<td>RKH</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">RectangularPrismModel</td>
+<td style="text-align: left;">rectangular_prism</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>.</td>
+<td>RKH</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">RectangularHollowPrismModel</td>
+<td style="text-align: left;">hollow_rectangular_prism</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>.</td>
+<td>RKH</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">RectangularHollowPrismInfThinWallsModel</td>
+<td style="text-align: left;">hollow_rectangular_prism_thin_walls</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>.</td>
+<td>RKH</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">SCCrystalModel</td>
+<td style="text-align: left;">sc_paracrystal</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>RKH</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">SphereModel</td>
+<td style="text-align: left;">sphere</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>.</td>
+<td>RKH</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">StackedDisksModel</td>
+<td style="text-align: left;">stacked_disk</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>RKH</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">StarPolymer</td>
+<td style="text-align: left;">star_polymer</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>.</td>
+<td>RKH</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">StickyHSStructure</td>
+<td style="text-align: left;">stickyhardsphere</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>n/a</td>
+<td>Y</td>
+<td>.</td>
+<td>Y</td>
+<td>n/a</td>
+<td>RKH</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">SurfaceFractalModel</td>
+<td style="text-align: left;">surface_fractal</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>.</td>
+<td>RKH</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">TeubnerStrey</td>
+<td style="text-align: left;">teubner_strey</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">TriaxialEllipsoidModel</td>
+<td style="text-align: left;">triaxial_ellipsoid</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>.</td>
+<td>RKH</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">TwoLorentzian</td>
+<td style="text-align: left;">two_lorentzian</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>PDB</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">TwoPowerLaw</td>
+<td style="text-align: left;">two_power_law</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>PDB</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">VesicleModel</td>
+<td style="text-align: left;">vesicle</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>PDB</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">BinaryHSModel</td>
+<td style="text-align: left;">binary_hard_sphere</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>*</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>PDB</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Core2ndMomentModel</td>
+<td style="text-align: left;">adsorbed_layer</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>SMK</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">CoreMultiShellModel</td>
+<td style="text-align: left;">core_multi_shell</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Debye</td>
+<td style="text-align: left;">mono_gauss_coil</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>SMK</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">FractalModel</td>
+<td style="text-align: left;">fractal</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>PDB</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">MultiplicationModel</td>
+<td style="text-align: left;"></td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td></td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">OnionExpShellModel</td>
+<td style="text-align: left;"></td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Poly_GaussCoil</td>
+<td style="text-align: left;">poly_gauss_coil</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>SMK</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">PringleModel</td>
+<td style="text-align: left;">pringle</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>PDB</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">RaspBerryModel</td>
+<td style="text-align: left;">raspberry</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>AJJ</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ReflectivityModel</td>
+<td style="text-align: left;"></td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">ReflectivityIIModel</td>
+<td style="text-align: left;"></td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">RPA10Model</td>
+<td style="text-align: left;">rpa [unfinished]</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">SphericalSLDModel</td>
+<td style="text-align: left;"></td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">SquareWellStructure</td>
+<td style="text-align: left;">squarewell</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>n/a</td>
+<td>Y</td>
+<td>.</td>
+<td>Y</td>
+<td>n/a</td>
+<td>RKH</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">UnifiedPowerRg</td>
+<td style="text-align: left;"></td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">sum_p1_p2</td>
+<td style="text-align: left;"></td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">sum_Ap1_1_Ap2</td>
+<td style="text-align: left;"></td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">polynomial5</td>
+<td style="text-align: left;"></td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">sph_bessel_jn</td>
+<td style="text-align: left;"></td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">testmodel</td>
+<td style="text-align: left;"></td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">testmodel_2</td>
+<td style="text-align: left;"></td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+<td>.</td>
+</tr>
+</tbody>
+</table>
 
 -   = code not completely verified against equations in paper. Doc
     equations verified.

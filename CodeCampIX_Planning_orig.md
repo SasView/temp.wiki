@@ -83,25 +83,102 @@ Contact Information {#ContactInformation}
 Participants (current list) {#Participantscurrentlist}
 ---------------------------
 
-  --------------------- ------------- ------------ ------------ ---------------------------------- ----------------------------------------------------------------------------------------------------------------
-  Participant           Affiliation   Arrival      Departure    Hotel                              Notes
-  Paul Butler           NIST          2019-03-23   2019-04-01   Europole booked                    Arrive Geneva (GVA) Sat morning return from GVA Monday noon. Will return for simSAS but NOT staying for Mantid
-  Andrew Jackson        ESS           2019-03-23                AirBnB booked                      Staying for Mantid and simSAS
-  Wojtek Potrzebowski   ESS           2019-03-24   2019-03-31   Europole booked                    coming late on 24th
-  Piotr Rozyczko        ESS           2019-03-24   2019-03-31   Europole booked                    
-  Ricardo Ferraz Leal   ORNL          2019-03-24   2019-04-08   Airbnb                             Staying for Mantid. Traveling to Paris then TGV to Grenoble.
-  Steve King            ISIS          2019-03-24   2019-04-05   Europole to Apr 1, then Le Grand   Arrive BA358 16:00 LYS. Depart 17:35 Fri 5; staying for Mantid but *not* simSAS
-  Richard Heenan        ISIS          2019-03-24   2019-03-31   Europole                           Arrive BA358 16:00 LYS. Depart 17:35 Sun 31
-  Adam Washington       ISIS          2019-03-24   2019-04-05   Europole                           Arrive BA358 16:00 LYS. Depart 17:35 Sun 31
-  Tianfu Li             CARR          2019-03-24   2019-04-06   Europole booked                    awaiting VISA
-  Dongfeng Chen         CARR          2019-03-24   2019-04-06   Europole booked                    awaiting VISA
-  Yun Liu               NIST          2019-03-24   2019-03-28   Europole booked                    
-  Miguel A. Gonzalez    ILL           2019-03-25   2019-03-31   Local                              
-  Ingo Breßler          BAM           2019-03-24   2019-03-30   Europole                           all booked
-  Dirk Honecker         ILL           2019-03-25   2019-03-31   Local                              
-  Dominique Dresen      U. Cologne    2019-03-27   2019-03-31                                      
-  Rachel Ford           Caltech                                 Europole                           
-  --------------------- ------------- ------------ ------------ ---------------------------------- ----------------------------------------------------------------------------------------------------------------
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Participa | Affiliati | Arrival   | Departure | Hotel     | Notes     |
+| nt        | on        |           |           |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Paul      | NIST      | 2019-03-2 | 2019-04-0 | Europole  | Arrive    |
+| Butler    |           | 3         | 1         | booked    | Geneva    |
+|           |           |           |           |           | (GVA) Sat |
+|           |           |           |           |           | morning   |
+|           |           |           |           |           | return    |
+|           |           |           |           |           | from GVA  |
+|           |           |           |           |           | Monday    |
+|           |           |           |           |           | noon.     |
+|           |           |           |           |           | Will      |
+|           |           |           |           |           | return    |
+|           |           |           |           |           | for       |
+|           |           |           |           |           | simSAS    |
+|           |           |           |           |           | but NOT   |
+|           |           |           |           |           | staying   |
+|           |           |           |           |           | for       |
+|           |           |           |           |           | Mantid    |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Andrew    | ESS       | 2019-03-2 |           | AirBnB    | Staying   |
+| Jackson   |           | 3         |           | booked    | for       |
+|           |           |           |           |           | Mantid    |
+|           |           |           |           |           | and       |
+|           |           |           |           |           | simSAS    |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Wojtek    | ESS       | 2019-03-2 | 2019-03-3 | Europole  | coming    |
+| Potrzebow |           | 4         | 1         | booked    | late on   |
+| ski       |           |           |           |           | 24th      |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Piotr     | ESS       | 2019-03-2 | 2019-03-3 | Europole  |           |
+| Rozyczko  |           | 4         | 1         | booked    |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Ricardo   | ORNL      | 2019-03-2 | 2019-04-0 | Airbnb    | Staying   |
+| Ferraz    |           | 4         | 8         |           | for       |
+| Leal      |           |           |           |           | Mantid.   |
+|           |           |           |           |           | Traveling |
+|           |           |           |           |           | to Paris  |
+|           |           |           |           |           | then TGV  |
+|           |           |           |           |           | to        |
+|           |           |           |           |           | Grenoble. |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Steve     | ISIS      | 2019-03-2 | 2019-04-0 | Europole  | Arrive    |
+| King      |           | 4         | 5         | to Apr 1, | BA358     |
+|           |           |           |           | then Le   | 16:00     |
+|           |           |           |           | Grand     | LYS.      |
+|           |           |           |           |           | Depart    |
+|           |           |           |           |           | 17:35 Fri |
+|           |           |           |           |           | 5;        |
+|           |           |           |           |           | staying   |
+|           |           |           |           |           | for       |
+|           |           |           |           |           | Mantid    |
+|           |           |           |           |           | but *not* |
+|           |           |           |           |           | simSAS    |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Richard   | ISIS      | 2019-03-2 | 2019-03-3 | Europole  | Arrive    |
+| Heenan    |           | 4         | 1         |           | BA358     |
+|           |           |           |           |           | 16:00     |
+|           |           |           |           |           | LYS.      |
+|           |           |           |           |           | Depart    |
+|           |           |           |           |           | 17:35 Sun |
+|           |           |           |           |           | 31        |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Adam      | ISIS      | 2019-03-2 | 2019-04-0 | Europole  | Arrive    |
+| Washingto |           | 4         | 5         |           | BA358     |
+| n         |           |           |           |           | 16:00     |
+|           |           |           |           |           | LYS.      |
+|           |           |           |           |           | Depart    |
+|           |           |           |           |           | 17:35 Sun |
+|           |           |           |           |           | 31        |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Tianfu Li | CARR      | 2019-03-2 | 2019-04-0 | Europole  | awaiting  |
+|           |           | 4         | 6         | booked    | VISA      |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Dongfeng  | CARR      | 2019-03-2 | 2019-04-0 | Europole  | awaiting  |
+| Chen      |           | 4         | 6         | booked    | VISA      |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Yun Liu   | NIST      | 2019-03-2 | 2019-03-2 | Europole  |           |
+|           |           | 4         | 8         | booked    |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Miguel A. | ILL       | 2019-03-2 | 2019-03-3 | Local     |           |
+| Gonzalez  |           | 5         | 1         |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Ingo      | BAM       | 2019-03-2 | 2019-03-3 | Europole  | all       |
+| Breßler   |           | 4         | 0         |           | booked    |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Dirk      | ILL       | 2019-03-2 | 2019-03-3 | Local     |           |
+| Honecker  |           | 5         | 1         |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Dominique | U.        | 2019-03-2 | 2019-03-3 |           |           |
+| Dresen    | Cologne   | 7         | 1         |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Rachel    | Caltech   |           |           | Europole  |           |
+| Ford      |           |           |           |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
 
 Meals {#Meals}
 -----

@@ -1,13 +1,28 @@
 KEMM37 Lab 1B - SANS Data Analysis using SasView {#KEMM37Lab1B-SANSDataAnalysisusingSasView}
 ================================================
 
-  **Table of Contents**
-  ---------------------------------------------------------------------------------------------------------------------
-  [5. Fitting SANS data](http://trac.sasview.org/wiki/Tutorials/Swedness/Lab1C#section5){.wiki}
-  [5.1 Background Information](http://trac.sasview.org/wiki/Tutorials/Swedness/Lab1C#section51){.wiki}
-  [5.2 Calculating Scattering Length Density](http://trac.sasview.org/wiki/Tutorials/Swedness/Lab1C#section52){.wiki}
-  [5.3 Fitting the data](http://trac.sasview.org/wiki/Tutorials/Swedness/Lab1C#section53){.wiki}
-  [Resources](http://trac.sasview.org/wiki/Tutorials/Swedness/Lab1C#resources){.wiki}
++-----------------------------------------------------------------------+
+| **Table of Contents**                                                 |
++=======================================================================+
+| [5. Fitting SANS                                                      |
+| data](http://trac.sasview.org/wiki/Tutorials/Swedness/Lab1C#section5) |
+| {.wiki}                                                               |
++-----------------------------------------------------------------------+
+| [5.1 Background                                                       |
+| Information](http://trac.sasview.org/wiki/Tutorials/Swedness/Lab1C#se |
+| ction51){.wiki}                                                       |
++-----------------------------------------------------------------------+
+| [5.2 Calculating Scattering Length                                    |
+| Density](http://trac.sasview.org/wiki/Tutorials/Swedness/Lab1C#sectio |
+| n52){.wiki}                                                           |
++-----------------------------------------------------------------------+
+| [5.3 Fitting the                                                      |
+| data](http://trac.sasview.org/wiki/Tutorials/Swedness/Lab1C#section53 |
+| ){.wiki}                                                              |
++-----------------------------------------------------------------------+
+| [Resources](http://trac.sasview.org/wiki/Tutorials/Swedness/Lab1C#res |
+| ources){.wiki}                                                        |
++-----------------------------------------------------------------------+
 
 [5. Fitting SANS data]{#section5 .wikianchor} {#a5.FittingSANSdata}
 ---------------------------------------------
@@ -39,10 +54,20 @@ in the deep eutectic solvent formed from a 1:2 molar ratio mixture of
 chloride](https://en.wikipedia.org/wiki/Choline_chloride){.ext-link} and
 [[​]{.icon}urea](https://en.wikipedia.org/wiki/Urea){.ext-link}.
 
-  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-  Sodium Dodecyl Sulfate                                                                                                                                                        Choline Chloride                                                                                                                                                                      Urea
-  [![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1C/kemm37_sds.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1C/kemm37_sds.png)   [![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1C/kemm37_choline.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1C/kemm37_choline.png)   [![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1C/kemm37_urea.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1C/kemm37_urea.png)
-  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
++-----------------------+-----------------------+-----------------------+
+| Sodium Dodecyl        | Choline Chloride      | Urea                  |
+| Sulfate               |                       |                       |
++-----------------------+-----------------------+-----------------------+
+| [![](http://trac.sasv | [![](http://trac.sasv | [![](http://trac.sasv |
+| iew.org/raw-attachmen | iew.org/raw-attachmen | iew.org/raw-attachmen |
+| t/wiki/Tutorials/Swed | t/wiki/Tutorials/Swed | t/wiki/Tutorials/Swed |
+| ness/Lab1C/kemm37_sds | ness/Lab1C/kemm37_cho | ness/Lab1C/kemm37_ure |
+| .png)](http://trac.sa | line.png)](http://tra | a.png)](http://trac.s |
+| sview.org/attachment/ | c.sasview.org/attachm | asview.org/attachment |
+| wiki/Tutorials/Swedne | ent/wiki/Tutorials/Sw | /wiki/Tutorials/Swedn |
+| ss/Lab1C/kemm37_sds.p | edness/Lab1C/kemm37_c | ess/Lab1C/kemm37_urea |
+| ng)                   | holine.png)           | .png)                 |
++-----------------------+-----------------------+-----------------------+
 
 ::: {.wikipage style="background: lightblue"}
 [**TASK 11:**]{#task11 .wikianchor} If you haven\'t already done so
@@ -64,16 +89,23 @@ signal from incoherent scattering. There were 7 samples with 0.2 wt%,
 0.5 wt%, 1.0 wt%, 2.0 wt%, 5.0 wt%, 7.5 wt% and 10 wt% of SDS in the DES
 with the filenames corresponding to each sample given below:
 
-  -------------------------------- ------------------------------
-  Surfactant Concentration (wt%)   Data File
-  0.2                              0p2hSDS\_dChCldUrea\_sub.txt
-  0.5                              0p5hSDS\_dChCldUrea\_sub.txt
-  1.0                              1hSDS\_dChCldUrea\_sub.txt
-  2.0                              2hSDS\_dChCldUrea\_sub.txt
-  5.0                              5hSDS\_dChCldUrea\_sub.txt
-  7.5                              7p5hSDS\_dChCldUrea\_sub.txt
-  10.0                             10hSDS\_dChCldUrea\_sub.txt
-  -------------------------------- ------------------------------
++--------------------------------+------------------------------+
+| Surfactant Concentration (wt%) | Data File                    |
++--------------------------------+------------------------------+
+| 0.2                            | 0p2hSDS\_dChCldUrea\_sub.txt |
++--------------------------------+------------------------------+
+| 0.5                            | 0p5hSDS\_dChCldUrea\_sub.txt |
++--------------------------------+------------------------------+
+| 1.0                            | 1hSDS\_dChCldUrea\_sub.txt   |
++--------------------------------+------------------------------+
+| 2.0                            | 2hSDS\_dChCldUrea\_sub.txt   |
++--------------------------------+------------------------------+
+| 5.0                            | 5hSDS\_dChCldUrea\_sub.txt   |
++--------------------------------+------------------------------+
+| 7.5                            | 7p5hSDS\_dChCldUrea\_sub.txt |
++--------------------------------+------------------------------+
+| 10.0                           | 10hSDS\_dChCldUrea\_sub.txt  |
++--------------------------------+------------------------------+
 
 All the data files have been processed to 1D scattering curves with the
 solvent background subtracted to leave only the coherent scattering
@@ -90,21 +122,33 @@ The scattering length density is given by
 
 Scattering lengths of relevant elements:
 
-  **Element**   **Scattering Length (fm)**
-  ------------- ----------------------------
-  C             6.646
-  H             -3.739
-  D             6.671
-  N             9.36
-  O             5.803
-  Cl            9.577
++-------------+----------------------------+
+| **Element** | **Scattering Length (fm)** |
++:============+============================+
+| C           | 6.646                      |
++-------------+----------------------------+
+| H           | -3.739                     |
++-------------+----------------------------+
+| D           | 6.671                      |
++-------------+----------------------------+
+| N           | 9.36                       |
++-------------+----------------------------+
+| O           | 5.803                      |
++-------------+----------------------------+
+| Cl          | 9.577                      |
++-------------+----------------------------+
 
 Physical properties of the DES components:
 
-  **Component**          **Chemical Formula**    **Molecular Volume (Å3)**   **Density (g/cm3)**
-  --------------------- ---------------------- --------------------------- ---------------------
-  d9-Choline Chloride         C5H5D9NOCl                            210.77                  1.17
-  d4-Urea                       CD4N2O                               75.55                  1.41
++-----------------+-----------------+-----------------+-----------------+
+| **Component**   | **Chemical      | **Molecular     | **Density       |
+|                 | Formula**       | Volume (Å3)**   | (g/cm3)**       |
++=================+:===============:+================:+================:+
+| d9-Choline      | C5H5D9NOCl      | 210.77          | 1.17            |
+| Chloride        |                 |                 |                 |
++-----------------+-----------------+-----------------+-----------------+
+| d4-Urea         | CD4N2O          | 75.55           | 1.41            |
++-----------------+-----------------+-----------------+-----------------+
 
 ::: {.wikipage style="background: lightblue"}
 [**TASK 12:**]{#task12 .wikianchor} Calculate the scattering length

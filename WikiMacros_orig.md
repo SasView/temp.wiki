@@ -748,13 +748,25 @@ where
     decorated with an icon (except for `news`) and colored, depending on
     what *urgency* the type represents:
 
-> >   Urgency *(box color)*   type
-> >   ----------------------- ----------------------------------------------------------------------------------
-> >   warn *(red)*            `bug`, `critical`, `error`, `important`, `stop`, `warning`
-> >   highlight *(yellow)*    `help`, `information`, `note`, `question`, `tips`
-> >   elaborate *(blue)*      `bad`, `chat`, `comment`, `discussion`, `good`, `no`, `nok`, `ok`, `talk`, `yes`
-> >   news *(green)*          `news`
-> >   normal *(white)*        `configuration`, `configure`, `details`, `look`, `magnifier`, `tool`
+> > +-----------------------------------+-----------------------------------+
+> > | Urgency *(box color)*             | type                              |
+> > +===================================+===================================+
+> > | warn *(red)*                      | `bug`, `critical`, `error`,       |
+> > |                                   | `important`, `stop`, `warning`    |
+> > +-----------------------------------+-----------------------------------+
+> > | highlight *(yellow)*              | `help`, `information`, `note`,    |
+> > |                                   | `question`, `tips`                |
+> > +-----------------------------------+-----------------------------------+
+> > | elaborate *(blue)*                | `bad`, `chat`, `comment`,         |
+> > |                                   | `discussion`, `good`, `no`,       |
+> > |                                   | `nok`, `ok`, `talk`, `yes`        |
+> > +-----------------------------------+-----------------------------------+
+> > | news *(green)*                    | `news`                            |
+> > +-----------------------------------+-----------------------------------+
+> > | normal *(white)*                  | `configuration`, `configure`,     |
+> > |                                   | `details`, `look`, `magnifier`,   |
+> > |                                   | `tool`                            |
+> > +-----------------------------------+-----------------------------------+
 > >
 > > `type` may be abbreviated as long as the abbreviation is unique for
 > > one of the keywords above.
@@ -860,13 +872,25 @@ where
     decorated with an icon (except for `news`) and colored, depending on
     what *urgency* the type represents:
 
-> >   Urgency *(box color)*   type
-> >   ----------------------- ----------------------------------------------------------------------------------
-> >   warn *(red)*            `bug`, `critical`, `error`, `important`, `stop`, `warning`
-> >   highlight *(yellow)*    `help`, `information`, `note`, `question`, `tips`
-> >   elaborate *(blue)*      `bad`, `chat`, `comment`, `discussion`, `good`, `no`, `nok`, `ok`, `talk`, `yes`
-> >   news *(green)*          `news`
-> >   normal *(white)*        `configuration`, `configure`, `details`, `look`, `magnifier`, `tool`
+> > +-----------------------------------+-----------------------------------+
+> > | Urgency *(box color)*             | type                              |
+> > +===================================+===================================+
+> > | warn *(red)*                      | `bug`, `critical`, `error`,       |
+> > |                                   | `important`, `stop`, `warning`    |
+> > +-----------------------------------+-----------------------------------+
+> > | highlight *(yellow)*              | `help`, `information`, `note`,    |
+> > |                                   | `question`, `tips`                |
+> > +-----------------------------------+-----------------------------------+
+> > | elaborate *(blue)*                | `bad`, `chat`, `comment`,         |
+> > |                                   | `discussion`, `good`, `no`,       |
+> > |                                   | `nok`, `ok`, `talk`, `yes`        |
+> > +-----------------------------------+-----------------------------------+
+> > | news *(green)*                    | `news`                            |
+> > +-----------------------------------+-----------------------------------+
+> > | normal *(white)*                  | `configuration`, `configure`,     |
+> > |                                   | `details`, `look`, `magnifier`,   |
+> > |                                   | `tool`                            |
+> > +-----------------------------------+-----------------------------------+
 > >
 > > `type` may be abbreviated as long as the abbreviation is unique for
 > > one of the keywords above.
@@ -933,13 +957,25 @@ where
     decorated with an icon (except for `news`) and colored, depending on
     what *urgency* the type represents:
 
-> >   Urgency *(box color)*   type
-> >   ----------------------- ----------------------------------------------------------------------------------
-> >   warn *(red)*            `bug`, `critical`, `error`, `important`, `stop`, `warning`
-> >   highlight *(yellow)*    `help`, `information`, `note`, `question`, `tips`
-> >   elaborate *(blue)*      `bad`, `chat`, `comment`, `discussion`, `good`, `no`, `nok`, `ok`, `talk`, `yes`
-> >   news *(green)*          `news`
-> >   normal *(white)*        `configuration`, `configure`, `details`, `look`, `magnifier`, `tool`
+> > +-----------------------------------+-----------------------------------+
+> > | Urgency *(box color)*             | type                              |
+> > +===================================+===================================+
+> > | warn *(red)*                      | `bug`, `critical`, `error`,       |
+> > |                                   | `important`, `stop`, `warning`    |
+> > +-----------------------------------+-----------------------------------+
+> > | highlight *(yellow)*              | `help`, `information`, `note`,    |
+> > |                                   | `question`, `tips`                |
+> > +-----------------------------------+-----------------------------------+
+> > | elaborate *(blue)*                | `bad`, `chat`, `comment`,         |
+> > |                                   | `discussion`, `good`, `no`,       |
+> > |                                   | `nok`, `ok`, `talk`, `yes`        |
+> > +-----------------------------------+-----------------------------------+
+> > | news *(green)*                    | `news`                            |
+> > +-----------------------------------+-----------------------------------+
+> > | normal *(white)*                  | `configuration`, `configure`,     |
+> > |                                   | `details`, `look`, `magnifier`,   |
+> > |                                   | `tool`                            |
+> > +-----------------------------------+-----------------------------------+
 > >
 > > `type` may be abbreviated as long as the abbreviation is unique for
 > > one of the keywords above.

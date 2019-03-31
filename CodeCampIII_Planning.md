@@ -1,19 +1,19 @@
-Dates
+Dates {#Dates}
 -----
 
 The next code camp will be hosted by the ESS in Copenhagen from February
 11 - February 20
 
-Travel and Accommodation
+Travel and Accommodation {#TravelandAccommodation}
 ------------------------
 
-### Hotel Suggestion
+### Hotel Suggestion {#HotelSuggestion}
 
 -   Use ESS-DMSC suggestion
-    [​Hotel\_Kong\_Arthur](http://www.arthurhotels.dk/hotel-kong-arthur/rooms/single/)
+    [[​]{.icon}Hotel\_Kong\_Arthur](http://www.arthurhotels.dk/hotel-kong-arthur/rooms/single/){.ext-link}
 -   Or any other by your own choice
 
-### Getting to Hotel Kong Arthur
+### Getting to Hotel Kong Arthur {#GettingtoHotelKongArthur}
 
 -   When you arrive at Copenhagen Airport, we advise that you do the
     following:
@@ -32,7 +32,7 @@ Travel and Accommodation
     Nørreport station so you simply get on the first metro train that
     arrives.
 
-### Getting to ESS DMSC
+### Getting to ESS DMSC {#GettingtoESSDMSC}
 
 -   The DMSC is located only 11 minutes by bus from traffic nerve center
     Nørreport station.
@@ -42,37 +42,36 @@ Travel and Accommodation
 -   You should get off at bus-stop "Universitetsparken".
 -   From there it's a 2 minutes walk to the DMSC premises at
     Universitetsparken 1, 2100 Copenhagen.
--   You can find a google map of the bus route here:
-    [​Map\_to\_DMSC](https://maps.google.dk/maps?ll=55.6922873,12.5691654&z=15&geocode=FU_yUQMdq6q_ACmdfOJZVlJSRjGYX5fgu3aDVA;FdGrUQMdz9e_AClN6-otBVNSRjHSfBUpp3ex3g&saddr=Universitetsparken+1,+2100+K%C3%B8benhavn+%C3%98&daddr=N%C3%B8rreport&dirflg=r&output=classic&dg=ntvb)
+-   You can find a google map of the bus route here:
+    [[​]{.icon}Map\_to\_DMSC](https://maps.google.dk/maps?ll=55.6922873,12.5691654&z=15&geocode=FU_yUQMdq6q_ACmdfOJZVlJSRjGYX5fgu3aDVA;FdGrUQMdz9e_AClN6-otBVNSRjHSfBUpp3ex3g&saddr=Universitetsparken+1,+2100+København+Ø&daddr=Nørreport&dirflg=r&output=classic&dg=ntvb){.ext-link}
 -   A single bus ticket from the Hotel to DMSC is 24 DKK (app. 3 euros)
 -   Further options can be found at
-    [​Movia](http://www.moviatrafik.dk/dinrejse/Tourist/English-tourist/Pages/English-tourist.aspx)
+    [[​]{.icon}Movia](http://www.moviatrafik.dk/dinrejse/Tourist/English-tourist/Pages/English-tourist.aspx){.ext-link}
     or at
-    [​VisitCopenhagen](http://www.visitcopenhagen.com/copenhagen/transportation/getting-around-copenhagen)
+    [[​]{.icon}VisitCopenhagen](http://www.visitcopenhagen.com/copenhagen/transportation/getting-around-copenhagen){.ext-link}
 
-Contact Information
+Contact Information {#ContactInformation}
 -------------------
 
-+-----------------------------------------------------------------------+
-| -   DMSC filial af European Spallation Source ESS AB, Sverige         |
-| -   Post address: Universitetsparken 5, 2100 København Ø              |
-| -   Visiting address: ESS Copenhagen, Universitetsparken 1, Syd 2     |
-|     sal. 2100 København Ø                                             |
-|                                                                       |
-| <!-- -->                                                              |
-|                                                                       |
-| -   Torben Nieslen                                                    |
-| -   Mobile: +46 72 179 2234                                           |
-|                                                                       |
-| <!-- -->                                                              |
-|                                                                       |
-| -   Thomas Larsen                                                     |
-| -   Administrative Assistance                                         |
-| -   Mobile: +46 72 179 2268                                           |
-| -   Phone: +46 468883268                                              |
-+-----------------------------------------------------------------------+
++-----------------------+-----------------------+-----------------------+
+| -   DMSC filial af    | -   Torben Nieslen    | -   Thomas Larsen     |
+|     European          | -   Mobile: +46 72    | -   Administrative    |
+|     Spallation Source |     179 2234          |     Assistance        |
+|     ESS AB, Sverige   |                       | -   Mobile: +46 72    |
+| -   Post address:     |                       |     179 2268          |
+|     Universitetsparke |                       | -   Phone: +46        |
+| n                     |                       |     468883268         |
+|     5, 2100 København |                       |                       |
+|     Ø                 |                       |                       |
+| -   Visiting address: |                       |                       |
+|     ESS Copenhagen,   |                       |                       |
+|     Universitetsparke |                       |                       |
+| n                     |                       |                       |
+|     1, Syd 2 sal.     |                       |                       |
+|     2100 København Ø  |                       |                       |
++-----------------------+-----------------------+-----------------------+
 
-Confirmed participants
+Confirmed participants {#Confirmedparticipants}
 ----------------------
 
 -   Steve King (ISIS). Arrive 11 Feb - Depart 20 Feb. Staying at the
@@ -99,7 +98,7 @@ Confirmed participants
 -   Torben Nielsen (ESS).
 -   Martin Cramer (KU).
 
-FAQ
+FAQ {#FAQ}
 ---
 
 -   Does the hotel Kong Arthur have wifi in the rooms? Yes

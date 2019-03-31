@@ -44,12 +44,12 @@ The example below should help to explain the syntax.
     -   order: Sort order placement.
 -   **select**: Drop-down select box. Uses a list of values.
     -   label: Descriptive label.
-    -   options: List of values, separated by **\|** (vertical pipe).
+    -   options: List of values, separated by **|** (vertical pipe).
     -   value: Default value (one of the values from options).
     -   order: Sort order placement.
 -   **radio**: Radio buttons. Essentially the same as **select**.
     -   label: Descriptive label.
-    -   options: List of values, separated by **\|** (vertical pipe).
+    -   options: List of values, separated by **|** (vertical pipe).
     -   value: Default value (one of the values from options).
     -   order: Sort order placement.
 -   **textarea**: Multi-line text area.

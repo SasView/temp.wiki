@@ -144,26 +144,87 @@ arrive to the ILL.
 Participants (tentative) {#Participantstentative}
 ------------------------
 
-  ----------------------- ------------- ------------------------------ ------------------------------- ---------------------- ---------------------------------------
-  Participant             Affiliation   Arrival                        Departure                       Hotel                  Car
-  Paul Butler             NIST                                                                         Le Royal               No
-  Dirk Honecker           ILL                                                                                                 
-  Andrew Jackson          ESS           2nd April (SK 617 GVA 18:40)   11th April (SN3592 LYS 18:55)   Royal Hotel            No
-  Wojciech Potrzebowski   ESS           3rd April (GVA 19:30)          11th April (LYS 17:45)          Royal Hotel Grenoble   No
-  Piotr Rozyczko          ESS           3rd April (GVA 19:30)          11th April (LYS 17:45)          Royal Hotel Grenoble   No
-  Ricardo M. F. Leal      ORNL          31 Mars (LYS 10:50)            12 April (LYS 10:40)            Royal Hotel            No
-  Steve King              ISIS          2nd April (LYS 16:50)          11th April (LYS 17:45)          Royal Hotel            Not unless anyone thinks we need one?
-  Richard Heenan          ISIS          2nd April (LYS 16:50)          11th April (LYS 17:45)          Royal Hotel            
-  Adam Washington         ISIS          2nd April (LYS 16:50)          11th April (LYS 17:45)          Royal Hotel            
-  Tim Snow                DLS           2nd April                      11th April                      Le Royal Hotel         No
-  Jeff Krzywon            NIST          3rd April (GVA 07:40)          11th April (GVA 11:45)          Royal Hotel Grenoble   No
-  Wim Bouwman             Delft         3rd April (LYS 13:20)          7th April (LYS 9:55)            Royal Hotel Grenoble   No
-  Miguel A. Gonzalez      ILL                                                                                                 
-  Paul Kienzle            NIST          2 April (GVA 07:40)            12 April (GVA 11:45)            Royal Hotel Grenoble   No
-  Marco Adamo             ILL                                                                                                 
-  Sylvain Prevost         ILL                                                                                                 
-  Claudio Ferrero         ESRF                                                                                                
-  Joachim Kohlbrecher     PSI           4th April                      5th April                       Royal Hotel            
-  Paavo Penttila          ILL                                                                                                 
-  Lionel Porcar           ILL                                                                                                 
-  ----------------------- ------------- ------------------------------ ------------------------------- ---------------------- ---------------------------------------
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Participa | Affiliati | Arrival   | Departure | Hotel     | Car       |
+| nt        | on        |           |           |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Paul      | NIST      |           |           | Le Royal  | No        |
+| Butler    |           |           |           |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Dirk      | ILL       |           |           |           |           |
+| Honecker  |           |           |           |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Andrew    | ESS       | 2nd April | 11th      | Royal     | No        |
+| Jackson   |           | (SK 617   | April     | Hotel     |           |
+|           |           | GVA       | (SN3592   |           |           |
+|           |           | 18:40)    | LYS       |           |           |
+|           |           |           | 18:55)    |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Wojciech  | ESS       | 3rd April | 11th      | Royal     | No        |
+| Potrzebow |           | (GVA      | April     | Hotel     |           |
+| ski       |           | 19:30)    | (LYS      | Grenoble  |           |
+|           |           |           | 17:45)    |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Piotr     | ESS       | 3rd April | 11th      | Royal     | No        |
+| Rozyczko  |           | (GVA      | April     | Hotel     |           |
+|           |           | 19:30)    | (LYS      | Grenoble  |           |
+|           |           |           | 17:45)    |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Ricardo   | ORNL      | 31 Mars   | 12 April  | Royal     | No        |
+| M. F.     |           | (LYS      | (LYS      | Hotel     |           |
+| Leal      |           | 10:50)    | 10:40)    |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Steve     | ISIS      | 2nd April | 11th      | Royal     | Not       |
+| King      |           | (LYS      | April     | Hotel     | unless    |
+|           |           | 16:50)    | (LYS      |           | anyone    |
+|           |           |           | 17:45)    |           | thinks we |
+|           |           |           |           |           | need one? |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Richard   | ISIS      | 2nd April | 11th      | Royal     |           |
+| Heenan    |           | (LYS      | April     | Hotel     |           |
+|           |           | 16:50)    | (LYS      |           |           |
+|           |           |           | 17:45)    |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Adam      | ISIS      | 2nd April | 11th      | Royal     |           |
+| Washingto |           | (LYS      | April     | Hotel     |           |
+| n         |           | 16:50)    | (LYS      |           |           |
+|           |           |           | 17:45)    |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Tim Snow  | DLS       | 2nd April | 11th      | Le Royal  | No        |
+|           |           |           | April     | Hotel     |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Jeff      | NIST      | 3rd April | 11th      | Royal     | No        |
+| Krzywon   |           | (GVA      | April     | Hotel     |           |
+|           |           | 07:40)    | (GVA      | Grenoble  |           |
+|           |           |           | 11:45)    |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Wim       | Delft     | 3rd April | 7th April | Royal     | No        |
+| Bouwman   |           | (LYS      | (LYS      | Hotel     |           |
+|           |           | 13:20)    | 9:55)     | Grenoble  |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Miguel A. | ILL       |           |           |           |           |
+| Gonzalez  |           |           |           |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Paul      | NIST      | 2 April   | 12 April  | Royal     | No        |
+| Kienzle   |           | (GVA      | (GVA      | Hotel     |           |
+|           |           | 07:40)    | 11:45)    | Grenoble  |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Marco     | ILL       |           |           |           |           |
+| Adamo     |           |           |           |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Sylvain   | ILL       |           |           |           |           |
+| Prevost   |           |           |           |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Claudio   | ESRF      |           |           |           |           |
+| Ferrero   |           |           |           |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Joachim   | PSI       | 4th April | 5th April | Royal     |           |
+| Kohlbrech |           |           |           | Hotel     |           |
+| er        |           |           |           |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Paavo     | ILL       |           |           |           |           |
+| Penttila  |           |           |           |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Lionel    | ILL       |           |           |           |           |
+| Porcar    |           |           |           |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+

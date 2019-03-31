@@ -1,72 +1,75 @@
-The Trac Ticket System
+The Trac Ticket System {#TheTracTicketSystem}
 ======================
 
-Table of Contents
+::: {.wiki-toc}
+#### Table of Contents
 
--   [Index](TracGuide)
--   [Installation](TracInstall)
--   [Customization](TracInterfaceCustomization)
--   [Plugins](TracPlugins)
--   [Upgrading](TracUpgrade)
--   [Configuration](TracIni)
--   [Administration](TracAdmin)
--   [Backup](TracBackup)
--   [Logging](TracLogging)
--   [Permissions](TracPermissions)
--   [The Wiki](TracWiki)
--   [Wiki Formatting](WikiFormatting)
--   [Timeline](TracTimeline)
--   [Repository Browser](TracBrowser)
--   [Revision Log](TracRevisionLog)
--   [Changesets](TracChangeset)
--   [Tickets](TracTickets)
--   [Workflow](TracWorkflow)
--   [Roadmap](TracRoadmap)
--   [Ticket Queries](TracQuery)
--   [Batch Modify](TracBatchModify)
--   [Reports](TracReports)
--   [RSS Support](TracRss)
--   [Notification](TracNotification)
+-   [Index](TracGuide){.False}
+-   [Installation](TracInstall){.False}
+-   [Customization](TracInterfaceCustomization){.False}
+-   [Plugins](TracPlugins){.False}
+-   [Upgrading](TracUpgrade){.False}
+-   [Configuration](TracIni){.False}
+-   [Administration](TracAdmin){.False}
+-   [Backup](TracBackup){.False}
+-   [Logging](TracLogging){.False}
+-   [Permissions](TracPermissions){.False}
+-   [The Wiki](TracWiki){.False}
+-   [Wiki Formatting](WikiFormatting){.False}
+-   [Timeline](TracTimeline){.False}
+-   [Repository Browser](TracBrowser){.False}
+-   [Revision Log](TracRevisionLog){.False}
+-   [Changesets](TracChangeset){.False}
+-   [Tickets](TracTickets){.False}
+-   [Workflow](TracWorkflow){.False}
+-   [Roadmap](TracRoadmap){.False}
+-   [Ticket Queries](TracQuery){.False}
+-   [Batch Modify](TracBatchModify){.False}
+-   [Reports](TracReports){.False}
+-   [RSS Support](TracRss){.False}
+-   [Notification](TracNotification){.False}
+:::
 
 The Trac ticket database provides simple but effective tracking of
 issues and bugs within a project.
 
 As the central project management element of Trac, tickets can be used
-for **project tasks** , **feature requests** , **bug reports** ,
-**software support issues** among others.
+for **project tasks**, **feature requests**, **bug reports**, **software
+support issues** among others.
 
-As with the [TracWiki](TracWiki) , this subsystem has been designed with
-the goal of making user contribution and participation as simple as
-possible. It should be as easy as possible to report bugs, ask
+As with the [TracWiki](TracWiki){.wiki}, this subsystem has been
+designed with the goal of making user contribution and participation as
+simple as possible. It should be as easy as possible to report bugs, ask
 questions, suggest improvements and discuss resolutions.
 
 An issue is assigned to a person who must resolve it or reassign the
 ticket to someone else. All tickets can be edited, annotated, assigned,
 prioritized and discussed at any time.
 
-However, some Trac installations may put restrictions in place about who
-can change what. For example, the default installation doesn\'t permit
-to non-authenticated users (\"anonymous\" users) to change anything,
-even to comment on an issue, for obvious spam prevention reasons. Check
-the local contributing policy, which you can usually find on the front
-page [WikiStart](WikiStart) , or contact your local Trac administrator.
+[]{#edit-permissions .wikianchor} However, some Trac installations may
+put restrictions in place about who can change what. For example, the
+default installation doesn\'t permit to non-authenticated users
+(\"anonymous\" users) to change anything, even to comment on an issue,
+for obvious spam prevention reasons. Check the local contributing
+policy, which you can usually find on the front page
+[WikiStart](WikiStart){.wiki}, or contact your local Trac administrator.
 
-Ticket Fields
+Ticket Fields {#TicketFields}
 -------------
 
 A ticket contains the following information attributes:
 
 -   **Reporter** --- The author of the ticket.
 -   **Type** --- The nature of the ticket (for example, defect or
-    enhancement request). See [TicketTypes?](TicketTypes) for more
-    details.
+    enhancement request). See [TicketTypes?](TicketTypes){.missing
+    .wiki} for more details.
 -   **Component** --- The project module or subsystem this ticket
     concerns.
 -   **Version** --- Version of the project that this ticket pertains to.
 -   **Keywords** --- Keywords that a ticket is marked with. Useful for
     searching and report generation.
 -   **Priority** --- The importance of this issue, ranging from
-    *trivial* to *blocker* . A pull-down if different priorities where
+    *trivial* to *blocker*. A pull-down if different priorities where
     defined.
 -   **Milestone** --- When this issue should be resolved at the latest.
     A pull-down menu containing a list of milestones.
@@ -75,15 +78,15 @@ A ticket contains the following information attributes:
 -   **Cc** --- A comma-separated list of other users or E-Mail addresses
     to notify. *Note that this does not imply responsiblity or any other
     policy.*
--   **Resolution** --- Reason for why a ticket was closed. One of fixed,
-    invalid, wontfix, duplicate, worksforme.
--   **Status** --- What is the current status? One of new, assigned,
-    closed, reopened.
+-   **Resolution** --- Reason for why a ticket was closed. One of
+    `fixed`, `invalid`, `wontfix`, `duplicate`, `worksforme`.
+-   **Status** --- What is the current status? One of `new`, `assigned`,
+    `closed`, `reopened`.
 -   **Summary** --- A brief description summarizing the problem or
-    issue. Simple text without [WikiFormatting](WikiFormatting) .
+    issue. Simple text without [WikiFormatting](WikiFormatting){.wiki}.
 -   **Description** --- The body of the ticket. A good description
     should be specific, descriptive and to the point. Accepts
-    [WikiFormatting](WikiFormatting) .
+    [WikiFormatting](WikiFormatting){.wiki}.
 
 **Notes:**
 
@@ -91,27 +94,33 @@ A ticket contains the following information attributes:
     instead provided a *severity* field and different default values for
     the *priority* field. This change was done to simplify the ticket
     model by removing the somewhat blurry distinction between *priority*
-    and *severity* . However, the old model is still available if you
+    and *severity*. However, the old model is still available if you
     prefer it: just add/modify the default values of the *priority* and
-    *severity* , and optionally hide the *type* field by removing all
-    the possible values through [trac-admin](TracAdmin) .
--   the
-    [​type](http://trac.edgewall.org/intertrac/TicketTypes "TicketTypes in Trac project trac")
-    ,
-    [​component](http://trac.edgewall.org/intertrac/TicketComponent "TicketComponent in Trac project trac")
-    , version, priority and severity fields can be managed with
-    [trac-admin](TracAdmin) or with the
-    [​WebAdmin](http://trac.edgewall.org/intertrac/WebAdmin "WebAdmin in Trac project trac")
-    plugin.
--   Description of the builtin *priority* values is available at
-    [​TicketTypes](http://trac.edgewall.org/intertrac/TicketTypes%23Whyistheseverityfieldgone "TicketTypes#Whyistheseverityfieldgone in Trac project trac")
+    *severity*, and optionally hide the *type* field by removing all the
+    possible values through [trac-admin](TracAdmin){.wiki}.
 
-Changing and Commenting Tickets
+<!-- -->
+
+-   the
+    [[​]{.icon}type](http://trac.edgewall.org/intertrac/TicketTypes "TicketTypes in Trac project trac"){.ext-link},
+    [[​]{.icon}component](http://trac.edgewall.org/intertrac/TicketComponent "TicketComponent in Trac project trac"){.ext-link},
+    version, priority and severity fields can be managed with
+    [trac-admin](TracAdmin){.wiki} or with the
+    [[​]{.icon}WebAdmin](http://trac.edgewall.org/intertrac/WebAdmin "WebAdmin in Trac project trac"){.ext-link}
+    plugin.
+
+<!-- -->
+
+-   Description of the builtin *priority* values is available at
+    [[​]{.icon}TicketTypes](http://trac.edgewall.org/intertrac/TicketTypes%23Whyistheseverityfieldgone "TicketTypes#Whyistheseverityfieldgone in Trac project trac"){.ext-link}
+
+Changing and Commenting Tickets {#ChangingandCommentingTickets}
 -------------------------------
 
 With appropriate permissions, as already mentioned
-[above](http://trac.sasview.org/wiki/TracTickets#edit-permissions) , a
-ticket entered into Trac can at any time be modified by **annotating** .
+[above](http://trac.sasview.org/wiki/TracTickets#edit-permissions){.wiki},
+a ticket entered into Trac can at any time be modified by
+**annotating**.
 
 Then, annotations like changes and comments to the ticket are logged as
 a part of the ticket itself. When viewing a ticket, the history of
@@ -119,9 +128,9 @@ changes will appear below the main ticket area.
 
 Comment editing (available since 0.12) is meant to be used to make small
 corrections to comments, like fixing formatting, forgotten
-[WikiFormatting](WikiFormatting) or spelling errors, not major edits.
-For longer edits, you should be adding a new comment instead. Editing a
-comment will not produce a new entry on
+[WikiFormatting](WikiFormatting){.wiki} or spelling errors, not major
+edits. For longer edits, you should be adding a new comment instead.
+Editing a comment will not produce a new entry on
 [timeline](http://trac.sasview.org/timeline) while entering a new
 comment or other changes will do.
 
@@ -130,89 +139,105 @@ changed\" time of the ticket.
 
 **Notes:**
 
--   An important feature is being able to use [TracLinks](TracLinks) and
-    [WikiFormatting](WikiFormatting) in ticket descriptions and
-    comments. Use [TracLinks](TracLinks) to refer to other issues,
-    changesets or files to make your ticket more specific and easier to
-    understand.
--   See [TracNotification](TracNotification) for how to configure email
-    notifications of ticket changes.
--   See [TracWorkflow](TracWorkflow) for information about the state
-    transitions (ticket lifecycle), and how this workflow can be
+-   An important feature is being able to use
+    [TracLinks](TracLinks){.wiki} and
+    [WikiFormatting](WikiFormatting){.wiki} in ticket descriptions and
+    comments. Use [TracLinks](TracLinks){.wiki} to refer to other
+    issues, changesets or files to make your ticket more specific and
+    easier to understand.
+
+<!-- -->
+
+-   See [TracNotification](TracNotification){.wiki} for how to configure
+    email notifications of ticket changes.
+
+<!-- -->
+
+-   See [TracWorkflow](TracWorkflow){.wiki} for information about the
+    state transitions (ticket lifecycle), and how this workflow can be
     customized.
 
-Default Values for Drop-Down Fields
+Default Values for Drop-Down Fields {#DefaultValuesforDrop-DownFields}
 -----------------------------------
 
 The option selected by default for the various drop-down fields can be
-set in [trac.ini](TracIni) , in the \[ticket\] section:
+set in [trac.ini](TracIni){.wiki}, in the `[ticket]` section:
 
--   default\_component: Name of the component selected by default
--   default\_milestone: Name of the default milestone
--   default\_priority: Default priority value
--   default\_severity: Default severity value
--   default\_type: Default ticket type
--   default\_version: Name of the default version
--   default\_owner: Name of the default owner. If set to the text \"\<
+-   `default_component`: Name of the component selected by default
+-   `default_milestone`: Name of the default milestone
+-   `default_priority`: Default priority value
+-   `default_severity`: Default severity value
+-   `default_type`: Default ticket type
+-   `default_version`: Name of the default version
+-   `default_owner`: Name of the default owner. If set to the text \"\<
     default \>\" (the default value), the component owner is used.
 
 If any of these options are omitted, the default value will either be
 the first in the list, or an empty value, depending on whether the field
 in question is required to be set. Some of these can be chosen through
 the
-[​WebAdmin](http://trac.edgewall.org/intertrac/WebAdmin "WebAdmin in Trac project trac")
+[[​]{.icon}WebAdmin](http://trac.edgewall.org/intertrac/WebAdmin "WebAdmin in Trac project trac"){.ext-link}
 plugin in the \"Ticket System\" section (others in the
-[\[ticket\]](http://trac.sasview.org/wiki/TracIni#ticket-section)
-section in trac.ini).
+[\[ticket\]](http://trac.sasview.org/wiki/TracIni#ticket-section){.wiki}
+section in `trac.ini`).
 
-Hiding Fields and Adding Custom Fields
+Hiding Fields and Adding Custom Fields {#HidingFieldsandAddingCustomFields}
 --------------------------------------
 
 Many of the default ticket fields can be hidden from the ticket web
 interface simply by removing all the possible values through
-[trac-admin](TracAdmin) . This of course only applies to drop-down
-fields, such as *type* , *priority* , *severity* , *component* ,
-*version* and *milestone* .
+[trac-admin](TracAdmin){.wiki}. This of course only applies to drop-down
+fields, such as *type*, *priority*, *severity*, *component*, *version*
+and *milestone*.
 
 Trac also lets you add your own custom ticket fields. See
-[TracTicketsCustomFields](TracTicketsCustomFields) for more information.
+[TracTicketsCustomFields](TracTicketsCustomFields){.wiki} for more
+information.
 
-Assign-to as Drop-Down List
+Assign-to as Drop-Down List {#Assign-toasDrop-DownList}
 ---------------------------
 
 If the list of possible ticket owners is finite, you can change the
 *assign-to* ticket field from a text input to a drop-down list. This is
-done by setting the restrict\_owner option of the \[ticket\] section in
-[trac.ini](TracIni) to "true". In that case, Trac will use the list of
-all users who have accessed the project to populate the drop-down field.
+done by setting the `restrict_owner` option of the `[ticket]` section in
+[trac.ini](TracIni){.wiki} to "true". In that case, Trac will use the
+list of all users who have accessed the project to populate the
+drop-down field.
 
 To appear in the dropdown list, a user needs be registered with the
 project, *i.e.* a user session should exist in the database. Such an
 entry is automatically created in the database the first time the user
 submits a change in the project, for example when editing the user\'s
 details in the *Settings* page, or simply by authenticating if the user
-has a login. Also, the user must have TICKET\_MODIFY
-[permissions](TracPermissions) .
+has a login. Also, the user must have `TICKET_MODIFY`
+[permissions](TracPermissions){.wiki}.
 
 **Notes:**
 
--   See [​Populating Assign To Drop
-    Down](http://pacopablo.com/wiki/pacopablo/blog/set-assign-to-drop-down)
+-   See [[​]{.icon}Populating Assign To Drop
+    Down](http://pacopablo.com/wiki/pacopablo/blog/set-assign-to-drop-down){.ext-link}
     on how to add user entries at database level
+
+<!-- -->
+
 -   If you need serious flexibility and aren\'t afraid of a little
     plugin coding of your own, see
-    [​FlexibleAssignTo](http://trac-hacks.org/wiki/FlexibleAssignToPlugin)
+    [[​]{.icon}FlexibleAssignTo](http://trac-hacks.org/wiki/FlexibleAssignToPlugin){.ext-link}
     (disclosure: I\'m the author)
+
+<!-- -->
+
 -   Activating this option may cause some performance degradation, read
-    more about this in the [​Trac
-    performance](http://trac.edgewall.org/intertrac/TracPerformance%23Configuration "TracPerformance#Configuration in Trac project trac")
+    more about this in the [[​]{.icon}Trac
+    performance](http://trac.edgewall.org/intertrac/TracPerformance%23Configuration "TracPerformance#Configuration in Trac project trac"){.ext-link}
     page.
 
-Preset Values for New Tickets
+Preset Values for New Tickets {#PresetValuesforNewTickets}
 -----------------------------
 
 To create a link to the new-ticket form filled with preset values, you
-need to call the /newticket? URL with variable=value separated by &.
+need to call the `/newticket?` URL with `variable=value` separated by
+`&`.
 
 Possible variables are :
 
@@ -230,11 +255,11 @@ Possible variables are :
 -   **cc** --- The list of emails for notifying about the ticket change
 
 Example:
-*\[/newticket?summary=Compile%20Error&version=1.0&component=gui\]*\
+*`[/newticket?summary=Compile%20Error&version=1.0&component=gui]`*\
 
 ------------------------------------------------------------------------
 
-See also: [TracGuide](TracGuide) , [TracWiki](TracWiki) ,
-[TracTicketsCustomFields](TracTicketsCustomFields) ,
-[TracNotification](TracNotification) , [TracReports](TracReports) ,
-[TracQuery](TracQuery)
+See also: [TracGuide](TracGuide){.wiki}, [TracWiki](TracWiki){.wiki},
+[TracTicketsCustomFields](TracTicketsCustomFields){.wiki},
+[TracNotification](TracNotification){.wiki},
+[TracReports](TracReports){.wiki}, [TracQuery](TracQuery){.wiki}

@@ -1,47 +1,58 @@
-Developer Setup for Windows (64-bit)
+Developer Setup for Windows (64-bit) {#DeveloperSetupforWindows64-bit}
 ====================================
 
 Make sure to download 64 bit packages!
 
-Install MS Visual C Redistributable
+Install MS Visual C Redistributable {#InstallMSVisualCRedistributable}
 -----------------------------------
 
 Install MSVC++ for Python from
-[​https://www.microsoft.com/en-us/download/details.aspx?id=44266](https://www.microsoft.com/en-us/download/details.aspx?id=44266)
+[[​]{.icon}https://www.microsoft.com/en-us/download/details.aspx?id=44266](https://www.microsoft.com/en-us/download/details.aspx?id=44266){.ext-link}
 
-Install Anaconda
+Install Anaconda {#InstallAnaconda}
 ----------------
 
 Install Anaconda 64-bit Python 2.7 from
-[​https://www.continuum.io/downloads](https://www.continuum.io/downloads)
+[[​]{.icon}https://www.continuum.io/downloads](https://www.continuum.io/downloads){.ext-link}
 
-Get SasView
+Get SasView {#GetSasView}
 -----------
 
 Install Git from
-[​https://git-scm.com/download/win](https://git-scm.com/download/win)
+[[​]{.icon}https://git-scm.com/download/win](https://git-scm.com/download/win){.ext-link}
 
-git clone https://github.com/SasView/sasview.git git clone
-https://github.com/SasView/sasmodels.git
+``` {.wiki}
+ git clone https://github.com/SasView/sasview.git
+ git clone https://github.com/SasView/sasmodels.git
+```
 
-Install Package Dependencies
+Install Package Dependencies {#InstallPackageDependencies}
 ----------------------------
 
-conda install numpy scipy wxpython matplotlib pil lxml pillow pylint
-pyparsing sphinx reportlab pytest cffi decorator py pip install pyopencl
-xmlrunner unittest-xml-reporting xhtml2pdf html5lib pip install tinycc
+``` {.wiki}
+ conda install numpy scipy wxpython matplotlib pil lxml pillow pylint pyparsing sphinx reportlab pytest cffi decorator py
+ pip install pyopencl xmlrunner unittest-xml-reporting xhtml2pdf html5lib
+ pip install tinycc
+```
 
 The sphinx, bumps and periodictable Anaconda packages are not up to
 date. To install the latest versions, use pip as below:
 
-pip install sphinx==1.3.6 pip install bumps==0.7.5.9 pip install
-periodictable==1.3.0
+``` {.wiki}
+ pip install sphinx==1.3.6
+ pip install bumps==0.7.5.9
+ pip install periodictable==1.3.0
+```
 
 Notes:
 
 -   If attempting to upgrade older versions of bumps and/or
-    periodictable, first *uninstall* any versions already installed. pip
-    uninstall bumps pip uninstall periodictable
+    periodictable, first *uninstall* any versions already installed.
+
+    ``` {.wiki}
+     pip uninstall bumps
+     pip uninstall periodictable
+    ```
 
 You *may* need to issue these commands more than once to ensure that all
 previous versions are cleaned out.
@@ -50,17 +61,22 @@ previous versions are cleaned out.
     docs.
 -   To build the windows installer you also need innosetup and py2exe.
 
-Build SasView
+Build SasView {#BuildSasView}
 -------------
 
-cd sasview python setup.py build
+``` {.wiki}
+ cd sasview
+ python setup.py build
+```
 
-Try the Build!
+Try the Build! {#TrytheBuild}
 --------------
 
-python run.py
+``` {.wiki}
+ python run.py
+```
 
-Building the Help Docs
+Building the Help Docs {#BuildingtheHelpDocs}
 ----------------------
 
 The process for building the help docs has been steadily evolving. The

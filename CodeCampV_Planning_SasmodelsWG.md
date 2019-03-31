@@ -1,14 +1,14 @@
-CodeCampV Working Group Sasmodels
+CodeCampV Working Group Sasmodels {#CodeCampVWorkingGroupSasmodels}
 ---------------------------------
 
-### Team
+### Team {#Team}
 
 -   Wojciech Potrzebowski
 -   Dirk Honecker
 -   Richard Heenan
 -   Mathieu Doucet
 
-Tickets
+Tickets {#Tickets}
 -------
 
 [\#548](http://trac.sasview.org/ticket/548)
@@ -21,8 +21,8 @@ Dirk: SasFit models (magnetism)
 [\#288](http://trac.sasview.org/ticket/288)
 [\#665](http://trac.sasview.org/ticket/665)
 
-Richard: link here:
-[http://trac.sasview.org/wiki/CodeCampVWorkingGroups/Richard](CodeCampVWorkingGroups_Richard)
+Richard: link
+here:[http://trac.sasview.org/wiki/CodeCampVWorkingGroups/Richard](CodeCampVWorkingGroups_Richard)
 
 [\#675](http://trac.sasview.org/ticket/675) - intend to try it as a
 custom model

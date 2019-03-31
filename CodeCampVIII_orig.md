@@ -8,16 +8,128 @@ The following are initial proposed work areas. The participants are a
 suggestion and you should look at the work and decided where your
 talents are best employed.
 
-  Topic                       Owner      Participants                                Relevant Tickets etc
-  --------------------------- ---------- ------------------------------------------- -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-  Sasview 5.0 / QtGUI         Piotr      Piotr, Adam?, Wojciech, Tim, Laura, Ingo?   
-  Beta Approximation          Torin      Torin, Richard, Grethe                      [Beta Approximation Project Tickets](http://trac.sasview.org/query?status=accepted&status=assigned&status=new&status=reopened&workpackage=Beta+Approximation+Project&group=workpackage&col=id&col=summary&col=status&col=type&col=priority&col=milestone&report=12&order=milestone)
-  User Meeting Planning       Wojciech   Wojciech, Paul, Andrew                      
-  Tutorials & Documentation   Steve      Steve, Grethe                               [Documentation Tickets](http://trac.sasview.org/query?status=accepted&status=assigned&status=new&status=reopened&workpackage=SasView+Documentation&group=workpackage&col=id&col=summary&col=status&col=type&col=priority&col=milestone&report=12&order=milestone)
-  Sasmodels Marketplace       Tim        Tim, Wojciech, Paul                         [Marketplace Tickets](http://trac.sasview.org/query?status=accepted&status=assigned&status=new&status=reopened&workpackage=SasModels+Marketplace&group=workpackage&col=id&col=summary&col=status&col=type&col=priority&col=milestone&report=12&order=milestone)
-  Admin/Management/Planning   Paul       Paul, Andrew                                [Admin Tickets](http://trac.sasview.org/query?status=accepted&status=assigned&status=new&status=reopened&workpackage=SasView+Admin&group=workpackage&col=id&col=summary&col=status&col=type&col=priority&col=milestone&report=12&order=milestone)
-  4.2 release                 Andrew     Andrew, Paul, Wojciech                      [\#1143](http://trac.sasview.org/ticket/1143 "task: Validate new orientation distribution (assigned)"){.assigned .ticket}, [\#1146](http://trac.sasview.org/ticket/1146 "task: Need to add Release notes for 4.2 (closed: fixed)"){.closed .ticket}, [\#1145](http://trac.sasview.org/ticket/1145 "task: Update models in model marketplace to 4.2 when 4.2 is released. (closed: fixed)"){.closed .ticket}
-  Paper                       Paul       Paul, Andrew, Steve, Richard etc etc        
++-----------------+-----------------+-----------------+-----------------+
+| Topic           | Owner           | Participants    | Relevant        |
+|                 |                 |                 | Tickets etc     |
++=================+=================+=================+=================+
+| Sasview 5.0 /   | Piotr           | Piotr, Adam?,   |                 |
+| QtGUI           |                 | Wojciech, Tim,  |                 |
+|                 |                 | Laura, Ingo?    |                 |
++-----------------+-----------------+-----------------+-----------------+
+| Beta            | Torin           | Torin, Richard, | [Beta           |
+| Approximation   |                 | Grethe          | Approximation   |
+|                 |                 |                 | Project         |
+|                 |                 |                 | Tickets](http:/ |
+|                 |                 |                 | /trac.sasview.o |
+|                 |                 |                 | rg/query?status |
+|                 |                 |                 | =accepted&statu |
+|                 |                 |                 | s=assigned&stat |
+|                 |                 |                 | us=new&status=r |
+|                 |                 |                 | eopened&workpac |
+|                 |                 |                 | kage=Beta+Appro |
+|                 |                 |                 | ximation+Projec |
+|                 |                 |                 | t&group=workpac |
+|                 |                 |                 | kage&col=id&col |
+|                 |                 |                 | =summary&col=st |
+|                 |                 |                 | atus&col=type&c |
+|                 |                 |                 | ol=priority&col |
+|                 |                 |                 | =milestone&repo |
+|                 |                 |                 | rt=12&order=mil |
+|                 |                 |                 | estone)         |
++-----------------+-----------------+-----------------+-----------------+
+| User Meeting    | Wojciech        | Wojciech, Paul, |                 |
+| Planning        |                 | Andrew          |                 |
++-----------------+-----------------+-----------------+-----------------+
+| Tutorials &     | Steve           | Steve, Grethe   | [Documentation  |
+| Documentation   |                 |                 | Tickets](http:/ |
+|                 |                 |                 | /trac.sasview.o |
+|                 |                 |                 | rg/query?status |
+|                 |                 |                 | =accepted&statu |
+|                 |                 |                 | s=assigned&stat |
+|                 |                 |                 | us=new&status=r |
+|                 |                 |                 | eopened&workpac |
+|                 |                 |                 | kage=SasView+Do |
+|                 |                 |                 | cumentation&gro |
+|                 |                 |                 | up=workpackage& |
+|                 |                 |                 | col=id&col=summ |
+|                 |                 |                 | ary&col=status& |
+|                 |                 |                 | col=type&col=pr |
+|                 |                 |                 | iority&col=mile |
+|                 |                 |                 | stone&report=12 |
+|                 |                 |                 | &order=mileston |
+|                 |                 |                 | e)              |
++-----------------+-----------------+-----------------+-----------------+
+| Sasmodels       | Tim             | Tim, Wojciech,  | [Marketplace    |
+| Marketplace     |                 | Paul            | Tickets](http:/ |
+|                 |                 |                 | /trac.sasview.o |
+|                 |                 |                 | rg/query?status |
+|                 |                 |                 | =accepted&statu |
+|                 |                 |                 | s=assigned&stat |
+|                 |                 |                 | us=new&status=r |
+|                 |                 |                 | eopened&workpac |
+|                 |                 |                 | kage=SasModels+ |
+|                 |                 |                 | Marketplace&gro |
+|                 |                 |                 | up=workpackage& |
+|                 |                 |                 | col=id&col=summ |
+|                 |                 |                 | ary&col=status& |
+|                 |                 |                 | col=type&col=pr |
+|                 |                 |                 | iority&col=mile |
+|                 |                 |                 | stone&report=12 |
+|                 |                 |                 | &order=mileston |
+|                 |                 |                 | e)              |
++-----------------+-----------------+-----------------+-----------------+
+| Admin/Managemen | Paul            | Paul, Andrew    | [Admin          |
+| t/Planning      |                 |                 | Tickets](http:/ |
+|                 |                 |                 | /trac.sasview.o |
+|                 |                 |                 | rg/query?status |
+|                 |                 |                 | =accepted&statu |
+|                 |                 |                 | s=assigned&stat |
+|                 |                 |                 | us=new&status=r |
+|                 |                 |                 | eopened&workpac |
+|                 |                 |                 | kage=SasView+Ad |
+|                 |                 |                 | min&group=workp |
+|                 |                 |                 | ackage&col=id&c |
+|                 |                 |                 | ol=summary&col= |
+|                 |                 |                 | status&col=type |
+|                 |                 |                 | &col=priority&c |
+|                 |                 |                 | ol=milestone&re |
+|                 |                 |                 | port=12&order=m |
+|                 |                 |                 | ilestone)       |
++-----------------+-----------------+-----------------+-----------------+
+| 4.2 release     | Andrew          | Andrew, Paul,   | [\#1143](http:/ |
+|                 |                 | Wojciech        | /trac.sasview.o |
+|                 |                 |                 | rg/ticket/1143  |
+|                 |                 |                 | "task: Validate |
+|                 |                 |                 |  new orientatio |
+|                 |                 |                 | n distribution  |
+|                 |                 |                 | (assigned)"){.a |
+|                 |                 |                 | ssigned         |
+|                 |                 |                 | .ticket},       |
+|                 |                 |                 | [\#1146](http:/ |
+|                 |                 |                 | /trac.sasview.o |
+|                 |                 |                 | rg/ticket/1146  |
+|                 |                 |                 | "task: Need to  |
+|                 |                 |                 | add Release not |
+|                 |                 |                 | es for 4.2 (clo |
+|                 |                 |                 | sed: fixed)"){. |
+|                 |                 |                 | closed          |
+|                 |                 |                 | .ticket},       |
+|                 |                 |                 | [\#1145](http:/ |
+|                 |                 |                 | /trac.sasview.o |
+|                 |                 |                 | rg/ticket/1145  |
+|                 |                 |                 | "task: Update m |
+|                 |                 |                 | odels in model  |
+|                 |                 |                 | marketplace to  |
+|                 |                 |                 | 4.2 when 4.2 is |
+|                 |                 |                 |  released. (clo |
+|                 |                 |                 | sed: fixed)"){. |
+|                 |                 |                 | closed          |
+|                 |                 |                 | .ticket}        |
++-----------------+-----------------+-----------------+-----------------+
+| Paper           | Paul            | Paul, Andrew,   |                 |
+|                 |                 | Steve, Richard  |                 |
+|                 |                 | etc etc         |                 |
++-----------------+-----------------+-----------------+-----------------+
 
 Developer Tools Links {#DeveloperToolsLinks}
 ---------------------
@@ -281,21 +393,61 @@ Contact Information {#ContactInformation}
 Participants (current list) {#Participantscurrentlist}
 ---------------------------
 
-  --------------------- -------------------------------------------------- ------------ ------------ ------- -----------------------------------------------------------------
-  Participant           Affiliation                                        Arrival      Departure    Hotel   Notes
-  Paul Butler           NIST                                               2018-09-01   2018-09-10   Ideon   all booked
-  Grethe Jensen         NIST                                               2018-09-02   2018-09-7    Ideon   plan to arrive late Sunday night and leave at end of day Friday
-  Andrew Jackson        ESS                                                                                  
-  Piotr Rozyczko        ESS                                                2018-09-03   2018-09-09   N/A     
-  Wojtek Potrzebowski   ESS                                                2018-09-03   2018-09-09   N/A     
-  Steve King            ISIS                                               2018-09-02   2018-09-09   Ideon   Flights booked
-  Richard Heenan        ISIS                                               2018-09-02   2018-09-09   Ideon   Flights booked
-  Torin Cooper-Bennun   ISIS                                               2018-09-02   2018-09-09   Ideon   Flights booked
-  Tim Snow              Diamond                                            2018-09-02   2018-09-09   Ideon   Travel finalized
-  Laura Forster         Diamond                                            2018-09-02   2018-09-09   Ideon   Travel finalized
-  Ingo Breßler          Bundesanstalt für Materialforschung und -prüfung   2018-09-02   2018-09-09   Ideon   Flights booked
-  Adan Washington       ISIS                                               2018-09-02   2018-09-09           will try to join remotely
-  --------------------- -------------------------------------------------- ------------ ------------ ------- -----------------------------------------------------------------
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Participa | Affiliati | Arrival   | Departure | Hotel     | Notes     |
+| nt        | on        |           |           |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Paul      | NIST      | 2018-09-0 | 2018-09-1 | Ideon     | all       |
+| Butler    |           | 1         | 0         |           | booked    |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Grethe    | NIST      | 2018-09-0 | 2018-09-7 | Ideon     | plan to   |
+| Jensen    |           | 2         |           |           | arrive    |
+|           |           |           |           |           | late      |
+|           |           |           |           |           | Sunday    |
+|           |           |           |           |           | night and |
+|           |           |           |           |           | leave at  |
+|           |           |           |           |           | end of    |
+|           |           |           |           |           | day       |
+|           |           |           |           |           | Friday    |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Andrew    | ESS       |           |           |           |           |
+| Jackson   |           |           |           |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Piotr     | ESS       | 2018-09-0 | 2018-09-0 | N/A       |           |
+| Rozyczko  |           | 3         | 9         |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Wojtek    | ESS       | 2018-09-0 | 2018-09-0 | N/A       |           |
+| Potrzebow |           | 3         | 9         |           |           |
+| ski       |           |           |           |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Steve     | ISIS      | 2018-09-0 | 2018-09-0 | Ideon     | Flights   |
+| King      |           | 2         | 9         |           | booked    |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Richard   | ISIS      | 2018-09-0 | 2018-09-0 | Ideon     | Flights   |
+| Heenan    |           | 2         | 9         |           | booked    |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Torin     | ISIS      | 2018-09-0 | 2018-09-0 | Ideon     | Flights   |
+| Cooper-Be |           | 2         | 9         |           | booked    |
+| nnun      |           |           |           |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Tim Snow  | Diamond   | 2018-09-0 | 2018-09-0 | Ideon     | Travel    |
+|           |           | 2         | 9         |           | finalized |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Laura     | Diamond   | 2018-09-0 | 2018-09-0 | Ideon     | Travel    |
+| Forster   |           | 2         | 9         |           | finalized |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Ingo      | Bundesans | 2018-09-0 | 2018-09-0 | Ideon     | Flights   |
+| Breßler   | talt      | 2         | 9         |           | booked    |
+|           | für       |           |           |           |           |
+|           | Materialf |           |           |           |           |
+|           | orschung  |           |           |           |           |
+|           | und       |           |           |           |           |
+|           | -prüfung  |           |           |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Adan      | ISIS      | 2018-09-0 | 2018-09-0 |           | will try  |
+| Washingto |           | 2         | 9         |           | to join   |
+| n         |           |           |           |           | remotely  |
++-----------+-----------+-----------+-----------+-----------+-----------+
 
 photos
 ------

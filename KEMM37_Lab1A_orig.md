@@ -1,15 +1,33 @@
 Exercise 9 - SANS Data Analysis using SasView {#Exercise9-SANSDataAnalysisusingSasView}
 =============================================
 
-  **Table of Contents**
-  ----------------------------------------------------------------------------------------------
-  [Introduction](http://trac.sasview.org/wiki/KEMM37/Lab1A#intro){.wiki}
-  [1. Familiarisation with SasView](http://trac.sasview.org/wiki/KEMM37/Lab1A#section1){.wiki}
-  [2. Exploring geometrical models](http://trac.sasview.org/wiki/KEMM37/Lab1A#section2){.wiki}
-  [2.1 Spheres](http://trac.sasview.org/wiki/KEMM37/Lab1A#section21){.wiki}
-  [2.2 Cylinders](http://trac.sasview.org/wiki/KEMM37/Lab1A#section22){.wiki}
-  [2.3 Polydispersity](http://trac.sasview.org/wiki/KEMM37/Lab1A#section23){.wiki}
-  [2.4 Resolution](http://trac.sasview.org/wiki/KEMM37/Lab1A#section24){.wiki}
++-----------------------------------------------------------------------+
+| **Table of Contents**                                                 |
++=======================================================================+
+| [Introduction](http://trac.sasview.org/wiki/KEMM37/Lab1A#intro){.wiki |
+| }                                                                     |
++-----------------------------------------------------------------------+
+| [1. Familiarisation with                                              |
+| SasView](http://trac.sasview.org/wiki/KEMM37/Lab1A#section1){.wiki}   |
++-----------------------------------------------------------------------+
+| [2. Exploring geometrical                                             |
+| models](http://trac.sasview.org/wiki/KEMM37/Lab1A#section2){.wiki}    |
++-----------------------------------------------------------------------+
+| [2.1                                                                  |
+| Spheres](http://trac.sasview.org/wiki/KEMM37/Lab1A#section21){.wiki}  |
++-----------------------------------------------------------------------+
+| [2.2                                                                  |
+| Cylinders](http://trac.sasview.org/wiki/KEMM37/Lab1A#section22){.wiki |
+| }                                                                     |
++-----------------------------------------------------------------------+
+| [2.3                                                                  |
+| Polydispersity](http://trac.sasview.org/wiki/KEMM37/Lab1A#section23){ |
+| .wiki}                                                                |
++-----------------------------------------------------------------------+
+| [2.4                                                                  |
+| Resolution](http://trac.sasview.org/wiki/KEMM37/Lab1A#section24){.wik |
+| i}                                                                    |
++-----------------------------------------------------------------------+
 
 [Introduction]{#intro .wikianchor} {#Introduction}
 ----------------------------------
@@ -48,10 +66,16 @@ here:
 open and look something like the images below.
 :::
 
-  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-  [![](http://trac.sasview.org/raw-attachment/wiki/KEMM37/Lab1A/kemm37_sasviewmac.png){width="500px"}](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1A/kemm37_sasviewmac.png)   [![](http://trac.sasview.org/raw-attachment/wiki/KEMM37/Lab1A/kemm37_sasviewwin.png){width="500px"}](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1A/kemm37_sasviewwin.png)
-  SasView 4.1.2 on Mac OS                                                                                                                                                            SasView 4.1.2 on Windows 10
-  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
++-----------------------------------+-----------------------------------+
+| [![](http://trac.sasview.org/raw- | [![](http://trac.sasview.org/raw- |
+| attachment/wiki/KEMM37/Lab1A/kemm | attachment/wiki/KEMM37/Lab1A/kemm |
+| 37_sasviewmac.png){width="500px"} | 37_sasviewwin.png){width="500px"} |
+| ](http://trac.sasview.org/attachm | ](http://trac.sasview.org/attachm |
+| ent/wiki/KEMM37/Lab1A/kemm37_sasv | ent/wiki/KEMM37/Lab1A/kemm37_sasv |
+| iewmac.png)                       | iewwin.png)                       |
++-----------------------------------+-----------------------------------+
+| SasView 4.1.2 on Mac OS           | SasView 4.1.2 on Windows 10       |
++-----------------------------------+-----------------------------------+
 
 The SasView user interface contains 4 main areas:
 

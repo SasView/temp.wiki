@@ -1,21 +1,56 @@
 Exercise 9 - SANS Data Analysis using SasView {#Exercise9-SANSDataAnalysisusingSasView}
 =============================================
 
-  **Table of Contents**
-  -------------------------------------------------------------------------------------------------------------
-  [Introduction](http://trac.sasview.org/wiki/Tutorials/KU/SAS#intro){.wiki}
-  [1. Familiarisation with SasView](http://trac.sasview.org/wiki/Tutorials/KU/SAS#section1){.wiki}
-  [2. Exploring geometrical models](http://trac.sasview.org/wiki/Tutorials/KU/SAS#section2){.wiki}
-  [2.1 Spheres](http://trac.sasview.org/wiki/Tutorials/KU/SAS#section21){.wiki}
-  [2.2 Cylinders](http://trac.sasview.org/wiki/Tutorials/KU/SAS#section22){.wiki}
-  [2.3 Polydispersity](http://trac.sasview.org/wiki/Tutorials/KU/SAS#section23){.wiki}
-  [2.4 Resolution](http://trac.sasview.org/wiki/Tutorials/KU/SAS#section24){.wiki}
-  [3. Fitting SANS data](http://trac.sasview.org/wiki/Tutorials/KU/SAS#section3){.wiki}
-  [3.1 Background Information](http://trac.sasview.org/wiki/Tutorials/KU/SAS#section31){.wiki}
-  [3.2 Calculating Scattering Length Density](http://trac.sasview.org/wiki/Tutorials/KU/SAS#section32){.wiki}
-  [3.3 Loading and Plotting the data](http://trac.sasview.org/wiki/Tutorials/KU/SAS#section33){.wiki}
-  [3.4 Fitting the data](http://trac.sasview.org/wiki/Tutorials/KU/SAS#section34){.wiki}
-  [Resources](http://trac.sasview.org/wiki/Tutorials/KU/SAS#resources){.wiki}
++-----------------------------------------------------------------------+
+| **Table of Contents**                                                 |
++=======================================================================+
+| [Introduction](http://trac.sasview.org/wiki/Tutorials/KU/SAS#intro){. |
+| wiki}                                                                 |
++-----------------------------------------------------------------------+
+| [1. Familiarisation with                                              |
+| SasView](http://trac.sasview.org/wiki/Tutorials/KU/SAS#section1){.wik |
+| i}                                                                    |
++-----------------------------------------------------------------------+
+| [2. Exploring geometrical                                             |
+| models](http://trac.sasview.org/wiki/Tutorials/KU/SAS#section2){.wiki |
+| }                                                                     |
++-----------------------------------------------------------------------+
+| [2.1                                                                  |
+| Spheres](http://trac.sasview.org/wiki/Tutorials/KU/SAS#section21){.wi |
+| ki}                                                                   |
++-----------------------------------------------------------------------+
+| [2.2                                                                  |
+| Cylinders](http://trac.sasview.org/wiki/Tutorials/KU/SAS#section22){. |
+| wiki}                                                                 |
++-----------------------------------------------------------------------+
+| [2.3                                                                  |
+| Polydispersity](http://trac.sasview.org/wiki/Tutorials/KU/SAS#section |
+| 23){.wiki}                                                            |
++-----------------------------------------------------------------------+
+| [2.4                                                                  |
+| Resolution](http://trac.sasview.org/wiki/Tutorials/KU/SAS#section24){ |
+| .wiki}                                                                |
++-----------------------------------------------------------------------+
+| [3. Fitting SANS                                                      |
+| data](http://trac.sasview.org/wiki/Tutorials/KU/SAS#section3){.wiki}  |
++-----------------------------------------------------------------------+
+| [3.1 Background                                                       |
+| Information](http://trac.sasview.org/wiki/Tutorials/KU/SAS#section31) |
+| {.wiki}                                                               |
++-----------------------------------------------------------------------+
+| [3.2 Calculating Scattering Length                                    |
+| Density](http://trac.sasview.org/wiki/Tutorials/KU/SAS#section32){.wi |
+| ki}                                                                   |
++-----------------------------------------------------------------------+
+| [3.3 Loading and Plotting the                                         |
+| data](http://trac.sasview.org/wiki/Tutorials/KU/SAS#section33){.wiki} |
++-----------------------------------------------------------------------+
+| [3.4 Fitting the                                                      |
+| data](http://trac.sasview.org/wiki/Tutorials/KU/SAS#section34){.wiki} |
++-----------------------------------------------------------------------+
+| [Resources](http://trac.sasview.org/wiki/Tutorials/KU/SAS#resources){ |
+| .wiki}                                                                |
++-----------------------------------------------------------------------+
 
 [Introduction]{#intro .wikianchor} {#Introduction}
 ----------------------------------
@@ -53,10 +88,16 @@ here:
 open and look something like the images below.
 :::
 
-  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-  [![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/kemm37_sasviewmac.png){width="500px"}](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_sasviewmac.png)   [![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/kemm37_sasviewwin.png){width="500px"}](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_sasviewwin.png)
-  SasView 4.1.2 on Mac OS                                                                                                                                                                    SasView 4.1.2 on Windows 10
-  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
++-----------------------------------+-----------------------------------+
+| [![](http://trac.sasview.org/raw- | [![](http://trac.sasview.org/raw- |
+| attachment/wiki/Tutorials/KU/SAS/ | attachment/wiki/Tutorials/KU/SAS/ |
+| kemm37_sasviewmac.png){width="500 | kemm37_sasviewwin.png){width="500 |
+| px"}](http://trac.sasview.org/att | px"}](http://trac.sasview.org/att |
+| achment/wiki/Tutorials/KU/SAS/kem | achment/wiki/Tutorials/KU/SAS/kem |
+| m37_sasviewmac.png)               | m37_sasviewwin.png)               |
++-----------------------------------+-----------------------------------+
+| SasView 4.1.2 on Mac OS           | SasView 4.1.2 on Windows 10       |
++-----------------------------------+-----------------------------------+
 
 The SasView user interface contains 4 main areas:
 
@@ -274,10 +315,19 @@ in the deep eutectic solvent formed from a 1:2 molar ratio mixture of
 chloride](https://en.wikipedia.org/wiki/Choline_chloride){.ext-link} and
 [[​]{.icon}urea](https://en.wikipedia.org/wiki/Urea){.ext-link}.
 
-  ------------------------------------------------------------------------------------------------------------------------------------------------------------- --------------------------------------------------------------------------------------------------------------------------------------------------------------------- ---------------------------------------------------------------------------------------------------------------------------------------------------------------
-  Sodium Dodecyl Sulfate                                                                                                                                        Choline Chloride                                                                                                                                                      Urea
-  [![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/kemm37_sds.png)](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_sds.png)   [![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/kemm37_choline.png)](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_choline.png)   [![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/kemm37_urea.png)](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_urea.png)
-  ------------------------------------------------------------------------------------------------------------------------------------------------------------- --------------------------------------------------------------------------------------------------------------------------------------------------------------------- ---------------------------------------------------------------------------------------------------------------------------------------------------------------
++-----------------------+-----------------------+-----------------------+
+| Sodium Dodecyl        | Choline Chloride      | Urea                  |
+| Sulfate               |                       |                       |
++-----------------------+-----------------------+-----------------------+
+| [![](http://trac.sasv | [![](http://trac.sasv | [![](http://trac.sasv |
+| iew.org/raw-attachmen | iew.org/raw-attachmen | iew.org/raw-attachmen |
+| t/wiki/Tutorials/KU/S | t/wiki/Tutorials/KU/S | t/wiki/Tutorials/KU/S |
+| AS/kemm37_sds.png)](h | AS/kemm37_choline.png | AS/kemm37_urea.png)]( |
+| ttp://trac.sasview.or | )](http://trac.sasvie | http://trac.sasview.o |
+| g/attachment/wiki/Tut | w.org/attachment/wiki | rg/attachment/wiki/Tu |
+| orials/KU/SAS/kemm37_ | /Tutorials/KU/SAS/kem | torials/KU/SAS/kemm37 |
+| sds.png)              | m37_choline.png)      | _urea.png)            |
++-----------------------+-----------------------+-----------------------+
 
 ::: {.wikipage style="background: lightblue"}
 [**TASK 11:**]{#task11 .wikianchor} Download the SANS data :
@@ -298,16 +348,23 @@ signal from incoherent scattering. There were 7 samples with 0.2 wt%,
 0.5 wt%, 1.0 wt%, 2.0 wt%, 5.0 wt%, 7.5 wt% and 10 wt% of SDS in the DES
 with the filenames corresponding to each sample given below:
 
-  -------------------------------- ------------------------------
-  Surfactant Concentration (wt%)   Data File
-  0.2                              0p2hSDS\_dChCldUrea\_sub.txt
-  0.5                              0p5hSDS\_dChCldUrea\_sub.txt
-  1.0                              1hSDS\_dChCldUrea\_sub.txt
-  2.0                              2hSDS\_dChCldUrea\_sub.txt
-  5.0                              5hSDS\_dChCldUrea\_sub.txt
-  7.5                              7p5hSDS\_dChCldUrea\_sub.txt
-  10.0                             10hSDS\_dChCldUrea\_sub.txt
-  -------------------------------- ------------------------------
++--------------------------------+------------------------------+
+| Surfactant Concentration (wt%) | Data File                    |
++--------------------------------+------------------------------+
+| 0.2                            | 0p2hSDS\_dChCldUrea\_sub.txt |
++--------------------------------+------------------------------+
+| 0.5                            | 0p5hSDS\_dChCldUrea\_sub.txt |
++--------------------------------+------------------------------+
+| 1.0                            | 1hSDS\_dChCldUrea\_sub.txt   |
++--------------------------------+------------------------------+
+| 2.0                            | 2hSDS\_dChCldUrea\_sub.txt   |
++--------------------------------+------------------------------+
+| 5.0                            | 5hSDS\_dChCldUrea\_sub.txt   |
++--------------------------------+------------------------------+
+| 7.5                            | 7p5hSDS\_dChCldUrea\_sub.txt |
++--------------------------------+------------------------------+
+| 10.0                           | 10hSDS\_dChCldUrea\_sub.txt  |
++--------------------------------+------------------------------+
 
 All the data files have been processed to 1D scattering curves with the
 solvent background subtracted to leave only the coherent scattering
@@ -324,21 +381,33 @@ The scattering length density is given by
 
 Scattering lengths of relevant elements:
 
-  **Element**   **Scattering Length (fm)**
-  ------------- ----------------------------
-  C             6.646
-  H             -3.739
-  D             6.671
-  N             9.36
-  O             5.803
-  Cl            9.577
++-------------+----------------------------+
+| **Element** | **Scattering Length (fm)** |
++:============+============================+
+| C           | 6.646                      |
++-------------+----------------------------+
+| H           | -3.739                     |
++-------------+----------------------------+
+| D           | 6.671                      |
++-------------+----------------------------+
+| N           | 9.36                       |
++-------------+----------------------------+
+| O           | 5.803                      |
++-------------+----------------------------+
+| Cl          | 9.577                      |
++-------------+----------------------------+
 
 Physical properties of the DES components:
 
-  **Component**          **Chemical Formula**    **Molecular Volume (Å3)**   **Density (g/cm3)**
-  --------------------- ---------------------- --------------------------- ---------------------
-  d9-Choline Chloride         C5H5D9NOCl                            210.77                  1.17
-  d4-Urea                       CD4N2O                               75.55                  1.41
++-----------------+-----------------+-----------------+-----------------+
+| **Component**   | **Chemical      | **Molecular     | **Density       |
+|                 | Formula**       | Volume (Å3)**   | (g/cm3)**       |
++=================+:===============:+================:+================:+
+| d9-Choline      | C5H5D9NOCl      | 210.77          | 1.17            |
+| Chloride        |                 |                 |                 |
++-----------------+-----------------+-----------------+-----------------+
+| d4-Urea         | CD4N2O          | 75.55           | 1.41            |
++-----------------+-----------------+-----------------+-----------------+
 
 ::: {.wikipage style="background: lightblue"}
 [**TASK 12:**]{#task12 .wikianchor} Calculate the scattering length

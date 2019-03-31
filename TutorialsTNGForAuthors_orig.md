@@ -147,24 +147,78 @@ Tutorials & Authors {#TutorialsAuthors}
 The following table lists required and requested tutorials, their
 authors, and production status:
 
-  --------------------------------------- ---------- ------------ ------------ ----------------------------------------------
-  **Tutorial**                            **Type**   **Author**   **Status**   **Comment**
-  Getting Started                         required   Steve        Done         
-  Simple 1D Fitting                       required   Steve        Done         
-  Simultaneous 1D Fitting                 required   Steve        Done         
-  Batch & Chain 1D Fitting                required                             Should include Combined Batch Fitting
-  Using Constraints                       required                             
-  Working with Polydispersity Functions   required                             
-  2D Fitting                              required                             
-  Fitting Magnetic SANS                   required                             
-  Fitting SESANS                          required                             
-  P(r) Analysis                           required                             
-  Invariant Analysis                      required                             
-  Correlation Function Analysis           required   Steve        Done         
-  Writing a Simple Plug-in Model          required                             Using the Plug-in Model Editor
-  Writing an Advanced Plug-in Model       required                             Using Python, etc
-  Working with Image Data                 required                             Using the Image Viewer Tool
-  Simulating 2D SANS Data                 required                             Using the Generic Scattering Calculator Tool
-  Understanding Orientation Angles        required                             
-  etc                                                                          
-  --------------------------------------- ---------- ------------ ------------ ----------------------------------------------
++-------------+-------------+-------------+-------------+-------------+
+| **Tutorial* | **Type**    | **Author**  | **Status**  | **Comment** |
+| *           |             |             |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| Getting     | required    | Steve       | Done        |             |
+| Started     |             |             |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| Simple 1D   | required    | Steve       | Done        |             |
+| Fitting     |             |             |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| Simultaneou | required    | Steve       | Done        |             |
+| s           |             |             |             |             |
+| 1D Fitting  |             |             |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| Batch &     | required    |             |             | Should      |
+| Chain 1D    |             |             |             | include     |
+| Fitting     |             |             |             | Combined    |
+|             |             |             |             | Batch       |
+|             |             |             |             | Fitting     |
++-------------+-------------+-------------+-------------+-------------+
+| Using       | required    |             |             |             |
+| Constraints |             |             |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| Working     | required    |             |             |             |
+| with        |             |             |             |             |
+| Polydispers |             |             |             |             |
+| ity         |             |             |             |             |
+| Functions   |             |             |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| 2D Fitting  | required    |             |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| Fitting     | required    |             |             |             |
+| Magnetic    |             |             |             |             |
+| SANS        |             |             |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| Fitting     | required    |             |             |             |
+| SESANS      |             |             |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| P(r)        | required    |             |             |             |
+| Analysis    |             |             |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| Invariant   | required    |             |             |             |
+| Analysis    |             |             |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| Correlation | required    | Steve       | Done        |             |
+| Function    |             |             |             |             |
+| Analysis    |             |             |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| Writing a   | required    |             |             | Using the   |
+| Simple      |             |             |             | Plug-in     |
+| Plug-in     |             |             |             | Model       |
+| Model       |             |             |             | Editor      |
++-------------+-------------+-------------+-------------+-------------+
+| Writing an  | required    |             |             | Using       |
+| Advanced    |             |             |             | Python, etc |
+| Plug-in     |             |             |             |             |
+| Model       |             |             |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| Working     | required    |             |             | Using the   |
+| with Image  |             |             |             | Image       |
+| Data        |             |             |             | Viewer Tool |
++-------------+-------------+-------------+-------------+-------------+
+| Simulating  | required    |             |             | Using the   |
+| 2D SANS     |             |             |             | Generic     |
+| Data        |             |             |             | Scattering  |
+|             |             |             |             | Calculator  |
+|             |             |             |             | Tool        |
++-------------+-------------+-------------+-------------+-------------+
+| Understandi | required    |             |             |             |
+| ng          |             |             |             |             |
+| Orientation |             |             |             |             |
+| Angles      |             |             |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| etc         |             |             |             |             |
++-------------+-------------+-------------+-------------+-------------+

@@ -364,11 +364,55 @@ Results [(1 - 3 of 780)]{.numresults} {#results-1---3-of-780 .report-result}
 ]{.next}
 :::
 
-  [Ticket](http://trac.sasview.org/query?status=closed&max=3&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")   [Resolution](http://trac.sasview.org/query?status=closed&max=3&col=id&col=resolution&col=summary&col=owner&col=reporter&order=resolution "Sort by Resolution (ascending)")   [Summary](http://trac.sasview.org/query?status=closed&max=3&col=id&col=resolution&col=summary&col=owner&col=reporter&order=summary "Sort by Summary (ascending)")   [Owner](http://trac.sasview.org/query?status=closed&max=3&col=id&col=resolution&col=summary&col=owner&col=reporter&order=owner "Sort by Owner (ascending)")   [Reporter](http://trac.sasview.org/query?status=closed&max=3&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
-  ------------------------------------------------------------------------------------------------------------------------------------------------------------ ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- ------------------------------------------------------------------------------------------------------------------------------------------------------------------- ------------------------------------------------------------------------------------------------------------------------------------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------
-  [\#1262](/ticket/1262 "View ticket"){.closed}                                                                                                                fixed                                                                                                                                                                        [Recreate missing mailing list archives from personal mailbox](/ticket/1262 "View ticket")                                                                          ajj                                                                                                                                                           ajj
-  [\#1261](/ticket/1261 "View ticket"){.closed}                                                                                                                duplicate                                                                                                                                                                    [Default parameters for RPA model are generating an invalid example plot](/ticket/1261 "View ticket")                                                                                                                                                                                                                             smk78
-  [\#1260](/ticket/1260 "View ticket"){.closed}                                                                                                                duplicate                                                                                                                                                                    [Provide enhanced plugin testing in GUI](/ticket/1260 "View ticket")                                                                                                                                                                                                                                                              smk78
++-------------+-------------+-------------+-------------+-------------+
+| [Ticket](ht | [Resolution | [Summary](h | [Owner](htt | [Reporter]( |
+| tp://trac.s | ](http://tr | ttp://trac. | p://trac.sa | http://trac |
+| asview.org/ | ac.sasview. | sasview.org | sview.org/q | .sasview.or |
+| query?statu | org/query?s | /query?stat | uery?status | g/query?sta |
+| s=closed&ma | tatus=close | us=closed&m | =closed&max | tus=closed& |
+| x=3&col=id& | d&max=3&col | ax=3&col=id | =3&col=id&c | max=3&col=i |
+| col=resolut | =id&col=res | &col=resolu | ol=resoluti | d&col=resol |
+| ion&col=sum | olution&col | tion&col=su | on&col=summ | ution&col=s |
+| mary&col=ow | =summary&co | mmary&col=o | ary&col=own | ummary&col= |
+| ner&col=rep | l=owner&col | wner&col=re | er&col=repo | owner&col=r |
+| orter&order | =reporter&o | porter&orde | rter&order= | eporter&ord |
+| =id "Sort b | rder=resolu | r=summary " | owner "Sort | er=reporter |
+| y Ticket (a | tion "Sort  | Sort by Sum |  by Owner ( |  "Sort by R |
+| scending)") | by Resoluti | mary (ascen | ascending)" | eporter (as |
+|             | on (ascendi | ding)")     | )           | cending)")  |
+|             | ng)")       |             |             |             |
++=============+=============+=============+=============+=============+
+| [\#1262](/t | fixed       | [Recreate   | ajj         | ajj         |
+| icket/1262  |             | missing     |             |             |
+| "View ticke |             | mailing     |             |             |
+| t"){.closed |             | list        |             |             |
+| }           |             | archives    |             |             |
+|             |             | from        |             |             |
+|             |             | personal    |             |             |
+|             |             | mailbox](/t |             |             |
+|             |             | icket/1262  |             |             |
+|             |             | "View ticke |             |             |
+|             |             | t")         |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#1261](/t | duplicate   | [Default    |             | smk78       |
+| icket/1261  |             | parameters  |             |             |
+| "View ticke |             | for RPA     |             |             |
+| t"){.closed |             | model are   |             |             |
+| }           |             | generating  |             |             |
+|             |             | an invalid  |             |             |
+|             |             | example     |             |             |
+|             |             | plot](/tick |             |             |
+|             |             | et/1261 "Vi |             |             |
+|             |             | ew ticket") |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#1260](/t | duplicate   | [Provide    |             | smk78       |
+| icket/1260  |             | enhanced    |             |             |
+| "View ticke |             | plugin      |             |             |
+| t"){.closed |             | testing in  |             |             |
+| }           |             | GUI](/ticke |             |             |
+|             |             | t/1260 "Vie |             |             |
+|             |             | w ticket")  |             |             |
++-------------+-------------+-------------+-------------+-------------+
 
 ::: {.paging}
  [1]{.current}
@@ -514,21 +558,27 @@ backslash (`\`).
 
 The available operators are:
 
-  ---------- ------------------------------------------------------
-  **`=`**    the field content exactly matches one of the values
-  **`~=`**   the field content contains one or more of the values
-  **`^=`**   the field content starts with one of the values
-  **`$=`**   the field content ends with one of the values
-  ---------- ------------------------------------------------------
++----------+------------------------------------------------------+
+| **`=`**  | the field content exactly matches one of the values  |
++----------+------------------------------------------------------+
+| **`~=`** | the field content contains one or more of the values |
++----------+------------------------------------------------------+
+| **`^=`** | the field content starts with one of the values      |
++----------+------------------------------------------------------+
+| **`$=`** | the field content ends with one of the values        |
++----------+------------------------------------------------------+
 
 All of these operators can also be negated:
 
-  ----------- ---------------------------------------------------------
-  **`!=`**    the field content matches none of the values
-  **`!~=`**   the field content does not contain any of the values
-  **`!^=`**   the field content does not start with any of the values
-  **`!$=`**   the field content does not end with any of the values
-  ----------- ---------------------------------------------------------
++-----------+---------------------------------------------------------+
+| **`!=`**  | the field content matches none of the values            |
++-----------+---------------------------------------------------------+
+| **`!~=`** | the field content does not contain any of the values    |
++-----------+---------------------------------------------------------+
+| **`!^=`** | the field content does not start with any of the values |
++-----------+---------------------------------------------------------+
+| **`!$=`** | the field content does not end with any of the values   |
++-----------+---------------------------------------------------------+
 
 The date fields `created` and `modified` can be constrained by using the
 `=` operator and specifying a value containing two dates separated by
@@ -540,12 +590,19 @@ specifications like \"1d\", \"2w\", \"3m\" or \"4y\" for 1 day, 2 weeks,
 3 months and 4 years, respectively. Spaces in date specifications can be
 left out to avoid having to quote the query string.
 
-  -------------------------------------- ------------------------------------------------------------
-  **`created=2007-01-01..2008-01-01`**   query tickets created in 2007
-  **`created=lastmonth..thismonth`**     query tickets created during the previous month
-  **`modified=1weekago..`**              query tickets that have been modified in the last week
-  **`modified=..30daysago`**             query tickets that have been inactive for the last 30 days
-  -------------------------------------- ------------------------------------------------------------
++-----------------------------------+-----------------------------------+
+| **`created=2007-01-01..2008-01-01 | query tickets created in 2007     |
+| `**                               |                                   |
++-----------------------------------+-----------------------------------+
+| **`created=lastmonth..thismonth`* | query tickets created during the  |
+| *                                 | previous month                    |
++-----------------------------------+-----------------------------------+
+| **`modified=1weekago..`**         | query tickets that have been      |
+|                                   | modified in the last week         |
++-----------------------------------+-----------------------------------+
+| **`modified=..30daysago`**        | query tickets that have been      |
+|                                   | inactive for the last 30 days     |
++-----------------------------------+-----------------------------------+
 
 ------------------------------------------------------------------------
 

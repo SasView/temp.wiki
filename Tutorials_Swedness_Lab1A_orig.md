@@ -1,16 +1,40 @@
 Swedness SANS Course - SANS Data Analysis using SasView {#SwednessSANSCourse-SANSDataAnalysisusingSasView}
 =======================================================
 
-  **Table of Contents**
-  ----------------------------------------------------------------------------------------------------------
-  [Introduction](http://trac.sasview.org/wiki/Tutorials/Swedness/Lab1A#intro){.wiki}
-  [1. Familiarisation with SasView](http://trac.sasview.org/wiki/Tutorials/Swedness/Lab1A#section1){.wiki}
-  [2. Exploring geometrical models](http://trac.sasview.org/wiki/Tutorials/Swedness/Lab1A#section2){.wiki}
-  [2.1 Spheres](http://trac.sasview.org/wiki/Tutorials/Swedness/Lab1A#section21){.wiki}
-  [2.2 Cylinders](http://trac.sasview.org/wiki/Tutorials/Swedness/Lab1A#section22){.wiki}
-  [2.3 Polydispersity](http://trac.sasview.org/wiki/Tutorials/Swedness/Lab1A#section23){.wiki}
-  [2.4 Resolution](http://trac.sasview.org/wiki/Tutorials/Swedness/Lab1A#section24){.wiki}
-  [3. Handling SANS Data](http://trac.sasview.org/wiki/Tutorials/Swedness/Lab1A#section3){.wiki}
++-----------------------------------------------------------------------+
+| **Table of Contents**                                                 |
++=======================================================================+
+| [Introduction](http://trac.sasview.org/wiki/Tutorials/Swedness/Lab1A# |
+| intro){.wiki}                                                         |
++-----------------------------------------------------------------------+
+| [1. Familiarisation with                                              |
+| SasView](http://trac.sasview.org/wiki/Tutorials/Swedness/Lab1A#sectio |
+| n1){.wiki}                                                            |
++-----------------------------------------------------------------------+
+| [2. Exploring geometrical                                             |
+| models](http://trac.sasview.org/wiki/Tutorials/Swedness/Lab1A#section |
+| 2){.wiki}                                                             |
++-----------------------------------------------------------------------+
+| [2.1                                                                  |
+| Spheres](http://trac.sasview.org/wiki/Tutorials/Swedness/Lab1A#sectio |
+| n21){.wiki}                                                           |
++-----------------------------------------------------------------------+
+| [2.2                                                                  |
+| Cylinders](http://trac.sasview.org/wiki/Tutorials/Swedness/Lab1A#sect |
+| ion22){.wiki}                                                         |
++-----------------------------------------------------------------------+
+| [2.3                                                                  |
+| Polydispersity](http://trac.sasview.org/wiki/Tutorials/Swedness/Lab1A |
+| #section23){.wiki}                                                    |
++-----------------------------------------------------------------------+
+| [2.4                                                                  |
+| Resolution](http://trac.sasview.org/wiki/Tutorials/Swedness/Lab1A#sec |
+| tion24){.wiki}                                                        |
++-----------------------------------------------------------------------+
+| [3. Handling SANS                                                     |
+| Data](http://trac.sasview.org/wiki/Tutorials/Swedness/Lab1A#section3) |
+| {.wiki}                                                               |
++-----------------------------------------------------------------------+
 
 [Introduction]{#intro .wikianchor} {#Introduction}
 ----------------------------------
@@ -51,10 +75,17 @@ here:
 open and look something like the images below.
 :::
 
-  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-  [![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_sasviewmac.png){width="500px"}](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_sasviewmac.png)   [![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_sasviewwin.png){width="500px"}](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_sasviewwin.png)
-  SasView 4.1.2 on Mac OS                                                                                                                                                                                    SasView 4.1.2 on Windows 10
-  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
++-----------------------------------+-----------------------------------+
+| [![](http://trac.sasview.org/raw- | [![](http://trac.sasview.org/raw- |
+| attachment/wiki/Tutorials/Swednes | attachment/wiki/Tutorials/Swednes |
+| s/Lab1A/kemm37_sasviewmac.png){wi | s/Lab1A/kemm37_sasviewwin.png){wi |
+| dth="500px"}](http://trac.sasview | dth="500px"}](http://trac.sasview |
+| .org/attachment/wiki/Tutorials/Sw | .org/attachment/wiki/Tutorials/Sw |
+| edness/Lab1A/kemm37_sasviewmac.pn | edness/Lab1A/kemm37_sasviewwin.pn |
+| g)                                | g)                                |
++-----------------------------------+-----------------------------------+
+| SasView 4.1.2 on Mac OS           | SasView 4.1.2 on Windows 10       |
++-----------------------------------+-----------------------------------+
 
 The SasView user interface contains 4 main areas:
 
@@ -272,10 +303,20 @@ in the deep eutectic solvent formed from a 1:2 molar ratio mixture of
 chloride](https://en.wikipedia.org/wiki/Choline_chloride){.ext-link} and
 [[​]{.icon}urea](https://en.wikipedia.org/wiki/Urea){.ext-link}.
 
-  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-  Sodium Dodecyl Sulfate                                                                                                                                                        Choline Chloride                                                                                                                                                                      Urea
-  [![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_sds.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_sds.png)   [![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_choline.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_choline.png)   [![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_urea.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_urea.png)
-  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
++-----------------------+-----------------------+-----------------------+
+| Sodium Dodecyl        | Choline Chloride      | Urea                  |
+| Sulfate               |                       |                       |
++-----------------------+-----------------------+-----------------------+
+| [![](http://trac.sasv | [![](http://trac.sasv | [![](http://trac.sasv |
+| iew.org/raw-attachmen | iew.org/raw-attachmen | iew.org/raw-attachmen |
+| t/wiki/Tutorials/Swed | t/wiki/Tutorials/Swed | t/wiki/Tutorials/Swed |
+| ness/Lab1A/kemm37_sds | ness/Lab1A/kemm37_cho | ness/Lab1A/kemm37_ure |
+| .png)](http://trac.sa | line.png)](http://tra | a.png)](http://trac.s |
+| sview.org/attachment/ | c.sasview.org/attachm | asview.org/attachment |
+| wiki/Tutorials/Swedne | ent/wiki/Tutorials/Sw | /wiki/Tutorials/Swedn |
+| ss/Lab1A/kemm37_sds.p | edness/Lab1A/kemm37_c | ess/Lab1A/kemm37_urea |
+| ng)                   | holine.png)           | .png)                 |
++-----------------------+-----------------------+-----------------------+
 
 ::: {.wikipage style="background: lightblue"}
 [**TASK 11:**]{#task11 .wikianchor} Download the SANS data :
@@ -296,16 +337,23 @@ signal from incoherent scattering. There were 7 samples with 0.2 wt%,
 0.5 wt%, 1.0 wt%, 2.0 wt%, 5.0 wt%, 7.5 wt% and 10 wt% of SDS in the DES
 with the filenames corresponding to each sample given below:
 
-  -------------------------------- ------------------------------
-  Surfactant Concentration (wt%)   Data File
-  0.2                              0p2hSDS\_dChCldUrea\_sub.txt
-  0.5                              0p5hSDS\_dChCldUrea\_sub.txt
-  1.0                              1hSDS\_dChCldUrea\_sub.txt
-  2.0                              2hSDS\_dChCldUrea\_sub.txt
-  5.0                              5hSDS\_dChCldUrea\_sub.txt
-  7.5                              7p5hSDS\_dChCldUrea\_sub.txt
-  10.0                             10hSDS\_dChCldUrea\_sub.txt
-  -------------------------------- ------------------------------
++--------------------------------+------------------------------+
+| Surfactant Concentration (wt%) | Data File                    |
++--------------------------------+------------------------------+
+| 0.2                            | 0p2hSDS\_dChCldUrea\_sub.txt |
++--------------------------------+------------------------------+
+| 0.5                            | 0p5hSDS\_dChCldUrea\_sub.txt |
++--------------------------------+------------------------------+
+| 1.0                            | 1hSDS\_dChCldUrea\_sub.txt   |
++--------------------------------+------------------------------+
+| 2.0                            | 2hSDS\_dChCldUrea\_sub.txt   |
++--------------------------------+------------------------------+
+| 5.0                            | 5hSDS\_dChCldUrea\_sub.txt   |
++--------------------------------+------------------------------+
+| 7.5                            | 7p5hSDS\_dChCldUrea\_sub.txt |
++--------------------------------+------------------------------+
+| 10.0                           | 10hSDS\_dChCldUrea\_sub.txt  |
++--------------------------------+------------------------------+
 
 All the data files have been processed to 1D scattering curves with the
 solvent background subtracted to leave only the coherent scattering

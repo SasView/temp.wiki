@@ -1,4 +1,4 @@
-**Index by Title** \| **[Index by
+**Index by Title** | **[Index by
 Date](http://trac.sasview.org/wiki/RecentChanges){.wiki}**
 
 ::: {.titleindex}

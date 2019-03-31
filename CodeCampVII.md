@@ -1,7 +1,7 @@
-Code Camp VII Planning
+Code Camp VII Planning {#CodeCampVIIPlanning}
 ======================
 
-Dates
+Dates {#Dates}
 -----
 
 The seventh SasView Code Camp will held at ESS/DMSC in Copenhagen from
@@ -9,29 +9,29 @@ The seventh SasView Code Camp will held at ESS/DMSC in Copenhagen from
 till Sunday afternoon (half day). People are encouraged to arrive on the
 22nd and leave late on the 29th or on the 30th
 
-Travel and Accommodation
+Travel and Accommodation {#TravelandAccommodation}
 ------------------------
 
-### Hotel Suggestion
+### Hotel Suggestion {#HotelSuggestion}
 
 The code camp hotel is Kong Arthur
-[​http://www.arthurhotels.dk/dk/hotel-kong-arthur/](http://www.arthurhotels.dk/dk/hotel-kong-arthur/)
+[[​]{.icon}http://www.arthurhotels.dk/dk/hotel-kong-arthur/](http://www.arthurhotels.dk/dk/hotel-kong-arthur/){.ext-link}
 
-### Getting to ESS DMSC
+### Getting to ESS DMSC {#GettingtoESSDMSC}
 
 -   The DMSC is located in Cobis at Ole Maaløes Vej 3, 2200 Copenhagen
     N, Denmark. **Please note: DMSC location\'s changed since the last
     code camp held by ESS**
--   You can find directions to Cobis in the PDF [​DMSC
-    Directions](https://europeanspallationsource.se/sites/default/files/downloads/2017/09/Directions%20to%20DMSC%20in%20Copenhagen.pdf)
+-   You can find directions to Cobis in the PDF [[​]{.icon}DMSC
+    Directions](https://europeanspallationsource.se/sites/default/files/downloads/2017/09/Directions%20to%20DMSC%20in%20Copenhagen.pdf){.ext-link}
 
-Entrance to the Cobis
+Entrance to the Cobis {#EntrancetotheCobis}
 ---------------------
 
 Entrance token needed during the weekend, otherwise entrance through
 reception desk. The code camp room is M10A
 
-### Tickets
+### Tickets {#Tickets}
 
 -   Unles you plan to walk to Cobis, you can buy a 7 day flex card
     (260DKK). With this card, you will be able to travel freely in zones
@@ -48,7 +48,7 @@ reception desk. The code camp room is M10A
     buying tickets from the bus driver. Single trip is 24 DKK
 -   Lastly one can use DOT Mobilbilletter app
 
-Meals
+Meals {#Meals}
 -----
 
 We will have a lunch in nearby cantine(s) (there are a few in the
@@ -81,18 +81,82 @@ Restaurants near Hotel Kong Arthur (No recommendations -- just a list)
 -   Haché Gourmet Burgers Rømersgade 20
 -   La Petanque (French, including Crepes/Galettes) Rømersgade 9
 
-Contact Information
+Contact Information {#ContactInformation}
 -------------------
 
 Wojtek Potrzebowski (phone +45 25 50 39 18)
 
-Participants (tentative)
+Participants (tentative) {#Participantstentative}
 ------------------------
 
 In the last column please indicate if you want to use an external screen
 during the code camp and what operating system you work on. I will do my
 best to supply them.
 
-  ------------- --------------------------------------------------------------- ------------------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------- ----------------------------------------- --------------------------------------------- ---------------------------------------- ----------------------------------------------- ------------------------------------------------------------------------------------------------------------ ---------------------------------------------------------------------------- ------------------------------------------------------------------------ --------------------------------------------------------------------------------------- --------------------------------------------
-  Participant   Affiliation Arrival Departure Hotel External Screen?/OS Notes   Paul Butler NIST 22nd 30th Kong Arther No   Andrew Jackson ESS 23rd 29th Kong Arthur No Will arrive a bit late on the 23rd - latest lunchtime. Will be in Lund all day 25th/26th for another meeting)   Piotr Rozyczko ESS N/A N/A N/A Yes, Win   Wojtek Potrzebowski ESS N/A N/A N/A Yes/OSX   Celine Durniak ESS N/A N/A N/A Yes/OSX   Torben Roland Nielsen ESS N/A N/A N?A Yes/OSX   Richard Heenan ISIS 23rd, 12:40 CPH 29th (16:35 at cph) Kong Arthur (except will be in Lund night of 25th)   Adam Washington ISIS 23rd 29th (16:35 at cph) Kong Arthur Yes, Linux & Win   Jeff Krzywon NIST 23rd, 11:05 CPH 29th, 09:55 CPH Kong Arthur Yes, Win   Tim Snow Diamond 22nd, 09:43 CPH (BA812) 26th, 20:15 CPH (BA821) Kong Arthur Yes, Mac   Dirk Honecker ILL 22nd 30th Kong Arthur No
-  ------------- --------------------------------------------------------------- ------------------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------- ----------------------------------------- --------------------------------------------- ---------------------------------------- ----------------------------------------------- ------------------------------------------------------------------------------------------------------------ ---------------------------------------------------------------------------- ------------------------------------------------------------------------ --------------------------------------------------------------------------------------- --------------------------------------------
++---------+---------+---------+---------+---------+---------+---------+
+| Partici | Affilia | Arrival | Departu | Hotel   | Externa | Notes   |
+| pant    | tion    |         | re      |         | l       |         |
+|         |         |         |         |         | Screen? |         |
+|         |         |         |         |         | /OS     |         |
++---------+---------+---------+---------+---------+---------+---------+
+| Paul    | NIST    | 22nd    | 30th    | Kong    | No      |         |
+| Butler  |         |         |         | Arther  |         |         |
++---------+---------+---------+---------+---------+---------+---------+
+| Andrew  | ESS     | 23rd    | 29th    | Kong    | No      | Will    |
+| Jackson |         |         |         | Arthur  |         | arrive  |
+|         |         |         |         |         |         | a bit   |
+|         |         |         |         |         |         | late on |
+|         |         |         |         |         |         | the     |
+|         |         |         |         |         |         | 23rd -  |
+|         |         |         |         |         |         | latest  |
+|         |         |         |         |         |         | lunchti |
+|         |         |         |         |         |         | me.     |
+|         |         |         |         |         |         | Will be |
+|         |         |         |         |         |         | in Lund |
+|         |         |         |         |         |         | all day |
+|         |         |         |         |         |         | 25th/26 |
+|         |         |         |         |         |         | th      |
+|         |         |         |         |         |         | for     |
+|         |         |         |         |         |         | another |
+|         |         |         |         |         |         | meeting |
+|         |         |         |         |         |         | )       |
++---------+---------+---------+---------+---------+---------+---------+
+| Piotr   | ESS     | N/A     | N/A     | N/A     | Yes,    |         |
+| Rozyczk |         |         |         |         | Win     |         |
+| o       |         |         |         |         |         |         |
++---------+---------+---------+---------+---------+---------+---------+
+| Wojtek  | ESS     | N/A     | N/A     | N/A     | Yes/OSX |         |
+| Potrzeb |         |         |         |         |         |         |
+| owski   |         |         |         |         |         |         |
++---------+---------+---------+---------+---------+---------+---------+
+| Celine  | ESS     | N/A     | N/A     | N/A     | Yes/OSX |         |
+| Durniak |         |         |         |         |         |         |
++---------+---------+---------+---------+---------+---------+---------+
+| Torben  | ESS     | N/A     | N/A     | N?A     | Yes/OSX |         |
+| Roland  |         |         |         |         |         |         |
+| Nielsen |         |         |         |         |         |         |
++---------+---------+---------+---------+---------+---------+---------+
+| Richard | ISIS    | 23rd,   | 29th    | Kong    |         | (except |
+| Heenan  |         | 12:40   | (16:35  | Arthur  |         | will be |
+|         |         | CPH     | at cph) |         |         | in Lund |
+|         |         |         |         |         |         | night   |
+|         |         |         |         |         |         | of      |
+|         |         |         |         |         |         | 25th)   |
++---------+---------+---------+---------+---------+---------+---------+
+| Adam    | ISIS    | 23rd    | 29th    | Kong    | Yes,    |         |
+| Washing |         |         | (16:35  | Arthur  | Linux & |         |
+| ton     |         |         | at cph) |         | Win     |         |
++---------+---------+---------+---------+---------+---------+---------+
+| Jeff    | NIST    | 23rd,   | 29th,   | Kong    | Yes,    |         |
+| Krzywon |         | 11:05   | 09:55   | Arthur  | Win     |         |
+|         |         | CPH     | CPH     |         |         |         |
++---------+---------+---------+---------+---------+---------+---------+
+| Tim     | Diamond | 22nd,   | 26th,   | Kong    | Yes,    |         |
+| Snow    |         | 09:43   | 20:15   | Arthur  | Mac     |         |
+|         |         | CPH     | CPH     |         |         |         |
+|         |         | (BA812) | (BA821) |         |         |         |
++---------+---------+---------+---------+---------+---------+---------+
+| Dirk    | ILL     | 22nd    | 30th    | Kong    | No      |         |
+| Honecke |         |         |         | Arthur  |         |         |
+| r       |         |         |         |         |         |         |
++---------+---------+---------+---------+---------+---------+---------+

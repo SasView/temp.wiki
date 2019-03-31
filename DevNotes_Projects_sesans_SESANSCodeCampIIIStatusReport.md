@@ -1,13 +1,14 @@
-Status report on inclusion of SESANS data analysis in SASVIEW during Sasview Code Camp III (February 2015)
+Status report on inclusion of SESANS data analysis in SASVIEW during Sasview Code Camp III (February 2015) {#StatusreportoninclusionofSESANSdataanalysisinSASVIEWduringSasviewCodeCampIIIFebruary2015}
 ==========================================================================================================
 
-Jurrian Bakker ( [​j.h.bakker\@tudelft.nl](mailto:j.h.bakker@tudelft.nl)
-), Wim Bouwman (
-[​w.g.bouwman\@tudelft.nl](mailto:w.g.bouwman@tudelft.nl) )
+> Jurrian Bakker
+> ([[​]{.icon}j.h.bakker\@tudelft.nl](mailto:j.h.bakker@tudelft.nl){.mail-link}),
+> Wim Bouwman
+> ([[​]{.icon}w.g.bouwman\@tudelft.nl](mailto:w.g.bouwman@tudelft.nl){.mail-link})
 
-April 10, 2015
+> April 10, 2015
 
-1. The aim of the code camp
+1. The aim of the code camp {#a1.Theaimofthecodecamp}
 ---------------------------
 
 The aim of this work package is to add the ability to analyse SESANS
@@ -50,7 +51,7 @@ available in sasmodels to analyse SESANS-measurements in the command
 line in a developers environment. It is good for the experts, but not
 yet for users.
 
-2. Data format
+2. Data format {#a2.Dataformat}
 --------------
 
 The current file extension is .ses or .sesans (not case sensitive). Our
@@ -74,60 +75,61 @@ The neutron wavelength appears in both scattering power (Σ) and spin
 echo length (δ), making data analysis more complicated for
 Time-of-Flight SESANS than for Monochromatic SESANS.
 
-Σ = λ ^2^ t(∆ρ0) ^2^ φ(1 − φ)ξ (1)
+> Σ = λ^2^t(∆ρ0)^2^φ(1 − φ)ξ (1)
 
-δ = cλ ^2^ BL/(2π tan (θ0)) (2)
+> δ = cλ^2^BL/(2π tan (θ0)) (2)
 
 After discussion with partners (DUT/ISIS/ESS/ORNL, etc.), we might add
 more items to the header. Extending the header will not be a problem,
 since the dataloader has been written to allow for a 2-column header of
 arbitrary length.
 
-### 2.1 Example Data File
+### 2.1 Example Data File {#a2.1ExampleDataFile}
 
 At the moment, the data file is a tab-separated text file. Using tab as
 a separator elegantly avoids problems with whitespaces and special
 characters when parsing the data (keeps the dataloader code short,
 simple and flexible).
 
-[DataFileTitle?](DevNotes_Projects_sesans_DataFileTitle) Polystyrene of
-Markus Strobl, Full Sine, ++ only
+> [DataFileTitle?](DevNotes_Projects_sesans_DataFileTitle){.missing
+> .wiki} Polystyrene of Markus Strobl, Full Sine, ++ only
 
-Sample Polystyrene 2 um in 53% H2O, 47% D2O
+> Sample Polystyrene 2 um in 53% H2O, 47% D2O
 
-Settings D1=D2=20x8 mm,Ds = 16x10 mm (WxH), GF1 =scanning, GF2 = 2.5 A.
-2 um polystyrene in 53% H2O, 47% D2O; 8.55% contrast
+> Settings D1=D2=20x8 mm,Ds = 16x10 mm (WxH), GF1 =scanning, GF2 = 2.5
+> A. 2 um polystyrene in 53% H2O, 47% D2O; 8.55% contrast
 
-Operator CPD
+> Operator CPD
 
-Date ma 7 jul 2014 18:54:43
+> Date ma 7 jul 2014 18:54:43
 
-[ScanType?](DevNotes_Projects_sesans_ScanType) sine one element scan
+> [ScanType?](DevNotes_Projects_sesans_ScanType){.missing .wiki} sine
+> one element scan
 
-Thickness \[mm\] 2
+> Thickness \[mm\] 2
 
-Q\_zmax \[\\AA ^-1\]\ 0.05^
+> Q\_zmax \[\\AA^-1\]\ 0.05^
 
-Q\_ymax \[\\AA ^-1\]\ 0.05^
+> Q\_ymax \[\\AA^-1\]\ 0.05^
 
-spin echo length \[nm\] error SEL wavelength \[nm\] error wavelength
-polarisation error pol
+> spin echo length \[nm\] error SEL wavelength \[nm\] error wavelength
+> polarisation error pol
 
-49.778 2.4889 0.211 0.01055 0.99782 0.0044367
+> 49.778 2.4889 0.211 0.01055 0.99782 0.0044367
 
-63.041 3.152 0.211 0.01055 1.0026 0.0047862
+> 63.041 3.152 0.211 0.01055 1.0026 0.0047862
 
-76.487 3.8244 0.211 0.01055 0.99601 0.0060598
+> 76.487 3.8244 0.211 0.01055 0.99601 0.0060598
 
-89.847 4.4924 0.211 0.01055 0.99175 0.0058257
+> 89.847 4.4924 0.211 0.01055 0.99175 0.0058257
 
-103.41 5.1705 0.211 0.01055 0.99543 0.0060966
+> 103.41 5.1705 0.211 0.01055 0.99543 0.0060966
 
-116.95 5.8475 0.211 0.01055 0.99512 0.0048106
+> 116.95 5.8475 0.211 0.01055 0.99512 0.0048106
 
-etc\....
+> etc....
 
-3. Dataloader
+3. Dataloader {#a3.Dataloader}
 -------------
 
 The data loader uses the data file and parses it for use in Sasview
@@ -137,23 +139,28 @@ impact on the code of the dataloader.
 
 One new file was created in the Sasview source code to load in data:
 
--   [​sesans\_reader.py](https://github.com/SasView/sasview/blob/master/src/sas/sascalc/dataloader/readers/sesans_reader.py)
-    :: The code for this file has been added to this document in
-    Appendix 7
+-   [[​]{.icon}sesans\_reader.py](https://github.com/SasView/sasview/blob/master/src/sas/sascalc/dataloader/readers/sesans_reader.py){.ext-link}::
+    The code for this file has been added to this document in Appendix 7
 
 Three existing files of the source code were modified:
 
--   [​data\_info.py](https://github.com/SasView/sasview/blob/master/src/sas/sascalc/dataloader/data_info.py)
-    :: added the SESANSData1D class to handle SESANS data as opposed to
+-   [[​]{.icon}data\_info.py](https://github.com/SasView/sasview/blob/master/src/sas/sascalc/dataloader/data_info.py){.ext-link}::
+    added the SESANSData1D class to handle SESANS data as opposed to
     Data1D or Data2D for SANS/SAXS data. Added the plottable sesans1D
     class to handle SESANS plots.
--   [​associations.py](https://github.com/SasView/sasview/blob/master/src/sas/sascalc/dataloader/readers/associations.py)
-    :: added sesans reader to the registry to allow use in Sasview.
--   [​defaults.json](https://github.com/SasView/sasview/blob/master/src/sas/sascalc/dataloader/readers/defaults.json)
-    :: added default file extension .ses to allow automatic detection of
+
+<!-- -->
+
+-   [[​]{.icon}associations.py](https://github.com/SasView/sasview/blob/master/src/sas/sascalc/dataloader/readers/associations.py){.ext-link}::
+    added sesans reader to the registry to allow use in Sasview.
+
+<!-- -->
+
+-   [[​]{.icon}defaults.json](https://github.com/SasView/sasview/blob/master/src/sas/sascalc/dataloader/readers/defaults.json){.ext-link}::
+    added default file extension .ses to allow automatic detection of
     SESANS data files; this is not yet working as intended.
 
-4. Wrapper from SAS model to SESANS in absolute units
+4. Wrapper from SAS model to SESANS in absolute units {#a4.WrapperfromSASmodeltoSESANSinabsoluteunits}
 -----------------------------------------------------
 
 The conversion from SANS into SESANS in absolute units is a simple
@@ -164,7 +171,7 @@ intensities by
 , (3)
 
 in which J0 is the zeroth order Bessel function, δ the spin-echo length,
-Q the wave vector transfer and dΣ/dΩ(Q) the scattering cross section in
+Q the wave vector transfer and dΣ/dΩ(Q) the scattering cross section in
 absolute units. This is a 1-dimensional integral, which can be rather
 fast. In the numerical calculation we integrate from Qmin = 0.1 ×
 2π/Rmax in which Rmax will be model dependent. We determined the factor
@@ -176,7 +183,7 @@ which is an instrumental parameter that is read in from the measurement
 file. From 3 we can calculate the polarisation that we measure in a
 SESANS experiment:
 
-P(δ) = e ^t(λπ\ )^ 2 ^(Ge(δ)−Ge(0)),\ (4)^
+> P(δ) = e^t(λπ\ )^2^(Ge(δ)−Ge(0)),\ (4)^
 
 in which t is the thickness of the sample and λ is the wavelength of the
 neutrons. For collimation by a supermirror analyser the Qmax will be
@@ -184,18 +191,16 @@ fixed.
 
 Two new files were created for fitting the SESANS data:
 
-[​sesansfit.py](https://github.com/SasView/sasmodels/blob/master/example/sesansfit.py)
-::
+[[​]{.icon}sesansfit.py](https://github.com/SasView/sasmodels/blob/master/example/sesansfit.py){.ext-link}::
 
-The file containing the fit model and parameter boundaries to be used in
-the fitting
+> The file containing the fit model and parameter boundaries to be used
+> in the fitting
 
-[​sesans.py](https://github.com/SasView/sasmodels/blob/master/sasmodels/sesans.py)
-::
+[[​]{.icon}sesans.py](https://github.com/SasView/sasmodels/blob/master/sasmodels/sesans.py){.ext-link}::
 
-The file containing the Hankel transform
+> The file containing the Hankel transform
 
-5. Combination of dataloader with wrapper to fit in command line with bumps
+5. Combination of dataloader with wrapper to fit in command line with bumps {#a5.Combinationofdataloaderwithwrappertofitincommandlinewithbumps}
 ---------------------------------------------------------------------------
 
 Install the sasview and sasmodels source code (description in Section 6
@@ -206,48 +211,49 @@ Now it's time to use BUMPS for SESANS fitting: Place the .ses (or
 .sesans) file that you wish to fit into the 'sasmodels/example/' folder
 and enter the following into the command-line:
 
-./bumps.sh example/sesansfit.py ---preview (for a quick preview of the
-fit) (something should appear on your screen if the installation was
-successful)
+> ./bumps.sh example/sesansfit.py ---preview (for a quick preview of the
+> fit) (something should appear on your screen if the installation was
+> successful)
 
 Figure 1: a window showing a plot of SESANS data in the current version
 of Sasview
 
-./bumps.sh example/sesansfit.py ---edit (for interactive GUI mode).
+> ./bumps.sh example/sesansfit.py ---edit (for interactive GUI mode).
 
-./bumps.sh example/sesansfit.py ---fit=amoeba -edit (a very good fitting
-algorithm).
+> ./bumps.sh example/sesansfit.py ---fit=amoeba -edit (a very good
+> fitting algorithm).
 
 Note that you can also call up a help menu using the -help option, we
 give no guarantees that any of the options given by help, other than
 those listed above, will work though: BUMPS is still a work in progress.
 Best of luck with your SESANS fitting!
 
-Appendix 1: Installation Guide
+Appendix 1: Installation Guide {#Appendix1:InstallationGuide}
 ------------------------------
 
 For the moment, Sasview, and with it, the SESANS fitting module can only
-be used on Windows operating systems. Firstly, follow the \[
-[AnacondaSetup?](DevNotes_Projects_sesans_AnacondaSetup) \]. Be sure to
-create a Github account if you have none. After completing the
-installation of sasview, perform the following steps:
+be used on Windows operating systems. Firstly, follow the
+\[[AnacondaSetup?](DevNotes_Projects_sesans_AnacondaSetup){.missing
+.wiki}\]. Be sure to create a Github account if you have none. After
+completing the installation of sasview, perform the following steps:
 
 Clone the sasmodels package from github by entering the following into
 the command-line:
 
-git clone https://github.com/Sasview/sasmodels.git sasmodels
+> git clone https://github.com/Sasview/sasmodels.git sasmodels
 
 Download Intel Opencl drivers from:
-[​https://software.intel.com/en-us/articles/opencldrivers\#win64](https://software.intel.com/en-us/articles/opencldrivers#win64)
+[[​]{.icon}https://software.intel.com/en-us/articles/opencldrivers\#win64](https://software.intel.com/en-us/articles/opencldrivers#win64){.ext-link}
 and install it (this is to make the BUMPS package work).
 
 From
-[​http://www.lfd.uci.edu/\~gohlke/pythonlibs/\#pyopencl](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyopencl)
-, Download pyopencl- 2015.1-cp27-none-win32.whl Enter the following into
+[[​]{.icon}http://www.lfd.uci.edu/\~gohlke/pythonlibs/\#pyopencl](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyopencl){.ext-link},
+Download pyopencl- 2015.1-cp27-none-win32.whl Enter the following into
 the command-line:
 
-pip install pyopencl- 2015.1-cp27-none-win32.whl (make sure to be in the
-correct directrory, otherwise you need to enter the entire path to it).
+> pip install pyopencl- 2015.1-cp27-none-win32.whl (make sure to be in
+> the correct directrory, otherwise you need to enter the entire path to
+> it).
 
 For the moment, you will need to perform a small hack of Anaconda. You
 need to modify \[Anaconda
@@ -265,12 +271,20 @@ file).
 
 Contents are:
 
-\#!/bin/sh SASVIEW=\$PWD/../sasview-code/src
-PYTHONPATH=\$PWD:\$PWD/../bumps:\$PWD/../periodictable:\$SASVIEW export
-PYOPENCL\_CTX PYTHONPATH echo PYTHONPATH=\$PYTHONPATH set -x python -m
-bumps.cli \$\*
+``` {.wiki}
+#!/bin/sh
 
-Acknowledgements
+SASVIEW=$PWD/../sasview-code/src
+PYTHONPATH=$PWD:$PWD/../bumps:$PWD/../periodictable:$SASVIEW
+export PYOPENCL_CTX PYTHONPATH
+
+echo PYTHONPATH=$PYTHONPATH
+set -x
+
+python -m bumps.cli $*
+```
+
+Acknowledgements {#Acknowledgements}
 ----------------
 
 We would like to thank everybody of the SASVIEW team for their patient

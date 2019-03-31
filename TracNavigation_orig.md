@@ -55,12 +55,15 @@ logout.redirect = wiki/Logout
 
 Possible URL formats (for `.href` or `.redirect`):
 
-  -------------------- -----------------------------
-  **config**           **redirect to**
-  `wiki/Logout`        `/projects/env/wiki/Logout`
-  `http://hostname/`   `http://hostname/`
-  `/projects`          `/projects`
-  -------------------- -----------------------------
++--------------------+-----------------------------+
+| **config**         | **redirect to**             |
++--------------------+-----------------------------+
+| `wiki/Logout`      | `/projects/env/wiki/Logout` |
++--------------------+-----------------------------+
+| `http://hostname/` | `http://hostname/`          |
++--------------------+-----------------------------+
+| `/projects`        | `/projects`                 |
++--------------------+-----------------------------+
 
 ### `[trac]` {#nav-order}
 

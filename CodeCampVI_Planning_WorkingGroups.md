@@ -1,177 +1,144 @@
-Code Camp VI Initial Working Groups
+Code Camp VI Initial Working Groups {#CodeCampVIInitialWorkingGroups}
 ===================================
 
-Top priority for Release 4.2
+Top priority for Release 4.2 {#ToppriorityforRelease4.2}
 ----------------------------
 
-### Orientation (sasmodels)
+### Orientation (sasmodels) {#Orientationsasmodels}
 
-+-----------------------------------------------------------------------+
-| -   Orientation - propose and finalise approach then implement.       |
-| -   Polarized/magnetic scattering                                     |
-|                                                                       |
-| <!-- -->                                                              |
-|                                                                       |
-| -   Paul Kienzle                                                      |
-| -   Dirk Honecker                                                     |
-| -   Richard Heenan                                                    |
-+-----------------------------------------------------------------------+
++-----------------------------------+-----------------------------------+
+| -   Orientation - propose and     | -   Paul Kienzle                  |
+|     finalise approach then        | -   Dirk Honecker                 |
+|     implement.                    | -   Richard Heenan                |
+| -   Polarized/magnetic scattering |                                   |
++-----------------------------------+-----------------------------------+
 
-### sasmodels cleanup
+### sasmodels cleanup {#sasmodelscleanup}
 
-+-----------------------------------------------------------------------+
-| -   Complete the separation of sasmodels from sasview (remove shim    |
-|     code)                                                             |
-| -   sum and product models                                            |
-|                                                                       |
-| <!-- -->                                                              |
-|                                                                       |
-| -   Paul Kienzle                                                      |
-| -   Tim Snow                                                          |
-+-----------------------------------------------------------------------+
++-----------------------------------+-----------------------------------+
+| -   Complete the separation of    | -   Paul Kienzle                  |
+|     sasmodels from sasview        | -   Tim Snow                      |
+|     (remove shim code)            |                                   |
+| -   sum and product models        |                                   |
++-----------------------------------+-----------------------------------+
 
-### sasview and sascalc enhancements
+### sasview and sascalc enhancements {#sasviewandsascalcenhancements}
 
-+-----------------------------------------------------------------------+
-| -   Batch slicer                                                      |
-| -   Key enhancements from ticket list                                 |
-| -   Finish separation of GUI (Tim)                                    |
-|                                                                       |
-| <!-- -->                                                              |
-|                                                                       |
-| -   Jeff Krzywon                                                      |
-| -   Ricardo Leal                                                      |
-| -   Paul Butler                                                       |
-| -   Tim Snow                                                          |
-+-----------------------------------------------------------------------+
++-----------------------------------+-----------------------------------+
+| -   Batch slicer                  | -   Jeff Krzywon                  |
+| -   Key enhancements from ticket  | -   Ricardo Leal                  |
+|     list                          | -   Paul Butler                   |
+| -   Finish separation of GUI      | -   Tim Snow                      |
+|     (Tim)                         |                                   |
++-----------------------------------+-----------------------------------+
 
-High long term priority (for a later release)
+High long term priority (for a later release) {#Highlongtermpriorityforalaterrelease}
 ---------------------------------------------
 
-### New GUI
+### New GUI {#NewGUI}
 
-+-----------------------------------------------------------------------+
-| -   Introduce new gui to all developers.                              |
-| -   Identify existing tickets best developed in new GUI               |
-| -   Approach to non-desktop GUIs                                      |
-|                                                                       |
-| <!-- -->                                                              |
-|                                                                       |
-| -   Piotr Rozyczko                                                    |
-| -   Jeff Krzywon                                                      |
-+-----------------------------------------------------------------------+
++-----------------------------------+-----------------------------------+
+| -   Introduce new gui to all      | -   Piotr Rozyczko                |
+|     developers.                   | -   Jeff Krzywon                  |
+| -   Identify existing tickets     |                                   |
+|     best developed in new GUI     |                                   |
+| -   Approach to non-desktop GUIs  |                                   |
++-----------------------------------+-----------------------------------+
 
-### SasFit
+### SasFit {#SasFit}
 
-+-----------------------------------------------------------------------+
-| -   Integration / collaboration with SasFit                           |
-|                                                                       |
-| <!-- -->                                                              |
-|                                                                       |
-| -   Wojciech Potrzebowski                                             |
-| -   Joachim Kohlbrecher                                               |
-| -   Sylvain Prevost                                                   |
-| -   Paul Kienzle                                                      |
-| -   [Andrew Jackson](CodeCampVI_Planning_WorkingGroups_AJJNotes)      |
-+-----------------------------------------------------------------------+
++-----------------------------------+-----------------------------------+
+| -   Integration / collaboration   | -   Wojciech Potrzebowski         |
+|     with SasFit                   | -   Joachim Kohlbrecher           |
+|                                   | -   Sylvain Prevost               |
+|                                   | -   Paul Kienzle                  |
+|                                   | -   [Andrew                       |
+|                                   |     Jackson](CodeCampVI_Planning_ |
+|                                   | WorkingGroups_AJJNotes){.wiki}    |
++-----------------------------------+-----------------------------------+
 
-### Documentation & Training
+### Documentation & Training {#DocumentationTraining}
 
-+-----------------------------------------------------------------------+
-| -   Tutorial - what style? How to write?                              |
-| -   Creating a \"manual\"                                             |
-| -   Dealing with documentation tickets                                |
-|                                                                       |
-| Documentation [Rework                                                 |
-| Proposal](http://trac.sasview.org/wiki/Rework%20Proposal)             |
-|                                                                       |
-| Model [Documentation                                                  |
-| Checks](http://trac.sasview.org/wiki/Documentation%20Checks)          |
-|                                                                       |
-| -   Steve King                                                        |
-| -   Richard Heenan                                                    |
-| -   Paul Butler                                                       |
-| -   Wojciech Potrzebowski                                             |
-+-----------------------------------------------------------------------+
++-----------------------------------+-----------------------------------+
+| -   Tutorial - what style? How to | -   Steve King                    |
+|     write?                        | -   Richard Heenan                |
+| -   Creating a \"manual\"         | -   Paul Butler                   |
+| -   Dealing with documentation    | -   Wojciech Potrzebowski         |
+|     tickets                       |                                   |
+|                                   |                                   |
+| Documentation [Rework             |                                   |
+| Proposal](http://trac.sasview.org |                                   |
+| /wiki/Rework%20Proposal){.wiki}   |                                   |
+|                                   |                                   |
+| Model [Documentation              |                                   |
+| Checks](http://trac.sasview.org/w |                                   |
+| iki/Documentation%20Checks){.wiki |                                   |
+| }                                 |                                   |
++-----------------------------------+-----------------------------------+
 
-### [SESANS?](http://trac.sasview.org/wiki/CodeCampVI/Planning/SESANS%20Analysis)
+### [SESANS?](http://trac.sasview.org/wiki/CodeCampVI/Planning/SESANS%20Analysis){.missing .wiki} {#SESANS}
 
-+-----------------------------------------------------------------------+
-| -   Data format (discuss Nexus with AJJ)                              |
-| -   Validation                                                        |
-| -   Alternative transforms                                            |
-| -   Documentation / Article preparation (part of SasView paper?)      |
-|                                                                       |
-| <!-- -->                                                              |
-|                                                                       |
-| -   Wim Bouwman                                                       |
-| -   Jurrian Bakker                                                    |
-| -   Adam Washington                                                   |
-| -   Joachim Kohlbrecher                                               |
-+-----------------------------------------------------------------------+
++-----------------------------------+-----------------------------------+
+| -   Data format (discuss Nexus    | -   Wim Bouwman                   |
+|     with AJJ)                     | -   Jurrian Bakker                |
+| -   Validation                    | -   Adam Washington               |
+| -   Alternative transforms        | -   Joachim Kohlbrecher           |
+| -   Documentation / Article       |                                   |
+|     preparation (part of SasView  |                                   |
+|     paper?)                       |                                   |
++-----------------------------------+-----------------------------------+
 
-### Admin and Ops
+### Admin and Ops {#AdminandOps}
 
-+-----------------------------------------------------------------------+
-| -   Plan for migration from trac to Github Issues - how? pros? cons?  |
-| -   Marketplace functioning properly (server issues)                  |
-| -   Server admin issues (e.g. Trac problems)                          |
-| -   Release scripts                                                   |
-| -   Admin tickets                                                     |
-| -   Standardised testing - set of saved projects to load              |
-|                                                                       |
-| <!-- -->                                                              |
-|                                                                       |
-| -   [Andrew Jackson](CodeCampVI_Planning_WorkingGroups_AJJNotes)      |
-| -   Miguel Gonzalez                                                   |
-+-----------------------------------------------------------------------+
++-----------------------------------+-----------------------------------+
+| -   Plan for migration from trac  | -   [Andrew                       |
+|     to Github Issues - how? pros? |     Jackson](CodeCampVI_Planning_ |
+|     cons?                         | WorkingGroups_AJJNotes){.wiki}    |
+| -   Marketplace functioning       | -   Miguel Gonzalez               |
+|     properly (server issues)      |                                   |
+| -   Server admin issues (e.g.     |                                   |
+|     Trac problems)                |                                   |
+| -   Release scripts               |                                   |
+| -   Admin tickets                 |                                   |
+| -   Standardised testing - set of |                                   |
+|     saved projects to load        |                                   |
++-----------------------------------+-----------------------------------+
 
-Release 4.2
+Release 4.2 {#Release4.2}
 -----------
 
-### Model checking and validation (sasmodels)
+### Model checking and validation (sasmodels) {#Modelcheckingandvalidationsasmodels}
 
-+-----------------------------------------------------------------------+
-| -   Checking models for correctness                                   |
-| -   Parameter name normalization                                      |
-| -   Checking documentation                                            |
-| -   Limiting cases                                                    |
-|                                                                       |
-| <!-- -->                                                              |
-|                                                                       |
-| -   Richard Heenan                                                    |
-| -   Paul Butler                                                       |
-+-----------------------------------------------------------------------+
++-----------------------------------+-----------------------------------+
+| -   Checking models for           | -   Richard Heenan                |
+|     correctness                   | -   Paul Butler                   |
+| -   Parameter name normalization  |                                   |
+| -   Checking documentation        |                                   |
+| -   Limiting cases                |                                   |
++-----------------------------------+-----------------------------------+
 
-### sasmodels enhancements
+### sasmodels enhancements {#sasmodelsenhancements}
 
-+-----------------------------------------------------------------------+
-| -   Constraints                                                       |
-| -   Resolution                                                        |
-| -   Execution model on remote resources - multi-CPU, multi-GPU        |
-| -   OpenCL optimisation (Tim)                                         |
-| -   Adaptive integration                                              |
-|                                                                       |
-| <!-- -->                                                              |
-|                                                                       |
-| -   Wojciech Potrzebowski                                             |
-| -   Richard Heenan                                                    |
-| -   Tim Snow                                                          |
-| -   [Andrew Jackson](CodeCampVI_Planning_WorkingGroups_AJJNotes)      |
-+-----------------------------------------------------------------------+
++-----------------------------------+-----------------------------------+
+| -   Constraints                   | -   Wojciech Potrzebowski         |
+| -   Resolution                    | -   Richard Heenan                |
+| -   Execution model on remote     | -   Tim Snow                      |
+|     resources - multi-CPU,        | -   [Andrew                       |
+|     multi-GPU                     |     Jackson](CodeCampVI_Planning_ |
+| -   OpenCL optimisation (Tim)     | WorkingGroups_AJJNotes){.wiki}    |
+| -   Adaptive integration          |                                   |
++-----------------------------------+-----------------------------------+
 
-### sasmodels new models
+### sasmodels new models {#sasmodelsnewmodels}
 
-+-----------------------------------------------------------------------+
-| -   Implement new models                                              |
-|                                                                       |
-| <!-- -->                                                              |
-|                                                                       |
-| -   Sylvain Prevost                                                   |
-|     ![](http://trac.sasview.org/chrome/wikiextras-icons-16/question.p |
-| ng)                                                                   |
-| -   Lionel Porcar                                                     |
-|     ![](http://trac.sasview.org/chrome/wikiextras-icons-16/question.p |
-| ng)                                                                   |
-| -   Paavo Penttila                                                    |
-+-----------------------------------------------------------------------+
++-----------------------------------+-----------------------------------+
+| -   Implement new models          | -   Sylvain Prevost               |
+|                                   |     ![(?)](http://trac.sasview.or |
+|                                   | g/chrome/wikiextras-icons-16/ques |
+|                                   | tion.png)                         |
+|                                   | -   Lionel Porcar                 |
+|                                   |     ![(?)](http://trac.sasview.or |
+|                                   | g/chrome/wikiextras-icons-16/ques |
+|                                   | tion.png)                         |
+|                                   | -   Paavo Penttila                |
++-----------------------------------+-----------------------------------+

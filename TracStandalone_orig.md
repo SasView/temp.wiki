@@ -112,11 +112,13 @@ to:\
 
 Three (string) parameters are provided:
 
-  --------------- --------------------------------------
-  AppDirectory    C:\\Python26\\
-  Application     python.exe
-  AppParameters   scripts\\tracd-script.py -p 8080 ...
-  --------------- --------------------------------------
++:--------------+:-------------------------------------+
+| AppDirectory  | C:\\Python26\\                       |
++---------------+--------------------------------------+
+| Application   | python.exe                           |
++---------------+--------------------------------------+
+| AppParameters | scripts\\tracd-script.py -p 8080 ... |
++---------------+--------------------------------------+
 
 Note that, if the AppDirectory is set as above, the paths of the
 executable *and* of the script name and parameter values are relative to

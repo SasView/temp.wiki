@@ -159,7 +159,7 @@ The model interface definition is in the .py file. This file contains:
             RST\_UNITS directly (I\'m not sure if \$latex\$ works in
             this context)
         -   if there is enough demand, we can set units to \"display
-            string\|markup string\" and have the model
+            string|markup string\" and have the model
             loader/documentation generator select the correct version
             for whomever is asking
 -   **THE COMPUTATION**

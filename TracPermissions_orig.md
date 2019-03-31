@@ -101,81 +101,220 @@ names are case-sensitive**):
 
 ### Repository Browser {#RepositoryBrowser}
 
-  ------------------ --------------------------------------------------------------------------------------------------------------------------
-  `BROWSER_VIEW`     View directory listings in the [repository browser](http://trac.sasview.org/wiki/TracBrowser){.wiki}
-  `LOG_VIEW`         View revision logs of files and directories in the [repository browser](http://trac.sasview.org/wiki/TracBrowser){.wiki}
-  `FILE_VIEW`        View files in the [repository browser](http://trac.sasview.org/wiki/TracBrowser){.wiki}
-  `CHANGESET_VIEW`   View [repository check-ins](http://trac.sasview.org/wiki/TracChangeset){.wiki}
-  ------------------ --------------------------------------------------------------------------------------------------------------------------
++-----------------------------------+-----------------------------------+
+| `BROWSER_VIEW`                    | View directory listings in the    |
+|                                   | [repository                       |
+|                                   | browser](http://trac.sasview.org/ |
+|                                   | wiki/TracBrowser){.wiki}          |
++-----------------------------------+-----------------------------------+
+| `LOG_VIEW`                        | View revision logs of files and   |
+|                                   | directories in the [repository    |
+|                                   | browser](http://trac.sasview.org/ |
+|                                   | wiki/TracBrowser){.wiki}          |
++-----------------------------------+-----------------------------------+
+| `FILE_VIEW`                       | View files in the [repository     |
+|                                   | browser](http://trac.sasview.org/ |
+|                                   | wiki/TracBrowser){.wiki}          |
++-----------------------------------+-----------------------------------+
+| `CHANGESET_VIEW`                  | View [repository                  |
+|                                   | check-ins](http://trac.sasview.or |
+|                                   | g/wiki/TracChangeset){.wiki}      |
++-----------------------------------+-----------------------------------+
 
 ### Ticket System {#TicketSystem}
 
-  --------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-  `TICKET_VIEW`               View existing [tickets](http://trac.sasview.org/wiki/TracTickets){.wiki} and perform [ticket queries](http://trac.sasview.org/wiki/TracQuery){.wiki}
-  `TICKET_CREATE`             Create new [tickets](http://trac.sasview.org/wiki/TracTickets){.wiki}
-  `TICKET_APPEND`             Add comments or attachments to [tickets](http://trac.sasview.org/wiki/TracTickets){.wiki}
-  `TICKET_CHGPROP`            Modify [ticket](http://trac.sasview.org/wiki/TracTickets){.wiki} properties (priority, assignment, keywords, etc.) with the following exceptions: edit description field, add/remove other users from cc field when logged in, and set email to pref
-  `TICKET_MODIFY`             Includes both `TICKET_APPEND` and `TICKET_CHGPROP`, and in addition allows resolving [tickets](http://trac.sasview.org/wiki/TracTickets){.wiki}. Tickets can be assigned to users through a [drop-down list](http://trac.sasview.org/wiki/TracTickets#Assign-toasDrop-DownList){.wiki} when the list of possible owners has been restricted.
-  `TICKET_EDIT_CC`            Full modify cc field
-  `TICKET_EDIT_DESCRIPTION`   Modify description field
-  `TICKET_EDIT_COMMENT`       Modify comments
-  `TICKET_BATCH_MODIFY`       [Batch modify](http://trac.sasview.org/wiki/TracBatchModify){.wiki} tickets
-  `TICKET_ADMIN`              All `TICKET_*` permissions, plus the deletion of ticket attachments and modification of the reporter and description fields. It also allows managing ticket properties in the [WebAdmin?](http://trac.sasview.org/wiki/WebAdmin){.missing .wiki} panel.
-  --------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
++-----------------------------------+-----------------------------------+
+| `TICKET_VIEW`                     | View existing                     |
+|                                   | [tickets](http://trac.sasview.org |
+|                                   | /wiki/TracTickets){.wiki}         |
+|                                   | and perform [ticket               |
+|                                   | queries](http://trac.sasview.org/ |
+|                                   | wiki/TracQuery){.wiki}            |
++-----------------------------------+-----------------------------------+
+| `TICKET_CREATE`                   | Create new                        |
+|                                   | [tickets](http://trac.sasview.org |
+|                                   | /wiki/TracTickets){.wiki}         |
++-----------------------------------+-----------------------------------+
+| `TICKET_APPEND`                   | Add comments or attachments to    |
+|                                   | [tickets](http://trac.sasview.org |
+|                                   | /wiki/TracTickets){.wiki}         |
++-----------------------------------+-----------------------------------+
+| `TICKET_CHGPROP`                  | Modify                            |
+|                                   | [ticket](http://trac.sasview.org/ |
+|                                   | wiki/TracTickets){.wiki}          |
+|                                   | properties (priority, assignment, |
+|                                   | keywords, etc.) with the          |
+|                                   | following exceptions: edit        |
+|                                   | description field, add/remove     |
+|                                   | other users from cc field when    |
+|                                   | logged in, and set email to pref  |
++-----------------------------------+-----------------------------------+
+| `TICKET_MODIFY`                   | Includes both `TICKET_APPEND` and |
+|                                   | `TICKET_CHGPROP`, and in addition |
+|                                   | allows resolving                  |
+|                                   | [tickets](http://trac.sasview.org |
+|                                   | /wiki/TracTickets){.wiki}.        |
+|                                   | Tickets can be assigned to users  |
+|                                   | through a [drop-down              |
+|                                   | list](http://trac.sasview.org/wik |
+|                                   | i/TracTickets#Assign-toasDrop-Dow |
+|                                   | nList){.wiki}                     |
+|                                   | when the list of possible owners  |
+|                                   | has been restricted.              |
++-----------------------------------+-----------------------------------+
+| `TICKET_EDIT_CC`                  | Full modify cc field              |
++-----------------------------------+-----------------------------------+
+| `TICKET_EDIT_DESCRIPTION`         | Modify description field          |
++-----------------------------------+-----------------------------------+
+| `TICKET_EDIT_COMMENT`             | Modify comments                   |
++-----------------------------------+-----------------------------------+
+| `TICKET_BATCH_MODIFY`             | [Batch                            |
+|                                   | modify](http://trac.sasview.org/w |
+|                                   | iki/TracBatchModify){.wiki}       |
+|                                   | tickets                           |
++-----------------------------------+-----------------------------------+
+| `TICKET_ADMIN`                    | All `TICKET_*` permissions, plus  |
+|                                   | the deletion of ticket            |
+|                                   | attachments and modification of   |
+|                                   | the reporter and description      |
+|                                   | fields. It also allows managing   |
+|                                   | ticket properties in the          |
+|                                   | [WebAdmin?](http://trac.sasview.o |
+|                                   | rg/wiki/WebAdmin){.missing        |
+|                                   | .wiki} panel.                     |
++-----------------------------------+-----------------------------------+
 
 Attention: the \"view tickets\" button appears with the `REPORT_VIEW`
 permission.
 
 ### Roadmap {#Roadmap}
 
-  -------------------- --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-  `MILESTONE_VIEW`     View milestones and assign tickets to milestones.
-  `MILESTONE_CREATE`   Create a new milestone
-  `MILESTONE_MODIFY`   Modify existing milestones
-  `MILESTONE_DELETE`   Delete milestones
-  `MILESTONE_ADMIN`    All `MILESTONE_*` permissions
-  `ROADMAP_VIEW`       View the [roadmap](http://trac.sasview.org/wiki/TracRoadmap){.wiki} page, is not (yet) the same as MILESTONE\_VIEW, see [[​]{.icon}\#4292](http://trac.edgewall.org/intertrac/%234292 "#4292 in Trac project trac"){.ext-link}
-  `ROADMAP_ADMIN`      to be removed with [[​]{.icon}\#3022](http://trac.edgewall.org/intertrac/%233022 "#3022 in Trac project trac"){.ext-link}, replaced by MILESTONE\_ADMIN
-  -------------------- --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
++-----------------------------------+-----------------------------------+
+| `MILESTONE_VIEW`                  | View milestones and assign        |
+|                                   | tickets to milestones.            |
++-----------------------------------+-----------------------------------+
+| `MILESTONE_CREATE`                | Create a new milestone            |
++-----------------------------------+-----------------------------------+
+| `MILESTONE_MODIFY`                | Modify existing milestones        |
++-----------------------------------+-----------------------------------+
+| `MILESTONE_DELETE`                | Delete milestones                 |
++-----------------------------------+-----------------------------------+
+| `MILESTONE_ADMIN`                 | All `MILESTONE_*` permissions     |
++-----------------------------------+-----------------------------------+
+| `ROADMAP_VIEW`                    | View the                          |
+|                                   | [roadmap](http://trac.sasview.org |
+|                                   | /wiki/TracRoadmap){.wiki}         |
+|                                   | page, is not (yet) the same as    |
+|                                   | MILESTONE\_VIEW, see              |
+|                                   | [[​]{.icon}\#4292](http://trac.ed |
+|                                   | gewall.org/intertrac/%234292 "#42 |
+|                                   | 92 in Trac project trac"){.ext-li |
+|                                   | nk}                               |
++-----------------------------------+-----------------------------------+
+| `ROADMAP_ADMIN`                   | to be removed with                |
+|                                   | [[​]{.icon}\#3022](http://trac.ed |
+|                                   | gewall.org/intertrac/%233022 "#30 |
+|                                   | 22 in Trac project trac"){.ext-li |
+|                                   | nk},                              |
+|                                   | replaced by MILESTONE\_ADMIN      |
++-----------------------------------+-----------------------------------+
 
 ### Reports {#Reports}
 
-  ------------------- --------------------------------------------------------------------------------------------------
-  `REPORT_VIEW`       View [reports](http://trac.sasview.org/wiki/TracReports){.wiki}, i.e. the \"view tickets\" link.
-  `REPORT_SQL_VIEW`   View the underlying SQL query of a [report](http://trac.sasview.org/wiki/TracReports){.wiki}
-  `REPORT_CREATE`     Create new [reports](http://trac.sasview.org/wiki/TracReports){.wiki}
-  `REPORT_MODIFY`     Modify existing [reports](http://trac.sasview.org/wiki/TracReports){.wiki}
-  `REPORT_DELETE`     Delete [reports](http://trac.sasview.org/wiki/TracReports){.wiki}
-  `REPORT_ADMIN`      All `REPORT_*` permissions
-  ------------------- --------------------------------------------------------------------------------------------------
++-----------------------------------+-----------------------------------+
+| `REPORT_VIEW`                     | View                              |
+|                                   | [reports](http://trac.sasview.org |
+|                                   | /wiki/TracReports){.wiki},        |
+|                                   | i.e. the \"view tickets\" link.   |
++-----------------------------------+-----------------------------------+
+| `REPORT_SQL_VIEW`                 | View the underlying SQL query of  |
+|                                   | a                                 |
+|                                   | [report](http://trac.sasview.org/ |
+|                                   | wiki/TracReports){.wiki}          |
++-----------------------------------+-----------------------------------+
+| `REPORT_CREATE`                   | Create new                        |
+|                                   | [reports](http://trac.sasview.org |
+|                                   | /wiki/TracReports){.wiki}         |
++-----------------------------------+-----------------------------------+
+| `REPORT_MODIFY`                   | Modify existing                   |
+|                                   | [reports](http://trac.sasview.org |
+|                                   | /wiki/TracReports){.wiki}         |
++-----------------------------------+-----------------------------------+
+| `REPORT_DELETE`                   | Delete                            |
+|                                   | [reports](http://trac.sasview.org |
+|                                   | /wiki/TracReports){.wiki}         |
++-----------------------------------+-----------------------------------+
+| `REPORT_ADMIN`                    | All `REPORT_*` permissions        |
++-----------------------------------+-----------------------------------+
 
 ### Wiki System {#WikiSystem}
 
-  --------------- -----------------------------------------------------------------------------------
-  `WIKI_VIEW`     View existing [wiki](http://trac.sasview.org/wiki/TracWiki){.wiki} pages
-  `WIKI_CREATE`   Create new [wiki](http://trac.sasview.org/wiki/TracWiki){.wiki} pages
-  `WIKI_MODIFY`   Change [wiki](http://trac.sasview.org/wiki/TracWiki){.wiki} pages
-  `WIKI_RENAME`   Rename [wiki](http://trac.sasview.org/wiki/TracWiki){.wiki} pages
-  `WIKI_DELETE`   Delete [wiki](http://trac.sasview.org/wiki/TracWiki){.wiki} pages and attachments
-  `WIKI_ADMIN`    All `WIKI_*` permissions, plus the management of *readonly* pages.
-  --------------- -----------------------------------------------------------------------------------
++-----------------------------------+-----------------------------------+
+| `WIKI_VIEW`                       | View existing                     |
+|                                   | [wiki](http://trac.sasview.org/wi |
+|                                   | ki/TracWiki){.wiki}               |
+|                                   | pages                             |
++-----------------------------------+-----------------------------------+
+| `WIKI_CREATE`                     | Create new                        |
+|                                   | [wiki](http://trac.sasview.org/wi |
+|                                   | ki/TracWiki){.wiki}               |
+|                                   | pages                             |
++-----------------------------------+-----------------------------------+
+| `WIKI_MODIFY`                     | Change                            |
+|                                   | [wiki](http://trac.sasview.org/wi |
+|                                   | ki/TracWiki){.wiki}               |
+|                                   | pages                             |
++-----------------------------------+-----------------------------------+
+| `WIKI_RENAME`                     | Rename                            |
+|                                   | [wiki](http://trac.sasview.org/wi |
+|                                   | ki/TracWiki){.wiki}               |
+|                                   | pages                             |
++-----------------------------------+-----------------------------------+
+| `WIKI_DELETE`                     | Delete                            |
+|                                   | [wiki](http://trac.sasview.org/wi |
+|                                   | ki/TracWiki){.wiki}               |
+|                                   | pages and attachments             |
++-----------------------------------+-----------------------------------+
+| `WIKI_ADMIN`                      | All `WIKI_*` permissions, plus    |
+|                                   | the management of *readonly*      |
+|                                   | pages.                            |
++-----------------------------------+-----------------------------------+
 
 ### Permissions {#Permissions}
 
-  --------------------- --------------------------------
-  `PERMISSION_GRANT`    add/grant a permission
-  `PERMISSION_REVOKE`   remove/revoke a permission
-  `PERMISSION_ADMIN`    All `PERMISSION_*` permissions
-  --------------------- --------------------------------
++---------------------+--------------------------------+
+| `PERMISSION_GRANT`  | add/grant a permission         |
++---------------------+--------------------------------+
+| `PERMISSION_REVOKE` | remove/revoke a permission     |
++---------------------+--------------------------------+
+| `PERMISSION_ADMIN`  | All `PERMISSION_*` permissions |
++---------------------+--------------------------------+
 
 ### Others {#Others}
 
-  ----------------- -----------------------------------------------------------------------------------------------------------------------------------------------------
-  `TIMELINE_VIEW`   View the [timeline](http://trac.sasview.org/wiki/TracTimeline){.wiki} page
-  `SEARCH_VIEW`     View and execute [search](http://trac.sasview.org/wiki/TracSearch){.wiki} queries
-  `CONFIG_VIEW`     Enables additional pages on *About Trac* that show the current configuration or the list of installed plugins
-  `EMAIL_VIEW`      Shows email addresses even if [trac show\_email\_addresses](http://trac.sasview.org/wiki/TracIni#trac-section){.wiki} configuration option is false
-  ----------------- -----------------------------------------------------------------------------------------------------------------------------------------------------
++-----------------------------------+-----------------------------------+
+| `TIMELINE_VIEW`                   | View the                          |
+|                                   | [timeline](http://trac.sasview.or |
+|                                   | g/wiki/TracTimeline){.wiki}       |
+|                                   | page                              |
++-----------------------------------+-----------------------------------+
+| `SEARCH_VIEW`                     | View and execute                  |
+|                                   | [search](http://trac.sasview.org/ |
+|                                   | wiki/TracSearch){.wiki}           |
+|                                   | queries                           |
++-----------------------------------+-----------------------------------+
+| `CONFIG_VIEW`                     | Enables additional pages on       |
+|                                   | *About Trac* that show the        |
+|                                   | current configuration or the list |
+|                                   | of installed plugins              |
++-----------------------------------+-----------------------------------+
+| `EMAIL_VIEW`                      | Shows email addresses even if     |
+|                                   | [trac                             |
+|                                   | show\_email\_addresses](http://tr |
+|                                   | ac.sasview.org/wiki/TracIni#trac- |
+|                                   | section){.wiki}                   |
+|                                   | configuration option is false     |
++-----------------------------------+-----------------------------------+
 
 Creating New Privileges {#CreatingNewPrivileges}
 -----------------------

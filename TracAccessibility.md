@@ -1,4 +1,4 @@
-Accessibility Support in Trac
+Accessibility Support in Trac {#AccessibilitySupportinTrac}
 =============================
 
 Not every user has a graphic environment with a mouse or other pointing
@@ -13,26 +13,25 @@ preferences panel.
 Trac supports accessibility keys for the most common operations.
 
 -   on Linux platforms, press any of the keys listed below in
-    combination with the \<Alt\> key
--   on a Mac, use the \<ctrl\> key instead
--   on Windows, you need to hit \<Shift\> + \<Alt\> + \<Key\>. This
-    works for most browsers (Firefox, Chrome, Safari and Internet
-    Explorer)
+    combination with the `<Alt>` key
+-   on a Mac, use the `<ctrl>` key instead
+-   on Windows, you need to hit `<Shift> + <Alt> + <Key>`. This works
+    for most browsers (Firefox, Chrome, Safari and Internet Explorer)
 
-Global Access Keys
+Global Access Keys {#GlobalAccessKeys}
 ------------------
 
--   1 - [WikiStart](WikiStart)
--   2 - [Timeline](TracTimeline)
--   3 - [Roadmap](TracRoadmap)
--   4 - [Search](TracSearch)
--   6 - [Trac Guide / Documentation](TracGuide)
--   7 - [New Ticket](TracTickets)
--   9 - [About Trac](http://trac.sasview.org/about)
--   0 - This page
--   e - Edit this page
--   f - Search
+-   `1` - [WikiStart](WikiStart){.wiki}
+-   `2` - [Timeline](TracTimeline){.wiki}
+-   `3` - [Roadmap](TracRoadmap){.wiki}
+-   `4` - [Search](TracSearch){.wiki}
+-   `6` - [Trac Guide / Documentation](TracGuide){.wiki}
+-   `7` - [New Ticket](TracTickets){.wiki}
+-   `9` - [About Trac](http://trac.sasview.org/about)
+-   `0` - This page
+-   `e` - Edit this page
+-   `f` - Search
 
 ------------------------------------------------------------------------
 
-See also: [TracGuide](TracGuide)
+See also: [TracGuide](TracGuide){.wiki}

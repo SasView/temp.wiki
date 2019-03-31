@@ -23,13 +23,26 @@ for a professional website. Please look at:
 and add your favourite / mark your favourite with your initials in the
 table below:
 
-  ------------------ --------------------------------------------------------------------------------------------------------------------- ----------------------------------
-  Theme Name         Link                                                                                                                  Votes
-  Minimal Mistakes   [[​]{.icon}https://mmistakes.github.io/minimal-mistakes/](https://mmistakes.github.io/minimal-mistakes/){.ext-link}   AJJ, TS (Graphics Dependent), MG
-  Beautiful-jekyll   [[​]{.icon}https://deanattali.com/beautiful-jekyll/](https://deanattali.com/beautiful-jekyll/){.ext-link}             WP, MD, RL
-                                                                                                                                           
-                                                                                                                                           
-  ------------------ --------------------------------------------------------------------------------------------------------------------- ----------------------------------
++-----------------------+-----------------------+-----------------------+
+| Theme Name            | Link                  | Votes                 |
++-----------------------+-----------------------+-----------------------+
+| Minimal Mistakes      | [[​]{.icon}https://mm | AJJ, TS (Graphics     |
+|                       | istakes.github.io/min | Dependent), MG        |
+|                       | imal-mistakes/](https |                       |
+|                       | ://mmistakes.github.i |                       |
+|                       | o/minimal-mistakes/){ |                       |
+|                       | .ext-link}            |                       |
++-----------------------+-----------------------+-----------------------+
+| Beautiful-jekyll      | [[​]{.icon}https://de | WP, MD, RL            |
+|                       | anattali.com/beautifu |                       |
+|                       | l-jekyll/](https://de |                       |
+|                       | anattali.com/beautifu |                       |
+|                       | l-jekyll/){.ext-link} |                       |
++-----------------------+-----------------------+-----------------------+
+|                       |                       |                       |
++-----------------------+-----------------------+-----------------------+
+|                       |                       |                       |
++-----------------------+-----------------------+-----------------------+
 
 At the November 13 meeting `beautiful-jekyll` was agreed as the choice,
 partly due to the need for lots of graphics work to make the

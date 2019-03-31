@@ -86,12 +86,20 @@ documentation and improved reliability.
 Participants {#Participants}
 ------------
 
-  ---------------------------- ----------------------------- --------------------- ------------------------
-  Mathieu Doucet (ORNL)        Andrew Jackson (ESS)          Paul Butler (NIST)    Steve King (STFC)
-  Ricardo Ferraz Leal (ORNL)   Piotr Rozyczko (ESS)          Jeff Krzywon (NIST)   Richard Heenan (STFC)
-  Wim Bouwman (Delft)          Wojciech Potrzebowski (ESS)   Dirk Honecker (ILL)   David Mannicke (ANSTO)
-  Jurrian Bakker (Delft)                                                           
-  ---------------------------- ----------------------------- --------------------- ------------------------
++-----------------+:----------------+-----------------+-----------------+
+| Mathieu Doucet  | Andrew Jackson  | Paul Butler     | Steve King      |
+| (ORNL)          | (ESS)           | (NIST)          | (STFC)          |
++-----------------+-----------------+-----------------+-----------------+
+| Ricardo Ferraz  | Piotr Rozyczko  | Jeff Krzywon    | Richard Heenan  |
+| Leal (ORNL)     | (ESS)           | (NIST)          | (STFC)          |
++-----------------+-----------------+-----------------+-----------------+
+| Wim Bouwman     | Wojciech        | Dirk Honecker   | David Mannicke  |
+| (Delft)         | Potrzebowski    | (ILL)           | (ANSTO)         |
+|                 | (ESS)           |                 |                 |
++-----------------+-----------------+-----------------+-----------------+
+| Jurrian Bakker  |                 |                 |                 |
+| (Delft)         |                 |                 |                 |
++-----------------+-----------------+-----------------+-----------------+
 
 Progress and Outcomes {#ProgressandOutcomes}
 ---------------------

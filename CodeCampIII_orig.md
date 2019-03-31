@@ -62,12 +62,15 @@ Initial goals set for the Code Camp {#InitialgoalssetfortheCodeCamp}
 Participants {#Participants}
 ------------
 
-  ------------------------ ----------------------- ----------------------
-  Paul Butler (NIST)       Steve King (ISIS)       Andrew Jackson (ESS)
-  Jeff Krzywon (NIST)      Peter Parker (ISIS)     Torben Nielsen (ESS)
-  Paul Kienzle (NIST)      Richard Heenan (ISIS)   Jurrian Bakker (DUT)
-  David Mannicke (ANSTO)   Miguel Gonzales (ILL)   Wim Bouwman (DUT)
-  ------------------------ ----------------------- ----------------------
++------------------------+-----------------------+----------------------+
+| Paul Butler (NIST)     | Steve King (ISIS)     | Andrew Jackson (ESS) |
++------------------------+-----------------------+----------------------+
+| Jeff Krzywon (NIST)    | Peter Parker (ISIS)   | Torben Nielsen (ESS) |
++------------------------+-----------------------+----------------------+
+| Paul Kienzle (NIST)    | Richard Heenan (ISIS) | Jurrian Bakker (DUT) |
++------------------------+-----------------------+----------------------+
+| David Mannicke (ANSTO) | Miguel Gonzales (ILL) | Wim Bouwman (DUT)    |
++------------------------+-----------------------+----------------------+
 
 Photos {#Photos}
 ------

@@ -26,17 +26,167 @@ contribute. In that vein, here there is a list of suggestions and you
 should look at the work and decide where your talents are best employed
 if you don\'t already have a specific project you came to work on.
 
-  Topic                                                                                                                     Owner            Participants                                           Relevant Tickets etc
-  ------------------------------------------------------------------------------------------------------------------------- ---------------- ------------------------------------------------------ ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-  Sasview 5.0 Package (check and close tickets, fix bugs, etc)                                                              Piotr Rozyczko   Piotr, Miguel, Washington, Breßler, Heenan, Ford       [5.0 Ticket](http://trac.sasview.org/query?status=accepted&status=assigned&status=new&status=reopened&milestone=SasView+5.0.0&col=id&group=milestone&col=summary&col=status&col=type&col=priority&col=owner&order=priority)
-  Models Package (new, check, fix, docs etc)                                                                                Paul Butler      Paul, Miguel, Honecker, Dresen, Liu, Li, Cheng, Ford   [Model Tickets](http://trac.sasview.org/query?status=accepted&status=assigned&status=new&status=reopened&workpackage=SasModels+New+Model&workpackage=SasModels+Model+Issues&group=workpackage&col=id&col=summary&col=status&col=type&col=priority&col=milestone&col=owner&report=12&order=milestone)
-  Beta Approximation Package                                                                                                Richard Heenan   Liu, Heenan, Ford                                      [Beta Approximation Project Tickets](http://trac.sasview.org/query?status=accepted&status=assigned&status=new&status=reopened&workpackage=Beta+Approximation+Project&group=workpackage&col=id&col=summary&col=status&col=type&col=priority&col=milestone&col=owner&report=12&order=milestone)
-  Tutorials & Documentation Package                                                                                         Steve King       Steve, Paul B.                                         [Documentation Tickets](http://trac.sasview.org/query?status=accepted&status=assigned&status=new&status=reopened&workpackage=SasView+Documentation&group=workpackage&col=id&col=summary&col=status&col=type&col=priority&col=milestone&col=owner&report=12&order=milestone)
-  McSAS integration package                                                                                                 Ingo Breßler     Breßler, (Pauw)                                        [McSAS tickets](http://trac.sasview.org/query?status=accepted&status=assigned&status=new&status=reopened&workpackage=McSAS+Integration+Project&group=workpackage&col=id&col=summary&col=status&col=type&col=priority&col=milestone&col=owner&report=12&order=milestone)
-  SasView Publication Database Package                                                                                      Jeff Krzywon     Krzywon(remotely)                                      [\#483](http://trac.sasview.org/ticket/483 "task: Create web page / section with list of publications using SasView. (assigned)"){.assigned .ticket}
-  Magnetic Scattering/pol beam Package                                                                                                       Honecker, Dresen, (Maranville)                         [Magnetic SANS](http://trac.sasview.org/wiki/CodeCampIX/MagenticSANS){.wiki}
-  SysAdmin Package (FIX mail archive, move to new DANSE machine, fix twitter and slack feeds, Trac→GitHub migration, etc)   Andrew Jackson   Jackson, Wojciech, Snow                                [Support Infrastructure Tickets](http://trac.sasview.org/query?status=accepted&status=assigned&status=new&status=reopened&workpackage=Support+Infrastructure&group=workpackage&col=id&col=summary&col=status&col=type&col=priority&col=milestone&col=owner&report=12&order=priority)
-  Bug Fixing SPRINT?                                                                                                                         EVERYONE?                                              [Bug Tickets](http://trac.sasview.org/query?status=accepted&status=assigned&status=new&status=reopened&workpackage=SasView+Bug+Fixing&group=workpackage&col=id&col=summary&col=status&col=type&col=priority&col=milestone&col=owner&report=12&order=priority)
++-----------------+-----------------+-----------------+-----------------+
+| Topic           | Owner           | Participants    | Relevant        |
+|                 |                 |                 | Tickets etc     |
++=================+=================+=================+=================+
+| Sasview 5.0     | Piotr Rozyczko  | Piotr, Miguel,  | [5.0            |
+| Package (check  |                 | Washington,     | Ticket](http:// |
+| and close       |                 | Breßler,        | trac.sasview.or |
+| tickets, fix    |                 | Heenan, Ford    | g/query?status= |
+| bugs, etc)      |                 |                 | accepted&status |
+|                 |                 |                 | =assigned&statu |
+|                 |                 |                 | s=new&status=re |
+|                 |                 |                 | opened&mileston |
+|                 |                 |                 | e=SasView+5.0.0 |
+|                 |                 |                 | &col=id&group=m |
+|                 |                 |                 | ilestone&col=su |
+|                 |                 |                 | mmary&col=statu |
+|                 |                 |                 | s&col=type&col= |
+|                 |                 |                 | priority&col=ow |
+|                 |                 |                 | ner&order=prior |
+|                 |                 |                 | ity)            |
++-----------------+-----------------+-----------------+-----------------+
+| Models Package  | Paul Butler     | Paul, Miguel,   | [Model          |
+| (new, check,    |                 | Honecker,       | Tickets](http:/ |
+| fix, docs etc)  |                 | Dresen, Liu,    | /trac.sasview.o |
+|                 |                 | Li, Cheng, Ford | rg/query?status |
+|                 |                 |                 | =accepted&statu |
+|                 |                 |                 | s=assigned&stat |
+|                 |                 |                 | us=new&status=r |
+|                 |                 |                 | eopened&workpac |
+|                 |                 |                 | kage=SasModels+ |
+|                 |                 |                 | New+Model&workp |
+|                 |                 |                 | ackage=SasModel |
+|                 |                 |                 | s+Model+Issues& |
+|                 |                 |                 | group=workpacka |
+|                 |                 |                 | ge&col=id&col=s |
+|                 |                 |                 | ummary&col=stat |
+|                 |                 |                 | us&col=type&col |
+|                 |                 |                 | =priority&col=m |
+|                 |                 |                 | ilestone&col=ow |
+|                 |                 |                 | ner&report=12&o |
+|                 |                 |                 | rder=milestone) |
++-----------------+-----------------+-----------------+-----------------+
+| Beta            | Richard Heenan  | Liu, Heenan,    | [Beta           |
+| Approximation   |                 | Ford            | Approximation   |
+| Package         |                 |                 | Project         |
+|                 |                 |                 | Tickets](http:/ |
+|                 |                 |                 | /trac.sasview.o |
+|                 |                 |                 | rg/query?status |
+|                 |                 |                 | =accepted&statu |
+|                 |                 |                 | s=assigned&stat |
+|                 |                 |                 | us=new&status=r |
+|                 |                 |                 | eopened&workpac |
+|                 |                 |                 | kage=Beta+Appro |
+|                 |                 |                 | ximation+Projec |
+|                 |                 |                 | t&group=workpac |
+|                 |                 |                 | kage&col=id&col |
+|                 |                 |                 | =summary&col=st |
+|                 |                 |                 | atus&col=type&c |
+|                 |                 |                 | ol=priority&col |
+|                 |                 |                 | =milestone&col= |
+|                 |                 |                 | owner&report=12 |
+|                 |                 |                 | &order=mileston |
+|                 |                 |                 | e)              |
++-----------------+-----------------+-----------------+-----------------+
+| Tutorials &     | Steve King      | Steve, Paul B.  | [Documentation  |
+| Documentation   |                 |                 | Tickets](http:/ |
+| Package         |                 |                 | /trac.sasview.o |
+|                 |                 |                 | rg/query?status |
+|                 |                 |                 | =accepted&statu |
+|                 |                 |                 | s=assigned&stat |
+|                 |                 |                 | us=new&status=r |
+|                 |                 |                 | eopened&workpac |
+|                 |                 |                 | kage=SasView+Do |
+|                 |                 |                 | cumentation&gro |
+|                 |                 |                 | up=workpackage& |
+|                 |                 |                 | col=id&col=summ |
+|                 |                 |                 | ary&col=status& |
+|                 |                 |                 | col=type&col=pr |
+|                 |                 |                 | iority&col=mile |
+|                 |                 |                 | stone&col=owner |
+|                 |                 |                 | &report=12&orde |
+|                 |                 |                 | r=milestone)    |
++-----------------+-----------------+-----------------+-----------------+
+| McSAS           | Ingo Breßler    | Breßler, (Pauw) | [McSAS          |
+| integration     |                 |                 | tickets](http:/ |
+| package         |                 |                 | /trac.sasview.o |
+|                 |                 |                 | rg/query?status |
+|                 |                 |                 | =accepted&statu |
+|                 |                 |                 | s=assigned&stat |
+|                 |                 |                 | us=new&status=r |
+|                 |                 |                 | eopened&workpac |
+|                 |                 |                 | kage=McSAS+Inte |
+|                 |                 |                 | gration+Project |
+|                 |                 |                 | &group=workpack |
+|                 |                 |                 | age&col=id&col= |
+|                 |                 |                 | summary&col=sta |
+|                 |                 |                 | tus&col=type&co |
+|                 |                 |                 | l=priority&col= |
+|                 |                 |                 | milestone&col=o |
+|                 |                 |                 | wner&report=12& |
+|                 |                 |                 | order=milestone |
+|                 |                 |                 | )               |
++-----------------+-----------------+-----------------+-----------------+
+| SasView         | Jeff Krzywon    | Krzywon(remotel | [\#483](http:// |
+| Publication     |                 | y)              | trac.sasview.or |
+| Database        |                 |                 | g/ticket/483 "t |
+| Package         |                 |                 | ask: Create web |
+|                 |                 |                 |  page / section |
+|                 |                 |                 |  with list of p |
+|                 |                 |                 | ublications usi |
+|                 |                 |                 | ng SasView. (as |
+|                 |                 |                 | signed)"){.assi |
+|                 |                 |                 | gned            |
+|                 |                 |                 | .ticket}        |
++-----------------+-----------------+-----------------+-----------------+
+| Magnetic        |                 | Honecker,       | [Magnetic       |
+| Scattering/pol  |                 | Dresen,         | SANS](http://tr |
+| beam Package    |                 | (Maranville)    | ac.sasview.org/ |
+|                 |                 |                 | wiki/CodeCampIX |
+|                 |                 |                 | /MagenticSANS){ |
+|                 |                 |                 | .wiki}          |
++-----------------+-----------------+-----------------+-----------------+
+| SysAdmin        | Andrew Jackson  | Jackson,        | [Support        |
+| Package (FIX    |                 | Wojciech, Snow  | Infrastructure  |
+| mail archive,   |                 |                 | Tickets](http:/ |
+| move to new     |                 |                 | /trac.sasview.o |
+| DANSE machine,  |                 |                 | rg/query?status |
+| fix twitter and |                 |                 | =accepted&statu |
+| slack feeds,    |                 |                 | s=assigned&stat |
+| Trac→GitHub     |                 |                 | us=new&status=r |
+| migration, etc) |                 |                 | eopened&workpac |
+|                 |                 |                 | kage=Support+In |
+|                 |                 |                 | frastructure&gr |
+|                 |                 |                 | oup=workpackage |
+|                 |                 |                 | &col=id&col=sum |
+|                 |                 |                 | mary&col=status |
+|                 |                 |                 | &col=type&col=p |
+|                 |                 |                 | riority&col=mil |
+|                 |                 |                 | estone&col=owne |
+|                 |                 |                 | r&report=12&ord |
+|                 |                 |                 | er=priority)    |
++-----------------+-----------------+-----------------+-----------------+
+| Bug Fixing      |                 | EVERYONE?       | [Bug            |
+| SPRINT?         |                 |                 | Tickets](http:/ |
+|                 |                 |                 | /trac.sasview.o |
+|                 |                 |                 | rg/query?status |
+|                 |                 |                 | =accepted&statu |
+|                 |                 |                 | s=assigned&stat |
+|                 |                 |                 | us=new&status=r |
+|                 |                 |                 | eopened&workpac |
+|                 |                 |                 | kage=SasView+Bu |
+|                 |                 |                 | g+Fixing&group= |
+|                 |                 |                 | workpackage&col |
+|                 |                 |                 | =id&col=summary |
+|                 |                 |                 | &col=status&col |
+|                 |                 |                 | =type&col=prior |
+|                 |                 |                 | ity&col=milesto |
+|                 |                 |                 | ne&col=owner&re |
+|                 |                 |                 | port=12&order=p |
+|                 |                 |                 | riority)        |
++-----------------+-----------------+-----------------+-----------------+
 
 Work Done {#WorkDone}
 ---------
@@ -790,22 +940,99 @@ Agenda (tentative) {#Agendatentative}
 Participants (current list) {#Participantscurrentlist}
 ---------------------------
 
-  --------------------- ------------- ------------ ------------ ---------------------------------- ----------------------------------------------------------------------------------------------------------------
-  Participant           Affiliation   Arrival      Departure    Hotel                              Notes
-  Paul Butler           NIST          2019-03-23   2019-04-01   Europole booked                    Arrive Geneva (GVA) Sat morning return from GVA Monday noon. Will return for simSAS but NOT staying for Mantid
-  Andrew Jackson        ESS           2019-03-23                AirBnB booked                      Staying for Mantid and simSAS
-  Wojtek Potrzebowski   ESS           2019-03-24   2019-03-31   Europole booked                    coming late on 24th
-  Piotr Rozyczko        ESS           2019-03-24   2019-03-31   Europole booked                    
-  Ricardo Ferraz Leal   ORNL          2019-03-24   2019-04-08   Airbnb                             Staying for Mantid. Traveling to Paris then TGV to Grenoble.
-  Steve King            ISIS          2019-03-24   2019-04-05   Europole to Apr 1, then Le Grand   Arrive BA358 16:00 LYS. Depart 17:35 Fri 5; staying for Mantid but *not* simSAS
-  Richard Heenan        ISIS          2019-03-24   2019-03-31   Europole                           Arrive BA358 16:00 LYS. Depart 17:35 Sun 31
-  Adam Washington       ISIS          2019-03-24   2019-04-05   Europole                           Arrive BA358 16:00 LYS. Depart 17:35 Sun 31
-  Tianfu Li             CARR          2019-03-24   2019-04-06   Europole booked                    awaiting VISA
-  Dongfeng Chen         CARR          2019-03-24   2019-04-06   Europole booked                    awaiting VISA
-  Yun Liu               NIST          2019-03-24   2019-03-28   Europole booked                    
-  Miguel A. Gonzalez    ILL           2019-03-25   2019-03-31   Local                              
-  Ingo Breßler          BAM           2019-03-24   2019-03-30   Europole                           all booked
-  Dirk Honecker         ILL           2019-03-25   2019-03-31   Local                              
-  Dominique Dresen      U. Cologne    2019-03-27   2019-03-31                                      
-  Rachel Ford           Caltech                                 Europole                           
-  --------------------- ------------- ------------ ------------ ---------------------------------- ----------------------------------------------------------------------------------------------------------------
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Participa | Affiliati | Arrival   | Departure | Hotel     | Notes     |
+| nt        | on        |           |           |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Paul      | NIST      | 2019-03-2 | 2019-04-0 | Europole  | Arrive    |
+| Butler    |           | 3         | 1         | booked    | Geneva    |
+|           |           |           |           |           | (GVA) Sat |
+|           |           |           |           |           | morning   |
+|           |           |           |           |           | return    |
+|           |           |           |           |           | from GVA  |
+|           |           |           |           |           | Monday    |
+|           |           |           |           |           | noon.     |
+|           |           |           |           |           | Will      |
+|           |           |           |           |           | return    |
+|           |           |           |           |           | for       |
+|           |           |           |           |           | simSAS    |
+|           |           |           |           |           | but NOT   |
+|           |           |           |           |           | staying   |
+|           |           |           |           |           | for       |
+|           |           |           |           |           | Mantid    |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Andrew    | ESS       | 2019-03-2 |           | AirBnB    | Staying   |
+| Jackson   |           | 3         |           | booked    | for       |
+|           |           |           |           |           | Mantid    |
+|           |           |           |           |           | and       |
+|           |           |           |           |           | simSAS    |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Wojtek    | ESS       | 2019-03-2 | 2019-03-3 | Europole  | coming    |
+| Potrzebow |           | 4         | 1         | booked    | late on   |
+| ski       |           |           |           |           | 24th      |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Piotr     | ESS       | 2019-03-2 | 2019-03-3 | Europole  |           |
+| Rozyczko  |           | 4         | 1         | booked    |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Ricardo   | ORNL      | 2019-03-2 | 2019-04-0 | Airbnb    | Staying   |
+| Ferraz    |           | 4         | 8         |           | for       |
+| Leal      |           |           |           |           | Mantid.   |
+|           |           |           |           |           | Traveling |
+|           |           |           |           |           | to Paris  |
+|           |           |           |           |           | then TGV  |
+|           |           |           |           |           | to        |
+|           |           |           |           |           | Grenoble. |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Steve     | ISIS      | 2019-03-2 | 2019-04-0 | Europole  | Arrive    |
+| King      |           | 4         | 5         | to Apr 1, | BA358     |
+|           |           |           |           | then Le   | 16:00     |
+|           |           |           |           | Grand     | LYS.      |
+|           |           |           |           |           | Depart    |
+|           |           |           |           |           | 17:35 Fri |
+|           |           |           |           |           | 5;        |
+|           |           |           |           |           | staying   |
+|           |           |           |           |           | for       |
+|           |           |           |           |           | Mantid    |
+|           |           |           |           |           | but *not* |
+|           |           |           |           |           | simSAS    |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Richard   | ISIS      | 2019-03-2 | 2019-03-3 | Europole  | Arrive    |
+| Heenan    |           | 4         | 1         |           | BA358     |
+|           |           |           |           |           | 16:00     |
+|           |           |           |           |           | LYS.      |
+|           |           |           |           |           | Depart    |
+|           |           |           |           |           | 17:35 Sun |
+|           |           |           |           |           | 31        |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Adam      | ISIS      | 2019-03-2 | 2019-04-0 | Europole  | Arrive    |
+| Washingto |           | 4         | 5         |           | BA358     |
+| n         |           |           |           |           | 16:00     |
+|           |           |           |           |           | LYS.      |
+|           |           |           |           |           | Depart    |
+|           |           |           |           |           | 17:35 Sun |
+|           |           |           |           |           | 31        |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Tianfu Li | CARR      | 2019-03-2 | 2019-04-0 | Europole  | awaiting  |
+|           |           | 4         | 6         | booked    | VISA      |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Dongfeng  | CARR      | 2019-03-2 | 2019-04-0 | Europole  | awaiting  |
+| Chen      |           | 4         | 6         | booked    | VISA      |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Yun Liu   | NIST      | 2019-03-2 | 2019-03-2 | Europole  |           |
+|           |           | 4         | 8         | booked    |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Miguel A. | ILL       | 2019-03-2 | 2019-03-3 | Local     |           |
+| Gonzalez  |           | 5         | 1         |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Ingo      | BAM       | 2019-03-2 | 2019-03-3 | Europole  | all       |
+| Breßler   |           | 4         | 0         |           | booked    |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Dirk      | ILL       | 2019-03-2 | 2019-03-3 | Local     |           |
+| Honecker  |           | 5         | 1         |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Dominique | U.        | 2019-03-2 | 2019-03-3 |           |           |
+| Dresen    | Cologne   | 7         | 1         |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Rachel    | Caltech   |           |           | Europole  |           |
+| Ford      |           |           |           |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+

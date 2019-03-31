@@ -16,9 +16,13 @@ located in another Trac environment.
 List of Active [InterTrac](http://trac.sasview.org/wiki/InterTrac){.wiki} Prefixes {#ListofActiveInterTracPrefixes}
 ----------------------------------------------------------------------------------
 
-  *Prefix*                                        *Trac Site*
-  ----------------------------------------------- ----------------------------------------------
-  [**trac**](http://trac.edgewall.org/timeline)   [The Trac Project](http://trac.edgewall.org)
++-----------------------------------+-----------------------------------+
+| *Prefix*                          | *Trac Site*                       |
++===================================+===================================+
+| [**trac**](http://trac.edgewall.o | [The Trac                         |
+| rg/timeline)                      | Project](http://trac.edgewall.org |
+|                                   | )                                 |
++-----------------------------------+-----------------------------------+
 
 Link Syntax {#LinkSyntax}
 -----------
