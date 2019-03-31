@@ -1,34 +1,34 @@
-Trac Changeset Module {#TracChangesetModule}
-=====================
+\<html\>\<body\>\<h1 id=\"TracChangesetModule\"\>Trac Changeset
+Module\</h1\>
 
-::: {.wiki-toc}
-#### Table of Contents
+\<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
 
--   [Index](TracGuide){.False}
--   [Installation](TracInstall){.False}
--   [Customization](TracInterfaceCustomization){.False}
--   [Plugins](TracPlugins){.False}
--   [Upgrading](TracUpgrade){.False}
--   [Configuration](TracIni){.False}
--   [Administration](TracAdmin){.False}
--   [Backup](TracBackup){.False}
--   [Logging](TracLogging){.False}
--   [Permissions](TracPermissions){.False}
--   [The Wiki](TracWiki){.False}
--   [Wiki Formatting](WikiFormatting){.False}
--   [Timeline](TracTimeline){.False}
--   [Repository Browser](TracBrowser){.False}
--   [Revision Log](TracRevisionLog){.False}
--   [Changesets](TracChangeset){.False}
--   [Tickets](TracTickets){.False}
--   [Workflow](TracWorkflow){.False}
--   [Roadmap](TracRoadmap){.False}
--   [Ticket Queries](TracQuery){.False}
--   [Batch Modify](TracBatchModify){.False}
--   [Reports](TracReports){.False}
--   [RSS Support](TracRss){.False}
--   [Notification](TracNotification){.False}
-:::
+-   [Index](TracGuide)
+-   [Installation](TracInstall)
+-   [Customization](TracInterfaceCustomization)
+-   [Plugins](TracPlugins)
+-   [Upgrading](TracUpgrade)
+-   [Configuration](TracIni)
+-   [Administration](TracAdmin)
+-   [Backup](TracBackup)
+-   [Logging](TracLogging)
+-   [Permissions](TracPermissions)
+-   [The Wiki](TracWiki)
+-   [Wiki Formatting](WikiFormatting)
+-   [Timeline](TracTimeline)
+-   [Repository Browser](TracBrowser)
+-   [Revision Log](TracRevisionLog)
+-   [Changesets](TracChangeset)
+-   [Tickets](TracTickets)
+-   [Workflow](TracWorkflow)
+-   [Roadmap](TracRoadmap)
+-   [Ticket Queries](TracQuery)
+-   [Batch Modify](TracBatchModify)
+-   [Reports](TracReports)
+-   [RSS Support](TracRss)
+-   [Notification](TracNotification)
+
+\</div\>
 
 Trac has a built-in functionality for visualizing "diffs" - changes to
 files.
@@ -40,8 +40,7 @@ several revisions, but in the end, any kind of differences can be shown.
 The changeset view consists of two parts, the *header* and the *diff
 views* .
 
-Changeset Header {#ChangesetHeader}
-----------------
+\<h2 id=\"ChangesetHeader\"\>Changeset Header\</h2\>
 
 The header shows an overview of the whole changeset. Here you will find
 information such as:
@@ -61,26 +60,20 @@ shown.
 In front of each listed file, you\'ll find a colored rectangle. The
 color indicates how the file is affected by the changeset.
 
-> [
-> ]{style="background:#bfb; border:1px solid #999; font-size:80%; margin-right:.5em"}
-> Green: Added\
-> [
-> ]{style="background:#f88; border:1px solid #999; font-size:80%; margin-right:.5em"}
-> Red: Removed\
-> [
-> ]{style="background:#fd8; border:1px solid #999; font-size:80%; margin-right:.5em"}
-> Yellow: Modified\
-> [
-> ]{style="background:#88f; border:1px solid #999; font-size:80%; margin-right:.5em"}
-> Blue: Copied\
-> [
-> ]{style="background:#ccc; border:1px solid #999; font-size:80%; margin-right:.5em"}
-> Gray: Moved\
+> \<span style=\"background:\#bfb; border:1px solid \#999;
+> font-size:80%; margin-right:.5em\"\> \</span\> Green: Added \<br /\>
+> \<span style=\"background:\#f88; border:1px solid \#999;
+> font-size:80%; margin-right:.5em\"\> \</span\> Red: Removed \<br /\>
+> \<span style=\"background:\#fd8; border:1px solid \#999;
+> font-size:80%; margin-right:.5em\"\> \</span\> Yellow: Modified \<br
+> /\> \<span style=\"background:\#88f; border:1px solid \#999;
+> font-size:80%; margin-right:.5em\"\> \</span\> Blue: Copied \<br /\>
+> \<span style=\"background:\#ccc; border:1px solid \#999;
+> font-size:80%; margin-right:.5em\"\> \</span\> Gray: Moved \<br /\>
 
 The color legend is located below the header as a reminder.
 
-Diff Views {#DiffViews}
-----------
+\<h2 id=\"DiffViews\"\>Diff Views\</h2\>
 
 Below the header is the main part of the changeset, the diff view. Each
 file is shown in a separate section, each of which will contain only the
@@ -110,54 +103,54 @@ form for adjusting the display of the diffs:
     changes are ignored, thereby letting you find the functional changes
     more quickly
 
-The Different Ways to Get a Diff {#TheDifferentWaystoGetaDiff}
---------------------------------
-
-### Examining a Changeset {#ExaminingaChangeset}
+\<h2 id=\"TheDifferentWaystoGetaDiff\"\>The Different Ways to Get a
+Diff\</h2\> \<h3 id=\"ExaminingaChangeset\"\>Examining a
+Changeset\</h3\>
 
 When viewing a repository check-in, such as when following a changeset
-[link](TracLinks){.wiki} or a changeset event in the
-[timeline](TracTimeline){.wiki} , Trac will display the exact changes
-made by the check-in.
+[link](TracLinks) or a changeset event in the [timeline](TracTimeline) ,
+Trac will display the exact changes made by the check-in.
 
 There will be also navigation links to the *Previous Changeset* to and
 *Next Changeset* .
 
-### Examining Differences Between Revisions {#ExaminingDifferencesBetweenRevisions}
+\<h3 id=\"ExaminingDifferencesBetweenRevisions\"\>Examining Differences
+Between Revisions\</h3\>
 
 Often you\'ll want to look at changes made on a file or on a directory
 spanning multiple revisions. The easiest way to get there is from the
-[TracRevisionLog](TracRevisionLog){.wiki} , where you can select the
-*old* and the *new* revisions of the file or directory, and then click
-the *View changes* button.
+[TracRevisionLog](TracRevisionLog) , where you can select the *old* and
+the *new* revisions of the file or directory, and then click the *View
+changes* button.
 
-### Examining Differences Between Branches {#ExaminingDifferencesBetweenBranches}
+\<h3 id=\"ExaminingDifferencesBetweenBranches\"\>Examining Differences
+Between Branches\</h3\>
 
 One of the core features of version control systems is the possibility
 to work simultaneously on different *Lines of Developments* , commonly
 called "branches". Trac enables you to examine the exact differences
 between such branches.
 
-Using the **View changes ...** button in the
-[TracBrowser](TracBrowser){.wiki} allows you to enter *From:* and *To:*
-path/revision pairs. The resulting set of differences consist of the
-changes that should be applied to the *From:* content in order to get to
-the *To:* content.
+Using the **View changes ...** button in the [TracBrowser](TracBrowser)
+allows you to enter *From:* and *To:* path/revision pairs. The resulting
+set of differences consist of the changes that should be applied to the
+*From:* content in order to get to the *To:* content.
 
 For convenience, it is possible to invert the roles of the *old* and the
 *new* path/revision pairs by clicking the *Reverse Diff* link on the
 changeset page.
 
-### Checking the Last Change {#CheckingtheLastChange}
+\<h3 id=\"CheckingtheLastChange\"\>Checking the Last Change\</h3\>
 
 The last possibility for examining changes is to use the *Last Change*
-link provided by the [TracBrowser](TracBrowser){.wiki} .
+link provided by the [TracBrowser](TracBrowser) .
 
 This link will take you to the last change that was made on that path.
 From there, you can use the *Previous Change* and *Next Change* links to
 traverse the change history of the file or directory.
 
-------------------------------------------------------------------------
+\<hr /\>
 
-See also: [TracGuide](TracGuide){.wiki} ,
-[TracBrowser](TracBrowser){.wiki}
+See also: [TracGuide](TracGuide) , [TracBrowser](TracBrowser)
+
+\</body\>\</html\>

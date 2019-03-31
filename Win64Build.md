@@ -1,58 +1,48 @@
-Developer Setup for Windows (64-bit) {#DeveloperSetupforWindows64-bit}
-====================================
+\<html\>\<body\>\<h1 id=\"DeveloperSetupforWindows64-bit\"\>Developer
+Setup for Windows (64-bit)\</h1\>
 
 Make sure to download 64 bit packages!
 
-Install MS Visual C Redistributable {#InstallMSVisualCRedistributable}
------------------------------------
+\<h2 id=\"InstallMSVisualCRedistributable\"\>Install MS Visual C
+Redistributable\</h2\>
 
-Install MSVC++ for Python from [[ ​ ]{.icon}
-https://www.microsoft.com/en-us/download/details.aspx?id=44266](https://www.microsoft.com/en-us/download/details.aspx?id=44266){.ext-link}
+Install MSVC++ for Python from [\<span
+class=\"icon\"\>​\</span\>https://www.microsoft.com/en-us/download/details.aspx?id=44266](https://www.microsoft.com/en-us/download/details.aspx?id=44266)
 
-Install Anaconda {#InstallAnaconda}
-----------------
+\<h2 id=\"InstallAnaconda\"\>Install Anaconda\</h2\>
 
-Install Anaconda 64-bit Python 2.7 from [[ ​ ]{.icon}
-https://www.continuum.io/downloads](https://www.continuum.io/downloads){.ext-link}
+Install Anaconda 64-bit Python 2.7 from [\<span
+class=\"icon\"\>​\</span\>https://www.continuum.io/downloads](https://www.continuum.io/downloads)
 
-Get SasView {#GetSasView}
------------
+\<h2 id=\"GetSasView\"\>Get SasView\</h2\>
 
-Install Git from [[ ​ ]{.icon}
-https://git-scm.com/download/win](https://git-scm.com/download/win){.ext-link}
+Install Git from [\<span
+class=\"icon\"\>​\</span\>https://git-scm.com/download/win](https://git-scm.com/download/win)
 
-``` {.wiki}
- git clone https://github.com/SasView/sasview.git
- git clone https://github.com/SasView/sasmodels.git
-```
+     git clone https://github.com/SasView/sasview.git
+     git clone https://github.com/SasView/sasmodels.git
 
-Install Package Dependencies {#InstallPackageDependencies}
-----------------------------
+\<h2 id=\"InstallPackageDependencies\"\>Install Package
+Dependencies\</h2\>
 
-``` {.wiki}
- conda install numpy scipy wxpython matplotlib pil lxml pillow pylint pyparsing sphinx reportlab pytest cffi decorator py
- pip install pyopencl xmlrunner unittest-xml-reporting xhtml2pdf html5lib
- pip install tinycc
-```
+     conda install numpy scipy wxpython matplotlib pil lxml pillow pylint pyparsing sphinx reportlab pytest cffi decorator py
+     pip install pyopencl xmlrunner unittest-xml-reporting xhtml2pdf html5lib
+     pip install tinycc
 
 The sphinx, bumps and periodictable Anaconda packages are not up to
 date. To install the latest versions, use pip as below:
 
-``` {.wiki}
- pip install sphinx==1.3.6
- pip install bumps==0.7.5.9
- pip install periodictable==1.3.0
-```
+     pip install sphinx==1.3.6
+     pip install bumps==0.7.5.9
+     pip install periodictable==1.3.0
 
 Notes:
 
 -   If attempting to upgrade older versions of bumps and/or
     periodictable, first *uninstall* any versions already installed.
 
-    ``` {.wiki}
-     pip uninstall bumps
-     pip uninstall periodictable
-    ```
+         pip uninstall bumps
+         pip uninstall periodictable
 
 You *may* need to issue these commands more than once to ensure that all
 previous versions are cleaned out.
@@ -61,23 +51,18 @@ previous versions are cleaned out.
     docs.
 -   To build the windows installer you also need innosetup and py2exe.
 
-Build SasView {#BuildSasView}
--------------
+\<h2 id=\"BuildSasView\"\>Build SasView\</h2\>
 
-``` {.wiki}
- cd sasview
- python setup.py build
-```
+     cd sasview
+     python setup.py build
 
-Try the Build! {#TrytheBuild}
---------------
+\<h2 id=\"TrytheBuild\"\>Try the Build!\</h2\>
 
-``` {.wiki}
- python run.py
-```
+     python run.py
 
-Building the Help Docs {#BuildingtheHelpDocs}
-----------------------
+\<h2 id=\"BuildingtheHelpDocs\"\>Building the Help Docs\</h2\>
 
 The process for building the help docs has been steadily evolving. The
 latest instructions might be found [here](BuildDocs)
+
+\</body\>\</html\>

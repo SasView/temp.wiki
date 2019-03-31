@@ -1,9 +1,8 @@
-SansView Trac Site {#SansViewTracSite}
-==================
+\<html\>\<body\>\<h1 id=\"SansViewTracSite\"\>SansView Trac Site\</h1\>
 
 The following are the SasView dependencies installed on Ubuntu 14.04.
 They can be obtained from Ubuntu repository or via pip, see for details
-on installation [LinuxBuild](LinuxBuild){.wiki} :
+on installation [LinuxBuild](LinuxBuild) :
 
 -   Python 2.7
 
@@ -74,3 +73,5 @@ on installation [LinuxBuild](LinuxBuild){.wiki} :
 <!-- -->
 
 -   html5lib 0.9999999
+
+\</body\>\</html\>

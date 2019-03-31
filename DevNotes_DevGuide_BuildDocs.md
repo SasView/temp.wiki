@@ -1,5 +1,5 @@
-Building the Help Docs {#BuildingtheHelpDocs}
-----------------------
+\<html\>\<body\>\<h2 id=\"BuildingtheHelpDocs\"\>Building the Help
+Docs\</h2\>
 
 The process for building the help docs has been steadily evolving as we
 transition from *SasView* 3.x to *SasView* 4.x. This is because in
@@ -13,15 +13,11 @@ To build the model help docs:
 
 Open a command window and *cd* to \\sasmodels\\doc
 
-``` {.wiki}
- make html
-```
+     make html
 
 or (optionally)
 
-``` {.wiki}
- make clean html
-```
+     make clean html
 
 This should populate the \\sasmodels\\doc\\\_build folder with a html
 folder containing html doc files, and copy these and their images to
@@ -29,9 +25,7 @@ folder containing html doc files, and copy these and their images to
 
 Now *cd* to \\sasview\\docs\\sphinx-docs
 
-``` {.wiki}
- python build_sphinx.py
-```
+     python build_sphinx.py
 
 This should populate the \\sasview\\docs\\build folder with an html
 folder containing the integrated *SasView* and *sasmodels* html doc
@@ -42,3 +36,5 @@ To check, open the file
 
 **Note: At the present time (June 2016) the *bumps* optimiser help docs
 are not being integrated.**
+
+\</body\>\</html\>

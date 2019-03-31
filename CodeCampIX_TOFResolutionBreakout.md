@@ -1,5 +1,6 @@
-Discussion on Implementing TOF Resolution {#DiscussiononImplementingTOFResolution}
-=========================================
+\<html\>\<body\>\<h1
+id=\"DiscussiononImplementingTOFResolution\"\>Discussion on Implementing
+TOF Resolution\</h1\>
 
 Agreement on representing the resolution function numerically. Number of
 points etc is then up to data producer.
@@ -12,3 +13,5 @@ ACTIONS:
 -   RFL to present discussion at Mantid meeting lightning talks next
     week
 -   ALL to look at GRASP code to see implementation from Charles
+
+\</body\>\</html\>

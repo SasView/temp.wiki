@@ -1,151 +1,104 @@
-Code Camp VIII Planning {#CodeCampVIIIPlanning}
-=======================
-
-Proposed Workgroups/Worktopics {#ProposedWorkgroupsWorktopics}
-------------------------------
+\<html\>\<body\>\<h1 id=\"CodeCampVIIIPlanning\"\>Code Camp VIII
+Planning\</h1\> \<h2 id=\"ProposedWorkgroupsWorktopics\"\>Proposed
+Workgroups/Worktopics\</h2\>
 
 The following are initial proposed work areas. The participants are a
 suggestion and you should look at the work and decided where your
 talents are best employed.
 
-+-----------------+-----------------+-----------------+-----------------+
-| Topic           | Owner           | Participants    | Relevant        |
-|                 |                 |                 | Tickets etc     |
-+=================+=================+=================+=================+
-| Sasview 5.0 /   | Piotr           | Piotr, Adam?,   |                 |
-| QtGUI           |                 | Wojciech, Tim,  |                 |
-|                 |                 | Laura, Ingo?    |                 |
-+-----------------+-----------------+-----------------+-----------------+
-| Beta            | Torin           | Torin, Richard, | [Beta           |
-| Approximation   |                 | Grethe          | Approximation   |
-|                 |                 |                 | Project         |
-|                 |                 |                 | Tickets](http:/ |
-|                 |                 |                 | /trac.sasview.o |
-|                 |                 |                 | rg/query?status |
-|                 |                 |                 | =accepted&statu |
-|                 |                 |                 | s=assigned&stat |
-|                 |                 |                 | us=new&status=r |
-|                 |                 |                 | eopened&workpac |
-|                 |                 |                 | kage=Beta+Appro |
-|                 |                 |                 | ximation+Projec |
-|                 |                 |                 | t&group=workpac |
-|                 |                 |                 | kage&col=id&col |
-|                 |                 |                 | =summary&col=st |
-|                 |                 |                 | atus&col=type&c |
-|                 |                 |                 | ol=priority&col |
-|                 |                 |                 | =milestone&repo |
-|                 |                 |                 | rt=12&order=mil |
-|                 |                 |                 | estone)         |
-+-----------------+-----------------+-----------------+-----------------+
-| User Meeting    | Wojciech        | Wojciech, Paul, |                 |
-| Planning        |                 | Andrew          |                 |
-+-----------------+-----------------+-----------------+-----------------+
-| Tutorials &     | Steve           | Steve, Grethe   | [Documentation  |
-| Documentation   |                 |                 | Tickets](http:/ |
-|                 |                 |                 | /trac.sasview.o |
-|                 |                 |                 | rg/query?status |
-|                 |                 |                 | =accepted&statu |
-|                 |                 |                 | s=assigned&stat |
-|                 |                 |                 | us=new&status=r |
-|                 |                 |                 | eopened&workpac |
-|                 |                 |                 | kage=SasView+Do |
-|                 |                 |                 | cumentation&gro |
-|                 |                 |                 | up=workpackage& |
-|                 |                 |                 | col=id&col=summ |
-|                 |                 |                 | ary&col=status& |
-|                 |                 |                 | col=type&col=pr |
-|                 |                 |                 | iority&col=mile |
-|                 |                 |                 | stone&report=12 |
-|                 |                 |                 | &order=mileston |
-|                 |                 |                 | e)              |
-+-----------------+-----------------+-----------------+-----------------+
-| Sasmodels       | Tim             | Tim, Wojciech,  | [Marketplace    |
-| Marketplace     |                 | Paul            | Tickets](http:/ |
-|                 |                 |                 | /trac.sasview.o |
-|                 |                 |                 | rg/query?status |
-|                 |                 |                 | =accepted&statu |
-|                 |                 |                 | s=assigned&stat |
-|                 |                 |                 | us=new&status=r |
-|                 |                 |                 | eopened&workpac |
-|                 |                 |                 | kage=SasModels+ |
-|                 |                 |                 | Marketplace&gro |
-|                 |                 |                 | up=workpackage& |
-|                 |                 |                 | col=id&col=summ |
-|                 |                 |                 | ary&col=status& |
-|                 |                 |                 | col=type&col=pr |
-|                 |                 |                 | iority&col=mile |
-|                 |                 |                 | stone&report=12 |
-|                 |                 |                 | &order=mileston |
-|                 |                 |                 | e)              |
-+-----------------+-----------------+-----------------+-----------------+
-| Admin/Managemen | Paul            | Paul, Andrew    | [Admin          |
-| t/Planning      |                 |                 | Tickets](http:/ |
-|                 |                 |                 | /trac.sasview.o |
-|                 |                 |                 | rg/query?status |
-|                 |                 |                 | =accepted&statu |
-|                 |                 |                 | s=assigned&stat |
-|                 |                 |                 | us=new&status=r |
-|                 |                 |                 | eopened&workpac |
-|                 |                 |                 | kage=SasView+Ad |
-|                 |                 |                 | min&group=workp |
-|                 |                 |                 | ackage&col=id&c |
-|                 |                 |                 | ol=summary&col= |
-|                 |                 |                 | status&col=type |
-|                 |                 |                 | &col=priority&c |
-|                 |                 |                 | ol=milestone&re |
-|                 |                 |                 | port=12&order=m |
-|                 |                 |                 | ilestone)       |
-+-----------------+-----------------+-----------------+-----------------+
-| 4.2 release     | Andrew          | Andrew, Paul,   | [\#1143](http:/ |
-|                 |                 | Wojciech        | /trac.sasview.o |
-|                 |                 |                 | rg/ticket/1143  |
-|                 |                 |                 | "task: Validate |
-|                 |                 |                 |  new orientatio |
-|                 |                 |                 | n distribution  |
-|                 |                 |                 | (assigned)"){.a |
-|                 |                 |                 | ssigned         |
-|                 |                 |                 | .ticket} ,      |
-|                 |                 |                 | [\#1146](http:/ |
-|                 |                 |                 | /trac.sasview.o |
-|                 |                 |                 | rg/ticket/1146  |
-|                 |                 |                 | "task: Need to  |
-|                 |                 |                 | add Release not |
-|                 |                 |                 | es for 4.2 (clo |
-|                 |                 |                 | sed: fixed)"){. |
-|                 |                 |                 | closed          |
-|                 |                 |                 | .ticket} ,      |
-|                 |                 |                 | [\#1145](http:/ |
-|                 |                 |                 | /trac.sasview.o |
-|                 |                 |                 | rg/ticket/1145  |
-|                 |                 |                 | "task: Update m |
-|                 |                 |                 | odels in model  |
-|                 |                 |                 | marketplace to  |
-|                 |                 |                 | 4.2 when 4.2 is |
-|                 |                 |                 |  released. (clo |
-|                 |                 |                 | sed: fixed)"){. |
-|                 |                 |                 | closed          |
-|                 |                 |                 | .ticket}        |
-+-----------------+-----------------+-----------------+-----------------+
-| Paper           | Paul            | Paul, Andrew,   |                 |
-|                 |                 | Steve, Richard  |                 |
-|                 |                 | etc etc         |                 |
-+-----------------+-----------------+-----------------+-----------------+
+\<tbody\>
 
-Developer Tools Links {#DeveloperToolsLinks}
----------------------
+Topic
 
-JIRA : [[ ​ ]{.icon} Kanban Board for SasGUI
-work](https://jira.esss.lu.se/secure/RapidBoard.jspa?rapidView=617&projectKey=SASVIEW){.ext-link}
+Owner
 
-Jenkins : [[ ​ ]{.icon}
-https://jenkins.esss.dk/sasview-beta/](https://jenkins.esss.dk/sasview-beta/){.ext-link}
+Participants
+
+Relevant Tickets etc
+
+Sasview 5.0 / QtGUI
+
+Piotr
+
+Piotr, Adam?, Wojciech, Tim, Laura, Ingo?
+
+Beta Approximation
+
+Torin
+
+Torin, Richard, Grethe
+
+[Beta Approximation Project
+Tickets](http://trac.sasview.org/query?status=accepted&status=assigned&status=new&status=reopened&workpackage=Beta+Approximation+Project&group=workpackage&col=id&col=summary&col=status&col=type&col=priority&col=milestone&report=12&order=milestone)
+
+User Meeting Planning
+
+Wojciech
+
+Wojciech, Paul, Andrew
+
+Tutorials & Documentation
+
+Steve
+
+Steve, Grethe
+
+[Documentation
+Tickets](http://trac.sasview.org/query?status=accepted&status=assigned&status=new&status=reopened&workpackage=SasView+Documentation&group=workpackage&col=id&col=summary&col=status&col=type&col=priority&col=milestone&report=12&order=milestone)
+
+Sasmodels Marketplace
+
+Tim
+
+Tim, Wojciech, Paul
+
+[Marketplace
+Tickets](http://trac.sasview.org/query?status=accepted&status=assigned&status=new&status=reopened&workpackage=SasModels+Marketplace&group=workpackage&col=id&col=summary&col=status&col=type&col=priority&col=milestone&report=12&order=milestone)
+
+Admin/Management/Planning
+
+Paul
+
+Paul, Andrew
+
+[Admin
+Tickets](http://trac.sasview.org/query?status=accepted&status=assigned&status=new&status=reopened&workpackage=SasView+Admin&group=workpackage&col=id&col=summary&col=status&col=type&col=priority&col=milestone&report=12&order=milestone)
+
+4.2 release
+
+Andrew
+
+Andrew, Paul, Wojciech
+
+[\#1143](http://trac.sasview.org/ticket/1143 "task: Validate new orientation distribution (assigned)")
+,
+[\#1146](http://trac.sasview.org/ticket/1146 "task: Need to add Release notes for 4.2 (closed: fixed)")
+,
+[\#1145](http://trac.sasview.org/ticket/1145 "task: Update models in model marketplace to 4.2 when 4.2 is released. (closed: fixed)")
+
+Paper
+
+Paul
+
+Paul, Andrew, Steve, Richard etc etc
+
+\</tbody\>
+
+\<h2 id=\"DeveloperToolsLinks\"\>Developer Tools Links\</h2\>
+
+JIRA : [\<span class=\"icon\"\>​\</span\>Kanban Board for SasGUI
+work](https://jira.esss.lu.se/secure/RapidBoard.jspa?rapidView=617&projectKey=SASVIEW)
+
+Jenkins : [\<span
+class=\"icon\"\>​\</span\>https://jenkins.esss.dk/sasview-beta/](https://jenkins.esss.dk/sasview-beta/)
 
 Conda setup : <http://trac.sasview.org/wiki/CondaDevSetup5.0>
 
-Agenda (tentative) {#Agendatentative}
-------------------
+\<h2 id=\"Agendatentative\"\>Agenda (tentative)\</h2\>
 
-### Monday Sep 3rd {#MondaySep3rd}
+\<tbody\>
+
+\<h3 id=\"MondaySep3rd\"\>Monday Sep 3rd\</h3\>
 
 -   9:00 Meeting at ESS site (Follow signs to **ESS Reception** not SEC
     Reception)
@@ -164,7 +117,7 @@ Agenda (tentative) {#Agendatentative}
 -   Everest 08:00-18:30
 -   Humphreys 13:00-17:00
 
-### Tuesday Sep 4th {#TuesdaySep4th}
+\<h3 id=\"TuesdaySep4th\"\>Tuesday Sep 4th\</h3\>
 
 -   9:00 Arrival at ESS site
 -   9:15 Daily Stand up meeting
@@ -183,7 +136,7 @@ Agenda (tentative) {#Agendatentative}
 -   Everest 11:00-18:30
 -   Humphreys 11:00-17:00
 
-### Wednesday Sep 5th {#WednesdaySep5th}
+\<h3 id=\"WednesdaySep5th\"\>Wednesday Sep 5th\</h3\>
 
 -   9:00 Arrival at ESS site
 -   9:15 Daily Stand up meeting
@@ -199,7 +152,7 @@ Agenda (tentative) {#Agendatentative}
 -   Tellus 08:00-18:30
 -   Scorpius 13:00-17:00
 
-### Thursday Sep 6th {#ThursdaySep6th}
+\<h3 id=\"ThursdaySep6th\"\>Thursday Sep 6th\</h3\>
 
 -   9:00 Arrival at ESS site
 -   9:15 Daily Stand up meeting
@@ -216,7 +169,7 @@ Agenda (tentative) {#Agendatentative}
 -   Tambourine 08:00-11:30
 -   Humphreys 13:00-17:00
 
-### Friday Sep 7th {#FridaySep7th}
+\<h3 id=\"FridaySep7th\"\>Friday Sep 7th\</h3\>
 
 -   9:00 Arrival at ESS site
 -   9:15 Daily Stand up meeting
@@ -225,8 +178,8 @@ Agenda (tentative) {#Agendatentative}
 -   13:30-14:30 Road Map discussion (including build system, future
     releases, etc) (issue owner: SasView Managers)
     -   Roadmap Document for discussion : [Sasview Roadmap
-        2018-09-06.pdf](http://trac.sasview.org/attachment/wiki/CodeCampVIII/Sasview%20Roadmap%202018-09-06.pdf "Attachment 'Sasview Roadmap 2018-09-06.pdf' in CodeCampVIII"){.attachment}
-        [​](http://trac.sasview.org/raw-attachment/wiki/CodeCampVIII/Sasview%20Roadmap%202018-09-06.pdf "Download"){.trac-rawlink}
+        2018-09-06.pdf](http://trac.sasview.org/attachment/wiki/CodeCampVIII/Sasview%20Roadmap%202018-09-06.pdf "Attachment 'Sasview Roadmap 2018-09-06.pdf' in CodeCampVIII")
+        [​](http://trac.sasview.org/raw-attachment/wiki/CodeCampVIII/Sasview%20Roadmap%202018-09-06.pdf "Download")
 -   13:30 Work groups
 -   18:30 Pack up and head to the bus
 
@@ -235,7 +188,7 @@ Agenda (tentative) {#Agendatentative}
 -   Everest 08:00-18:30
 -   Humphreys 13:00-17:00
 
-### Saturday Sep 8th {#SaturdaySep8th}
+\<h3 id=\"SaturdaySep8th\"\>Saturday Sep 8th\</h3\>
 
 -   8:45 Meeting in the Ideon hotel lobby
 -   9:00 Arriving at Biochemistry at LU (NOTE: we change location)
@@ -253,15 +206,14 @@ Agenda (tentative) {#Agendatentative}
     -   Arrive between 6 and 7pm.
     -   Wifi available!
 
-### Sunday Sep 9th {#SundaySep9th}
+\<h3 id=\"SundaySep9th\"\>Sunday Sep 9th\</h3\>
 
 -   9:00 Finish up work at Ideon Hotel (room/space TBC)
 -   11:00 Code Camp Wrap-Up
 
-Meals {#Meals}
------
+\</tbody\>
 
-### Lunch {#Lunch}
+\<h2 id=\"Meals\"\>Meals\</h2\> \<h3 id=\"Lunch\"\>Lunch\</h3\>
 
 There is a lunch cabin on site that serves a daily meat and vegetarian
 set option for about 70 SEK - we can probably pre-order in the morning
@@ -269,7 +221,7 @@ to save us all queuing. There are also vending fridges that we can get
 food from as needed - though the selection tends to have thinned out by
 12:30, but they have snacks and cold drinks.
 
-### Dinner {#Dinner}
+\<h3 id=\"Dinner\"\>Dinner\</h3\>
 
 Dinner on Saturday evening will be at Andrew\'s house in Lund.
 
@@ -279,60 +231,55 @@ are Andrew\'s personal recommendations, but everything on the list is
 fine) :
 
 -   Pubs :
-    -   **The John Bull** (English style pub, food quite good) : [[ ​
-        ]{.icon}
-        http://www.johnbull.se](http://www.johnbull.se){.ext-link}
-    -   John Scotts (English style pub, food OK) : [[ ​ ]{.icon}
-        http://johnscotts.se/lund/](http://johnscotts.se/lund/){.ext-link}
-    -   The Bishops Arms (English style pub, food OK) : [[ ​ ]{.icon}
-        https://www.bishopsarms.com/Lund\_(Hotel\_Bishops\_Arms](https://www.bishopsarms.com/Lund_(Hotel_Bishops_Arms){.ext-link}
+    -   **The John Bull** (English style pub, food quite good) : [\<span
+        class=\"icon\"\>​\</span\>http://www.johnbull.se](http://www.johnbull.se)
+    -   John Scotts (English style pub, food OK) : [\<span
+        class=\"icon\"\>​\</span\>http://johnscotts.se/lund/](http://johnscotts.se/lund/)
+    -   The Bishops Arms (English style pub, food OK) : [\<span
+        class=\"icon\"\>​\</span\>https://www.bishopsarms.com/Lund\_(Hotel\_Bishops\_Arms](https://www.bishopsarms.com/Lund_(Hotel_Bishops_Arms)
         )
 -   Asian:
     -   **Rosegarden** (Asian buffet - sushi, chinese, thai, mongolian)
-        : [[ ​ ]{.icon}
-        https://rosegarden.se/find-us?restaurant=57106f17ad4f21090090d472](https://rosegarden.se/find-us?restaurant=57106f17ad4f21090090d472){.ext-link}
-    -   **Thai Corner** (Thai food) : [[ ​ ]{.icon}
-        https://www.thaicornerlund.se/](https://www.thaicornerlund.se/){.ext-link}
+        : [\<span
+        class=\"icon\"\>​\</span\>https://rosegarden.se/find-us?restaurant=57106f17ad4f21090090d472](https://rosegarden.se/find-us?restaurant=57106f17ad4f21090090d472)
+    -   **Thai Corner** (Thai food) : [\<span
+        class=\"icon\"\>​\</span\>https://www.thaicornerlund.se/](https://www.thaicornerlund.se/)
 -   Swedish:
-    -   **Mat & Destillat** (Modern Swedish, moderately expensive) : [[
-        ​ ]{.icon}
-        https://www.matochdestillat.se/](https://www.matochdestillat.se/){.ext-link}
+    -   **Mat & Destillat** (Modern Swedish, moderately expensive) :
+        [\<span
+        class=\"icon\"\>​\</span\>https://www.matochdestillat.se/](https://www.matochdestillat.se/)
     -   **Kostergatans Vin & Delikatess** (Modern Swedish, moderately
-        expensive) : [[ ​ ]{.icon}
-        https://klostergatan.se](https://klostergatan.se){.ext-link}
-    -   Restaurang Staket : [[ ​ ]{.icon}
-        https://www.staketlund.info/](https://www.staketlund.info/){.ext-link}
-    -   Ved : (Modern Swedish and Pizza, moderately expensive) : [[ ​
-        ]{.icon}
-        https://www.restaurangved.se/](https://www.restaurangved.se/){.ext-link}
+        expensive) : [\<span
+        class=\"icon\"\>​\</span\>https://klostergatan.se](https://klostergatan.se)
+    -   Restaurang Staket : [\<span
+        class=\"icon\"\>​\</span\>https://www.staketlund.info/](https://www.staketlund.info/)
+    -   Ved : (Modern Swedish and Pizza, moderately expensive) : [\<span
+        class=\"icon\"\>​\</span\>https://www.restaurangved.se/](https://www.restaurangved.se/)
 -   Italian / Pizza
-    -   **Vineria** : [[ ​ ]{.icon}
-        https://www.restaurangvineria.se/](https://www.restaurangvineria.se/){.ext-link}
-    -   Italia : [[ ​ ]{.icon}
-        https://www.italia-ilristorante.com](https://www.italia-ilristorante.com){.ext-link}
-    -   V.E.S.P.A : [[ ​ ]{.icon}
-        https://vespa.nu/](https://vespa.nu/){.ext-link}
+    -   **Vineria** : [\<span
+        class=\"icon\"\>​\</span\>https://www.restaurangvineria.se/](https://www.restaurangvineria.se/)
+    -   Italia : [\<span
+        class=\"icon\"\>​\</span\>https://www.italia-ilristorante.com](https://www.italia-ilristorante.com)
+    -   V.E.S.P.A : [\<span
+        class=\"icon\"\>​\</span\>https://vespa.nu/](https://vespa.nu/)
 -   Steak Night Options
-    -   **Valvet Steakhouse** : [[ ​ ]{.icon}
-        http://valvetsteakhouse.se/](http://valvetsteakhouse.se/){.ext-link}
-    -   **M.E.A.T** : [[ ​ ]{.icon}
-        http://meatgrill.se/](http://meatgrill.se/){.ext-link}
+    -   **Valvet Steakhouse** : [\<span
+        class=\"icon\"\>​\</span\>http://valvetsteakhouse.se/](http://valvetsteakhouse.se/)
+    -   **M.E.A.T** : [\<span
+        class=\"icon\"\>​\</span\>http://meatgrill.se/](http://meatgrill.se/)
 
-Dates {#Dates}
------
+\<h2 id=\"Dates\"\>Dates\</h2\>
 
 The eighth SasView Code Camp will held in Lund, Sweden starting
 September 3rd 2018.
 
-Travel and Accommodation {#TravelandAccommodation}
-------------------------
-
-### Hotel Suggestion {#HotelSuggestion}
+\<h2 id=\"TravelandAccommodation\"\>Travel and Accommodation\</h2\> \<h3
+id=\"HotelSuggestion\"\>Hotel Suggestion\</h3\>
 
 This is quite busy time in Lund and we don\'t have too many options
 
--   Elite Hotel Ideon [[ ​ ]{.icon}
-    https://www.elite.se/sv/hotell/lund/hotel-ideon/](https://www.elite.se/sv/hotell/lund/hotel-ideon/){.ext-link}
+-   Elite Hotel Ideon [\<span
+    class=\"icon\"\>​\</span\>https://www.elite.se/sv/hotell/lund/hotel-ideon/](https://www.elite.se/sv/hotell/lund/hotel-ideon/)
     . 10 min by bus from Lund C. 15 min by bus and bike and 45 min walk
     to ESS site (where code camp will be held). They offer rooms with
     windows for 8802SEK for 7 nights and without windows (artifical
@@ -340,8 +287,8 @@ This is quite busy time in Lund and we don\'t have too many options
     for evening activities. There are few eating options close by but
     not that many. City center is 25min walk and 10min by bus, which
     gives more opportunities.
--   Lundia Hotel [[ ​ ]{.icon}
-    http://www.lundia.se/en/default.html](http://www.lundia.se/en/default.html){.ext-link}
+-   Lundia Hotel [\<span
+    class=\"icon\"\>​\</span\>http://www.lundia.se/en/default.html](http://www.lundia.se/en/default.html)
     , downtown Lund. 25min to ESS site by bus and 1h10min walk. They
     offer rooms for 10465 SEK for 7 nights. There are plenty of eating
     options close to hotel.
@@ -349,28 +296,27 @@ This is quite busy time in Lund and we don\'t have too many options
 All hotel rates are for 7 nights (Sep 2nd to 9th) include breakfast and
 ESS discount.
 
-### Tour of ESS {#TourofESS}
+\<h3 id=\"TourofESS\"\>Tour of ESS\</h3\>
 
 We hope to arrange a tour of the ESS (now \>40% complete). This may be
 on the morning of September 4th.
 
-### Getting to Lund/venue {#GettingtoLundvenue}
+\<h3 id=\"GettingtoLundvenue\"\>Getting to Lund/venue\</h3\>
 
-See [[ ​ ]{.icon}
-https://europeanspallationsource.se/contact/visitor-information](https://europeanspallationsource.se/contact/visitor-information){.ext-link}
+See [\<span
+class=\"icon\"\>​\</span\>https://europeanspallationsource.se/contact/visitor-information](https://europeanspallationsource.se/contact/visitor-information)
 
 Bus 20 from the station to ESS site also passes the Ideon Elite Hotel
 (distinctive tower block with colour changing glass). Local buses are 25
 SEK per trip (up to one hour ? with changes of bus allowed), but a
-pre-paid Jojo card or a phone app will give a 10% discount, see [[ ​
-]{.icon}
-https://www.skanetrafiken.se/](https://www.skanetrafiken.se/){.ext-link}
+pre-paid Jojo card or a phone app will give a 10% discount, see [\<span
+class=\"icon\"\>​\</span\>https://www.skanetrafiken.se/](https://www.skanetrafiken.se/)
 then choose translate at top right. Note that your train ticket from
 Copenhagen or similar can be shown to the bus driver for an inclusive
 bus trip.
 
-Check trains or buses here: [[ ​ ]{.icon}
-http://www.reseplaneraren.skanetrafiken.se/querypage\_adv.aspx](http://www.reseplaneraren.skanetrafiken.se/querypage_adv.aspx){.ext-link}
+Check trains or buses here: [\<span
+class=\"icon\"\>​\</span\>http://www.reseplaneraren.skanetrafiken.se/querypage\_adv.aspx](http://www.reseplaneraren.skanetrafiken.se/querypage_adv.aspx)
 where you can see maps of the routes.
 
 Copenhagen airport is called \"Copenhagen Kastrup\", Lund railway
@@ -385,75 +331,162 @@ roads and to the hotel.
 
 Bus route maps and timetables are here:
 
--   Bus 20 : [[ ​ ]{.icon}
-    https://www.skanetrafiken.se/tidtabeller/Stadsbuss/180819\_181208/Stadsbuss\_Lund\_20\_180819\_181208.pdf](https://www.skanetrafiken.se/tidtabeller/Stadsbuss/180819_181208/Stadsbuss_Lund_20_180819_181208.pdf){.ext-link}
--   Bus 4 : [[ ​ ]{.icon}
-    https://www.skanetrafiken.se/tidtabeller/Stadsbuss/180819\_181208/Stadsbuss\_Lund\_4\_180819\_181208.pdf](https://www.skanetrafiken.se/tidtabeller/Stadsbuss/180819_181208/Stadsbuss_Lund_4_180819_181208.pdf){.ext-link}
+-   Bus 20 : [\<span
+    class=\"icon\"\>​\</span\>https://www.skanetrafiken.se/tidtabeller/Stadsbuss/180819\_181208/Stadsbuss\_Lund\_20\_180819\_181208.pdf](https://www.skanetrafiken.se/tidtabeller/Stadsbuss/180819_181208/Stadsbuss_Lund_20_180819_181208.pdf)
+-   Bus 4 : [\<span
+    class=\"icon\"\>​\</span\>https://www.skanetrafiken.se/tidtabeller/Stadsbuss/180819\_181208/Stadsbuss\_Lund\_4\_180819\_181208.pdf](https://www.skanetrafiken.se/tidtabeller/Stadsbuss/180819_181208/Stadsbuss_Lund_4_180819_181208.pdf)
 
-Contact Information {#ContactInformation}
--------------------
+\<h2 id=\"ContactInformation\"\>Contact Information\</h2\>
 
 -   Wojtek Potrzebowski (phone +45 25 50 39 18)
 -   Andrew Jackson (phone +46 72 179 2015)
 
-Participants (current list) {#Participantscurrentlist}
----------------------------
+\<h2 id=\"Participantscurrentlist\"\>Participants (current list)\</h2\>
 
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Participa | Affiliati | Arrival   | Departure | Hotel     | Notes     |
-| nt        | on        |           |           |           |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Paul      | NIST      | 2018-09-0 | 2018-09-1 | Ideon     | all       |
-| Butler    |           | 1         | 0         |           | booked    |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Grethe    | NIST      | 2018-09-0 | 2018-09-7 | Ideon     | plan to   |
-| Jensen    |           | 2         |           |           | arrive    |
-|           |           |           |           |           | late      |
-|           |           |           |           |           | Sunday    |
-|           |           |           |           |           | night and |
-|           |           |           |           |           | leave at  |
-|           |           |           |           |           | end of    |
-|           |           |           |           |           | day       |
-|           |           |           |           |           | Friday    |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Andrew    | ESS       |           |           |           |           |
-| Jackson   |           |           |           |           |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Piotr     | ESS       | 2018-09-0 | 2018-09-0 | N/A       |           |
-| Rozyczko  |           | 3         | 9         |           |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Wojtek    | ESS       | 2018-09-0 | 2018-09-0 | N/A       |           |
-| Potrzebow |           | 3         | 9         |           |           |
-| ski       |           |           |           |           |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Steve     | ISIS      | 2018-09-0 | 2018-09-0 | Ideon     | Flights   |
-| King      |           | 2         | 9         |           | booked    |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Richard   | ISIS      | 2018-09-0 | 2018-09-0 | Ideon     | Flights   |
-| Heenan    |           | 2         | 9         |           | booked    |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Torin     | ISIS      | 2018-09-0 | 2018-09-0 | Ideon     | Flights   |
-| Cooper-Be |           | 2         | 9         |           | booked    |
-| nnun      |           |           |           |           |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Tim Snow  | Diamond   | 2018-09-0 | 2018-09-0 | Ideon     | Travel    |
-|           |           | 2         | 9         |           | finalized |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Laura     | Diamond   | 2018-09-0 | 2018-09-0 | Ideon     | Travel    |
-| Forster   |           | 2         | 9         |           | finalized |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Ingo      | Bundesans | 2018-09-0 | 2018-09-0 | Ideon     | Flights   |
-| Breßler   | talt      | 2         | 9         |           | booked    |
-|           | für       |           |           |           |           |
-|           | Materialf |           |           |           |           |
-|           | orschung  |           |           |           |           |
-|           | und       |           |           |           |           |
-|           | -prüfung  |           |           |           |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Adan      | ISIS      | 2018-09-0 | 2018-09-0 |           | will try  |
-| Washingto |           | 2         | 9         |           | to join   |
-| n         |           |           |           |           | remotely  |
-+-----------+-----------+-----------+-----------+-----------+-----------+
+\<tbody\>
 
-photos
-------
+Participant
+
+Affiliation
+
+Arrival
+
+Departure
+
+Hotel
+
+Notes
+
+Paul Butler
+
+NIST
+
+2018-09-01
+
+2018-09-10
+
+Ideon
+
+all booked
+
+Grethe Jensen
+
+NIST
+
+2018-09-02
+
+2018-09-7
+
+Ideon
+
+plan to arrive late Sunday night and leave at end of day Friday
+
+Andrew Jackson
+
+ESS
+
+Piotr Rozyczko
+
+ESS
+
+2018-09-03
+
+2018-09-09
+
+N/A
+
+Wojtek Potrzebowski
+
+ESS
+
+2018-09-03
+
+2018-09-09
+
+N/A
+
+Steve King
+
+ISIS
+
+2018-09-02
+
+2018-09-09
+
+Ideon
+
+Flights booked
+
+Richard Heenan
+
+ISIS
+
+2018-09-02
+
+2018-09-09
+
+Ideon
+
+Flights booked
+
+Torin Cooper-Bennun
+
+ISIS
+
+2018-09-02
+
+2018-09-09
+
+Ideon
+
+Flights booked
+
+Tim Snow
+
+Diamond
+
+2018-09-02
+
+2018-09-09
+
+Ideon
+
+Travel finalized
+
+Laura Forster
+
+Diamond
+
+2018-09-02
+
+2018-09-09
+
+Ideon
+
+Travel finalized
+
+Ingo Breßler
+
+Bundesanstalt für Materialforschung und -prüfung
+
+2018-09-02
+
+2018-09-09
+
+Ideon
+
+Flights booked
+
+Adan Washington
+
+ISIS
+
+2018-09-02
+
+2018-09-09
+
+will try to join remotely
+
+\</tbody\>
+
+\<h2 id=\"photos\"\>photos\</h2\> \</body\>\</html\>

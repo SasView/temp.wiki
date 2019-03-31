@@ -1,5 +1,5 @@
-Developer Setup for Windows (32-bit) {#DeveloperSetupforWindows32-bit}
-====================================
+\<html\>\<body\>\<h1 id=\"DeveloperSetupforWindows32-bit\"\>Developer
+Setup for Windows (32-bit)\</h1\>
 
 -   Make sure to download 32 bit packages!
 
@@ -8,13 +8,13 @@ Developer Setup for Windows (32-bit) {#DeveloperSetupforWindows32-bit}
 -   The instructions below make use of the python distribution from
     python.org. We are in the process of assessing a move to anaconda as
     the preferred developer distribution. If you want to try that out,
-    see \[ [AnacondaSetup?](AnacondaSetup){.missing .wiki} \].
+    see \[ [AnacondaSetup?](AnacondaSetup) \].
 
-Install Python {#InstallPython}
---------------
+\<h2 id=\"InstallPython\"\>Install Python\</h2\>
 
--   Install python 2.7 from [[ ​ ]{.icon}
-    http://www.python.org/download/releases/](http://www.python.org/download/releases/){.ext-link}\
+-   Install python 2.7 from [\<span
+    class=\"icon\"\>​\</span\>http://www.python.org/download/releases/](http://www.python.org/download/releases/)
+    \<br /\>
 
 <!-- -->
 
@@ -23,9 +23,9 @@ Install Python {#InstallPython}
     packages and running python. You can check this on the command
     terminal by entering
 
-``` {.wiki}
-python --version
-```
+<!-- -->
+
+    python --version
 
 -   If the correct version isn\'t displayed then it\'s probably not set
     as an environmental variable. These can be changed in *My Computer ‣
@@ -38,22 +38,18 @@ python --version
 -   If this doesn\'t work then a **temporary** fix is setting the path
     on the command line. An example of this is below.
 
-    ``` {.wiki}
-    PATH c:/Python25; %PATH%
-    ```
+        PATH c:/Python25; %PATH%
 
-Install wxPython 3.0 {#InstallwxPython3.0}
---------------------
+\<h2 id=\"InstallwxPython3.0\"\>Install wxPython 3.0\</h2\>
 
--   Get wxPython 3.0 from [[ ​ ]{.icon}
-    http://www.wxpython.org/download.php\#stable](http://www.wxpython.org/download.php#stable){.ext-link}
+-   Get wxPython 3.0 from [\<span
+    class=\"icon\"\>​\</span\>http://www.wxpython.org/download.php\#stable](http://www.wxpython.org/download.php#stable)
 
-Install other external packages {#Installotherexternalpackages}
--------------------------------
+\<h2 id=\"Installotherexternalpackages\"\>Install other external
+packages\</h2\>
 
 -   There are several external packages that need to be installed. A
-    complete up to date list can be found
-    [here](WinBuildDependencies){.wiki}
+    complete up to date list can be found [here](WinBuildDependencies)
 
 <!-- -->
 
@@ -64,29 +60,25 @@ Install other external packages {#Installotherexternalpackages}
 
 > --- Example 1 (Using correct version of Python)
 >
-> ``` {.wiki}
-> c:\>python --version
-> Python 2.7
+>     c:\>python --version
+>     Python 2.7
 >
-> c:\>cd C:\Users\rqh12525\Desktop\Periodic table\periodictable-1.3.0
+>     c:\>cd C:\Users\rqh12525\Desktop\Periodic table\periodictable-1.3.0
 >
-> C:\Users\rqh12525\Desktop\Periodic table\periodictable-1.3.0>python setup.py install
-> ```
+>     C:\Users\rqh12525\Desktop\Periodic table\periodictable-1.3.0>python setup.py install
 
 > --- Example 2 (Forcing to install using the correct version of Python)
 >
-> ``` {.wiki}
-> c:\>cd C:\Users\rqh12525\Desktop\Periodic table\periodictable-1.3.0
+>     c:\>cd C:\Users\rqh12525\Desktop\Periodic table\periodictable-1.3.0
 >
-> C:\Users\rqh12525\Desktop\Periodic table\periodictable-1.3.0>c:/Python27/python.exe setup.py install
-> ```
+>     C:\Users\rqh12525\Desktop\Periodic table\periodictable-1.3.0>c:/Python27/python.exe setup.py install
 
-Get the source code {#Getthesourcecode}
--------------------
+\<h2 id=\"Getthesourcecode\"\>Get the source code\</h2\>
 
 -   To obtain the source code you need to have git running. if you
-    haven\'t already got it, it can be obtained from [[ ​ ]{.icon}
-    github](https://github.com/msysgit/msysgit/releases/){.ext-link} .
+    haven\'t already got it, it can be obtained from [\<span
+    class=\"icon\"\>​\</span\>github](https://github.com/msysgit/msysgit/releases/)
+    .
 
 <!-- -->
 
@@ -94,18 +86,16 @@ Get the source code {#Getthesourcecode}
     you to checkout the code and put it into the directory
     \'c:/sasview\'
 
-    ``` {.wiki}
-    c:\>git clone https://github.com/SasView/sasview.git C:\sasview
-    ```
+        c:\>git clone https://github.com/SasView/sasview.git C:\sasview
 
 <!-- -->
 
 -   Alternatively one can install git with a GUI. A good one can be
-    obtained from [[ ​ ]{.icon}
-    tortoise](https://code.google.com/p/tortoisegit/){.ext-link} .
+    obtained from [\<span
+    class=\"icon\"\>​\</span\>tortoise](https://code.google.com/p/tortoisegit/)
+    .
 
-Build SasView {#BuildSasView}
--------------
+\<h2 id=\"BuildSasView\"\>Build SasView\</h2\>
 
 -   Now that the files are downloaded it\'s time to build. Go to where
     you downloaded SasView and look for a file called \'run.py\' which
@@ -115,74 +105,70 @@ Build SasView {#BuildSasView}
     changes to the C code. Setup.py docs should be run after SasView has
     been built. This will run Sphinx to run the documentation
 
-``` {.wiki}
-c:\sasview>python run.py
-C:\sasview>python setup.py docs
-```
+<!-- -->
+
+    c:\sasview>python run.py
+    C:\sasview>python setup.py docs
 
 -   Note: You may get an error saying \"Error: Python was built with
     Visual Studio 2003; extensions must be built with a compiler that
     can generate compatible binaries\". To solve this issue we recommend
     using Cygwin and to compile with MinGW32. The best thing about this
     is that you don\'t have to actually use Cygwin. First go to the
-    download page of MinGW and download the latest version. [[ ​
-    ]{.icon}
-    https://sourceforge.net/projects/mingw/files/](https://sourceforge.net/projects/mingw/files/){.ext-link}
+    download page of MinGW and download the latest version. [\<span
+    class=\"icon\"\>​\</span\>https://sourceforge.net/projects/mingw/files/](https://sourceforge.net/projects/mingw/files/)
     (Making sure it\'s 32-bit or 64 bit compatible depending on your
     setup). Next make sure the PATH variable is set to the folder
     containing the MinGW32 GCC. (Usually found in \'C:\\MinGW\\bin\').
     Next enter the following into the command terminal.
 
-``` {.wiki}
-c:\sasview>python setup.py build -c mingw32
-```
+<!-- -->
 
-Install SasView {#InstallSasView}
----------------
+    c:\sasview>python setup.py build -c mingw32
+
+\<h2 id=\"InstallSasView\"\>Install SasView\</h2\>
 
 -   Installing is straight forward. Use a similar approach to building
     SasView by using the code below.
 
-``` {.wiki}
-c:\sasview\trunk>python setup.py install --user
-```
+<!-- -->
+
+    c:\sasview\trunk>python setup.py install --user
 
 -   Note: If you get an error message saying it is Unable to find
-    vcvarsall.bat then see the solution on [[ ​ ]{.icon}
-    Stackoverflow](http://stackoverflow.com/questions/2817869/error-unable-to-find-vcvarsall-bat){.ext-link}
+    vcvarsall.bat then see the solution on [\<span
+    class=\"icon\"\>​\</span\>Stackoverflow](http://stackoverflow.com/questions/2817869/error-unable-to-find-vcvarsall-bat)
     . In particular, you may want to create or edit distutils.cfg
     located at C:\\Python26\\Lib\\distutils\\distutils.cfg to contain:
 
-    ``` {.wiki}
-    [build]
-    compiler=mingw32
-    ```
+        [build]
+        compiler=mingw32
 
-Run SasView {#RunSasView}
------------
+\<h2 id=\"RunSasView\"\>Run SasView\</h2\>
 
 -   Use the following command to run SasView. (Make sure you are in the
     directory where sasview.py is located).
 
-``` {.wiki}
-c:\sasview\trunk\sansview>python sansview.py
-```
+<!-- -->
+
+    c:\sasview\trunk\sansview>python sansview.py
 
 -   Note: If you get a similar error to the one below then make sure the
     PATH\'s contain where to find the modules. This is usually the trunk
     folder in C:\\sasview.
 
-``` {.wiki}
-Traceback (most recent call last):
-File "sansview.py", line 27, in <module>
-from sans.guiframe import gui_manager
-ImportError: No module named sans.guiframe
-```
+<!-- -->
+
+    Traceback (most recent call last):
+    File "sansview.py", line 27, in <module>
+    from sans.guiframe import gui_manager
+    ImportError: No module named sans.guiframe
 
 -   Done!
 
-Building the Help Docs {#BuildingtheHelpDocs}
-----------------------
+\<h2 id=\"BuildingtheHelpDocs\"\>Building the Help Docs\</h2\>
 
 The process for building the help docs has been steadily evolving. The
 latest instructions might be found [here](BuildDocs)
+
+\</body\>\</html\>

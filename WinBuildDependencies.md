@@ -1,5 +1,4 @@
-SasView Trac Site {#SasViewTracSite}
-=================
+\<html\>\<body\>\<h1 id=\"SasViewTracSite\"\>SasView Trac Site\</h1\>
 
 The following are the SasView dependencies currently installed on our
 Windows build machine:
@@ -8,18 +7,18 @@ Windows build machine:
 
 <!-- -->
 
--   wxPython 3.0.2 (win32 unicode) [[ ​ ]{.icon}
-    https://sourceforge.net/projects/wxpython/files](https://sourceforge.net/projects/wxpython/files){.ext-link}
+-   wxPython 3.0.2 (win32 unicode) [\<span
+    class=\"icon\"\>​\</span\>https://sourceforge.net/projects/wxpython/files](https://sourceforge.net/projects/wxpython/files)
 
 <!-- -->
 
--   matplotlib 1.1.0 [[ ​ ]{.icon}
-    https://sourceforge.net/projects/matplotlib/files](https://sourceforge.net/projects/matplotlib/files){.ext-link}
+-   matplotlib 1.1.0 [\<span
+    class=\"icon\"\>​\</span\>https://sourceforge.net/projects/matplotlib/files](https://sourceforge.net/projects/matplotlib/files)
 
 <!-- -->
 
--   SciPy 0.10.1 [[ ​ ]{.icon}
-    https://sourceforge.net/projects/scipy/files/](https://sourceforge.net/projects/scipy/files/){.ext-link}
+-   SciPy 0.10.1 [\<span
+    class=\"icon\"\>​\</span\>https://sourceforge.net/projects/scipy/files/](https://sourceforge.net/projects/scipy/files/)
 
 <!-- -->
 
@@ -80,8 +79,8 @@ Windows build machine:
 
 The following site has all the dependencies nicely packaged:
 
-[[ ​ ]{.icon}
-http://www.lfd.uci.edu/\~gohlke/pythonlibs/](http://www.lfd.uci.edu/~gohlke/pythonlibs/){.ext-link}
+[\<span
+class=\"icon\"\>​\</span\>http://www.lfd.uci.edu/\~gohlke/pythonlibs/](http://www.lfd.uci.edu/~gohlke/pythonlibs/)
 
 Windows Extra software required for developers.
 
@@ -98,3 +97,5 @@ Windows Extra software required for developers.
 <!-- -->
 
 -   MinGW (w/ gcc-4.6.1) or TinyCC
+
+\</body\>\</html\>

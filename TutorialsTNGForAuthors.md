@@ -1,15 +1,15 @@
-SasView Tutorials: The Next Generation - Author Instructions {#SasViewTutorials:TheNextGeneration-AuthorInstructions}
-============================================================
+\<html\>\<body\>\<h1
+id=\"SasViewTutorials:TheNextGeneration-AuthorInstructions\"\>SasView
+Tutorials: The Next Generation - Author Instructions\</h1\>
 
 Click [here](TutorialsTNGForAuthors#Tutorials) to jump straight to the
 current list of Tutorials.
 
-Software {#Software}
---------
+\<h2 id=\"Software\"\>Software\</h2\>
 
-You will need to install [[ ​ ]{.icon} LibreOffice
-Writer](https://www.libreoffice.org/){.ext-link} if you do not already
-have it installed.
+You will need to install [\<span class=\"icon\"\>​\</span\>LibreOffice
+Writer](https://www.libreoffice.org/) if you do not already have it
+installed.
 
 LibreOffice is what used to be Open Office and is free to download and
 use! We have also chosen this program because it offers an \'open\'
@@ -17,15 +17,13 @@ document format that our version control system can recognise, and
 because it allows us to generate several different types of document
 format from this (eg, PDF, etc).
 
-Tutorial Template {#TutorialTemplate}
------------------
+\<h2 id=\"TutorialTemplate\"\>Tutorial Template\</h2\>
 
-Click [[ ​ ]{.icon}
-here](http://www.sasview.org/tutorials/sasview_tutorial_template.fodt){.ext-link}
+Click [\<span
+class=\"icon\"\>​\</span\>here](http://www.sasview.org/tutorials/sasview_tutorial_template.fodt)
 to download a Tutorial template for LibreOffice Writer.
 
-Contributing a NEW Tutorial {#ContributingaNEWTutorial}
----------------------------
+\<h2 id=\"ContributingaNEWTutorial\"\>Contributing a NEW Tutorial\</h2\>
 
 Here are some simple steps to contributing a *new* Tutorial:
 
@@ -65,16 +63,16 @@ What you do next depends on whether you think you will need to edit your
 Tutorial (or any other Tutorials) in the future:
 
 -   I do *not* want to edit Tutorials:
-    -   simply email the Tutorial to [[ ​ ]{.icon}
-        tutorials\@sasview.org](mailto:tutorials@sasview.org){.mail-link} -
+    -   simply email the Tutorial to [\<span
+        class=\"icon\"\>​\</span\>tutorials\@sasview.org](mailto:tutorials@sasview.org) -
         if it is a rather large file it might be an idea to zip it
         first!
 
 <!-- -->
 
 -   I do want to edit Tutorials:
-    -   if you do not already have one, create yourself a [[ ​ ]{.icon}
-        GitHub](https://github.com/join?source=header-home){.ext-link}
+    -   if you do not already have one, create yourself a [\<span
+        class=\"icon\"\>​\</span\>GitHub](https://github.com/join?source=header-home)
         account
     -   login to GitHub
     -   in the search box at the top of the window type
@@ -92,8 +90,8 @@ Tutorial (or any other Tutorials) in the future:
     -   click the green button marked \'Commit changes\' to add your
         Tutorial file to the repository
 
-Editing an EXISTING Tutorial {#EditinganEXISTINGTutorial}
-----------------------------
+\<h2 id=\"EditinganEXISTINGTutorial\"\>Editing an EXISTING
+Tutorial\</h2\>
 
 IMPORTANT! Once a Tutorial file is in the repository it is available for
 anyone to work on and make changes. Provided all authors *pull* a copy
@@ -112,9 +110,10 @@ changes are not compromised by another authors changes.
     -   save the Tutorial file (as type \'OpenDocument Text\', nothing
         else please!)
 
-*Warning: Unless you really are a [[ ​ ]{.icon} steely-eyed missile
-man/woman](https://en.wiktionary.org/wiki/steely-eyed_missile_man){.ext-link}
-we do not advise that you edit the XML directly* !!!
+*Warning: Unless you really are a [\<span
+class=\"icon\"\>​\</span\>steely-eyed missile
+man/woman](https://en.wiktionary.org/wiki/steely-eyed_missile_man) we do
+not advise that you edit the XML directly* !!!
 
 -   Edit the Tutorial in LibreOffice Writer!
 
@@ -138,86 +137,121 @@ we do not advise that you edit the XML directly* !!!
     -   click the green button marked \'Commit changes\' to add your
         Tutorial file to the repository
 
-[ ]{#Tutorials .wikianchor}
+\<span class=\"wikianchor\" id=\"Tutorials\"\>\</span\>
 
-Tutorials & Authors {#TutorialsAuthors}
--------------------
+\<h2 id=\"TutorialsAuthors\"\>Tutorials & Authors\</h2\>
 
 The following table lists required and requested tutorials, their
 authors, and production status:
 
-+-------------+-------------+-------------+-------------+-------------+
-| **Tutorial* | **Type**    | **Author**  | **Status**  | **Comment** |
-| *           |             |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| Getting     | required    | Steve       | Done        |             |
-| Started     |             |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| Simple 1D   | required    | Steve       | Done        |             |
-| Fitting     |             |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| Simultaneou | required    | Steve       | Done        |             |
-| s           |             |             |             |             |
-| 1D Fitting  |             |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| Batch &     | required    |             |             | Should      |
-| Chain 1D    |             |             |             | include     |
-| Fitting     |             |             |             | Combined    |
-|             |             |             |             | Batch       |
-|             |             |             |             | Fitting     |
-+-------------+-------------+-------------+-------------+-------------+
-| Using       | required    |             |             |             |
-| Constraints |             |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| Working     | required    |             |             |             |
-| with        |             |             |             |             |
-| Polydispers |             |             |             |             |
-| ity         |             |             |             |             |
-| Functions   |             |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| 2D Fitting  | required    |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| Fitting     | required    |             |             |             |
-| Magnetic    |             |             |             |             |
-| SANS        |             |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| Fitting     | required    |             |             |             |
-| SESANS      |             |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| P(r)        | required    |             |             |             |
-| Analysis    |             |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| Invariant   | required    |             |             |             |
-| Analysis    |             |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| Correlation | required    | Steve       | Done        |             |
-| Function    |             |             |             |             |
-| Analysis    |             |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| Writing a   | required    |             |             | Using the   |
-| Simple      |             |             |             | Plug-in     |
-| Plug-in     |             |             |             | Model       |
-| Model       |             |             |             | Editor      |
-+-------------+-------------+-------------+-------------+-------------+
-| Writing an  | required    |             |             | Using       |
-| Advanced    |             |             |             | Python, etc |
-| Plug-in     |             |             |             |             |
-| Model       |             |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| Working     | required    |             |             | Using the   |
-| with Image  |             |             |             | Image       |
-| Data        |             |             |             | Viewer Tool |
-+-------------+-------------+-------------+-------------+-------------+
-| Simulating  | required    |             |             | Using the   |
-| 2D SANS     |             |             |             | Generic     |
-| Data        |             |             |             | Scattering  |
-|             |             |             |             | Calculator  |
-|             |             |             |             | Tool        |
-+-------------+-------------+-------------+-------------+-------------+
-| Understandi | required    |             |             |             |
-| ng          |             |             |             |             |
-| Orientation |             |             |             |             |
-| Angles      |             |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| etc         |             |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
+\<tbody\>
+
+**Tutorial**
+
+**Type**
+
+**Author**
+
+**Status**
+
+**Comment**
+
+Getting Started
+
+required
+
+Steve
+
+Done
+
+Simple 1D Fitting
+
+required
+
+Steve
+
+Done
+
+Simultaneous 1D Fitting
+
+required
+
+Steve
+
+Done
+
+Batch & Chain 1D Fitting
+
+required
+
+Should include Combined Batch Fitting
+
+Using Constraints
+
+required
+
+Working with Polydispersity Functions
+
+required
+
+2D Fitting
+
+required
+
+Fitting Magnetic SANS
+
+required
+
+Fitting SESANS
+
+required
+
+P(r) Analysis
+
+required
+
+Invariant Analysis
+
+required
+
+Correlation Function Analysis
+
+required
+
+Steve
+
+Done
+
+Writing a Simple Plug-in Model
+
+required
+
+Using the Plug-in Model Editor
+
+Writing an Advanced Plug-in Model
+
+required
+
+Using Python, etc
+
+Working with Image Data
+
+required
+
+Using the Image Viewer Tool
+
+Simulating 2D SANS Data
+
+required
+
+Using the Generic Scattering Calculator Tool
+
+Understanding Orientation Angles
+
+required
+
+etc
+
+\</tbody\>
+
+\</body\>\</html\>

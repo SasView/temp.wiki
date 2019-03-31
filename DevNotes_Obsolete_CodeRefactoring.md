@@ -1,12 +1,11 @@
-Code Refactoring {#CodeRefactoring}
-================
+\<html\>\<body\>\<h1 id=\"CodeRefactoring\"\>Code Refactoring\</h1\>
 
 **NOTE:** This page is likely to be superseded by the Roadmapping
 exercise now under way. Once that settles out, this page should be
 significantly refactored or moved to the historical pages section of the
 wiki.
 
-------------------------------------------------------------------------
+\<hr /\>
 
 We have identified a major refactoring of the SasView code as a priority
 for the next major release. The refactoring effort has the following
@@ -22,7 +21,8 @@ goals:
 The following approach is thought to be the most practical given the
 level of effort involved and the resources available.
 
-### Suggested Approach (Medium-Term Goals) {#SuggestedApproachMedium-TermGoals}
+\<h3 id=\"SuggestedApproachMedium-TermGoals\"\>Suggested Approach
+(Medium-Term Goals)\</h3\>
 
 -   Follow a progressive refactoring approach rather than a complete
     re-write.
@@ -34,7 +34,7 @@ level of effort involved and the resources available.
     the new API. Refactor the UI to use the newly refactored code.
 -   Release a new version of SasView once this work is completed.
 
-### Long-Term Goals {#Long-TermGoals}
+\<h3 id=\"Long-TermGoals\"\>Long-Term Goals\</h3\>
 
 -   Building on the work described above, we can then consider moving to
     PyQt and/or building a web application version of SasView.
@@ -44,7 +44,8 @@ level of effort involved and the resources available.
     located at labs, but could alternatively use services like Amazon
     AWS.
 
-### Comments thoughts on proceeding including use cases {#Commentsthoughtsonproceedingincludingusecases}
+\<h3 id=\"Commentsthoughtsonproceedingincludingusecases\"\>Comments
+thoughts on proceeding including use cases\</h3\>
 
 -   Batch slicing of 2D data (slicer automation)
 -   Loading image data including conversion to q space from command line
@@ -57,3 +58,5 @@ level of effort involved and the resources available.
     of which are THE active fit perspective in the gui.
 -   one would like to be able to run fits, p(r) and possibly invariant
     in a pipeline mode (no GUI interaction)
+
+\</body\>\</html\>

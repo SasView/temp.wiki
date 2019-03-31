@@ -1,5 +1,5 @@
-Schedule & Work Plan {#ScheduleWorkPlan}
---------------------
+\<html\>\<body\>\<h2 id=\"ScheduleWorkPlan\"\>Schedule & Work
+Plan\</h2\>
 
 In addition to working on personal SasView projects, facility or user
 requests or working through open tickets, there are a number of Work
@@ -7,7 +7,7 @@ Packages for developers to work on. Developers should document their
 plans, work and progress with notes on the wiki before and during the
 Code Camp.
 
-### Schedule {#Schedule}
+\<h3 id=\"Schedule\"\>Schedule\</h3\>
 
 The following schedule provides a framework for code camp activities but
 is meant to be flexible and responsive changing needs
@@ -73,9 +73,8 @@ is meant to be flexible and responsive changing needs
     -   13:30 - 14:00 Report progress & problems for individual work
         packages
     -   14:00 - 17:30 Work on individual work packages
-    -   18:00 - 20:15 [[ ​ ]{.icon} Workshop
-        Dinner](http://cofoco.dk/en/restaurants/hoest/){.ext-link} in
-        copenhagen
+    -   18:00 - 20:15 [\<span class=\"icon\"\>​\</span\>Workshop
+        Dinner](http://cofoco.dk/en/restaurants/hoest/) in copenhagen
 -   February 20 ---- Wrap up / Departure
     -   09:00 - 12:00 Final status reports from work packages
     -   12:00 - 12:30 Wrap-up and next steps. Plan for the next code
@@ -83,15 +82,16 @@ is meant to be flexible and responsive changing needs
     -   12:30 - 13:30 Lunch
     -   13:30 - Departure
 
-### Work Plans {#WorkPlans}
+\<h3 id=\"WorkPlans\"\>Work Plans\</h3\>
 
 Links to pages describing the work plans or tasks that will be worked on
 during the Code Camp.
 
--   [SESANS Analysis Work Package](SESANSAnalysis){.wiki}
--   [Sasmodels Work
-    Package](CodeCampIII_ScheduleAndWork_SasModelsWP){.wiki}
+-   [SESANS Analysis Work Package](SESANSAnalysis)
+-   [Sasmodels Work Package](CodeCampIII_ScheduleAndWork_SasModelsWP)
 -   [Administration Work
-    Package](CodeCampIII_ScheduleAndWork_AdministrationWP){.wiki}
+    Package](CodeCampIII_ScheduleAndWork_AdministrationWP)
 -   [Documentation Work
-    Package](CodeCampIII_ScheduleAndWork_DocumentationWP){.wiki}
+    Package](CodeCampIII_ScheduleAndWork_DocumentationWP)
+
+\</body\>\</html\>

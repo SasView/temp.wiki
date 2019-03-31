@@ -1,6 +1,9 @@
-**Index by Title** | **[Index by Date](RecentChanges){.wiki}**
+\<html\>\<body\>
 
-::: {.titleindex}
+**Index by Title** | **[Index by Date](RecentChanges)**
+
+\<div class=\"titleindex\"\>
+
 -   [BootCamp](BootCamp)
 -   [BoothCamp](BoothCamp)
 -   [CamelCase](CamelCase)
@@ -197,4 +200,7 @@
     -   [Win64Build](Win64Build)
     -   [WinBuild](WinBuild)
     -   [WinBuildDependencies](WinBuildDependencies)
-:::
+
+\</div\>
+
+\</body\>\</html\>

@@ -1,46 +1,47 @@
-Trac Ticket Batch Modification {#TracTicketBatchModification}
-==============================
+\<html\>\<body\>\<h1 id=\"TracTicketBatchModification\"\>Trac Ticket
+Batch Modification\</h1\>
 
-::: {.wiki-toc}
-#### Table of Contents
+\<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
 
--   [Index](TracGuide){.False}
--   [Installation](TracInstall){.False}
--   [Customization](TracInterfaceCustomization){.False}
--   [Plugins](TracPlugins){.False}
--   [Upgrading](TracUpgrade){.False}
--   [Configuration](TracIni){.False}
--   [Administration](TracAdmin){.False}
--   [Backup](TracBackup){.False}
--   [Logging](TracLogging){.False}
--   [Permissions](TracPermissions){.False}
--   [The Wiki](TracWiki){.False}
--   [Wiki Formatting](WikiFormatting){.False}
--   [Timeline](TracTimeline){.False}
--   [Repository Browser](TracBrowser){.False}
--   [Revision Log](TracRevisionLog){.False}
--   [Changesets](TracChangeset){.False}
--   [Tickets](TracTickets){.False}
--   [Workflow](TracWorkflow){.False}
--   [Roadmap](TracRoadmap){.False}
--   [Ticket Queries](TracQuery){.False}
--   [Batch Modify](TracBatchModify){.False}
--   [Reports](TracReports){.False}
--   [RSS Support](TracRss){.False}
--   [Notification](TracNotification){.False}
-:::
+-   [Index](TracGuide)
+-   [Installation](TracInstall)
+-   [Customization](TracInterfaceCustomization)
+-   [Plugins](TracPlugins)
+-   [Upgrading](TracUpgrade)
+-   [Configuration](TracIni)
+-   [Administration](TracAdmin)
+-   [Backup](TracBackup)
+-   [Logging](TracLogging)
+-   [Permissions](TracPermissions)
+-   [The Wiki](TracWiki)
+-   [Wiki Formatting](WikiFormatting)
+-   [Timeline](TracTimeline)
+-   [Repository Browser](TracBrowser)
+-   [Revision Log](TracRevisionLog)
+-   [Changesets](TracChangeset)
+-   [Tickets](TracTickets)
+-   [Workflow](TracWorkflow)
+-   [Roadmap](TracRoadmap)
+-   [Ticket Queries](TracQuery)
+-   [Batch Modify](TracBatchModify)
+-   [Reports](TracReports)
+-   [RSS Support](TracRss)
+-   [Notification](TracNotification)
 
-From [custom query](TracQuery){.wiki} results Trac provides support for
+\</div\>
+
+From [custom query](TracQuery) results Trac provides support for
 modifying a batch of tickets in one request.
 
 To perform a batch modification select the tickets you wish to modify
 and set the new field values using the section underneath the query
 results.
 
-List fields {#Listfields}
------------
+\<h2 id=\"Listfields\"\>List fields\</h2\>
 
-The `     Keywords    ` and `     Cc    ` fields are treated as lists,
-where list items can be added and/or removed in addition of replacing
-the entire list value. All list field controls accept multiple items
-(i.e. multiple keywords or cc addresses).
+The \<tt\>Keywords\</tt\> and \<tt\>Cc\</tt\> fields are treated as
+lists, where list items can be added and/or removed in addition of
+replacing the entire list value. All list field controls accept multiple
+items (i.e. multiple keywords or cc addresses).
+
+\</body\>\</html\>

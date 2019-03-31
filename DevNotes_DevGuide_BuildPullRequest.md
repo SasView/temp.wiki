@@ -1,5 +1,6 @@
-Create Installer from SasView Pull Request {#CreateInstallerfromSasViewPullRequest}
-------------------------------------------
+\<html\>\<body\>\<h2
+id=\"CreateInstallerfromSasViewPullRequest\"\>Create Installer from
+SasView Pull Request\</h2\>
 
 Currently this only works for the sasview branch. Adding the following
 comments to the PR will get Jenkins to build an installer from the PR
@@ -9,18 +10,14 @@ local build system.
 
 -   For OSX
 
-    ``` {.wiki}
-    ready for testing on OSX
-    ```
+        ready for testing on OSX
 
 -   For Windows 64
 
-    ``` {.wiki}
-    ready for testing on Win64
-    ```
+        ready for testing on Win64
 
 -   For Windows 32
 
-    ``` {.wiki}
-    ready for testing on Win32
-    ```
+        ready for testing on Win32
+
+\</body\>\</html\>

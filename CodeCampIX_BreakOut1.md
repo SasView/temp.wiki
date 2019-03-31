@@ -1,5 +1,6 @@
-Sasmodels Enhancement Discussion {#SasmodelsEnhancementDiscussion}
---------------------------------
+\<html\>\<body\>\<h2
+id=\"SasmodelsEnhancementDiscussionAgenda\"\>Sasmodels Enhancement
+Discussion Agenda\</h2\>
 
 -   From Roadmap
     -   reparametrization of models -
@@ -13,8 +14,8 @@ Sasmodels Enhancement Discussion {#SasmodelsEnhancementDiscussion}
         -   Structure factors that include the form factor directly
         -   How/who? resources?
     -   scatter 2D modeling of crystal structures
-        -   Stephan Forster Scatter - [[ ​ ]{.icon}
-            http://www.esrf.eu/UsersAndScience/Experiments/CRG/BM26/SaxsWaxs/DataAnalysis/Scatter](http://www.esrf.eu/UsersAndScience/Experiments/CRG/BM26/SaxsWaxs/DataAnalysis/Scatter){.ext-link}
+        -   Stephan Forster Scatter - [\<span
+            class=\"icon\"\>​\</span\>http://www.esrf.eu/UsersAndScience/Experiments/CRG/BM26/SaxsWaxs/DataAnalysis/Scatter](http://www.esrf.eu/UsersAndScience/Experiments/CRG/BM26/SaxsWaxs/DataAnalysis/Scatter)
         -   How/who?
     -   1D oriented data (i.e. 1D cuts through anisotropic data)
         -   Do we bother?
@@ -33,10 +34,8 @@ Sasmodels Enhancement Discussion {#SasmodelsEnhancementDiscussion}
         -   Use cases covering broad base of different **types** of
             problems
 
-Minutes {#Minutes}
--------
-
-### Reparameterisation of models {#Reparameterisationofmodels}
+\<h2 id=\"Minutes\"\>Minutes\</h2\> \<h3
+id=\"Reparameterisationofmodels\"\>Reparameterisation of models\</h3\>
 
 -   Use Cases:
     -   Amounts of water in outer layer vs SLD of layer
@@ -54,13 +53,16 @@ Minutes {#Minutes}
 -   How do we do this?
     -   Can we make a good interface for the user to do parameter
         mapping
-    -   Wojciech - the optimiser might have problems with that.
-    -   Non-fittable parameters
-        -   Involved with a constraint
-        -   Calculated outputs
-        -   See SLD profiles, see 3D shape
-    -   Narayan: Make sure that it is clear that constrained parameters
-        are visible and clear that they are constrained.
+        -   Wojciech - the optimiser might have problems with that if we
+            are not careful.
+    -   RKH: Would need non-fittable (static) parameters
+        -   PDB: this is also been needed with constraints
+        -   AJJ: Also been needed in calculated outputs
+        -   \"There is a ticket for that\"
+        -   Also other static output plots (see SLD profiles, see 3D
+            shape) would be nice .. though off-topic here.
+    -   Narayan: Make sure that all constrained parameters (fitable or
+        not) are visible and that it is clear that they are constrained.
     -   PDB: Actually should be easy to provide an on the fly
         reparameterization: Use a GUI tool like the Add Model Editor to
         provide parameters, any constraints and their relationship to
@@ -68,80 +70,95 @@ Minutes {#Minutes}
         model file: adding the conversion math at the beginning of the
         function. Essentially the infrastructure and a first order proof
         of concept already.
-    -   Start with a simple test, then maybe talk to Paul Kienzle
-    -   Think about GUI
 
-### Include more complex structure factors {#Includemorecomplexstructurefactors}
+AGREED - Start with a simple test, then maybe talk to Paul Kienzle
+
+\<h3 id=\"Includemorecomplexstructurefactors\"\>Include more complex
+structure factors\</h3\>
 
 -   Discussion of the implementation of F(Q)
     -   We don't have complex amplitudes
         -   Use case : Janus particles - but can cheat it with end
             capped cylinder
--   Beta
--   Locally monodisperse
--   More ways of dealing with structure factors \*pyPRISM - will be
-    implemented in [SasView?](CodeCampIX_SasView){.missing .wiki} by
-    Tyler Martin
--   Discussion of [SasFit?](CodeCampIX_SasFit){.missing .wiki} /
-    [SasView?](CodeCampIX_SasView){.missing .wiki}
--   Models
--   OZ Solver
--   More ways of dealing with polydispersity
--   Orientation dependent Structure factors that depend on form factor
-    (amplitude)
-
-Write analytical ones Yun - only good for hard sphere and spherical
-particles Yun - Continuous distributions in OZ framework is hard Yun -
-should go for numerical solutions for more complex interaction
-potentials Yun - for e.g. mixture of latex and gold, need cross terms,
-so need complex amplitudes
-
+-   Discussion of SasFit / SasView
+    -   More ways of dealing with structure factors
+        -   Orientationally dependent structure factors
+            -   e.g. Beta - Now in SasView
+        -   Structure factors that depend on form factor (amplitude)
+        -   More ways of dealing with polydispersity
+            -   Beta - Now in SasView
+            -   Locally monodisperse
+    -   Other Models
+    -   OZ Solver
+-   pyPRISM - will be implemented in SasView by Tyler Martin
+-   Probably for most cases nee to just write analytical ones
+    -   Yun - Most cases will only be good for hard sphere and spherical
+        particles
+    -   Yun - Continuous distributions in OZ framework is hard
+    -   Yun - should go for numerical solutions for more complex
+        interaction potentials
+    -   Yun - for e.g. mixture of latex and gold, need cross terms, so
+        need complex amplitudes
 -   Sylvain - Finish decoupling approximation first? For spherical.
 
-ALL - AGREED last point
+AGREED - Finish decoupling and Prism before talking more. This then
+becomes lower priority, since what is left is both quite complicated and
+not easy to be general (i.e. each solution will work for a very small
+number of cases).
 
-### Include material from Scatter {#IncludematerialfromScatter}
+\<h3 id=\"IncludematerialfromScatter\"\>Include material from
+Scatter\</h3\>
 
-Andrew has had student working on it. Difficult. Needs hypergeometric
-functions. MLZ have been working on it too - a few simple models. They
-have some proof of concept in Born Again Need to work out API to work
-with [SasView?](CodeCampIX_SasView){.missing .wiki} Plan for this ...
-Aim for next Code Camp to have
-[BornAgain?](CodeCampIX_BornAgain){.missing .wiki} team integrate their
-code. Check [SasFit?](CodeCampIX_SasFit){.missing .wiki} - Joachim may
-have implemented already.
+-   Andrew has had student working on this. It is quite difficult. Key
+    is the use of hypergeometric functions. This might also be good for
+    integration speeds in general (see below).
+-   MLZ have been working on it too for a few simple models.
+    -   They have some proof of concept in Born Again
+    -   Need to work out API to work with [SasView?](CodeCampIX_SasView)
+    -   Plan for this ... \*Aim for next Code Camp to have
+        [BornAgain?](CodeCampIX_BornAgain) team integrate their code.
+        \*Check SasFit - Joachim may have implemented already.
 
-### 1D oriented data ... {#a1Dorienteddata}
+\<h3 id=\"a1Dorienteddata\"\>1D oriented data ...\</h3\>
 
-How to fit a slice from a 2D dataset Do we do it? How? Make special 1D
-models? Or cut 2D models? Speed ... ? Need to look at the speed ...=
-User interface ... ? How to show the slicer options to the user? Narayan
-/ Sylvain to find some example data. Maybe start with simulation and
-treat as real data to test process AJJ to make some simulated data and
-share with everyone.
+-   How to fit a slice from a 2D data sets (oriented objects, magnetic
+    scattering, etc.)
+-   Should we do it?
+    -   If we are going to provide live access to fast computers
+    -   If not too hard maybe do anyway .. a number of users with good
+        cases
+-   How would we do it?
+    -   Make special 1D models?
+    -   Or cut 2D models?
+-   Speed ... ?
+    -   Need to look at the speed ...=
+-   User interface ... ?
+    -   How to show the slicer options to the user?
+-   Narayan / Sylvain to find some example data.
+    -   Maybe start with simulation and treat as real data to test
+        process
+-   AJJ to make some simulated data and share with everyone.
 
-### Project to do benchmarking of optimisers {#Projecttodobenchmarkingofoptimisers}
+\<h3 id=\"Projecttodobenchmarkingofoptimisers\"\>Project to do
+benchmarking of optimisers\</h3\>
 
 -   Wojciech : Idea is that there is a summer student at ISIS working
     with Anders
+    -   Mantid have been testing their optimisers seeing how they
+        perform on different classes of problems. \*Want to do something
+        similar for SasView
+        -   Test SasView optimisers against their defined problems
+        -   Identify classes of problems that would be representative
+            for the SANS community
+    -   AJJ - need to know the answer?
+    -   AJJ - how is SANS mathematically different from other test
+        cases?
+    -   RKH - What about things where we have models that have multiple
+        possible simulations?
 
-Mantid have been testing their optimisers seeing how they perform on
-different classes of problems. Want to do something similar for
-[SasView?](CodeCampIX_SasView){.missing .wiki}
-
--   Test [SasView?](CodeCampIX_SasView){.missing .wiki} optimisers
-    against their defined problems
--   Identify classes of problems that would be representative for the
-    SANS community
-
-<!-- -->
-
--   AJJ - need to know the answer?
--   AJJ - how is SANS mathematically different from other test cases?
--   RKH - What about things where we have models that have multiple
-    possible simulations?
-
-### Computation speed and integration options and approaches {#Computationspeedandintegrationoptionsandapproaches}
+\<h3
+id=\"Computationspeedandintegrationoptionsandapproaches\"\>Computation
+speed and integration options and approaches\</h3\>
 
 -   Ingo : Suggestion - improve the integrations inside models.
     -   Get rid of nested integrals
@@ -156,3 +173,5 @@ different classes of problems. Want to do something similar for
 -   Hypergeometric functions
     -   Can we implement them for more models?
     -   AJJ to find code from Johan.
+
+\</body\>\</html\>

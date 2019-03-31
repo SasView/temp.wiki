@@ -1,9 +1,11 @@
-**Note:** this page describes the process of converting models from
-SasView 3.x to sasmodels. For writing new models, see the user manual [[
-​ ]{.icon}
-http://www.sasview.org/docs/user/sasgui/perspectives/fitting/plugin.html](http://www.sasview.org/docs/user/sasgui/perspectives/fitting/plugin.html){.ext-link}
+\<html\>\<body\>
 
-------------------------------------------------------------------------
+**Note:** this page describes the process of converting models from
+SasView 3.x to sasmodels. For writing new models, see the user manual
+[\<span
+class=\"icon\"\>​\</span\>http://www.sasview.org/docs/user/sasgui/perspectives/fitting/plugin.html](http://www.sasview.org/docs/user/sasgui/perspectives/fitting/plugin.html)
+
+\<hr /\>
 
 **INTRODUCTION**
 
@@ -16,29 +18,28 @@ should not be able to do the same.*
 
 In the new sasmodels package there are three ways of writing models:
 
--   As a pure python model : Example - [[ ​ ]{.icon}
-    broadpeak.py](https://github.com/SasView/sasmodels/blob/master/sasmodels/models/broad_peak.py){.ext-link}
--   As a python model with embedded C : Example - [[ ​ ]{.icon}
-    sphere.py](https://github.com/SasView/sasmodels/blob/master/sasmodels/models/sphere.py){.ext-link}
--   As a python wrapper with separate C code : Example - [[ ​ ]{.icon}
-    cylinder.py](https://github.com/SasView/sasmodels/blob/master/sasmodels/models/cylinder.py){.ext-link}
-    , [[ ​ ]{.icon}
-    cylinder.c](https://github.com/SasView/sasmodels/blob/master/sasmodels/models/cylinder.c){.ext-link}
+-   As a pure python model : Example - [\<span
+    class=\"icon\"\>​\</span\>broadpeak.py](https://github.com/SasView/sasmodels/blob/master/sasmodels/models/broad_peak.py)
+-   As a python model with embedded C : Example - [\<span
+    class=\"icon\"\>​\</span\>sphere.py](https://github.com/SasView/sasmodels/blob/master/sasmodels/models/sphere.py)
+-   As a python wrapper with separate C code : Example - [\<span
+    class=\"icon\"\>​\</span\>cylinder.py](https://github.com/SasView/sasmodels/blob/master/sasmodels/models/cylinder.py)
+    , [\<span
+    class=\"icon\"\>​\</span\>cylinder.c](https://github.com/SasView/sasmodels/blob/master/sasmodels/models/cylinder.c)
 
-The documentation for the sasmodels package can be found at [[ ​
-]{.icon}
-http://www.sasview.org/sasmodels/](http://www.sasview.org/sasmodels/){.ext-link}
+The documentation for the sasmodels package can be found at [\<span
+class=\"icon\"\>​\</span\>http://www.sasview.org/sasmodels/](http://www.sasview.org/sasmodels/)
 
 Before following the conversion instructions below, it is worth reading
-the documentation at [[ ​ ]{.icon}
-http://www.sasview.org/sasmodels/api/generate.html\#module-sasmodels.generate](http://www.sasview.org/sasmodels/api/generate.html#module-sasmodels.generate){.ext-link}
+the documentation at [\<span
+class=\"icon\"\>​\</span\>http://www.sasview.org/sasmodels/api/generate.html\#module-sasmodels.generate](http://www.sasview.org/sasmodels/api/generate.html#module-sasmodels.generate)
 which describes the structure of a model.
 
 **CREATE NEW MODEL FILES** .
 
 If you have not already done so, download the sasmodels package from the
-repo at [[ ​ ]{.icon}
-https://github.com/SasView/sasmodels](https://github.com/SasView/sasmodels){.ext-link}
+repo at [\<span
+class=\"icon\"\>​\</span\>https://github.com/SasView/sasmodels](https://github.com/SasView/sasmodels)
 .
 
 In the sasmodels/models directory, copy the appropriate files (using the
@@ -57,14 +58,13 @@ rules:*
 The model interface definition is in the .py file. This file contains:
 
 -   **MODEL DOCUMENTATION** (also see [Documentation
-    Checks](http://trac.sasview.org/wiki/Documentation%20Checks){.wiki}
-    )
+    Checks](http://trac.sasview.org/wiki/Documentation%20Checks) )
 -   **doc string** . The .py starts with an r (for raw) and three sets
     of quotes to start the doc string and ends with a second set of 3
     quotes. This is where the FULL documentation for the model goes (to
     be picked up by Sphinx). Paste the model documentation from the
-    appropriate section of model\_functions.rst (found at [[ ​ ]{.icon}
-    src/sas/models/media/model\_functions.rst](https://github.com/SasView/sasview/blob/master/src/sas/models/media/model_functions.rst){.ext-link}
+    appropriate section of model\_functions.rst (found at [\<span
+    class=\"icon\"\>​\</span\>src/sas/models/media/model\_functions.rst](https://github.com/SasView/sasview/blob/master/src/sas/models/media/model_functions.rst)
     ) here. DO NOT use the old html documentation. For example, for the
     BarBellModel, search for BarBellModel in the rst file then copy
     everything after the \*2.x.x. ModelNameModel\*\*. Then edit the
@@ -76,13 +76,13 @@ The model interface definition is in the .py file. This file contains:
     -   replace \*2.x.x.x. Definition\*\* with just Definition followed
         by 10 dashes on the line below.
     -   wherever possible, try to replace images of math functions with
-        Latex equivalents. You can use the live demo Mathjax page ( [[ ​
-        ]{.icon}
-        http://www.mathjax.org/](http://www.mathjax.org/){.ext-link} )
-        to make sure the equation looks as expected. Also a lot of the
+        Latex equivalents. You can use the live demo Mathjax page (
+        [\<span
+        class=\"icon\"\>​\</span\>http://www.mathjax.org/](http://www.mathjax.org/)
+        ) to make sure the equation looks as expected. Also a lot of the
         Latex code can be taken from (or edited) from the PDF document
-        created by Paul Kienzle: [[ ​ ]{.icon}
-        http://sasview.org/attachment/wiki/SasModels%20Work%20Package/Equations.docx.pdf](http://sasview.org/attachment/wiki/SasModels%20Work%20Package/Equations.docx.pdf){.ext-link}
+        created by Paul Kienzle: [\<span
+        class=\"icon\"\>​\</span\>http://sasview.org/attachment/wiki/SasModels%20Work%20Package/Equations.docx.pdf](http://sasview.org/attachment/wiki/SasModels%20Work%20Package/Equations.docx.pdf)
         .
     -   remove the table of parameters which will get autogenerated.
     -   copy non-math figures from the sasview/src/sas/models/media/img
@@ -105,9 +105,9 @@ The model interface definition is in the .py file. This file contains:
     for a tooltip, for example. It can probably be pulled directly from
     the model\_functions.rst file.
 -   **description = \"\"\"doc string\"\"\".** Cut and paste the
-    self.description string from the (old) SasView model header in [[ ​
-    ]{.icon}
-    src/sas/models/include](https://github.com/SasView/sasview/tree/master/src/sas/models/include){.ext-link}
+    self.description string from the (old) SasView model header in
+    [\<span
+    class=\"icon\"\>​\</span\>src/sas/models/include](https://github.com/SasView/sasview/tree/master/src/sas/models/include)
     . This gives a brief description of the equation and the parameters
     without the need to read the entire model documentation. *Make sure
     the parameter names match the current model definition.*
@@ -115,8 +115,8 @@ The model interface definition is in the .py file. This file contains:
     -   **parameters = \[\[\"name\", \"units\", default, \[min,max\],
         \"type\", \"tooltip\"\],...\].** This is where the parameters
         get defined. The syntax should be obvious from the default. Copy
-        the parameters from the model header file [[ ​ ]{.icon}
-        src/sas/models/include](https://github.com/SasView/sasview/tree/master/src/sas/models/include){.ext-link}
+        the parameters from the model header file [\<span
+        class=\"icon\"\>​\</span\>src/sas/models/include](https://github.com/SasView/sasview/tree/master/src/sas/models/include)
         .
     -   *the order of the parameters in the definition will be the order
         of the parameters in the user interface and the order of the
@@ -129,9 +129,7 @@ The model interface definition is in the .py file. This file contains:
         -   to see the list of parameters currently used across all
             models, use
 
-            ``` {.wiki}
-            python -m sasmodels.list_pars
-            ```
+                python -m sasmodels.list_pars
 
     -   **the parameter default values are used to auto-generate a plot
         of the model function in the documentation** .
@@ -142,10 +140,11 @@ The model interface definition is in the .py file. This file contains:
             making it easy, for example, to force the radius to always
             be greater than zero.
     -   **also note that as of Code Camp IV, sld\'s should be specified
-        in units of 10 ^-6^ Ang ^-2^ *and not* simply Ang ^-2^** . This
-        is because *sasmodels* now parses the parameter name looking for
-        \"sld\" to decide if a parameter is an sld and automatically
-        adjusts the volume normalisation factor accordingly!!!
+        in units of 10\<sup\>-6\</sup\> Ang\<sup\>-2\</sup\> *and not*
+        simply Ang\<sup\>-2\</sup\>** . This is because *sasmodels* now
+        parses the parameter name looking for \"sld\" to decide if a
+        parameter is an sld and automatically adjusts the volume
+        normalisation factor accordingly!!!
     -   \"type\" can take 3 values at this time: "", "volume", or
         "orientation".
         -   \"volume\" parameters are passed to Iq(), Iqxy(), and
@@ -155,13 +154,13 @@ The model interface definition is in the .py file. This file contains:
     -   \"units\" is the string that is displayed to the user in the
         user interface. This is not latex markup. If you want the manual
         to show fancy markup, do the following:
-        -   check RST\_UNITS variable near the top of [[ ​ ]{.icon}
-            sasmodels/generate.py](https://github.com/SasView/sasmodels/tree/master/sasmodels/generate.py){.ext-link}
+        -   check RST\_UNITS variable near the top of [\<span
+            class=\"icon\"\>​\</span\>sasmodels/generate.py](https://github.com/SasView/sasmodels/tree/master/sasmodels/generate.py)
             for units with special markup
         -   if you don\'t see the units you need there, make a new entry
             in the RST\_UNITS table
-        -   use the macros defined in [[ ​ ]{.icon}
-            doc/rst\_prolog](https://github.com/SasView/sasmodels/tree/master/doc/rst_prolog){.ext-link}
+        -   use the macros defined in [\<span
+            class=\"icon\"\>​\</span\>doc/rst\_prolog](https://github.com/SasView/sasmodels/tree/master/doc/rst_prolog)
             , or add your own if needed
         -   if the markup is trivial, or if the it is really a one-off,
             then you can put the restructured text commands into
@@ -187,30 +186,31 @@ The model interface definition is in the .py file. This file contains:
         -   def Iqxy. If this model does not have an oriented form just
             set it equal to the square root of the sum of Iq(x) squared
             and Iq(y) squared.
-        -   [[ ​ ]{.icon}
-            src/sas/models](https://github.com/SasView/sasview/tree/master/src/sas/models){.ext-link}
+        -   [\<span
+            class=\"icon\"\>​\</span\>src/sas/models](https://github.com/SasView/sasview/tree/master/src/sas/models)
             contains the pure python models, mixed together with the
             python + C models.
     -   Python + C
-        -   model Iq, Iqxy are defined in [[ ​ ]{.icon}
-            src/sas/models/c\_extension/c\_models](https://github.com/SasView/sasview/tree/master/src/sas/models/c_extension/c_models){.ext-link}
-        -   supporting scattering calculations are defined in [[ ​
-            ]{.icon}
-            src/sas/models/c\_extension/libigor](https://github.com/SasView/sasview/tree/master/src/sas/models/c_extension/libigor){.ext-link}
-        -   special functions are defined in [[ ​ ]{.icon}
-            src/sas/models/c\_extension/cephes](https://github.com/SasView/sasview/tree/master/src/sas/models/c_extension/cephes){.ext-link}
+        -   model Iq, Iqxy are defined in [\<span
+            class=\"icon\"\>​\</span\>src/sas/models/c\_extension/c\_models](https://github.com/SasView/sasview/tree/master/src/sas/models/c_extension/c_models)
+        -   supporting scattering calculations are defined in [\<span
+            class=\"icon\"\>​\</span\>src/sas/models/c\_extension/libigor](https://github.com/SasView/sasview/tree/master/src/sas/models/c_extension/libigor)
+        -   special functions are defined in [\<span
+            class=\"icon\"\>​\</span\>src/sas/models/c\_extension/cephes](https://github.com/SasView/sasview/tree/master/src/sas/models/c_extension/cephes)
             . With model definitions you are limited to the simple math
-            functions defined in [[ ​ ]{.icon}
-            opencl](https://www.khronos.org/registry/cl/sdk/1.1/docs/man/xhtml/mathFunctions.html){.ext-link}
+            functions defined in [\<span
+            class=\"icon\"\>​\</span\>opencl](https://www.khronos.org/registry/cl/sdk/1.1/docs/man/xhtml/mathFunctions.html)
         -   common functions should be moved into their own file, such
             as lib/J1.c for the bessel function J1.
         -   in place of the above methods point to the C source files
             needed. This will be a list of any lib files needed,
             followed by the model.c file, where model is the same name
-            as given to the python model.py. For example:
-            ::: {.code}
-                    source = ["lib/J1.c", "lib/gauss76.c", "my_model.c"]
-            :::
+            as given to the python model.py. For example: \<div
+            class=\"code\"\>
+
+                    source <span class="o">=</span> <span class="p">[</span><span class="s">"lib/J1.c"</span><span class="p">,</span> <span class="s">"lib/gauss76.c"</span><span class="p">,</span> <span class="s">"my_model.c"</span><span class="p">]</span>
+
+            \</div\>
 
         -   the c file must contain the form\_volume, Iq, Iqxy methods.
             These and any other functions defined (e.g. the \_cyl()
@@ -218,6 +218,7 @@ The model interface definition is in the .py file. This file contains:
             lines of the file.
         -   return NAN if the parameters are not valid (e.g.,
             cap\_radius \< radius for barbell)
+
     -   *NOTE: for certain models, such as those that can be multiplied
         by a structure factor, the ER attribute should be set to the
         Equivalent Radius (of a sphere).*
@@ -256,8 +257,8 @@ The model interface definition is in the .py file. This file contains:
         model and PLEASE make sure that the answer value is correct
         (i.e. not a random number).
     -   Existing tests can be found by hunting through the existing test
-        files in the sasview code : [[ ​ ]{.icon}
-        test/sasmodels/test](https://github.com/SasView/sasview/tree/master/test/sasmodels/test){.ext-link}
+        files in the sasview code : [\<span
+        class=\"icon\"\>​\</span\>test/sasmodels/test](https://github.com/SasView/sasview/tree/master/test/sasmodels/test)
     -   **test** is a list of lists. Each list is one test and contains,
         in order:
         -   a dictionary of parameter values. This can be {} using the
@@ -271,25 +272,28 @@ The model interface definition is in the .py file. This file contains:
             values to test for the same model parameters.
     -   for ER and VR, give the inputs as \'ER\' and \'VR\'
         respectively.
-    -   to summarize:
-        ::: {.code}
-                tests = [
-                    [ {parameters}, q, I(q)],
-                    [ {parameters}, [q], [I(q)] ],
-                    [ {parameters}, [q1, q2, ...], [I(q1), I(q2), ...]],
-                    [ {parameters}, (qx, qy), I(qx, Iqy)],
-                    [ {parameters}, [(qx1, qy1), (qx2, qy2), ...],
-                                    [I(qx1,qy1), I(qx2,qy2), ...]],
-                    [ {parameters}, 'ER', ER(pars) ],
-                    [ {parameters}, 'VR', VR(pars) ],
-                ]
-        :::
+    -   to summarize: \<div class=\"code\"\>
+
+                tests <span class="o">=</span> <span class="p">[</span>
+                    <span class="p">[</span> <span class="p">{</span>parameters<span class="p">},</span> q<span class="p">,</span> I<span class="p">(</span>q<span class="p">)],</span>
+                    <span class="p">[</span> <span class="p">{</span>parameters<span class="p">},</span> <span class="p">[</span>q<span class="p">],</span> <span class="p">[</span>I<span class="p">(</span>q<span class="p">)]</span> <span class="p">],</span>
+                    <span class="p">[</span> <span class="p">{</span>parameters<span class="p">},</span> <span class="p">[</span>q1<span class="p">,</span> q2<span class="p">,</span> <span class="o">...</span><span class="p">],</span> <span class="p">[</span>I<span class="p">(</span>q1<span class="p">),</span> I<span class="p">(</span>q2<span class="p">),</span> <span class="o">...</span><span class="p">]],</span>
+                    <span class="p">[</span> <span class="p">{</span>parameters<span class="p">},</span> <span class="p">(</span>qx<span class="p">,</span> qy<span class="p">),</span> I<span class="p">(</span>qx<span class="p">,</span> Iqy<span class="p">)],</span>
+                    <span class="p">[</span> <span class="p">{</span>parameters<span class="p">},</span> <span class="p">[(</span>qx1<span class="p">,</span> qy1<span class="p">),</span> <span class="p">(</span>qx2<span class="p">,</span> qy2<span class="p">),</span> <span class="o">...</span><span class="p">],</span>
+                                    <span class="p">[</span>I<span class="p">(</span>qx1<span class="p">,</span>qy1<span class="p">),</span> I<span class="p">(</span>qx2<span class="p">,</span>qy2<span class="p">),</span> <span class="o">...</span><span class="p">]],</span>
+                    <span class="p">[</span> <span class="p">{</span>parameters<span class="p">},</span> <span class="s">'ER'</span><span class="p">,</span> ER<span class="p">(</span>pars<span class="p">)</span> <span class="p">],</span>
+                    <span class="p">[</span> <span class="p">{</span>parameters<span class="p">},</span> <span class="s">'VR'</span><span class="p">,</span> VR<span class="p">(</span>pars<span class="p">)</span> <span class="p">],</span>
+                <span class="p">]</span>
+
+        \</div\>
 
 > > > where
 > > >
-> > > ::: {.code}
-> > >         parameters = {'k1': v1, 'k2': v2, ...}
-> > > :::
+> > > \<div class=\"code\"\>
+> > >
+> > >         parameters <span class="o">=</span> <span class="p">{</span><span class="s">'k1'</span><span class="p">:</span> v1<span class="p">,</span> <span class="s">'k2'</span><span class="p">:</span> v2<span class="p">,</span> <span class="o">...</span><span class="p">}</span>
+> > >
+> > > \</div\>
 
 **TEST YOUR NEW/NEWLY-CONVERTED MODEL**
 
@@ -300,18 +304,14 @@ installed in your python path, or a locally-built SasView in a
 checked-out directory *at the same level* as the checked-out sasmodels
 repository; i.e. you have the file structure:
 
-``` {.wiki}
-  drive:\some_folder
-```
+      drive:\some_folder
 
 contains
 
-``` {.wiki}
-  \bumps
-  \periodictable
-  \sasview
-  \sasmodels
-```
+      \bumps
+      \periodictable
+      \sasview
+      \sasmodels
 
 If using a locally-built SasView, you need to add
 *drive:\\some\_folder\\sasview* to your PYTHONPATH environment variable,
@@ -319,9 +319,7 @@ If using a locally-built SasView, you need to add
 and edit \\sasmodels\\compare.sh so that the global *SASVIEW* points to
 *some\_folder* :
 
-``` {.wiki}
-  SASVIEW=(../some_folder/build/lib.*)
-```
+      SASVIEW=(../some_folder/build/lib.*)
 
 Also remember, if using a locally-built SasView, that if you have done a
 *pull* from the repo you will need to re-build before continuing!
@@ -330,9 +328,7 @@ The first thing to test is that you are getting the same answer as
 SasView for the 1D version of the model. **These tests use the *demo=*
 values in your model file.** To run the tests use:
 
-``` {.wiki}
-./compare.sh modelname -1d
-```
+    ./compare.sh modelname -1d
 
 This will result in some comparison metrics between the OpenCL
 implementation (if installed - it should revert to using ctypes if no
@@ -343,9 +339,7 @@ note on OpenCL issues at the bottom of the page.
 If the model has 2D orientational calculation, then you should
 additionally test with:
 
-``` {.wiki}
-./compare.sh modelname -2d
-```
+    ./compare.sh modelname -2d
 
 **Brief help for the comparison script can be obtained by just running
 ./compare.sh**
@@ -367,22 +361,16 @@ section of *sasmodels.convert.revert\_pars* and/or
 Run a number of random parameter sets through your model to make sure
 that your default values aren\'t special:
 
-``` {.wiki}
-./multi_compare.sh modelname 200 1d100 0 double > modelname-1d.csv
-```
+    ./multi_compare.sh modelname 200 1d100 0 double > modelname-1d.csv
 
 and for 2d calculations:
 
-``` {.wiki}
-./multi_compare.sh modelname 20 2d32 0 double > modelname-2d.csv
-```
+    ./multi_compare.sh modelname 20 2d32 0 double > modelname-2d.csv
 
 Particularly for sasview with polydispersity, the 2D multi\_compare may
 be much too slow, and you will want to use the following instead:
 
-``` {.wiki}
-./multi_compare.sh modelname 20 2d32 mono double > modelname-2d.csv
-```
+    ./multi_compare.sh modelname 20 2d32 mono double > modelname-2d.csv
 
 The output is a comma separated value text which you can view with a
 spreadsheet program. Broken values (those which differ by more than
@@ -404,17 +392,13 @@ that run times are predictable.
 Now run the unit tests that you have added. **These tests use the
 *test=* values in your model file** . To run the unit tests use:
 
-``` {.wiki}
-python -m sasmodels.model_test modelname
-```
+    python -m sasmodels.model_test modelname
 
 **CLEAN LINT**
 
 Run the lint check with:
 
-``` {.wiki}
-python -m pylint --rcfile=extra/pylint.rc sasmodels/models/modelname.py
-```
+    python -m pylint --rcfile=extra/pylint.rc sasmodels/models/modelname.py
 
 We are not aiming for zero lint just yet, only keeping it to a minimum.
 For now, don\'t worry too much about invalid-name. If you really want a
@@ -428,20 +412,22 @@ standards for model files, parameter names, etc.
 For now, you can tell pylint to ignore things. For example, to align you
 parameters in blocks:
 
-::: {.code}
-    # pylint: disable=bad-whitespace,line-too-long
-    #   ["name",                  "units", default, [lower, upper], "type", "description"],
-    parameters = [
-        ["contrast_factor",       "barns",    10.0,  [-inf, inf], "", "Contrast factor of the polymer"],
-        ["bjerrum_length",        "Ang",       7.1,  [0, inf],    "", "Bjerrum length"],
-        ["virial_param",          "1/Ang^2",  12.0,  [-inf, inf], "", "Virial parameter"],
-        ["monomer_length",        "Ang",      10.0,  [0, inf],    "", "Monomer length"],
-        ["salt_concentration",    "mol/L",     0.0,  [-inf, inf], "", "Concentration of monovalent salt"],
-        ["ionization_degree",     "",          0.05, [0, inf],    "", "Degree of ionization"],
-        ["polymer_concentration", "mol/L",     0.7,  [0, inf],    "", "Polymer molar concentration"],
-        ]
-    # pylint: enable=bad-whitespace,line-too-long
-:::
+\<div class=\"code\"\>
+
+    <span class="c"># pylint: disable=bad-whitespace,line-too-long</span>
+    <span class="c">#   ["name",                  "units", default, [lower, upper], "type", "description"],</span>
+    parameters <span class="o">=</span> <span class="p">[</span>
+        <span class="p">[</span><span class="s">"contrast_factor"</span><span class="p">,</span>       <span class="s">"barns"</span><span class="p">,</span>    <span class="mf">10.0</span><span class="p">,</span>  <span class="p">[</span><span class="o">-</span>inf<span class="p">,</span> inf<span class="p">],</span> <span class="s">""</span><span class="p">,</span> <span class="s">"Contrast factor of the polymer"</span><span class="p">],</span>
+        <span class="p">[</span><span class="s">"bjerrum_length"</span><span class="p">,</span>        <span class="s">"Ang"</span><span class="p">,</span>       <span class="mf">7.1</span><span class="p">,</span>  <span class="p">[</span><span class="mi">0</span><span class="p">,</span> inf<span class="p">],</span>    <span class="s">""</span><span class="p">,</span> <span class="s">"Bjerrum length"</span><span class="p">],</span>
+        <span class="p">[</span><span class="s">"virial_param"</span><span class="p">,</span>          <span class="s">"1/Ang^2"</span><span class="p">,</span>  <span class="mf">12.0</span><span class="p">,</span>  <span class="p">[</span><span class="o">-</span>inf<span class="p">,</span> inf<span class="p">],</span> <span class="s">""</span><span class="p">,</span> <span class="s">"Virial parameter"</span><span class="p">],</span>
+        <span class="p">[</span><span class="s">"monomer_length"</span><span class="p">,</span>        <span class="s">"Ang"</span><span class="p">,</span>      <span class="mf">10.0</span><span class="p">,</span>  <span class="p">[</span><span class="mi">0</span><span class="p">,</span> inf<span class="p">],</span>    <span class="s">""</span><span class="p">,</span> <span class="s">"Monomer length"</span><span class="p">],</span>
+        <span class="p">[</span><span class="s">"salt_concentration"</span><span class="p">,</span>    <span class="s">"mol/L"</span><span class="p">,</span>     <span class="mf">0.0</span><span class="p">,</span>  <span class="p">[</span><span class="o">-</span>inf<span class="p">,</span> inf<span class="p">],</span> <span class="s">""</span><span class="p">,</span> <span class="s">"Concentration of monovalent salt"</span><span class="p">],</span>
+        <span class="p">[</span><span class="s">"ionization_degree"</span><span class="p">,</span>     <span class="s">""</span><span class="p">,</span>          <span class="mf">0.05</span><span class="p">,</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> inf<span class="p">],</span>    <span class="s">""</span><span class="p">,</span> <span class="s">"Degree of ionization"</span><span class="p">],</span>
+        <span class="p">[</span><span class="s">"polymer_concentration"</span><span class="p">,</span> <span class="s">"mol/L"</span><span class="p">,</span>     <span class="mf">0.7</span><span class="p">,</span>  <span class="p">[</span><span class="mi">0</span><span class="p">,</span> inf<span class="p">],</span>    <span class="s">""</span><span class="p">,</span> <span class="s">"Polymer molar concentration"</span><span class="p">],</span>
+        <span class="p">]</span>
+    <span class="c"># pylint: enable=bad-whitespace,line-too-long</span>
+
+\</div\>
 
 Don\'t put in too many pylint statements, though, since they make the
 code ugly.
@@ -452,12 +438,10 @@ To build the docs you will need:
 
 -   sphinx
 
-    ``` {.wiki}
-    conda install sphinx
-    ```
+        conda install sphinx
 
--   gnu make (e.g., from [[ ​ ]{.icon}
-    http://gnuwin32.sourceforge.net/packages.html](http://gnuwin32.sourceforge.net/packages.html){.ext-link}
+-   gnu make (e.g., from [\<span
+    class=\"icon\"\>​\</span\>http://gnuwin32.sourceforge.net/packages.html](http://gnuwin32.sourceforge.net/packages.html)
     , or maybe there is an anaconda mingw package)
 
 Make sure C:\\Program Files (x86)\\!GnuWin32\\bin and C:\\Python27 are
@@ -497,23 +481,23 @@ satisfying this:
 
 1.  Make sure you have an OpenCL driver installed that is compatible
     with your graphics card:
-    -   GeForce (Nvidia): [[ ​ ]{.icon}
-        http://www.nvidia.com/Download/index.aspx?lang=en-us](http://www.nvidia.com/Download/index.aspx?lang=en-us){.ext-link}
-    -   Radeon/FirePro (AMD): [[ ​ ]{.icon}
-        http://support.amd.com/en-us/kb-articles/Pages/OpenCL2-Driver.aspx](http://support.amd.com/en-us/kb-articles/Pages/OpenCL2-Driver.aspx){.ext-link}
-    -   Iris/HD (Intel): [[ ​ ]{.icon}
-        https://software.intel.com/en-us/articles/opencl-drivers](https://software.intel.com/en-us/articles/opencl-drivers){.ext-link}
+    -   GeForce (Nvidia): [\<span
+        class=\"icon\"\>​\</span\>http://www.nvidia.com/Download/index.aspx?lang=en-us](http://www.nvidia.com/Download/index.aspx?lang=en-us)
+    -   Radeon/FirePro (AMD): [\<span
+        class=\"icon\"\>​\</span\>http://support.amd.com/en-us/kb-articles/Pages/OpenCL2-Driver.aspx](http://support.amd.com/en-us/kb-articles/Pages/OpenCL2-Driver.aspx)
+    -   Iris/HD (Intel): [\<span
+        class=\"icon\"\>​\</span\>https://software.intel.com/en-us/articles/opencl-drivers](https://software.intel.com/en-us/articles/opencl-drivers)
 
 <!-- -->
 
-2.  Make sure you have pyopencl installed:
-    -   Windows binaries are available at [[ ​ ]{.icon}
-        http://www.lfd.uci.edu/\~gohlke/pythonlibs/\#pyopencl](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyopencl){.ext-link}
+1.  Make sure you have pyopencl installed:
+    -   Windows binaries are available at [\<span
+        class=\"icon\"\>​\</span\>http://www.lfd.uci.edu/\~gohlke/pythonlibs/\#pyopencl](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyopencl)
     -   Note: the link above distributes packages as \'wheels\' (.whl).
     -   To install a wheel (this example being for a 32-bit Python 2.7
         installation with no additional packages), cd to the download
         folder and then:
 
-        ``` {.wiki}
-        python -m pip install pyopencl-2015.1-cp27-none-win32.whl
-        ```
+            python -m pip install pyopencl-2015.1-cp27-none-win32.whl
+
+\</body\>\</html\>

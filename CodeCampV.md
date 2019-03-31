@@ -1,34 +1,31 @@
-SasView Code Camp V {#SasViewCodeCampV}
-===================
+\<html\>\<body\>\<h1 id=\"SasViewCodeCampV\"\>SasView Code Camp V\</h1\>
+\<h2 id=\"Introduction\"\>Introduction\</h2\>
 
-Introduction {#Introduction}
-------------
-
-The fifth SasView Code Camp was held at the [[ ​ ]{.icon} Spallation
-Neutron Source](http://neutrons.ornl.gov){.ext-link} , Oak Ridge,
-Tennessee from 4th to 11th October, 2016
+The fifth SasView Code Camp was held at the [\<span
+class=\"icon\"\>​\</span\>Spallation Neutron
+Source](http://neutrons.ornl.gov) , Oak Ridge, Tennessee from 4th to
+11th October, 2016
 
 Local arrangements were made by Mathieu Doucet with details on the
-[planning page](CodeCampV_Planning){.wiki} .
+[planning page](CodeCampV_Planning) .
 
-Initial Goals {#InitialGoals}
--------------
+\<h2 id=\"InitialGoals\"\>Initial Goals\</h2\>
 
 The management team met on Monday afternoon just prior to the Code Camp
-to work on a proposed set of goals for the Camp based on the [[ ​
-]{.icon} published
-roadmap](https://github.com/SasView/documents/blob/master/SasView%20Roadmap%202015-11-24.md){.ext-link}
+to work on a proposed set of goals for the Camp based on the [\<span
+class=\"icon\"\>​\</span\>published
+roadmap](https://github.com/SasView/documents/blob/master/SasView%20Roadmap%202015-11-24.md)
 but informed by the many developments and activities that have taken
 place since the last official update. For example the ESS contribution
 through its SINE2020 funding to work on refactoring the GUI, an activity
 targeted for 2019 in the roadmap, makes moot some of the smaller GUI
 enhancements envisaged earlier. Further, the final release of SasView
 version 4.0, completing the work from the [previous Code Camp in
-Delft](CodeCampIV){.wiki} , was released just prior to the code camp.
-The plan was presented to the developers and after a brief disscussion
-the primary goals for the code camp, which will be translated to the
-next update to the [[ ​ ]{.icon}
-roadmap](https://github.com/SasView/documents/blob/master/SasView%20Roadmap.md){.ext-link}
+Delft](CodeCampIV) , was released just prior to the code camp. The plan
+was presented to the developers and after a brief disscussion the
+primary goals for the code camp, which will be translated to the next
+update to the [\<span
+class=\"icon\"\>​\</span\>roadmap](https://github.com/SasView/documents/blob/master/SasView%20Roadmap.md)
 , were agreed:
 
 -   TBA from list of tickets
@@ -83,30 +80,45 @@ are the integration of SESANS analysis, improvements to the Save Project
 functionality, inclusion of some models from SasFit, enhanced
 documentation and improved reliability.
 
-Participants {#Participants}
-------------
+\<h2 id=\"Participants\"\>Participants\</h2\>
 
-+-----------------+:----------------+-----------------+-----------------+
-| Mathieu Doucet  | Andrew Jackson  | Paul Butler     | Steve King      |
-| (ORNL)          | (ESS)           | (NIST)          | (STFC)          |
-+-----------------+-----------------+-----------------+-----------------+
-| Ricardo Ferraz  | Piotr Rozyczko  | Jeff Krzywon    | Richard Heenan  |
-| Leal (ORNL)     | (ESS)           | (NIST)          | (STFC)          |
-+-----------------+-----------------+-----------------+-----------------+
-| Wim Bouwman     | Wojciech        | Dirk Honecker   | David Mannicke  |
-| (Delft)         | Potrzebowski    | (ILL)           | (ANSTO)         |
-|                 | (ESS)           |                 |                 |
-+-----------------+-----------------+-----------------+-----------------+
-| Jurrian Bakker  |                 |                 |                 |
-| (Delft)         |                 |                 |                 |
-+-----------------+-----------------+-----------------+-----------------+
+\<tbody\>
 
-Progress and Outcomes {#ProgressandOutcomes}
----------------------
+Mathieu Doucet (ORNL)
+
+Andrew Jackson (ESS)
+
+Paul Butler (NIST)
+
+Steve King (STFC)
+
+Ricardo Ferraz Leal (ORNL)
+
+Piotr Rozyczko (ESS)
+
+Jeff Krzywon (NIST)
+
+Richard Heenan (STFC)
+
+Wim Bouwman (Delft)
+
+Wojciech Potrzebowski (ESS)
+
+Dirk Honecker (ILL)
+
+David Mannicke (ANSTO)
+
+Jurrian Bakker (Delft)
+
+\</tbody\>
+
+\<h2 id=\"ProgressandOutcomes\"\>Progress and Outcomes\</h2\>
 
 This code camp brought 13 developers together to work for 7 days on the
-[[ ​ ]{.icon} SasView](http://github.com/sasview/sasview){.ext-link} and
-[[ ​ ]{.icon} sasmodels](http://github.com/sasview/sasmodels){.ext-link}
+[\<span
+class=\"icon\"\>​\</span\>SasView](http://github.com/sasview/sasview)
+and [\<span
+class=\"icon\"\>​\</span\>sasmodels](http://github.com/sasview/sasmodels)
 code, documentation, and development infrastructure. One new developer,
 Dirk Honecker from ILL, joined the project.
 
@@ -150,7 +162,7 @@ smooth transition as the time approaches.
 To focus the work for the code camp, the management team made proposed
 we target late 2016 for a v4.1 release of the features discussed and
 agreed. In order to achieve this, the development team was placed in
-[groups?](CodeCampVWorkingGroups){.missing .wiki} focusing on:
+[groups?](CodeCampVWorkingGroups) focusing on:
 
 -   New GUI
 -   SESANS analysis integration
@@ -177,10 +189,10 @@ The work that had been done by Lewis O\'Driscoll at ISIS over the summer
 was integrated into the main code base, adding a Correlation Function
 perspective, and a data converter for file formats that put Q and I in
 separate files. Perhaps the most exciting addition however is the
-sasmodels [[ ​ ]{.icon}
-marketplace](http://http://marketplace.sasview.org){.ext-link} that
-Lewis wrote which is now live and has the potential of changing the way
-new models are developed and shared.
+sasmodels [\<span
+class=\"icon\"\>​\</span\>marketplace](http://http://marketplace.sasview.org)
+that Lewis wrote which is now live and has the potential of changing the
+way new models are developed and shared.
 
 At the same time, several infrastructure enhancements needed to support
 the efficient development and deployment of SasView were made: some of
@@ -197,26 +209,25 @@ not yet stable enough.
 
 Overall, very good progress was made towards the 4.1 release goals.
 
-### Code Stats {#CodeStats}
+\<h3 id=\"CodeStats\"\>Code Stats\</h3\>
 
-Over the camp [ 81 ]{.query_count
-title="81 tickets for which changetime=2016-10-03..2016-10-11&status=closed&group=milestone&desc=1&max=0&order=id"}
+Over the camp \<span class=\"query\_count\" title=\"81 tickets for which
+changetime=2016-10-03..2016-10-11&status=closed&group=milestone&desc=1&max=0&order=id\"\>81\</span\>
 tickets were closed.
 
-Over the period of the camp, ten developers contributed to the [[ ​
-]{.icon} !SasView code
-repository](http://github.com/sasview/sasview){.ext-link} . There were
-113 commits to all branches and master had 344 files changed with 79,668
-additions and 39,499 deletions.
+Over the period of the camp, ten developers contributed to the [\<span
+class=\"icon\"\>​\</span\>!SasView code
+repository](http://github.com/sasview/sasview) . There were 113 commits
+to all branches and master had 344 files changed with 79,668 additions
+and 39,499 deletions.
 
-There were contributions from 10 developers to the [[ ​ ]{.icon}
-sasmodels code
-repository](http://github.com/sasview/sasmodels){.ext-link} . There were
-52 commits to all branches and master had 1 pull request and a total of
-46 commits. 57 files changed with 1,462 additions and 550 deletions.
+There were contributions from 10 developers to the [\<span
+class=\"icon\"\>​\</span\>sasmodels code
+repository](http://github.com/sasview/sasmodels) . There were 52 commits
+to all branches and master had 1 pull request and a total of 46 commits.
+57 files changed with 1,462 additions and 550 deletions.
 
-Next Steps {#NextSteps}
-----------
+\<h2 id=\"NextSteps\"\>Next Steps\</h2\>
 
 All the developers will continue to work on the tickets that are
 assigned to them. The aim is for anything that is going to make it into
@@ -225,27 +236,40 @@ mid-November at latest. It is interesting to not the ever increasing
 productivity and efficiency of the code camps, an indication of the
 growth and maturation of the development community.
 
-Photos {#Photos}
-------
+\<h2 id=\"Photos\"\>Photos\</h2\>
 
-[[ ​ ]{.icon} All photos from the code camp on
-Flickr](https://flic.kr/s/aHskJrKEMo){.ext-link}
+[\<span class=\"icon\"\>​\</span\>All photos from the code camp on
+Flickr](https://flic.kr/s/aHskJrKEMo)
 
-[![](https://c2.staticflickr.com/6/5751/30181537281_e0590738ec_n.jpg "https://c2.staticflickr.com/6/5751/30181537281_e0590738ec_n.jpg")](https://c2.staticflickr.com/6/5751/30181537281_e0590738ec_n.jpg)
-[![](https://c5.staticflickr.com/9/8419/30232050876_82ae34ae08_n.jpg "https://c5.staticflickr.com/9/8419/30232050876_82ae34ae08_n.jpg")](https://c5.staticflickr.com/9/8419/30232050876_82ae34ae08_n.jpg)
-[![](https://c8.staticflickr.com/9/8560/30267014415_7605539c24_n.jpg "https://c8.staticflickr.com/9/8560/30267014415_7605539c24_n.jpg")](https://c8.staticflickr.com/9/8560/30267014415_7605539c24_n.jpg)
+[\<img
+src=\"https://c2.staticflickr.com/6/5751/30181537281\_e0590738ec\_n.jpg\"
+alt=\"https://c2.staticflickr.com/6/5751/30181537281\_e0590738ec\_n.jpg\"
+title=\"https://c2.staticflickr.com/6/5751/30181537281\_e0590738ec\_n.jpg\"
+/\>](https://c2.staticflickr.com/6/5751/30181537281_e0590738ec_n.jpg)
+[\<img
+src=\"https://c5.staticflickr.com/9/8419/30232050876\_82ae34ae08\_n.jpg\"
+alt=\"https://c5.staticflickr.com/9/8419/30232050876\_82ae34ae08\_n.jpg\"
+title=\"https://c5.staticflickr.com/9/8419/30232050876\_82ae34ae08\_n.jpg\"
+/\>](https://c5.staticflickr.com/9/8419/30232050876_82ae34ae08_n.jpg)
+[\<img
+src=\"https://c8.staticflickr.com/9/8560/30267014415\_7605539c24\_n.jpg\"
+alt=\"https://c8.staticflickr.com/9/8560/30267014415\_7605539c24\_n.jpg\"
+title=\"https://c8.staticflickr.com/9/8560/30267014415\_7605539c24\_n.jpg\"
+/\>](https://c8.staticflickr.com/9/8560/30267014415_7605539c24_n.jpg)
 
-Ticket Summary {#TicketSummary}
---------------
+\<h2 id=\"TicketSummary\"\>Ticket Summary\</h2\> \<h3
+id=\"TicketsClosed\"\>Tickets Closed\</h3\>
 
-### Tickets Closed {#TicketsClosed}
+\<div xmlns=\"http://www.w3.org/1999/xhtml\"\> \<h2
+class=\"report-result\"\>Milestone: SansView 2.1.1 \<span
+class=\"numrows\"\>(1 match)\</span\>\</h2\> \<thead\> \</thead\>
+\<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
+\</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
+\</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\>
 
-::: {xmlns="http://www.w3.org/1999/xhtml"}
-Milestone: SansView 2.1.1 [ (1 match) ]{.numrows} {#milestone-sansview-2.1.1-1-match .report-result}
--------------------------------------------------
+\<tbody\>
 
 [Ticket](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
-:::
 
 [Resolution](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=resolution "Sort by Resolution (ascending)")
 
@@ -255,7 +279,7 @@ Milestone: SansView 2.1.1 [ (1 match) ]{.numrows} {#milestone-sansview-2.1.1-1-m
 
 [Reporter](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
 
-[\#70](/ticket/70 "View ticket"){.closed}
+[\#70](/ticket/70 "View ticket")
 
 fixed
 
@@ -263,8 +287,8 @@ fixed
 
 butlerpd
 
-Milestone: SasView 4.0.0 [ (10 matches) ]{.numrows} {#milestone-sasview-4.0.0-10-matches .report-result}
----------------------------------------------------
+\<h2 class=\"report-result\"\>Milestone: SasView 4.0.0 \<span
+class=\"numrows\"\>(10 matches)\</span\>\</h2\>
 
 [Ticket](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -276,7 +300,7 @@ Milestone: SasView 4.0.0 [ (10 matches) ]{.numrows} {#milestone-sasview-4.0.0-10
 
 [Reporter](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
 
-[\#623](/ticket/623 "View ticket"){.closed}
+[\#623](/ticket/623 "View ticket")
 
 fixed
 
@@ -284,7 +308,7 @@ fixed
 
 lewis
 
-[\#622](/ticket/622 "View ticket"){.closed}
+[\#622](/ticket/622 "View ticket")
 
 obsolete
 
@@ -293,7 +317,7 @@ data](/ticket/622 "View ticket")
 
 lewis
 
-[\#615](/ticket/615 "View ticket"){.closed}
+[\#615](/ticket/615 "View ticket")
 
 fixed
 
@@ -301,7 +325,7 @@ fixed
 
 butler
 
-[\#585](/ticket/585 "View ticket"){.closed}
+[\#585](/ticket/585 "View ticket")
 
 fixed
 
@@ -312,7 +336,7 @@ lewis
 
 butler
 
-[\#447](/ticket/447 "View ticket"){.closed}
+[\#447](/ticket/447 "View ticket")
 
 fixed
 
@@ -323,7 +347,7 @@ smk78
 
 smk78
 
-[\#445](/ticket/445 "View ticket"){.closed}
+[\#445](/ticket/445 "View ticket")
 
 fixed
 
@@ -334,7 +358,7 @@ lewis
 
 butler
 
-[\#368](/ticket/368 "View ticket"){.closed}
+[\#368](/ticket/368 "View ticket")
 
 fixed
 
@@ -344,7 +368,7 @@ butler
 
 butler
 
-[\#293](/ticket/293 "View ticket"){.closed}
+[\#293](/ticket/293 "View ticket")
 
 fixed
 
@@ -352,7 +376,7 @@ fixed
 
 butler
 
-[\#259](/ticket/259 "View ticket"){.closed}
+[\#259](/ticket/259 "View ticket")
 
 fixed
 
@@ -363,7 +387,7 @@ lewis
 
 ajj
 
-[\#245](/ticket/245 "View ticket"){.closed}
+[\#245](/ticket/245 "View ticket")
 
 fixed
 
@@ -373,8 +397,8 @@ lewis
 
 mathieu
 
-Milestone: SasView 4.1.0 [ (64 matches) ]{.numrows} {#milestone-sasview-4.1.0-64-matches .report-result}
----------------------------------------------------
+\<h2 class=\"report-result\"\>Milestone: SasView 4.1.0 \<span
+class=\"numrows\"\>(64 matches)\</span\>\</h2\>
 
 [Ticket](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -386,7 +410,7 @@ Milestone: SasView 4.1.0 [ (64 matches) ]{.numrows} {#milestone-sasview-4.1.0-64
 
 [Reporter](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
 
-[\#755](/ticket/755 "View ticket"){.closed}
+[\#755](/ticket/755 "View ticket")
 
 duplicate
 
@@ -397,7 +421,7 @@ ajj
 
 ajj
 
-[\#752](/ticket/752 "View ticket"){.closed}
+[\#752](/ticket/752 "View ticket")
 
 duplicate
 
@@ -405,7 +429,7 @@ duplicate
 
 richardh
 
-[\#751](/ticket/751 "View ticket"){.closed}
+[\#751](/ticket/751 "View ticket")
 
 fixed
 
@@ -416,7 +440,7 @@ mathieu
 
 richardh
 
-[\#749](/ticket/749 "View ticket"){.closed}
+[\#749](/ticket/749 "View ticket")
 
 fixed
 
@@ -427,7 +451,7 @@ smk78
 
 richardh
 
-[\#748](/ticket/748 "View ticket"){.closed}
+[\#748](/ticket/748 "View ticket")
 
 duplicate
 
@@ -438,7 +462,7 @@ pkienzle
 
 richardh
 
-[\#744](/ticket/744 "View ticket"){.closed}
+[\#744](/ticket/744 "View ticket")
 
 fixed
 
@@ -446,7 +470,7 @@ fixed
 
 wojciech
 
-[\#739](/ticket/739 "View ticket"){.closed}
+[\#739](/ticket/739 "View ticket")
 
 duplicate
 
@@ -456,7 +480,7 @@ krzywon
 
 richardh
 
-[\#737](/ticket/737 "View ticket"){.closed}
+[\#737](/ticket/737 "View ticket")
 
 fixed
 
@@ -466,7 +490,7 @@ krzywon
 
 smk78
 
-[\#736](/ticket/736 "View ticket"){.closed}
+[\#736](/ticket/736 "View ticket")
 
 fixed
 
@@ -476,7 +500,7 @@ smk78
 
 smk78
 
-[\#734](/ticket/734 "View ticket"){.closed}
+[\#734](/ticket/734 "View ticket")
 
 fixed
 
@@ -486,7 +510,7 @@ smk78
 
 smk78
 
-[\#733](/ticket/733 "View ticket"){.closed}
+[\#733](/ticket/733 "View ticket")
 
 wontfix
 
@@ -496,7 +520,7 @@ dirk
 
 dirk
 
-[\#732](/ticket/732 "View ticket"){.closed}
+[\#732](/ticket/732 "View ticket")
 
 fixed
 
@@ -507,7 +531,7 @@ mathieu
 
 mathieu
 
-[\#730](/ticket/730 "View ticket"){.closed}
+[\#730](/ticket/730 "View ticket")
 
 fixed
 
@@ -518,7 +542,7 @@ krzywon
 
 krzywon
 
-[\#722](/ticket/722 "View ticket"){.closed}
+[\#722](/ticket/722 "View ticket")
 
 invalid
 
@@ -527,7 +551,7 @@ Saved](/ticket/722 "View ticket")
 
 krzywon
 
-[\#720](/ticket/720 "View ticket"){.closed}
+[\#720](/ticket/720 "View ticket")
 
 fixed
 
@@ -538,7 +562,7 @@ smk78
 
 smk78
 
-[\#718](/ticket/718 "View ticket"){.closed}
+[\#718](/ticket/718 "View ticket")
 
 fixed
 
@@ -548,7 +572,7 @@ wojciech
 
 wojciech
 
-[\#714](/ticket/714 "View ticket"){.closed}
+[\#714](/ticket/714 "View ticket")
 
 fixed
 
@@ -558,7 +582,7 @@ mathieu
 
 pkienzle
 
-[\#712](/ticket/712 "View ticket"){.closed}
+[\#712](/ticket/712 "View ticket")
 
 fixed
 
@@ -568,7 +592,7 @@ smk78
 
 smk78
 
-[\#710](/ticket/710 "View ticket"){.closed}
+[\#710](/ticket/710 "View ticket")
 
 fixed
 
@@ -578,7 +602,7 @@ smk78
 
 smk78
 
-[\#709](/ticket/709 "View ticket"){.closed}
+[\#709](/ticket/709 "View ticket")
 
 fixed
 
@@ -589,7 +613,7 @@ smk78
 
 smk78
 
-[\#706](/ticket/706 "View ticket"){.closed}
+[\#706](/ticket/706 "View ticket")
 
 fixed
 
@@ -599,7 +623,7 @@ pkienzle
 
 richardh
 
-[\#705](/ticket/705 "View ticket"){.closed}
+[\#705](/ticket/705 "View ticket")
 
 fixed
 
@@ -609,7 +633,7 @@ ajj
 
 ajj
 
-[\#704](/ticket/704 "View ticket"){.closed}
+[\#704](/ticket/704 "View ticket")
 
 fixed
 
@@ -620,7 +644,7 @@ wimbouwman
 
 wimbouwman
 
-[\#703](/ticket/703 "View ticket"){.closed}
+[\#703](/ticket/703 "View ticket")
 
 fixed
 
@@ -631,7 +655,7 @@ piotr
 
 smk78
 
-[\#701](/ticket/701 "View ticket"){.closed}
+[\#701](/ticket/701 "View ticket")
 
 fixed
 
@@ -642,7 +666,7 @@ wimbouwman
 
 wimbouwman
 
-[\#700](/ticket/700 "View ticket"){.closed}
+[\#700](/ticket/700 "View ticket")
 
 fixed
 
@@ -652,7 +676,7 @@ smk78
 
 smk78
 
-[\#698](/ticket/698 "View ticket"){.closed}
+[\#698](/ticket/698 "View ticket")
 
 fixed
 
@@ -663,7 +687,7 @@ mathieu
 
 smk78
 
-[\#697](/ticket/697 "View ticket"){.closed}
+[\#697](/ticket/697 "View ticket")
 
 fixed
 
@@ -674,7 +698,7 @@ mathieu
 
 smk78
 
-[\#696](/ticket/696 "View ticket"){.closed}
+[\#696](/ticket/696 "View ticket")
 
 fixed
 
@@ -684,7 +708,7 @@ butler
 
 richardh
 
-[\#694](/ticket/694 "View ticket"){.closed}
+[\#694](/ticket/694 "View ticket")
 
 fixed
 
@@ -695,7 +719,7 @@ ajj
 
 ajj
 
-[\#693](/ticket/693 "View ticket"){.closed}
+[\#693](/ticket/693 "View ticket")
 
 fixed
 
@@ -705,7 +729,7 @@ smk78
 
 smk78
 
-[\#692](/ticket/692 "View ticket"){.closed}
+[\#692](/ticket/692 "View ticket")
 
 fixed
 
@@ -715,7 +739,7 @@ smk78
 
 smk78
 
-[\#690](/ticket/690 "View ticket"){.closed}
+[\#690](/ticket/690 "View ticket")
 
 fixed
 
@@ -726,7 +750,7 @@ smk78
 
 smk78
 
-[\#689](/ticket/689 "View ticket"){.closed}
+[\#689](/ticket/689 "View ticket")
 
 fixed
 
@@ -735,7 +759,7 @@ release](/ticket/689 "View ticket")
 
 smk78
 
-[\#687](/ticket/687 "View ticket"){.closed}
+[\#687](/ticket/687 "View ticket")
 
 fixed
 
@@ -745,7 +769,7 @@ mathieu
 
 mathieu
 
-[\#684](/ticket/684 "View ticket"){.closed}
+[\#684](/ticket/684 "View ticket")
 
 fixed
 
@@ -755,7 +779,7 @@ ajj
 
 smk78
 
-[\#683](/ticket/683 "View ticket"){.closed}
+[\#683](/ticket/683 "View ticket")
 
 fixed
 
@@ -765,7 +789,7 @@ ajj
 
 smk78
 
-[\#682](/ticket/682 "View ticket"){.closed}
+[\#682](/ticket/682 "View ticket")
 
 fixed
 
@@ -776,7 +800,7 @@ piotr
 
 butler
 
-[\#678](/ticket/678 "View ticket"){.closed}
+[\#678](/ticket/678 "View ticket")
 
 wontfix
 
@@ -785,7 +809,7 @@ GPU](/ticket/678 "View ticket")
 
 pkienzle
 
-[\#675](/ticket/675 "View ticket"){.closed}
+[\#675](/ticket/675 "View ticket")
 
 fixed
 
@@ -795,7 +819,7 @@ richardh
 
 butler
 
-[\#674](/ticket/674 "View ticket"){.closed}
+[\#674](/ticket/674 "View ticket")
 
 fixed
 
@@ -805,7 +829,7 @@ mathieu
 
 pkienzle
 
-[\#673](/ticket/673 "View ticket"){.closed}
+[\#673](/ticket/673 "View ticket")
 
 fixed
 
@@ -816,7 +840,7 @@ mathieu
 
 pkienzle
 
-[\#666](/ticket/666 "View ticket"){.closed}
+[\#666](/ticket/666 "View ticket")
 
 fixed
 
@@ -826,7 +850,7 @@ wojciech
 
 pkienzle
 
-[\#664](/ticket/664 "View ticket"){.closed}
+[\#664](/ticket/664 "View ticket")
 
 fixed
 
@@ -837,7 +861,7 @@ mathieu
 
 pkienzle
 
-[\#662](/ticket/662 "View ticket"){.closed}
+[\#662](/ticket/662 "View ticket")
 
 fixed
 
@@ -848,7 +872,7 @@ piotr
 
 butler
 
-[\#656](/ticket/656 "View ticket"){.closed}
+[\#656](/ticket/656 "View ticket")
 
 fixed
 
@@ -858,7 +882,7 @@ mathieu
 
 lewis
 
-[\#652](/ticket/652 "View ticket"){.closed}
+[\#652](/ticket/652 "View ticket")
 
 fixed
 
@@ -869,7 +893,7 @@ wojciech
 
 smk78
 
-[\#638](/ticket/638 "View ticket"){.closed}
+[\#638](/ticket/638 "View ticket")
 
 fixed
 
@@ -880,7 +904,7 @@ mathieu
 
 ajj
 
-[\#637](/ticket/637 "View ticket"){.closed}
+[\#637](/ticket/637 "View ticket")
 
 fixed
 
@@ -890,7 +914,7 @@ piotr
 
 ajj
 
-[\#629](/ticket/629 "View ticket"){.closed}
+[\#629](/ticket/629 "View ticket")
 
 fixed
 
@@ -900,7 +924,7 @@ piotr
 
 lewis
 
-[\#624](/ticket/624 "View ticket"){.closed}
+[\#624](/ticket/624 "View ticket")
 
 fixed
 
@@ -910,7 +934,7 @@ wojciech
 
 pkienzle
 
-[\#616](/ticket/616 "View ticket"){.closed}
+[\#616](/ticket/616 "View ticket")
 
 fixed
 
@@ -921,7 +945,7 @@ butler
 
 butler
 
-[\#581](/ticket/581 "View ticket"){.closed}
+[\#581](/ticket/581 "View ticket")
 
 fixed
 
@@ -932,7 +956,7 @@ richardh
 
 richardh
 
-[\#576](/ticket/576 "View ticket"){.closed}
+[\#576](/ticket/576 "View ticket")
 
 fixed
 
@@ -942,7 +966,7 @@ wojciech
 
 pkienzle
 
-[\#553](/ticket/553 "View ticket"){.closed}
+[\#553](/ticket/553 "View ticket")
 
 fixed
 
@@ -952,7 +976,7 @@ richardh
 
 richardh
 
-[\#535](/ticket/535 "View ticket"){.closed}
+[\#535](/ticket/535 "View ticket")
 
 fixed
 
@@ -963,7 +987,7 @@ mathieu
 
 ajj
 
-[\#512](/ticket/512 "View ticket"){.closed}
+[\#512](/ticket/512 "View ticket")
 
 fixed
 
@@ -973,7 +997,7 @@ smk78
 
 butler
 
-[\#500](/ticket/500 "View ticket"){.closed}
+[\#500](/ticket/500 "View ticket")
 
 fixed
 
@@ -984,7 +1008,7 @@ krzywon
 
 ajj
 
-[\#493](/ticket/493 "View ticket"){.closed}
+[\#493](/ticket/493 "View ticket")
 
 fixed
 
@@ -995,7 +1019,7 @@ mathieu
 
 butler
 
-[\#419](/ticket/419 "View ticket"){.closed}
+[\#419](/ticket/419 "View ticket")
 
 fixed
 
@@ -1005,7 +1029,7 @@ wojciech
 
 krzywon
 
-[\#415](/ticket/415 "View ticket"){.closed}
+[\#415](/ticket/415 "View ticket")
 
 duplicate
 
@@ -1016,7 +1040,7 @@ krzywon
 
 krzywon
 
-[\#288](/ticket/288 "View ticket"){.closed}
+[\#288](/ticket/288 "View ticket")
 
 fixed
 
@@ -1027,7 +1051,7 @@ ajj
 
 ajj
 
-[\#240](/ticket/240 "View ticket"){.closed}
+[\#240](/ticket/240 "View ticket")
 
 fixed
 
@@ -1037,7 +1061,7 @@ ajj
 
 butler
 
-[\#10](/ticket/10 "View ticket"){.closed}
+[\#10](/ticket/10 "View ticket")
 
 fixed
 
@@ -1048,8 +1072,8 @@ jhjcho
 
 ajjackson
 
-Milestone: Admin Tasks [ (2 matches) ]{.numrows} {#milestone-admin-tasks-2-matches .report-result}
-------------------------------------------------
+\<h2 class=\"report-result\"\>Milestone: Admin Tasks \<span
+class=\"numrows\"\>(2 matches)\</span\>\</h2\>
 
 [Ticket](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -1061,7 +1085,7 @@ Milestone: Admin Tasks [ (2 matches) ]{.numrows} {#milestone-admin-tasks-2-match
 
 [Reporter](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
 
-[\#711](/ticket/711 "View ticket"){.closed}
+[\#711](/ticket/711 "View ticket")
 
 fixed
 
@@ -1071,7 +1095,7 @@ ajj
 
 butler
 
-[\#699](/ticket/699 "View ticket"){.closed}
+[\#699](/ticket/699 "View ticket")
 
 fixed
 
@@ -1081,8 +1105,8 @@ ajj
 
 smk78
 
-Milestone: SasView Next Release +1 [ (4 matches) ]{.numrows} {#milestone-sasview-next-release-1-4-matches .report-result}
-------------------------------------------------------------
+\<h2 class=\"report-result\"\>Milestone: SasView Next Release +1 \<span
+class=\"numrows\"\>(4 matches)\</span\>\</h2\>
 
 [Ticket](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -1094,7 +1118,7 @@ Milestone: SasView Next Release +1 [ (4 matches) ]{.numrows} {#milestone-sasview
 
 [Reporter](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
 
-[\#605](/ticket/605 "View ticket"){.closed}
+[\#605](/ticket/605 "View ticket")
 
 obsolete
 
@@ -1102,7 +1126,7 @@ obsolete
 
 pkienzle
 
-[\#503](/ticket/503 "View ticket"){.closed}
+[\#503](/ticket/503 "View ticket")
 
 wontfix
 
@@ -1112,7 +1136,7 @@ ajj
 
 John White
 
-[\#412](/ticket/412 "View ticket"){.closed}
+[\#412](/ticket/412 "View ticket")
 
 wontfix
 
@@ -1120,7 +1144,7 @@ wontfix
 
 smk78
 
-[\#250](/ticket/250 "View ticket"){.closed}
+[\#250](/ticket/250 "View ticket")
 
 wontfix
 
@@ -1130,3 +1154,9 @@ back](/ticket/250 "View ticket")
 ajj
 
 ajj
+
+\</tbody\>
+
+\</div\>
+
+\</body\>\</html\>

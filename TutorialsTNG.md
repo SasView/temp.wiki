@@ -1,12 +1,10 @@
-SasView Tutorials: The Next Generation {#SasViewTutorials:TheNextGeneration}
-======================================
+\<html\>\<body\>\<h1 id=\"SasViewTutorials:TheNextGeneration\"\>SasView
+Tutorials: The Next Generation\</h1\> \<h2
+id=\"Background\"\>Background\</h2\>
 
-Background {#Background}
-----------
-
-We need to replace the dated and monolithic (SasView 2.x) Tutorial [[ ​
-]{.icon}
-(here)](https://github.com/SasView/sasview/blob/master/sasview/media/Tutorial.pdf){.ext-link}
+We need to replace the dated and monolithic (SasView 2.x) Tutorial
+[\<span
+class=\"icon\"\>​\</span\>(here)](https://github.com/SasView/sasview/blob/master/sasview/media/Tutorial.pdf)
 that presently ships with SasView 4.x with new materials that are fresh,
 engaging, and modern.
 
@@ -51,11 +49,11 @@ The issue of \'tutorials\' has previously been raised on this Wiki at:
     Mar 2016)
 
 Wojciech has also made some suggestions regarding frameworks and
-infrastructure for new tutorial material in [[ ​ ]{.icon} this
-document](https://github.com/SasView/documents/blob/master/Development/Tutorials/DAM-SasViewtutorial-040417-1545-114.pdf){.ext-link}
+infrastructure for new tutorial material in [\<span
+class=\"icon\"\>​\</span\>this
+document](https://github.com/SasView/documents/blob/master/Development/Tutorials/DAM-SasViewtutorial-040417-1545-114.pdf)
 
-The Bigger Picture {#TheBiggerPicture}
-------------------
+\<h2 id=\"TheBiggerPicture\"\>The Bigger Picture\</h2\>
 
 Any tutorials we produce will be *part* of a bigger portfolio of
 \'documentation\' comprising:
@@ -64,19 +62,19 @@ Any tutorials we produce will be *part* of a bigger portfolio of
     SasView itself) - this is invariably the first place any Sasview
     User looks for answers
 -   the **Tutorials** themselves
--   the SasView [[ ​ ]{.icon}
-    Website](http://www.sasview.org){.ext-link} - which has a good FAQ
-    page created from actual questions from Users & links to other
-    resources
--   the SasView [[ ​ ]{.icon} TRAC](http://trac.sasview.org){.ext-link}
-    site - primarily for the Development Team, but a lot of content
-    should be accessible to \'advanced\' Users
+-   the SasView [\<span
+    class=\"icon\"\>​\</span\>Website](http://www.sasview.org) - which
+    has a good FAQ page created from actual questions from Users & links
+    to other resources
+-   the SasView [\<span
+    class=\"icon\"\>​\</span\>TRAC](http://trac.sasview.org) site -
+    primarily for the Development Team, but a lot of content should be
+    accessible to \'advanced\' Users
 
 Whilst there will be some cross-over between these different strands
 they should *not* seek to duplicate material unnecessarily.
 
-So What Is A Tutorial? {#SoWhatIsATutorial}
-----------------------
+\<h2 id=\"SoWhatIsATutorial\"\>So What Is A Tutorial?\</h2\>
 
 A Tutorial is self-paced instruction that provides a step-by-step
 approach to some learning unit.
@@ -86,8 +84,7 @@ and provide some form of feedback or test of learning (such as through
 question-answer exercises and/or providing access to comparative
 results).
 
-The Need For A Philosophy {#TheNeedForAPhilosophy}
--------------------------
+\<h2 id=\"TheNeedForAPhilosophy\"\>The Need For A Philosophy\</h2\>
 
 The problem with the Tutorial definition above is that it potentially
 encompasses a wide range of delivery mechanisms. Within the SasView
@@ -101,24 +98,24 @@ Anything else simply cannot be a priority for us at the moment. It
 could, however, be provided by enthusiastic members of the Community if
 they so wished...
 
-The Tool For The Job {#TheToolForTheJob}
---------------------
+\<h2 id=\"TheToolForTheJob\"\>The Tool For The Job\</h2\>
 
 If we agree that we shall provide some Tutorial *documents* then, to
 ease production, maximise buy-in, and encourage Community contributions
-where applicable, we need a production platform that is *free*
-![(!)](http://trac.sasview.org/chrome/wikiextras-icons-16/exclamation-red.png)
-, intuitive (ie, WYSIWYG), and suitable for version control using TRAC.
-(The current Tutorial is written in Microsoft Powerpoint which only
-meets one of these criteria).
+where applicable, we need a production platform that is *free* \<img
+src=\"http://trac.sasview.org/chrome/wikiextras-icons-16/exclamation-red.png\"
+style=\"vertical-align: text-bottom\" alt=\"(!)\" /\>, intuitive (ie,
+WYSIWYG), and suitable for version control using TRAC. (The current
+Tutorial is written in Microsoft Powerpoint which only meets one of
+these criteria).
 
 After looking around Andrew identified two possibilities:
 
--   [[ ​ ]{.icon} Oxygen XML
-    Editor](https://www.oxygenxml.com/){.ext-link}
--   [[ ​ ]{.icon} LibreOffice
-    Writer](https://www.libreoffice.org/){.ext-link} - this is what used
-    to be Open Office
+-   [\<span class=\"icon\"\>​\</span\>Oxygen XML
+    Editor](https://www.oxygenxml.com/)
+-   [\<span class=\"icon\"\>​\</span\>LibreOffice
+    Writer](https://www.libreoffice.org/) - this is what used to be Open
+    Office
 
 Both of these are WYSIWYG and both provide output in a \'flat\' Open XML
 format which would allow git to do difference-checking for version
@@ -130,8 +127,9 @@ both independently edited and git behaved as expected.
 *Recommendation: We should use LibreOffice Writer to generate Tutorial
 documents saved in .fodt format*
 
-Getting Started {#GettingStarted}
----------------
+\<h2 id=\"GettingStarted\"\>Getting Started\</h2\>
 
 Click [here](TutorialsTNGForAuthors) for the current list of Tutorials
 and instructions on how to write and contribute them.
+
+\</body\>\</html\>

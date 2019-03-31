@@ -1,27 +1,30 @@
-Work Plan for Code Camp V {#WorkPlanforCodeCampV}
-=========================
+\<html\>\<body\>\<h1 id=\"WorkPlanforCodeCampV\"\>Work Plan for Code
+Camp V\</h1\>
 
 The primary work plan consists of the tickets that the team have [marked
 as blocker or critical for
-release](http://trac.sasview.org/wiki/CodeCampV/Planning/Tickets#TicketsMarkedCriticalorBlockerforRelease4.1){.wiki}
+release](http://trac.sasview.org/wiki/CodeCampV/Planning/Tickets#TicketsMarkedCriticalorBlockerforRelease4.1)
 and [SESANS sub-project
-tasks](CodeCampV_Planning_Tickets#SESANSIntegrationTickets){.wiki} .
+tasks](CodeCampV_Planning_Tickets#SESANSIntegrationTickets) .
 
 Once all the [critical/blocker
-tickets](http://trac.sasview.org/wiki/CodeCampV/Planning/Tickets#TicketsMarkedCriticalorBlockerforRelease4.1){.wiki}
+tickets](http://trac.sasview.org/wiki/CodeCampV/Planning/Tickets#TicketsMarkedCriticalorBlockerforRelease4.1)
 have been addressed, [other
-issues](http://trac.sasview.org/wiki/CodeCampV/Planning/Tickets#OtherTicketsforRelease4.1){.wiki}
+issues](http://trac.sasview.org/wiki/CodeCampV/Planning/Tickets#OtherTicketsforRelease4.1)
 can be looked at.
 
 As tickets are closed or updated during the Code Camp they will appear
-on the [work done list](CodeCampV_Planning_WorkDone){.wiki} .
+on the [work done list](CodeCampV_Planning_WorkDone) .
 
-Tickets Marked Critical or Blocker for Release 4.1 {#TicketsMarkedCriticalorBlockerforRelease4.1}
---------------------------------------------------
+\<h2 id=\"TicketsMarkedCriticalorBlockerforRelease4.1\"\>Tickets Marked
+Critical or Blocker for Release 4.1\</h2\>
 
-::: {xmlns="http://www.w3.org/1999/xhtml"}
+\<div xmlns=\"http://www.w3.org/1999/xhtml\"\> \<thead\> \</thead\>
+\<tbody\> \</tbody\>
+
+\<tbody\>
+
 [Ticket](http://trac.sasview.org/query?priority=blocker&priority=critical&status=!closed&milestone=SasView+4.1.0&max=0&col=id&col=summary&col=owner&col=reporter&col=workpackage&order=id "Sort by Ticket (ascending)")
-:::
 
 [Summary](http://trac.sasview.org/query?priority=blocker&priority=critical&status=!closed&milestone=SasView+4.1.0&max=0&col=id&col=summary&col=owner&col=reporter&col=workpackage&order=summary "Sort by Summary (ascending)")
 
@@ -34,176 +37,194 @@ Package](http://trac.sasview.org/query?priority=blocker&priority=critical&status
 
 No tickets found
 
-SESANS Integration Tickets Progress: {#SESANSIntegrationTicketsProgress:}
-------------------------------------
+\</tbody\>
 
-[SESANS Analysis Project Page](SESANSAnalysis){.wiki}
+\</div\>
 
-::: {xmlns="http://www.w3.org/1999/xhtml"}
-+-------------+-------------+-------------+-------------+-------------+
-| [Ticket](ht | [Summary](h | [Owner](htt | [Reporter]( | [Work       |
-| tp://trac.s | ttp://trac. | p://trac.sa | http://trac | Package](ht |
-| asview.org/ | sasview.org | sview.org/q | .sasview.or | tp://trac.s |
-| query?workp | /query?work | uery?workpa | g/query?wor | asview.org/ |
-| ackage=SESA | package=SES | ckage=SESAN | kpackage=SE | query?workp |
-| NS+Integrat | ANS+Integra | S+Integrati | SANS+Integr | ackage=SESA |
-| ion&max=0&c | tion&max=0& | on&max=0&co | ation&max=0 | NS+Integrat |
-| ol=id&col=s | col=id&col= | l=id&col=su | &col=id&col | ion&max=0&c |
-| ummary&col= | summary&col | mmary&col=o | =summary&co | ol=id&col=s |
-| owner&col=r | =owner&col= | wner&col=re | l=owner&col | ummary&col= |
-| eporter&col | reporter&co | porter&col= | =reporter&c | owner&col=r |
-| =workpackag | l=workpacka | workpackage | ol=workpack | eporter&col |
-| e&order=id  | ge&order=su | &order=owne | age&order=r | =workpackag |
-| "Sort by Ti | mmary "Sort | r "Sort by  | eporter "So | e&order=wor |
-| cket (ascen |  by Summary | Owner (asce | rt by Repor | kpackage "S |
-| ding)")     |  (ascending | nding)")    | ter (ascend | ort by Work |
-|             | )")         |             | ing)")      |  Package (a |
-|             |             |             |             | scending)") |
-+=============+=============+=============+=============+=============+
-| [\#541](/ti | [Uncertaint |             | awashington | SESANS      |
-| cket/541 "V | ies         |             |             | Integration |
-| iew ticket" | for Fits    |             |             |             |
-| ){.closed}  | from Bumps  |             |             |             |
-|             | CLI](/ticke |             |             |             |
-|             | t/541 "View |             |             |             |
-|             |  ticket")   |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#340](/ti | [add        |             | pkienzle    | SESANS      |
-| cket/340 "V | support for |             |             | Integration |
-| iew ticket" | sesans to   |             |             |             |
-| ){.closed}  | sasmodels]( |             |             |             |
-|             | /ticket/340 |             |             |             |
-|             |  "View tick |             |             |             |
-|             | et")        |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#341](/ti | [add SESANS |             | butler      | SESANS      |
-| cket/341 "V | reader](/ti |             |             | Integration |
-| iew ticket" | cket/341 "V |             |             |             |
-| ){.closed}  | iew ticket" |             |             |             |
-|             | )           |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#342](/ti | [analytical |             | pkienzle    | SESANS      |
-| cket/342 "V | models for  |             |             | Integration |
-| iew ticket" | sesans](/ti |             |             |             |
-| )           | cket/342 "V |             |             |             |
-|             | iew ticket" |             |             |             |
-|             | )           |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#343](/ti | [SESANS     |             | pkienzle    | SESANS      |
-| cket/343 "V | data        |             |             | Integration |
-| iew ticket" | loader](/ti |             |             |             |
-| ){.closed}  | cket/343 "V |             |             |             |
-|             | iew ticket" |             |             |             |
-|             | )           |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#344](/ti | [Hankel     |             | pkienzle    | SESANS      |
-| cket/344 "V | transform]( |             |             | Integration |
-| iew ticket" | /ticket/344 |             |             |             |
-| ){.closed}  |  "View tick |             |             |             |
-|             | et")        |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#345](/ti | [BUMPS fit  |             | pkienzle    | SESANS      |
-| cket/345 "V | of          |             |             | Integration |
-| iew ticket" | SESANS](/ti |             |             |             |
-| ){.closed}  | cket/345 "V |             |             |             |
-|             | iew ticket" |             |             |             |
-|             | )           |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#346](/ti | [SESANS     | ajj         | pkienzle    | SESANS      |
-| cket/346 "V | into GUI    |             |             | Integration |
-| iew ticket" | Design](/ti |             |             |             |
-| )           | cket/346 "V |             |             |             |
-|             | iew ticket" |             |             |             |
-|             | )           |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#352](/ti | [SESANS     |             | pkienzle    | SESANS      |
-| cket/352 "V | with finite |             |             | Integration |
-| iew ticket" | acceptance  |             |             |             |
-| )           | angles](/ti |             |             |             |
-|             | cket/352 "V |             |             |             |
-|             | iew ticket" |             |             |             |
-|             | )           |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#507](/ti | [SESANS     |             | butler      | SESANS      |
-| cket/507 "V | into GUI -  |             |             | Integration |
-| iew ticket" | create      |             |             |             |
-| )           | tickets     |             |             |             |
-|             | based on    |             |             |             |
-|             | design      |             |             |             |
-|             | exercise    |             |             |             |
-|             | \#346](/tic |             |             |             |
-|             | ket/507 "Vi |             |             |             |
-|             | ew ticket") |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#719](/ti | [Generalize |             | jhbakker    | SESANS      |
-| cket/719 "V | 1D and 2D   |             |             | Integration |
-| iew ticket" | data](/tick |             |             |             |
-| )           | et/719 "Vie |             |             |             |
-|             | w ticket")  |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#728](/ti | [Direct     | wimbouwman  | wimbouwman  | SESANS      |
-| cket/728 "V | SESANS      |             |             | Integration |
-| iew ticket" | model solid |             |             |             |
-| ){.closed}  | dilute      |             |             |             |
-|             | sphere](/ti |             |             |             |
-|             | cket/728 "V |             |             |             |
-|             | iew ticket" |             |             |             |
-|             | )           |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#743](/ti | [Consider   | wimbouwman  | wimbouwman  | SESANS      |
-| cket/743 "V | revising    |             |             | Integration |
-| iew ticket" | the SESANS  |             |             |             |
-| ){.closed}  | data format |             |             |             |
-|             | read by     |             |             |             |
-|             | SasView](/t |             |             |             |
-|             | icket/743 " |             |             |             |
-|             | View ticket |             |             |             |
-|             | ")          |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#350](/ti | [resolution |             | pkienzle    | SESANS      |
-| cket/350 "V | for SESANS  |             |             | Integration |
-| iew ticket" | model](/tic |             |             |             |
-| )           | ket/350 "Vi |             |             |             |
-|             | ew ticket") |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#351](/ti | [SESANS for |             | pkienzle    | SESANS      |
-| cket/351 "V | anistropic  |             |             | Integration |
-| iew ticket" | scattering] |             |             |             |
-| )           | (/ticket/35 |             |             |             |
-|             | 1 "View tic |             |             |             |
-|             | ket")       |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#701](/ti | [Update     | wimbouwman  | wimbouwman  | SESANS      |
-| cket/701 "V | documentati |             |             | Integration |
-| iew ticket" | on          |             |             |             |
-| ){.closed}  | of data     |             |             |             |
-|             | formats to  |             |             |             |
-|             | Include     |             |             |             |
-|             | SESANS](/ti |             |             |             |
-|             | cket/701 "V |             |             |             |
-|             | iew ticket" |             |             |             |
-|             | )           |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#704](/ti | [Add        | wimbouwman  | wimbouwman  | SESANS      |
-| cket/704 "V | documentati |             |             | Integration |
-| iew ticket" | on          |             |             |             |
-| ){.closed}  | on Hankel   |             |             |             |
-|             | transformat |             |             |             |
-|             | ion         |             |             |             |
-|             | for         |             |             |             |
-|             | SESANS](/ti |             |             |             |
-|             | cket/704 "V |             |             |             |
-|             | iew ticket" |             |             |             |
-|             | )           |             |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-:::
+\<h2 id=\"SESANSIntegrationTicketsProgress:\"\>SESANS Integration
+Tickets Progress:\</h2\>
 
-Other Tickets for Release 4.1 {#OtherTicketsforRelease4.1}
------------------------------
+[SESANS Analysis Project Page](SESANSAnalysis)
 
-::: {xmlns="http://www.w3.org/1999/xhtml"}
+\<div xmlns=\"http://www.w3.org/1999/xhtml\"\> \<thead\> \</thead\>
+\<tbody\> \</tbody\>
+
+\<tbody\>
+
+[Ticket](http://trac.sasview.org/query?workpackage=SESANS+Integration&max=0&col=id&col=summary&col=owner&col=reporter&col=workpackage&order=id "Sort by Ticket (ascending)")
+
+[Summary](http://trac.sasview.org/query?workpackage=SESANS+Integration&max=0&col=id&col=summary&col=owner&col=reporter&col=workpackage&order=summary "Sort by Summary (ascending)")
+
+[Owner](http://trac.sasview.org/query?workpackage=SESANS+Integration&max=0&col=id&col=summary&col=owner&col=reporter&col=workpackage&order=owner "Sort by Owner (ascending)")
+
+[Reporter](http://trac.sasview.org/query?workpackage=SESANS+Integration&max=0&col=id&col=summary&col=owner&col=reporter&col=workpackage&order=reporter "Sort by Reporter (ascending)")
+
+[Work
+Package](http://trac.sasview.org/query?workpackage=SESANS+Integration&max=0&col=id&col=summary&col=owner&col=reporter&col=workpackage&order=workpackage "Sort by Work Package (ascending)")
+
+[\#541](/ticket/541 "View ticket")
+
+[Uncertainties for Fits from Bumps CLI](/ticket/541 "View ticket")
+
+awashington
+
+SESANS Integration
+
+[\#340](/ticket/340 "View ticket")
+
+[add support for sesans to sasmodels](/ticket/340 "View ticket")
+
+pkienzle
+
+SESANS Integration
+
+[\#341](/ticket/341 "View ticket")
+
+[add SESANS reader](/ticket/341 "View ticket")
+
+butler
+
+SESANS Integration
+
+[\#342](/ticket/342 "View ticket")
+
+[analytical models for sesans](/ticket/342 "View ticket")
+
+pkienzle
+
+SESANS Integration
+
+[\#343](/ticket/343 "View ticket")
+
+[SESANS data loader](/ticket/343 "View ticket")
+
+pkienzle
+
+SESANS Integration
+
+[\#344](/ticket/344 "View ticket")
+
+[Hankel transform](/ticket/344 "View ticket")
+
+pkienzle
+
+SESANS Integration
+
+[\#345](/ticket/345 "View ticket")
+
+[BUMPS fit of SESANS](/ticket/345 "View ticket")
+
+pkienzle
+
+SESANS Integration
+
+[\#346](/ticket/346 "View ticket")
+
+[SESANS into GUI Design](/ticket/346 "View ticket")
+
+ajj
+
+pkienzle
+
+SESANS Integration
+
+[\#352](/ticket/352 "View ticket")
+
+[SESANS with finite acceptance angles](/ticket/352 "View ticket")
+
+pkienzle
+
+SESANS Integration
+
+[\#507](/ticket/507 "View ticket")
+
+[SESANS into GUI - create tickets based on design exercise
+\#346](/ticket/507 "View ticket")
+
+butler
+
+SESANS Integration
+
+[\#719](/ticket/719 "View ticket")
+
+[Generalize 1D and 2D data](/ticket/719 "View ticket")
+
+jhbakker
+
+SESANS Integration
+
+[\#728](/ticket/728 "View ticket")
+
+[Direct SESANS model solid dilute sphere](/ticket/728 "View ticket")
+
+wimbouwman
+
+wimbouwman
+
+SESANS Integration
+
+[\#743](/ticket/743 "View ticket")
+
+[Consider revising the SESANS data format read by
+SasView](/ticket/743 "View ticket")
+
+wimbouwman
+
+wimbouwman
+
+SESANS Integration
+
+[\#350](/ticket/350 "View ticket")
+
+[resolution for SESANS model](/ticket/350 "View ticket")
+
+pkienzle
+
+SESANS Integration
+
+[\#351](/ticket/351 "View ticket")
+
+[SESANS for anistropic scattering](/ticket/351 "View ticket")
+
+pkienzle
+
+SESANS Integration
+
+[\#701](/ticket/701 "View ticket")
+
+[Update documentation of data formats to Include
+SESANS](/ticket/701 "View ticket")
+
+wimbouwman
+
+wimbouwman
+
+SESANS Integration
+
+[\#704](/ticket/704 "View ticket")
+
+[Add documentation on Hankel transformation for
+SESANS](/ticket/704 "View ticket")
+
+wimbouwman
+
+wimbouwman
+
+SESANS Integration
+
+\</tbody\>
+
+\</div\>
+
+\<h2 id=\"OtherTicketsforRelease4.1\"\>Other Tickets for Release
+4.1\</h2\>
+
+\<div xmlns=\"http://www.w3.org/1999/xhtml\"\> \<thead\> \</thead\>
+\<tbody\> \</tbody\>
+
+\<tbody\>
+
 [Ticket](http://trac.sasview.org/query?priority=!blocker&priority=!critical&status=!closed&milestone=SasView+4.1.0&max=0&col=id&col=summary&col=owner&col=reporter&col=workpackage&order=id "Sort by Ticket (ascending)")
-:::
 
 [Summary](http://trac.sasview.org/query?priority=!blocker&priority=!critical&status=!closed&milestone=SasView+4.1.0&max=0&col=id&col=summary&col=owner&col=reporter&col=workpackage&order=summary "Sort by Summary (ascending)")
 
@@ -215,3 +236,9 @@ Other Tickets for Release 4.1 {#OtherTicketsforRelease4.1}
 Package](http://trac.sasview.org/query?priority=!blocker&priority=!critical&status=!closed&milestone=SasView+4.1.0&max=0&col=id&col=summary&col=owner&col=reporter&col=workpackage&order=workpackage "Sort by Work Package (ascending)")
 
 No tickets found
+
+\</tbody\>
+
+\</div\>
+
+\</body\>\</html\>

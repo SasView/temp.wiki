@@ -1,3 +1,5 @@
+\<html\>\<body\>
+
 The workshop will be held on Oct 12 at 2:15pm.
 
 Worskhop agenda:
@@ -29,3 +31,5 @@ Worskhop agenda:
 -   Documentation, Tutorials and Bug reporting 10min
 -   How to become a SasView Developer 5min
 -   User feedback 5min
+
+\</body\>\</html\>

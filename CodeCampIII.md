@@ -1,24 +1,24 @@
-SasView Code Camp-III {#SasViewCodeCamp-III}
-=====================
+\<html\>\<body\>\<h1 id=\"SasViewCodeCamp-III\"\>SasView Code
+Camp-III\</h1\>
 
 *(Last edited: 13-Jan-2015)*
 
-Introduction {#Introduction}
-------------
+\<h2 id=\"Introduction\"\>Introduction\</h2\>
 
-The third [[ ​ ]{.icon} SasView](http://www.sasview.org/){.ext-link}
-Code Camp was held from February 11th to 20th 2015, hosted by the [[ ​
-]{.icon} European Spallation
-Source](http://www.europeanspallationsource.se){.ext-link} and held at
-the [[ ​ ]{.icon} ESS Data Management and Software
-Centre](http://europeanspallationsource.se/data-management-and-software){.ext-link}
+The third [\<span
+class=\"icon\"\>​\</span\>SasView](http://www.sasview.org/) Code Camp
+was held from February 11th to 20th 2015, hosted by the [\<span
+class=\"icon\"\>​\</span\>European Spallation
+Source](http://www.europeanspallationsource.se) and held at the [\<span
+class=\"icon\"\>​\</span\>ESS Data Management and Software
+Centre](http://europeanspallationsource.se/data-management-and-software)
 in Copenhagen.
 
 Local arrangements were made by Torben Nielsen and Thomas Larsen with
-details on the [planning page](CodeCampIII_Planning){.wiki} .
+details on the [planning page](CodeCampIII_Planning) .
 
-Initial goals set for the Code Camp {#InitialgoalssetfortheCodeCamp}
------------------------------------
+\<h2 id=\"InitialgoalssetfortheCodeCamp\"\>Initial goals set for the
+Code Camp\</h2\>
 
 -   Release 3.1 preparation with the minimum requirements:
     -   New Models interface
@@ -30,54 +30,65 @@ Initial goals set for the Code Camp {#InitialgoalssetfortheCodeCamp}
     -   Some new models added?
     -   IF POSSIBLE
         -   ticket
-            [\#23](http://trac.sasview.org/ticket/23 "enhancement: Provide ability to submit bug report directly from SasView (accepted)"){.accepted
-            .ticket} and
-            [\#262](http://trac.sasview.org/ticket/262 "enhancement: Provide acknowledgement text from UI (closed: fixed)"){.closed
-            .ticket} addressed (acknowledgement and bug report in GUI)
+            [\#23](http://trac.sasview.org/ticket/23 "enhancement: Provide ability to submit bug report directly from SasView (accepted)")
+            and
+            [\#262](http://trac.sasview.org/ticket/262 "enhancement: Provide acknowledgement text from UI (closed: fixed)")
+            addressed (acknowledgement and bug report in GUI)
         -   Address tickets
-            [\#239](http://trac.sasview.org/ticket/239 "defect: Need to verify UTK vs. Caltech License ownership (new)"){.new
-            .ticket} and
-            [\#240](http://trac.sasview.org/ticket/240 "defect: Fix License.txt (closed: fixed)"){.closed
-            .ticket} (licensing)
+            [\#239](http://trac.sasview.org/ticket/239 "defect: Need to verify UTK vs. Caltech License ownership (new)")
+            and
+            [\#240](http://trac.sasview.org/ticket/240 "defect: Fix License.txt (closed: fixed)")
+            (licensing)
 -   Non Release based Goals:
     -   Easy developer set up - Ticket
-        [\#219](http://trac.sasview.org/ticket/219 "task: easy developer setup (closed: obsolete)"){.closed
-        .ticket}
+        [\#219](http://trac.sasview.org/ticket/219 "task: easy developer setup (closed: obsolete)")
     -   Create first draft of priority roadmap (from Monday Discussion)
         ticket
-        [\#300](http://trac.sasview.org/ticket/300 "task: Develop Roadmap Document For SasView development (closed: fixed)"){.closed
-        .ticket}
+        [\#300](http://trac.sasview.org/ticket/300 "task: Develop Roadmap Document For SasView development (closed: fixed)")
     -   Report on code camp activities
     -   IF POSSIBLE
         -   Unit testing working properly - ticket
-            [\#301](http://trac.sasview.org/ticket/301 "defect: Unit testing infrastructure is broken (closed: fixed)"){.closed
-            .ticket}
+            [\#301](http://trac.sasview.org/ticket/301 "defect: Unit testing infrastructure is broken (closed: fixed)")
         -   Paper started - ticket
-            [\#299](http://trac.sasview.org/ticket/299 "task: write SasView Paper (accepted)"){.accepted
-            .ticket}
+            [\#299](http://trac.sasview.org/ticket/299 "task: write SasView Paper (accepted)")
         -   Advances on other projects which could involve providing a
             design or a report on options etc.
 
-Participants {#Participants}
-------------
+\<h2 id=\"Participants\"\>Participants\</h2\>
 
-+------------------------+-----------------------+----------------------+
-| Paul Butler (NIST)     | Steve King (ISIS)     | Andrew Jackson (ESS) |
-+------------------------+-----------------------+----------------------+
-| Jeff Krzywon (NIST)    | Peter Parker (ISIS)   | Torben Nielsen (ESS) |
-+------------------------+-----------------------+----------------------+
-| Paul Kienzle (NIST)    | Richard Heenan (ISIS) | Jurrian Bakker (DUT) |
-+------------------------+-----------------------+----------------------+
-| David Mannicke (ANSTO) | Miguel Gonzales (ILL) | Wim Bouwman (DUT)    |
-+------------------------+-----------------------+----------------------+
+\<tbody\>
 
-Photos {#Photos}
-------
+Paul Butler (NIST)
+
+Steve King (ISIS)
+
+Andrew Jackson (ESS)
+
+Jeff Krzywon (NIST)
+
+Peter Parker (ISIS)
+
+Torben Nielsen (ESS)
+
+Paul Kienzle (NIST)
+
+Richard Heenan (ISIS)
+
+Jurrian Bakker (DUT)
+
+David Mannicke (ANSTO)
+
+Miguel Gonzales (ILL)
+
+Wim Bouwman (DUT)
+
+\</tbody\>
+
+\<h2 id=\"Photos\"\>Photos\</h2\>
 
 Check back soon
 
-Progress and Outcomes {#ProgressandOutcomes}
----------------------
+\<h2 id=\"ProgressandOutcomes\"\>Progress and Outcomes\</h2\>
 
 The Code Camp gathered 10 developers working full time for over a week
 on the SasView code base. Further, the team was joined in the latter
@@ -86,15 +97,15 @@ from TUD) interested in adding support for SESANS data to the SasView
 package.
 
 The Camp began with an [introduction by Paul
-Butler](http://trac.sasview.org/attachment/wiki/CodeCampIII/CodeCampIIIKickOff.pptx "Attachment 'CodeCampIIIKickOff.pptx' in CodeCampIII"){.attachment}
-[​](http://trac.sasview.org/raw-attachment/wiki/CodeCampIII/CodeCampIIIKickOff.pptx "Download"){.trac-rawlink}
+Butler](http://trac.sasview.org/attachment/wiki/CodeCampIII/CodeCampIIIKickOff.pptx "Attachment 'CodeCampIIIKickOff.pptx' in CodeCampIII")
+[​](http://trac.sasview.org/raw-attachment/wiki/CodeCampIII/CodeCampIIIKickOff.pptx "Download")
 outlining the goals for the week. Three major themes were identified as
 critical to the long term viability of SasView as a collaborative,
 community project: good and well maintained documentation, both user and
 developer, low barrier to entry for new developers, and ease of
 including new models both for developers and users. A [schedule and
-series of work packages](CodeCampIII_ScheduleAndWork){.wiki} were
-formulated to guide the work.
+series of work packages](CodeCampIII_ScheduleAndWork) were formulated to
+guide the work.
 
 Besides addressing feature requests and bug fixes, the first task was to
 migrate the SasView code repository from SourceForge, which has been
@@ -164,8 +175,8 @@ analyzed with SasView using the command line using any models which have
 been ported to the new structure. Adding support for analytical SESANS
 models and fully integrating with the GUI will be the next steps. A
 [report of SESANS
-activities](http://trac.sasview.org/attachment/wiki/CodeCampIII/SESANSinSASVIEW5.pdf "Attachment 'SESANSinSASVIEW5.pdf' in CodeCampIII"){.attachment}
-[​](http://trac.sasview.org/raw-attachment/wiki/CodeCampIII/SESANSinSASVIEW5.pdf "Download"){.trac-rawlink}
+activities](http://trac.sasview.org/attachment/wiki/CodeCampIII/SESANSinSASVIEW5.pdf "Attachment 'SESANSinSASVIEW5.pdf' in CodeCampIII")
+[​](http://trac.sasview.org/raw-attachment/wiki/CodeCampIII/SESANSinSASVIEW5.pdf "Download")
 at the camp is attached
 
 Finally, the group spent a half day discussing the long term needs,
@@ -177,8 +188,7 @@ of large calculations to clusters. Priorities were also touched upon.
 The goal is to use that discussion to develop the first roadmap document
 for the project, an exercise currently underway.
 
-Next Steps {#NextSteps}
-----------
+\<h2 id=\"NextSteps\"\>Next Steps\</h2\>
 
 At the end of the camp, the progress on all of the work packages was
 assessed and it was decided that the migration of models to the new,
@@ -197,15 +207,23 @@ The developers will continue to migrate models to the new sasmodels
 package and the necessary work to integrate it with the building of
 SasView will be performed.
 
-Tickets Created and Addressed During the Code Camp {#TicketsCreatedandAddressedDuringtheCodeCamp}
---------------------------------------------------
+\<h2 id=\"TicketsCreatedandAddressedDuringtheCodeCamp\"\>Tickets Created
+and Addressed During the Code Camp\</h2\>
 
-::: {xmlns="http://www.w3.org/1999/xhtml"}
-Work Package: Reporting Enhancements [ (1 match) ]{.numrows} {#work-package-reporting-enhancements-1-match .report-result}
-------------------------------------------------------------
+\<div xmlns=\"http://www.w3.org/1999/xhtml\"\> \<h2
+class=\"report-result\"\>Work Package: Reporting Enhancements \<span
+class=\"numrows\"\>(1 match)\</span\>\</h2\> \<thead\> \</thead\>
+\<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
+\</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
+\</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
+\</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
+\</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
+\</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
+\</tbody\>
+
+\<tbody\>
 
 [Ticket](http://trac.sasview.org/query?time=2015-02-11..2015-02-21&or&changetime=2015-02-11..2015-02-21&group=workpackage&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
-:::
 
 [Resolution](http://trac.sasview.org/query?time=2015-02-11..2015-02-21&or&changetime=2015-02-11..2015-02-21&group=workpackage&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=resolution "Sort by Resolution (ascending)")
 
@@ -215,7 +233,7 @@ Work Package: Reporting Enhancements [ (1 match) ]{.numrows} {#work-package-repo
 
 [Reporter](http://trac.sasview.org/query?time=2015-02-11..2015-02-21&or&changetime=2015-02-11..2015-02-21&group=workpackage&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
 
-[\#331](/ticket/331 "View ticket"){.closed}
+[\#331](/ticket/331 "View ticket")
 
 fixed
 
@@ -224,8 +242,8 @@ messages](/ticket/331 "View ticket")
 
 smk78
 
-Work Package: SESANS Integration [ (10 matches) ]{.numrows} {#work-package-sesans-integration-10-matches .report-result}
------------------------------------------------------------
+\<h2 class=\"report-result\"\>Work Package: SESANS Integration \<span
+class=\"numrows\"\>(10 matches)\</span\>\</h2\>
 
 [Ticket](http://trac.sasview.org/query?time=2015-02-11..2015-02-21&or&changetime=2015-02-11..2015-02-21&group=workpackage&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -263,7 +281,7 @@ ajj
 
 pkienzle
 
-[\#345](/ticket/345 "View ticket"){.closed}
+[\#345](/ticket/345 "View ticket")
 
 fixed
 
@@ -271,7 +289,7 @@ fixed
 
 pkienzle
 
-[\#344](/ticket/344 "View ticket"){.closed}
+[\#344](/ticket/344 "View ticket")
 
 fixed
 
@@ -279,7 +297,7 @@ fixed
 
 pkienzle
 
-[\#343](/ticket/343 "View ticket"){.closed}
+[\#343](/ticket/343 "View ticket")
 
 duplicate
 
@@ -293,7 +311,7 @@ pkienzle
 
 pkienzle
 
-[\#341](/ticket/341 "View ticket"){.closed}
+[\#341](/ticket/341 "View ticket")
 
 fixed
 
@@ -301,7 +319,7 @@ fixed
 
 butler
 
-[\#340](/ticket/340 "View ticket"){.closed}
+[\#340](/ticket/340 "View ticket")
 
 fixed
 
@@ -309,8 +327,8 @@ fixed
 
 pkienzle
 
-Work Package: SasModels Redesign [ (11 matches) ]{.numrows} {#work-package-sasmodels-redesign-11-matches .report-result}
------------------------------------------------------------
+\<h2 class=\"report-result\"\>Work Package: SasModels Redesign \<span
+class=\"numrows\"\>(11 matches)\</span\>\</h2\>
 
 [Ticket](http://trac.sasview.org/query?time=2015-02-11..2015-02-21&or&changetime=2015-02-11..2015-02-21&group=workpackage&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -322,7 +340,7 @@ Work Package: SasModels Redesign [ (11 matches) ]{.numrows} {#work-package-sasmo
 
 [Reporter](http://trac.sasview.org/query?time=2015-02-11..2015-02-21&or&changetime=2015-02-11..2015-02-21&group=workpackage&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
 
-[\#361](/ticket/361 "View ticket"){.closed}
+[\#361](/ticket/361 "View ticket")
 
 fixed
 
@@ -333,7 +351,7 @@ richardh
 
 ajj
 
-[\#359](/ticket/359 "View ticket"){.closed}
+[\#359](/ticket/359 "View ticket")
 
 obsolete
 
@@ -344,7 +362,7 @@ ajj
 
 ajj
 
-[\#330](/ticket/330 "View ticket"){.closed}
+[\#330](/ticket/330 "View ticket")
 
 fixed
 
@@ -352,7 +370,7 @@ fixed
 
 pkienzle
 
-[\#319](/ticket/319 "View ticket"){.closed}
+[\#319](/ticket/319 "View ticket")
 
 fixed
 
@@ -360,7 +378,7 @@ fixed
 
 ajj
 
-[\#317](/ticket/317 "View ticket"){.closed}
+[\#317](/ticket/317 "View ticket")
 
 fixed
 
@@ -370,7 +388,7 @@ trnielsen
 
 ajj
 
-[\#316](/ticket/316 "View ticket"){.closed}
+[\#316](/ticket/316 "View ticket")
 
 wontfix
 
@@ -378,7 +396,7 @@ wontfix
 
 ajj
 
-[\#315](/ticket/315 "View ticket"){.closed}
+[\#315](/ticket/315 "View ticket")
 
 fixed
 
@@ -386,7 +404,7 @@ fixed
 
 ajj
 
-[\#314](/ticket/314 "View ticket"){.closed}
+[\#314](/ticket/314 "View ticket")
 
 fixed
 
@@ -394,7 +412,7 @@ fixed
 
 ajj
 
-[\#313](/ticket/313 "View ticket"){.closed}
+[\#313](/ticket/313 "View ticket")
 
 wontfix
 
@@ -402,7 +420,7 @@ wontfix
 
 ajj
 
-[\#312](/ticket/312 "View ticket"){.closed}
+[\#312](/ticket/312 "View ticket")
 
 fixed
 
@@ -410,7 +428,7 @@ fixed
 
 butler
 
-[\#90](/ticket/90 "View ticket"){.closed}
+[\#90](/ticket/90 "View ticket")
 
 obsolete
 
@@ -419,8 +437,8 @@ functions](/ticket/90 "View ticket")
 
 stephen.king\@stfc.ac.uk
 
-Work Package: SasView Admin [ (12 matches) ]{.numrows} {#work-package-sasview-admin-12-matches .report-result}
-------------------------------------------------------
+\<h2 class=\"report-result\"\>Work Package: SasView Admin \<span
+class=\"numrows\"\>(12 matches)\</span\>\</h2\>
 
 [Ticket](http://trac.sasview.org/query?time=2015-02-11..2015-02-21&or&changetime=2015-02-11..2015-02-21&group=workpackage&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -432,7 +450,7 @@ Work Package: SasView Admin [ (12 matches) ]{.numrows} {#work-package-sasview-ad
 
 [Reporter](http://trac.sasview.org/query?time=2015-02-11..2015-02-21&or&changetime=2015-02-11..2015-02-21&group=workpackage&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
 
-[\#333](/ticket/333 "View ticket"){.closed}
+[\#333](/ticket/333 "View ticket")
 
 fixed
 
@@ -449,7 +467,7 @@ issues](/ticket/328 "View ticket")
 
 butler
 
-[\#321](/ticket/321 "View ticket"){.closed}
+[\#321](/ticket/321 "View ticket")
 
 fixed
 
@@ -457,7 +475,7 @@ fixed
 
 ajj
 
-[\#311](/ticket/311 "View ticket"){.closed}
+[\#311](/ticket/311 "View ticket")
 
 fixed
 
@@ -467,7 +485,7 @@ ajj
 
 ajj
 
-[\#310](/ticket/310 "View ticket"){.closed}
+[\#310](/ticket/310 "View ticket")
 
 fixed
 
@@ -475,7 +493,7 @@ fixed
 
 butler
 
-[\#309](/ticket/309 "View ticket"){.closed}
+[\#309](/ticket/309 "View ticket")
 
 fixed
 
@@ -483,7 +501,7 @@ fixed
 
 butler
 
-[\#308](/ticket/308 "View ticket"){.closed}
+[\#308](/ticket/308 "View ticket")
 
 fixed
 
@@ -494,7 +512,7 @@ butler
 
 butler
 
-[\#306](/ticket/306 "View ticket"){.closed}
+[\#306](/ticket/306 "View ticket")
 
 fixed
 
@@ -503,7 +521,7 @@ Jenkins](/ticket/306 "View ticket")
 
 pkienzle
 
-[\#305](/ticket/305 "View ticket"){.closed}
+[\#305](/ticket/305 "View ticket")
 
 fixed
 
@@ -513,7 +531,7 @@ ajj
 
 ajj
 
-[\#304](/ticket/304 "View ticket"){.closed}
+[\#304](/ticket/304 "View ticket")
 
 fixed
 
@@ -529,7 +547,7 @@ ajj
 
 ajj
 
-[\#262](/ticket/262 "View ticket"){.closed}
+[\#262](/ticket/262 "View ticket")
 
 fixed
 
@@ -537,8 +555,8 @@ fixed
 
 smk78
 
-Work Package: SasView Bug Fixing [ (17 matches) ]{.numrows} {#work-package-sasview-bug-fixing-17-matches .report-result}
------------------------------------------------------------
+\<h2 class=\"report-result\"\>Work Package: SasView Bug Fixing \<span
+class=\"numrows\"\>(17 matches)\</span\>\</h2\>
 
 [Ticket](http://trac.sasview.org/query?time=2015-02-11..2015-02-21&or&changetime=2015-02-11..2015-02-21&group=workpackage&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -550,7 +568,7 @@ Work Package: SasView Bug Fixing [ (17 matches) ]{.numrows} {#work-package-sasvi
 
 [Reporter](http://trac.sasview.org/query?time=2015-02-11..2015-02-21&or&changetime=2015-02-11..2015-02-21&group=workpackage&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
 
-[\#358](/ticket/358 "View ticket"){.closed}
+[\#358](/ticket/358 "View ticket")
 
 fixed
 
@@ -560,7 +578,7 @@ krzywon
 
 krzywon
 
-[\#357](/ticket/357 "View ticket"){.closed}
+[\#357](/ticket/357 "View ticket")
 
 fixed
 
@@ -570,7 +588,7 @@ krzywon
 
 krzywon
 
-[\#354](/ticket/354 "View ticket"){.closed}
+[\#354](/ticket/354 "View ticket")
 
 fixed
 
@@ -579,7 +597,7 @@ tool](/ticket/354 "View ticket")
 
 butler
 
-[\#349](/ticket/349 "View ticket"){.closed}
+[\#349](/ticket/349 "View ticket")
 
 fixed
 
@@ -588,7 +606,7 @@ Windows](/ticket/349 "View ticket")
 
 smk78
 
-[\#336](/ticket/336 "View ticket"){.closed}
+[\#336](/ticket/336 "View ticket")
 
 fixed
 
@@ -596,7 +614,7 @@ fixed
 
 mathieu
 
-[\#335](/ticket/335 "View ticket"){.closed}
+[\#335](/ticket/335 "View ticket")
 
 fixed
 
@@ -606,7 +624,7 @@ mathieu
 
 mathieu
 
-[\#334](/ticket/334 "View ticket"){.closed}
+[\#334](/ticket/334 "View ticket")
 
 fixed
 
@@ -616,7 +634,7 @@ LauraamForster
 
 mathieu
 
-[\#332](/ticket/332 "View ticket"){.closed}
+[\#332](/ticket/332 "View ticket")
 
 fixed
 
@@ -626,7 +644,7 @@ pkienzle
 
 pkienzle
 
-[\#329](/ticket/329 "View ticket"){.closed}
+[\#329](/ticket/329 "View ticket")
 
 fixed
 
@@ -635,7 +653,7 @@ definition](/ticket/329 "View ticket")
 
 pkienzle
 
-[\#325](/ticket/325 "View ticket"){.closed}
+[\#325](/ticket/325 "View ticket")
 
 fixed
 
@@ -645,7 +663,7 @@ butler
 
 butler
 
-[\#320](/ticket/320 "View ticket"){.closed}
+[\#320](/ticket/320 "View ticket")
 
 fixed
 
@@ -656,7 +674,7 @@ gonzalezm
 
 gonzalezm
 
-[\#276](/ticket/276 "View ticket"){.closed}
+[\#276](/ticket/276 "View ticket")
 
 fixed
 
@@ -665,7 +683,7 @@ units](/ticket/276 "View ticket")
 
 smk78
 
-[\#269](/ticket/269 "View ticket"){.closed}
+[\#269](/ticket/269 "View ticket")
 
 fixed
 
@@ -676,7 +694,7 @@ krzywon
 
 ajj
 
-[\#265](/ticket/265 "View ticket"){.closed}
+[\#265](/ticket/265 "View ticket")
 
 fixed
 
@@ -685,7 +703,7 @@ fixed
 
 smk78
 
-[\#264](/ticket/264 "View ticket"){.closed}
+[\#264](/ticket/264 "View ticket")
 
 fixed
 
@@ -694,7 +712,7 @@ filter](/ticket/264 "View ticket")
 
 smk78
 
-[\#263](/ticket/263 "View ticket"){.closed}
+[\#263](/ticket/263 "View ticket")
 
 fixed
 
@@ -702,7 +720,7 @@ fixed
 
 Richard Heenan
 
-[\#234](/ticket/234 "View ticket"){.closed}
+[\#234](/ticket/234 "View ticket")
 
 fixed
 
@@ -711,8 +729,8 @@ page](/ticket/234 "View ticket")
 
 smk78
 
-Work Package: SasView Documentation [ (11 matches) ]{.numrows} {#work-package-sasview-documentation-11-matches .report-result}
---------------------------------------------------------------
+\<h2 class=\"report-result\"\>Work Package: SasView Documentation \<span
+class=\"numrows\"\>(11 matches)\</span\>\</h2\>
 
 [Ticket](http://trac.sasview.org/query?time=2015-02-11..2015-02-21&or&changetime=2015-02-11..2015-02-21&group=workpackage&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -724,7 +742,7 @@ Work Package: SasView Documentation [ (11 matches) ]{.numrows} {#work-package-sa
 
 [Reporter](http://trac.sasview.org/query?time=2015-02-11..2015-02-21&or&changetime=2015-02-11..2015-02-21&group=workpackage&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
 
-[\#360](/ticket/360 "View ticket"){.closed}
+[\#360](/ticket/360 "View ticket")
 
 obsolete
 
@@ -733,7 +751,7 @@ formatted](/ticket/360 "View ticket")
 
 smk78
 
-[\#356](/ticket/356 "View ticket"){.closed}
+[\#356](/ticket/356 "View ticket")
 
 fixed
 
@@ -743,7 +761,7 @@ smk78
 
 smk78
 
-[\#355](/ticket/355 "View ticket"){.closed}
+[\#355](/ticket/355 "View ticket")
 
 fixed
 
@@ -753,7 +771,7 @@ smk
 
 smk78
 
-[\#339](/ticket/339 "View ticket"){.closed}
+[\#339](/ticket/339 "View ticket")
 
 fixed
 
@@ -764,7 +782,7 @@ butler
 
 butler
 
-[\#338](/ticket/338 "View ticket"){.closed}
+[\#338](/ticket/338 "View ticket")
 
 fixed
 
@@ -774,7 +792,7 @@ butler
 
 butler
 
-[\#337](/ticket/337 "View ticket"){.closed}
+[\#337](/ticket/337 "View ticket")
 
 fixed
 
@@ -784,7 +802,7 @@ butler
 
 butler
 
-[\#327](/ticket/327 "View ticket"){.closed}
+[\#327](/ticket/327 "View ticket")
 
 fixed
 
@@ -794,7 +812,7 @@ butler
 
 butler
 
-[\#326](/ticket/326 "View ticket"){.closed}
+[\#326](/ticket/326 "View ticket")
 
 fixed
 
@@ -804,7 +822,7 @@ butler
 
 butler
 
-[\#323](/ticket/323 "View ticket"){.closed}
+[\#323](/ticket/323 "View ticket")
 
 fixed
 
@@ -812,7 +830,7 @@ fixed
 
 butler
 
-[\#318](/ticket/318 "View ticket"){.closed}
+[\#318](/ticket/318 "View ticket")
 
 fixed
 
@@ -823,7 +841,7 @@ smk78
 
 ajj
 
-[\#297](/ticket/297 "View ticket"){.closed}
+[\#297](/ticket/297 "View ticket")
 
 fixed
 
@@ -832,8 +850,8 @@ ReST](/ticket/297 "View ticket")
 
 butler
 
-Work Package: SasView Framework Enhancements [ (2 matches) ]{.numrows} {#work-package-sasview-framework-enhancements-2-matches .report-result}
-----------------------------------------------------------------------
+\<h2 class=\"report-result\"\>Work Package: SasView Framework
+Enhancements \<span class=\"numrows\"\>(2 matches)\</span\>\</h2\>
 
 [Ticket](http://trac.sasview.org/query?time=2015-02-11..2015-02-21&or&changetime=2015-02-11..2015-02-21&group=workpackage&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -852,7 +870,7 @@ packages](/ticket/322 "View ticket")
 
 butler
 
-[\#218](/ticket/218 "View ticket"){.closed}
+[\#218](/ticket/218 "View ticket")
 
 fixed
 
@@ -863,8 +881,8 @@ krzywon
 
 butler
 
-Work Package: SasView GUI Enhancements [ (1 match) ]{.numrows} {#work-package-sasview-gui-enhancements-1-match .report-result}
---------------------------------------------------------------
+\<h2 class=\"report-result\"\>Work Package: SasView GUI Enhancements
+\<span class=\"numrows\"\>(1 match)\</span\>\</h2\>
 
 [Ticket](http://trac.sasview.org/query?time=2015-02-11..2015-02-21&or&changetime=2015-02-11..2015-02-21&group=workpackage&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -876,7 +894,7 @@ Work Package: SasView GUI Enhancements [ (1 match) ]{.numrows} {#work-package-sa
 
 [Reporter](http://trac.sasview.org/query?time=2015-02-11..2015-02-21&or&changetime=2015-02-11..2015-02-21&group=workpackage&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
 
-[\#348](/ticket/348 "View ticket"){.closed}
+[\#348](/ticket/348 "View ticket")
 
 fixed
 
@@ -887,8 +905,8 @@ richardh
 
 richardh
 
-Work Package: SasView GUI Redesign [ (1 match) ]{.numrows} {#work-package-sasview-gui-redesign-1-match .report-result}
-----------------------------------------------------------
+\<h2 class=\"report-result\"\>Work Package: SasView GUI Redesign \<span
+class=\"numrows\"\>(1 match)\</span\>\</h2\>
 
 [Ticket](http://trac.sasview.org/query?time=2015-02-11..2015-02-21&or&changetime=2015-02-11..2015-02-21&group=workpackage&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -900,7 +918,7 @@ Work Package: SasView GUI Redesign [ (1 match) ]{.numrows} {#work-package-sasvie
 
 [Reporter](http://trac.sasview.org/query?time=2015-02-11..2015-02-21&or&changetime=2015-02-11..2015-02-21&group=workpackage&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
 
-[\#353](/ticket/353 "View ticket"){.closed}
+[\#353](/ticket/353 "View ticket")
 
 fixed
 
@@ -908,8 +926,8 @@ fixed
 
 butler
 
-Work Package: SasView QA and testing [ (4 matches) ]{.numrows} {#work-package-sasview-qa-and-testing-4-matches .report-result}
---------------------------------------------------------------
+\<h2 class=\"report-result\"\>Work Package: SasView QA and testing
+\<span class=\"numrows\"\>(4 matches)\</span\>\</h2\>
 
 [Ticket](http://trac.sasview.org/query?time=2015-02-11..2015-02-21&or&changetime=2015-02-11..2015-02-21&group=workpackage&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -921,7 +939,7 @@ Work Package: SasView QA and testing [ (4 matches) ]{.numrows} {#work-package-sa
 
 [Reporter](http://trac.sasview.org/query?time=2015-02-11..2015-02-21&or&changetime=2015-02-11..2015-02-21&group=workpackage&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
 
-[\#347](/ticket/347 "View ticket"){.closed}
+[\#347](/ticket/347 "View ticket")
 
 fixed
 
@@ -932,7 +950,7 @@ richardh
 
 richardh
 
-[\#324](/ticket/324 "View ticket"){.closed}
+[\#324](/ticket/324 "View ticket")
 
 fixed
 
@@ -940,7 +958,7 @@ fixed
 
 ajj
 
-[\#307](/ticket/307 "View ticket"){.closed}
+[\#307](/ticket/307 "View ticket")
 
 fixed
 
@@ -948,7 +966,7 @@ fixed
 
 butler
 
-[\#302](/ticket/302 "View ticket"){.closed}
+[\#302](/ticket/302 "View ticket")
 
 fixed
 
@@ -957,3 +975,9 @@ fixed
 mathieu
 
 ajj
+
+\</tbody\>
+
+\</div\>
+
+\</body\>\</html\>

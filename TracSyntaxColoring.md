@@ -1,10 +1,10 @@
-Syntax Coloring of Source Code {#SyntaxColoringofSourceCode}
-==============================
+\<html\>\<body\>\<h1 id=\"SyntaxColoringofSourceCode\"\>Syntax Coloring
+of Source Code\</h1\>
 
 Trac supports language-specific syntax highlighting of source code
 within wiki formatted text in [wiki
-processors](WikiProcessors#CodeHighlightingSupport){.wiki} blocks and in
-the [repository browser](TracBrowser){.wiki} .
+processors](WikiProcessors#CodeHighlightingSupport) blocks and in the
+[repository browser](TracBrowser) .
 
 To do this, Trac uses external libraries with support for a great number
 of programming languages.
@@ -12,918 +12,1456 @@ of programming languages.
 Currently Trac supports syntax coloring using one or more of the
 following packages:
 
--   [[ ​ ]{.icon} Pygments](http://pygments.pocoo.org/){.ext-link} , by
+-   [\<span
+    class=\"icon\"\>​\</span\>Pygments](http://pygments.pocoo.org/) , by
     far the preferred system, as it covers a wide range of programming
     languages and other structured texts and is actively supported
--   [[ ​ ]{.icon} GNU
-    Enscript](http://www.codento.com/people/mtr/genscript/){.ext-link} ,
-    commonly available on Unix but somewhat unsupported on Windows
--   [[ ​ ]{.icon}
-    SilverCity](http://silvercity.sourceforge.net/){.ext-link} , legacy
-    system, some versions can be [[ ​ ]{.icon}
-    problematic](http://trac.edgewall.org/wiki/TracFaq#why-is-my-css-code-not-being-highlighted-even-though-i-have-silvercity-installed){.ext-link}
+-   [\<span class=\"icon\"\>​\</span\>GNU
+    Enscript](http://www.codento.com/people/mtr/genscript/) , commonly
+    available on Unix but somewhat unsupported on Windows
+-   [\<span
+    class=\"icon\"\>​\</span\>SilverCity](http://silvercity.sourceforge.net/)
+    , legacy system, some versions can be [\<span
+    class=\"icon\"\>​\</span\>problematic](http://trac.edgewall.org/wiki/TracFaq#why-is-my-css-code-not-being-highlighted-even-though-i-have-silvercity-installed)
 
 To activate syntax coloring, simply install either one (or more) of
-these packages (see
-[\#ExtraSoftware](TracSyntaxColoring#ExtraSoftware){.wiki} section
-below). If none of these packages is available, Trac will display the
-data as plain text.
+these packages (see [\#ExtraSoftware](TracSyntaxColoring#ExtraSoftware)
+section below). If none of these packages is available, Trac will
+display the data as plain text.
 
-### About Pygments {#AboutPygments}
+\<h3 id=\"AboutPygments\"\>About Pygments\</h3\>
 
-Starting with trac 0.11 [[ ​ ]{.icon}
-pygments](http://pygments.org/){.ext-link} will be the new default
-highlighter. It\'s a highlighting library implemented in pure python,
-very fast, easy to extend and [[ ​ ]{.icon} well
-documented](http://pygments.org/docs/){.ext-link} .
+Starting with trac 0.11 [\<span
+class=\"icon\"\>​\</span\>pygments](http://pygments.org/) will be the
+new default highlighter. It\'s a highlighting library implemented in
+pure python, very fast, easy to extend and [\<span
+class=\"icon\"\>​\</span\>well documented](http://pygments.org/docs/) .
 
 The Pygments default style can specified in the
-[mime-viewer](http://trac.sasview.org/wiki/TracIni#mimeviewer-section){.wiki}
+[mime-viewer](http://trac.sasview.org/wiki/TracIni#mimeviewer-section)
 section of trac.ini. The default style can be overridden by setting a
 Style preference on the [preferences
 page](http://trac.sasview.org/prefs/pygments) .
 
 It\'s very likely that the list below is outdated because the list of
 supported pygments lexers is growing weekly. Just have a look at the
-page of [[ ​ ]{.icon} supported
-lexers](http://pygments.org/docs/lexers/){.ext-link} on the pygments
-webpage.
+page of [\<span class=\"icon\"\>​\</span\>supported
+lexers](http://pygments.org/docs/lexers/) on the pygments webpage.
 
-Syntax Coloring Support {#SyntaxColoringSupport}
------------------------
+\<h2 id=\"SyntaxColoringSupport\"\>Syntax Coloring Support\</h2\> \<h3
+id=\"KnownMIMETypes\"\>Known MIME Types\</h3\>
 
-### Known MIME Types {#KnownMIMETypes}
+\<div class=\"mimetypes\"\>\<thead\>\</thead\>\<tbody\>\</tbody\>
 
-::: {.mimetypes}
-+-----------------------------------+-----------------------------------+
-| MIME Types                        | [WikiProcessors](WikiProcessors)  |
-+:==================================+===================================+
-| `         application/atom+xml    | `         xml        `            |
-|      `                            |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/json        | `         json        `           |
-|  `                                |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/msword      | `         doc dot        `        |
-|    `                              |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/pdf         | `         pdf        `            |
-| `                                 |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/postscript  | `         postscript ps        `  |
-|        `                          |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/rss+xml     | `         rss        `            |
-|     `                             |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/rtf         | `         rtf        `            |
-| `                                 |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-awk       | `         awk gawk mawk nawk      |
-|   `                               |    `                              |
-+-----------------------------------+-----------------------------------+
-| `         application/x-befunge   | `         befunge        `        |
-|       `                           |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-brainfuck | `         bf brainfuck        `   |
-|         `                         |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-clojure   | `         clj clojure        `    |
-|       `                           |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-coldfusio | `         cfm        `            |
-| n        `                        |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-csh       | `         csh tcsh        `       |
-|   `                               |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-cython    | `         cython pyx        `     |
-|      `                            |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-dos-batch | `         bat        `            |
-|         `                         |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-ecl       | `         ecl        `            |
-|   `                               |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-evoque    | `         evoque        `         |
-|      `                            |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-fantom    | `         fan        `            |
-|      `                            |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-gooddata- | `         maql        `           |
-| maql        `                     |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-httpd-las | `         html+lasso        `     |
-| so[89]        `                   |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-httpd-php | `         html+php        `       |
-| 5        `                        |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-hybris    | `         hy hybris        `      |
-|      `                            |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-jinja     | `         django jinja        `   |
-|     `                             |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-jsp       | `         jsp        `            |
-|   `                               |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-julia     | `         jl julia        `       |
-|     `                             |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-kid       | `         genshi kid xml+genshi x |
-|   `                               | ml+kid        `                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-lua       | `         lua        `            |
-|   `                               |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-mako      | `         mako        `           |
-|    `                              |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-mason     | `         mason        `          |
-|     `                             |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-moonscrip | `         moon moonscript         |
-| t        `                        | `                                 |
-+-----------------------------------+-----------------------------------+
-| `         application/x-myghty    | `         myghty        `         |
-|      `                            |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-newlisp   | `         newlisp        `        |
-|       `                           |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-openedge  | `         abl openedge progress   |
-|        `                          |       `                           |
-+-----------------------------------+-----------------------------------+
-| `         application/x-perl      | `         perl pl        `        |
-|    `                              |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-pygments- | `         raw        `            |
-| tokens        `                   |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-pypylog   | `         pypy pypylog        `   |
-|       `                           |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-python    | `         py python sage        ` |
-|      `                            |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-python3   | `         py3 python3        `    |
-|       `                           |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-qml       | `         Qt Meta Language Qt mod |
-|   `                               | eling Language qml        `       |
-+-----------------------------------+-----------------------------------+
-| `         application/x-racket    | `         racket rkt        `     |
-|      `                            |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-ruby      | `         duby rb ruby        `   |
-|    `                              |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-ruby-temp | `         erb        `            |
-| lating        `                   |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-scheme    | `         scheme scm        `     |
-|      `                            |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-sh-sessio | `         shell-session        `  |
-| n        `                        |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-shell-ses | `         console        `        |
-| sion        `                     |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-shellscri | `         bash ksh sh        `    |
-| pt        `                       |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-smarty    | `         smarty        `         |
-|      `                            |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-spitfire  | `         cheetah spitfire        |
-|        `                          |  `                                |
-+-----------------------------------+-----------------------------------+
-| `         application/x-ssp       | `         ssp        `            |
-|   `                               |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-standardm | `         sml        `            |
-| l        `                        |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-tcl       | `         tcl        `            |
-|   `                               |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-troff     | `         roff troff        `     |
-|     `                             |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-urbiscrip | `         urbiscript        `     |
-| t        `                        |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/x-yaml      | `         yml        `            |
-|    `                              |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/xhtml+xml   | `         html        `           |
-|       `                           |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/xml+evoque  | `         xml+evoque        `     |
-|        `                          |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/xml+jinja   | `         xml+django xml+jinja    |
-|       `                           |      `                            |
-+-----------------------------------+-----------------------------------+
-| `         application/xml+lasso   | `         xml+lasso        `      |
-|       `                           |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/xml+mako    | `         xml+mako        `       |
-|      `                            |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/xml+myghty  | `         xml+myghty        `     |
-|        `                          |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/xml+php     | `         xml+php        `        |
-|     `                             |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/xml+ruby    | `         xml+erb xml+ruby        |
-|      `                            |  `                                |
-+-----------------------------------+-----------------------------------+
-| `         application/xml+smarty  | `         xml+smarty        `     |
-|        `                          |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/xml+spitfir | `         xml+cheetah xml+spitfir |
-| e        `                        | e        `                        |
-+-----------------------------------+-----------------------------------+
-| `         application/xml+velocit | `         xml+velocity        `   |
-| y        `                        |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/xml-dtd     | `         dtd        `            |
-|     `                             |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/xquery      | `         xq xql xqm xquery xqy   |
-|    `                              |       `                           |
-+-----------------------------------+-----------------------------------+
-| `         application/xsl+xml     | `         xsl        `            |
-|     `                             |                                   |
-+-----------------------------------+-----------------------------------+
-| `         application/xslt+xml    | `         xslt        `           |
-|      `                            |                                   |
-+-----------------------------------+-----------------------------------+
-| `         image/svg+xml        `  | `         svg        `            |
-+-----------------------------------+-----------------------------------+
-| `         image/x-icon        `   | `         ico        `            |
-+-----------------------------------+-----------------------------------+
-| `         model/vrml        `     | `         vrml wrl        `       |
-+-----------------------------------+-----------------------------------+
-| `         text/actionscript       | `         actionscript3 as3       |
-|   `                               |   `                               |
-+-----------------------------------+-----------------------------------+
-| `         text/actionscript3      | `         actionscript as         |
-|    `                              | `                                 |
-+-----------------------------------+-----------------------------------+
-| `         text/coffeescript       | `         coffee-script coffeescr |
-|   `                               | ipt        `                      |
-+-----------------------------------+-----------------------------------+
-| `         text/css        `       | `         css        `            |
-+-----------------------------------+-----------------------------------+
-| `         text/css+genshi         | `         css+genshi css+genshite |
-| `                                 | xt        `                       |
-+-----------------------------------+-----------------------------------+
-| `         text/css+jinja        ` | `         css+django css+jinja    |
-|                                   |      `                            |
-+-----------------------------------+-----------------------------------+
-| `         text/css+lasso        ` | `         css+lasso        `      |
-+-----------------------------------+-----------------------------------+
-| `         text/css+mako        `  | `         css+mako        `       |
-+-----------------------------------+-----------------------------------+
-| `         text/css+myghty         | `         css+myghty        `     |
-| `                                 |                                   |
-+-----------------------------------+-----------------------------------+
-| `         text/css+php        `   | `         css+php        `        |
-+-----------------------------------+-----------------------------------+
-| `         text/css+ruby        `  | `         css+erb css+ruby        |
-|                                   |  `                                |
-+-----------------------------------+-----------------------------------+
-| `         text/css+smarty         | `         css+smarty        `     |
-| `                                 |                                   |
-+-----------------------------------+-----------------------------------+
-| `         text/gettext        `   | `         po pot        `         |
-+-----------------------------------+-----------------------------------+
-| `         text/haxe        `      | `         haXe hx        `        |
-+-----------------------------------+-----------------------------------+
-| `         text/html        `      | `         htm        `            |
-+-----------------------------------+-----------------------------------+
-| `         text/html+evoque        | `         html+evoque        `    |
-|  `                                |                                   |
-+-----------------------------------+-----------------------------------+
-| `         text/html+genshi        | `         html+genshi html+kid    |
-|  `                                |      `                            |
-+-----------------------------------+-----------------------------------+
-| `         text/html+jinja         | `         html+django html+jinja  |
-| `                                 |        `                          |
-+-----------------------------------+-----------------------------------+
-| `         text/html+mako        ` | `         html+mako        `      |
-+-----------------------------------+-----------------------------------+
-| `         text/html+myghty        | `         html+myghty        `    |
-|  `                                |                                   |
-+-----------------------------------+-----------------------------------+
-| `         text/html+ruby        ` | `         html+erb html+ruby rhtm |
-|                                   | l        `                        |
-+-----------------------------------+-----------------------------------+
-| `         text/html+smarty        | `         html+smarty        `    |
-|  `                                |                                   |
-+-----------------------------------+-----------------------------------+
-| `         text/html+spitfire      | `         html+cheetah html+spitf |
-|    `                              | ire        `                      |
-+-----------------------------------+-----------------------------------+
-| `         text/html+velocity      | `         html+velocity        `  |
-|    `                              |                                   |
-+-----------------------------------+-----------------------------------+
-| `         text/idl        `       | `         idl        `            |
-+-----------------------------------+-----------------------------------+
-| `         text/javascript         | `         javascript js        `  |
-| `                                 |                                   |
-+-----------------------------------+-----------------------------------+
-| `         text/javascript+genshi  | `         javascript+genshi javas |
-|        `                          | cript+genshitext js+genshi js+gen |
-|                                   | shitext        `                  |
-+-----------------------------------+-----------------------------------+
-| `         text/javascript+jinja   | `         javascript+django javas |
-|       `                           | cript+jinja js+django js+jinja    |
-|                                   |      `                            |
-+-----------------------------------+-----------------------------------+
-| `         text/javascript+lasso   | `         javascript+lasso js+las |
-|       `                           | so        `                       |
-+-----------------------------------+-----------------------------------+
-| `         text/javascript+mako    | `         javascript+mako js+mako |
-|      `                            |         `                         |
-+-----------------------------------+-----------------------------------+
-| `         text/javascript+mygthy  | `         javascript+myghty js+my |
-|        `                          | ghty        `                     |
-+-----------------------------------+-----------------------------------+
-| `         text/javascript+php     | `         javascript+php js+php   |
-|     `                             |       `                           |
-+-----------------------------------+-----------------------------------+
-| `         text/javascript+ruby    | `         javascript+erb javascri |
-|      `                            | pt+ruby js+erb js+ruby        `   |
-+-----------------------------------+-----------------------------------+
-| `         text/javascript+smarty  | `         javascript+smarty js+sm |
-|        `                          | arty        `                     |
-+-----------------------------------+-----------------------------------+
-| `         text/javascript+spitfir | `         javascript+cheetah java |
-| e        `                        | script+spitfire js+cheetah js+spi |
-|                                   | tfire        `                    |
-+-----------------------------------+-----------------------------------+
-| `         text/livescript         | `         live-script livescript  |
-| `                                 |        `                          |
-+-----------------------------------+-----------------------------------+
-| `         text/matlab        `    | `         matlab        `         |
-+-----------------------------------+-----------------------------------+
-| `         text/octave        `    | `         octave        `         |
-+-----------------------------------+-----------------------------------+
-| `         text/plain        `     | `         AUTHORS COPYING ChangeL |
-|                                   | og INSTALL README RELEASE TXT tex |
-|                                   | t txt        `                    |
-+-----------------------------------+-----------------------------------+
-| `         text/prs.fallenstein.rs | `         rest restructuredtext r |
-| t        `                        | st        `                       |
-+-----------------------------------+-----------------------------------+
-| `         text/scilab        `    | `         scilab        `         |
-+-----------------------------------+-----------------------------------+
-| `         text/smali        `     | `         smali        `          |
-+-----------------------------------+-----------------------------------+
-| `         text/troff        `     | `         groff man nroff         |
-|                                   | `                                 |
-+-----------------------------------+-----------------------------------+
-| `         text/x-abap        `    | `         abap        `           |
-+-----------------------------------+-----------------------------------+
-| `         text/x-ada        `     | `         ada ada95ada2005 adb ad |
-|                                   | s        `                        |
-+-----------------------------------+-----------------------------------+
-| `         text/x-apacheconf       | `         aconf apache apacheconf |
-|   `                               |         `                         |
-+-----------------------------------+-----------------------------------+
-| `         text/x-asm        `     | `         asm        `            |
-+-----------------------------------+-----------------------------------+
-| `         text/x-asp        `     | `         asp        `            |
-+-----------------------------------+-----------------------------------+
-| `         text/x-aspectj        ` | `         aspectj        `        |
-+-----------------------------------+-----------------------------------+
-| `         text/x-asymptote        | `         asy asymptote        `  |
-|  `                                |                                   |
-+-----------------------------------+-----------------------------------+
-| `         text/x-autohotkey       | `         ahk        `            |
-|   `                               |                                   |
-+-----------------------------------+-----------------------------------+
-| `         text/x-autoit        `  | `         Autoit autoit        `  |
-+-----------------------------------+-----------------------------------+
-| `         text/x-bbcode        `  | `         bbcode        `         |
-+-----------------------------------+-----------------------------------+
-| `         text/x-bmx        `     | `         blitzmax bmax        `  |
-+-----------------------------------+-----------------------------------+
-| `         text/x-boo        `     | `         boo        `            |
-+-----------------------------------+-----------------------------------+
-| `         text/x-c++hdr        `  | `         H HH c++hdr hh hpp      |
-|                                   |    `                              |
-+-----------------------------------+-----------------------------------+
-| `         text/x-c++src        `  | `         C C++ CC c++ c++src cc  |
-|                                   | cpp        `                      |
-+-----------------------------------+-----------------------------------+
-| `         text/x-c-objdump        | `         c-objdump        `      |
-|  `                                |                                   |
-+-----------------------------------+-----------------------------------+
-| `         text/x-ceylon        `  | `         ceylon        `         |
-+-----------------------------------+-----------------------------------+
-| `         text/x-chdr        `    | `         chdr h        `         |
-+-----------------------------------+-----------------------------------+
-| `         text/x-cmake        `   | `         cmake        `          |
-+-----------------------------------+-----------------------------------+
-| `         text/x-cobol        `   | `         cobol        `          |
-+-----------------------------------+-----------------------------------+
-| `         text/x-common-lisp      | `         cl common-lisp        ` |
-|    `                              |                                   |
-+-----------------------------------+-----------------------------------+
-| `         text/x-coq        `     | `         coq        `            |
-+-----------------------------------+-----------------------------------+
-| `         text/x-cpp-objdump      | `         c++-objdumb cpp-objdump |
-|    `                              |  cxx-objdump        `             |
-+-----------------------------------+-----------------------------------+
-| `         text/x-crocsrc        ` | `         croc        `           |
-+-----------------------------------+-----------------------------------+
-| `         text/x-csharp        `  | `         C# c# cs csharp         |
-|                                   | `                                 |
-+-----------------------------------+-----------------------------------+
-| `         text/x-csrc        `    | `         c csrc xs        `      |
-+-----------------------------------+-----------------------------------+
-| `         text/x-cuda        `    | `         cu cuda        `        |
-+-----------------------------------+-----------------------------------+
-| `         text/x-d-objdump        | `         d-objdump        `      |
-|  `                                |                                   |
-+-----------------------------------+-----------------------------------+
-| `         text/x-dart        `    | `         dart        `           |
-+-----------------------------------+-----------------------------------+
-| `         text/x-dg        `      | `         dg        `             |
-+-----------------------------------+-----------------------------------+
-| `         text/x-diff        `    | `         patch        `          |
-+-----------------------------------+-----------------------------------+
-| `         text/x-dsrc        `    | `         d        `              |
-+-----------------------------------+-----------------------------------+
-| `         text/x-dylan        `   | `         dylan        `          |
-+-----------------------------------+-----------------------------------+
-| `         text/x-dylan-console    | `         dylan-console dylan-rep |
-|      `                            | l        `                        |
-+-----------------------------------+-----------------------------------+
-| `         text/x-dylan-lid        | `         dylan-lid lid        `  |
-|  `                                |                                   |
-+-----------------------------------+-----------------------------------+
-| `         text/x-ecsrc        `   | `         ec        `             |
-+-----------------------------------+-----------------------------------+
-| `         text/x-eiffel        `  | `         e eiffel        `       |
-+-----------------------------------+-----------------------------------+
-| `         text/x-elisp        `   | `         el elisp        `       |
-+-----------------------------------+-----------------------------------+
-| `         text/x-elixir        `  | `         elixir ex exs        `  |
-+-----------------------------------+-----------------------------------+
-| `         text/x-elixir-shellsess | `         iex        `            |
-| ion        `                      |                                   |
-+-----------------------------------+-----------------------------------+
-| `         text/x-erl-shellsession | `         erl        `            |
-|         `                         |                                   |
-+-----------------------------------+-----------------------------------+
-| `         text/x-erlang        `  | `         erlang        `         |
-+-----------------------------------+-----------------------------------+
-| `         text/x-factor        `  | `         factor        `         |
-+-----------------------------------+-----------------------------------+
-| `         text/x-fancysrc         | `         fancy fy        `       |
-| `                                 |                                   |
-+-----------------------------------+-----------------------------------+
-| `         text/x-felix        `   | `         felix flx        `      |
-+-----------------------------------+-----------------------------------+
-| `         text/x-fortran        ` | `         f fortran        `      |
-+-----------------------------------+-----------------------------------+
-| `         text/x-fsharp        `  | `         fsharp        `         |
-+-----------------------------------+-----------------------------------+
-| `         text/x-gas        `     | `         gas        `            |
-+-----------------------------------+-----------------------------------+
-| `         text/x-genshi        `  | `         genshitext        `     |
-+-----------------------------------+-----------------------------------+
-| `         text/x-gherkin        ` | `         Cucumber Gherkin cucumb |
-|                                   | er gherkin        `               |
-+-----------------------------------+-----------------------------------+
-| `         text/x-glslsrc        ` | `         glsl        `           |
-+-----------------------------------+-----------------------------------+
-| `         text/x-gnuplot        ` | `         gnuplot        `        |
-+-----------------------------------+-----------------------------------+
-| `         text/x-gooddata-cl      | `         gooddata-cl        `    |
-|    `                              |                                   |
-+-----------------------------------+-----------------------------------+
-| `         text/x-gosrc        `   | `         go        `             |
-+-----------------------------------+-----------------------------------+
-| `         text/x-gosu        `    | `         gosu        `           |
-+-----------------------------------+-----------------------------------+
-| `         text/x-gosu-template    | `         gst        `            |
-|      `                            |                                   |
-+-----------------------------------+-----------------------------------+
-| `         text/x-groovy        `  | `         groovy        `         |
-+-----------------------------------+-----------------------------------+
-| `         text/x-haml        `    | `         HAML haml        `      |
-+-----------------------------------+-----------------------------------+
-| `         text/x-haskell        ` | `         haskell hs        `     |
-+-----------------------------------+-----------------------------------+
-| `         text/x-idl        `     | `         ice        `            |
-+-----------------------------------+-----------------------------------+
-| `         text/x-inf        `     | `         inf        `            |
-+-----------------------------------+-----------------------------------+
-| `         text/x-ini        `     | `         cfg ini        `        |
-+-----------------------------------+-----------------------------------+
-| `         text/x-iokesrc        ` | `         ik ioke        `        |
-+-----------------------------------+-----------------------------------+
-| `         text/x-iosrc        `   | `         io        `             |
-+-----------------------------------+-----------------------------------+
-| `         text/x-irclog        `  | `         irc        `            |
-+-----------------------------------+-----------------------------------+
-| `         text/x-jade        `    | `         JADE jade        `      |
-+-----------------------------------+-----------------------------------+
-| `         text/x-java        `    | `         java        `           |
-+-----------------------------------+-----------------------------------+
-| `         text/x-java-properties  | `         properties        `     |
-|        `                          |                                   |
-+-----------------------------------+-----------------------------------+
-| `         text/x-jbst        `    | `         Duel Engine Duel View J |
-|                                   | BST JsonML+BST duel jbst        ` |
-+-----------------------------------+-----------------------------------+
-| `         text/x-kconfig        ` | `         kconfig kernel-config l |
-|                                   | inux-config menuconfig        `   |
-+-----------------------------------+-----------------------------------+
-| `         text/x-koka        `    | `         koka        `           |
-+-----------------------------------+-----------------------------------+
-| `         text/x-kotlin        `  | `         kotlin        `         |
-+-----------------------------------+-----------------------------------+
-| `         text/x-lasso        `   | `         lasso lassoscript       |
-|                                   |   `                               |
-+-----------------------------------+-----------------------------------+
-| `         text/x-latex        `   | `         latex tex        `      |
-+-----------------------------------+-----------------------------------+
-| `         text/x-lighttpd-conf    | `         lighttpd lighty         |
-|      `                            | `                                 |
-+-----------------------------------+-----------------------------------+
-| `         text/x-literate-haskell | `         lhs literate-haskell    |
-|         `                         |      `                            |
-+-----------------------------------+-----------------------------------+
-| `         text/x-llvm        `    | `         llvm        `           |
-+-----------------------------------+-----------------------------------+
-| `         text/x-logos        `   | `         logos        `          |
-+-----------------------------------+-----------------------------------+
-| `         text/x-logtalk        ` | `         logtalk        `        |
-+-----------------------------------+-----------------------------------+
-| `         text/x-m4        `      | `         m4        `             |
-+-----------------------------------+-----------------------------------+
-| `         text/x-mail        `    | `         mail        `           |
-+-----------------------------------+-----------------------------------+
-| `         text/x-makefile         | `         GNUMakefile Makefile bs |
-| `                                 | dmake make makefile mf mk         |
-|                                   | `                                 |
-+-----------------------------------+-----------------------------------+
-| `         text/x-minidsrc         | `         minid        `          |
-| `                                 |                                   |
-+-----------------------------------+-----------------------------------+
-| `         text/x-modelica         | `         modelica        `       |
-| `                                 |                                   |
-+-----------------------------------+-----------------------------------+
-| `         text/x-modula2        ` | `         m2 modula2        `     |
-+-----------------------------------+-----------------------------------+
-| `         text/x-monkey        `  | `         monkey        `         |
-+-----------------------------------+-----------------------------------+
-| `         text/x-moocode        ` | `         moocode        `        |
-+-----------------------------------+-----------------------------------+
-| `         text/x-mysql        `   | `         mysql        `          |
-+-----------------------------------+-----------------------------------+
-| `         text/x-nasm        `    | `         nasm        `           |
-+-----------------------------------+-----------------------------------+
-| `         text/x-nemerle        ` | `         nemerle        `        |
-+-----------------------------------+-----------------------------------+
-| `         text/x-newspeak         | `         newspeak        `       |
-| `                                 |                                   |
-+-----------------------------------+-----------------------------------+
-| `         text/x-nginx-conf       | `         nginx        `          |
-|   `                               |                                   |
-+-----------------------------------+-----------------------------------+
-| `         text/x-nimrod        `  | `         nim nimrod        `     |
-+-----------------------------------+-----------------------------------+
-| `         text/x-nsis        `    | `         nsh nsi nsis        `   |
-+-----------------------------------+-----------------------------------+
-| `         text/x-objc        `    | `         m mm        `           |
-+-----------------------------------+-----------------------------------+
-| `         text/x-objdump        ` | `         objdump        `        |
-+-----------------------------------+-----------------------------------+
-| `         text/x-objective-c      | `         obj-c objc objective-c  |
-|    `                              | objectivec        `               |
-+-----------------------------------+-----------------------------------+
-| `         text/x-objective-c++    | `         obj-c++ objc++ objectiv |
-|      `                            | e-c++ objectivec++        `       |
-+-----------------------------------+-----------------------------------+
-| `         text/x-objective-j      | `         obj-j objective-j objec |
-|    `                              | tivej objj        `               |
-+-----------------------------------+-----------------------------------+
-| `         text/x-ocaml        `   | `         ml mli ocaml        `   |
-+-----------------------------------+-----------------------------------+
-| `         text/x-ooc        `     | `         ooc        `            |
-+-----------------------------------+-----------------------------------+
-| `         text/x-opa        `     | `         opa        `            |
-+-----------------------------------+-----------------------------------+
-| `         text/x-pascal        `  | `         delphi objectpascal pas |
-|                                   |  pascal        `                  |
-+-----------------------------------+-----------------------------------+
-| `         text/x-patch        `   | `         diff udiff        `     |
-+-----------------------------------+-----------------------------------+
-| `         text/x-perl        `    | `         PL pm        `          |
-+-----------------------------------+-----------------------------------+
-| `         text/x-php        `     | `         php php3 php4 php5      |
-|                                   |    `                              |
-+-----------------------------------+-----------------------------------+
-| `         text/x-plpgsql        ` | `         plpgsql        `        |
-+-----------------------------------+-----------------------------------+
-| `         text/x-postgresql       | `         postgres postgresql     |
-|   `                               |     `                             |
-+-----------------------------------+-----------------------------------+
-| `         text/x-postgresql-psql  | `         postgres-console postgr |
-|        `                          | esql-console psql        `        |
-+-----------------------------------+-----------------------------------+
-| `         text/x-povray        `  | `         pov        `            |
-+-----------------------------------+-----------------------------------+
-| `         text/x-powershell       | `         posh powershell ps1     |
-|   `                               |     `                             |
-+-----------------------------------+-----------------------------------+
-| `         text/x-prolog        `  | `         prolog        `         |
-+-----------------------------------+-----------------------------------+
-| `         text/x-psp        `     | `         psp        `            |
-+-----------------------------------+-----------------------------------+
-| `         text/x-pyrex        `   | `         pyrex        `          |
-+-----------------------------------+-----------------------------------+
-| `         text/x-python-doctest   | `         pycon        `          |
-|       `                           |                                   |
-+-----------------------------------+-----------------------------------+
-| `         text/x-python-traceback | `         pytb        `           |
-|         `                         |                                   |
-+-----------------------------------+-----------------------------------+
-| `         text/x-python3-tracebac | `         py3tb        `          |
-| k        `                        |                                   |
-+-----------------------------------+-----------------------------------+
-| `         text/x-r-doc        `   | `         rd        `             |
-+-----------------------------------+-----------------------------------+
-| `         text/x-r-profile        | `         r s splus        `      |
-|  `                                |                                   |
-+-----------------------------------+-----------------------------------+
-| `         text/x-rebol        `   | `         rebol        `          |
-+-----------------------------------+-----------------------------------+
-| `         text/x-rfc        `     | `         rfc        `            |
-+-----------------------------------+-----------------------------------+
-| `         text/x-robotframework   | `         RobotFramework robotfra |
-|       `                           | mework        `                   |
-+-----------------------------------+-----------------------------------+
-| `         text/x-rpm-spec         | `         spec        `           |
-| `                                 |                                   |
-+-----------------------------------+-----------------------------------+
-| `         text/x-ruby-shellsessio | `         irb rbcon        `      |
-| n        `                        |                                   |
-+-----------------------------------+-----------------------------------+
-| `         text/x-rustsrc        ` | `         rust        `           |
-+-----------------------------------+-----------------------------------+
-| `         text/x-sass        `    | `         SASS sass        `      |
-+-----------------------------------+-----------------------------------+
-| `         text/x-scala        `   | `         scala        `          |
-+-----------------------------------+-----------------------------------+
-| `         text/x-scaml        `   | `         SCAML scaml        `    |
-+-----------------------------------+-----------------------------------+
-| `         text/x-scss        `    | `         scss        `           |
-+-----------------------------------+-----------------------------------+
-| `         text/x-smalltalk        | `         smalltalk squeak        |
-|  `                                |  `                                |
-+-----------------------------------+-----------------------------------+
-| `         text/x-snobol        `  | `         snobol        `         |
-+-----------------------------------+-----------------------------------+
-| `         text/x-sourcepawn       | `         sp        `             |
-|   `                               |                                   |
-+-----------------------------------+-----------------------------------+
-| `         text/x-sql        `     | `         sql        `            |
-+-----------------------------------+-----------------------------------+
-| `         text/x-sqlite3-console  | `         sqlite3        `        |
-|        `                          |                                   |
-+-----------------------------------+-----------------------------------+
-| `         text/x-squidconf        | `         squid squid.conf squidc |
-|  `                                | onf        `                      |
-+-----------------------------------+-----------------------------------+
-| `         text/x-systemverilog    | `         sv systemverilog        |
-|      `                            |  `                                |
-+-----------------------------------+-----------------------------------+
-| `         text/x-tea        `     | `         tea        `            |
-+-----------------------------------+-----------------------------------+
-| `         text/x-textile        ` | `         textile txtl        `   |
-+-----------------------------------+-----------------------------------+
-| `         text/x-trac-wiki        | `         moin trac-wiki        ` |
-|  `                                |                                   |
-+-----------------------------------+-----------------------------------+
-| `         text/x-typescript       | `         ts        `             |
-|   `                               |                                   |
-+-----------------------------------+-----------------------------------+
-| `         text/x-vala        `    | `         vala vapi        `      |
-+-----------------------------------+-----------------------------------+
-| `         text/x-vba        `     | `         bas vb vb.net vba vbnet |
-|                                   |         `                         |
-+-----------------------------------+-----------------------------------+
-| `         text/x-verilog        ` | `         v verilog        `      |
-+-----------------------------------+-----------------------------------+
-| `         text/x-vhdl        `    | `         vhd vhdl        `       |
-+-----------------------------------+-----------------------------------+
-| `         text/x-vim        `     | `         vim        `            |
-+-----------------------------------+-----------------------------------+
-| `         text/x-windows-registry | `         registry        `       |
-|         `                         |                                   |
-+-----------------------------------+-----------------------------------+
-| `         text/x-xtend        `   | `         xtend        `          |
-+-----------------------------------+-----------------------------------+
-| `         text/x-yaml        `    | `         yaml        `           |
-+-----------------------------------+-----------------------------------+
-| `         text/x-zsh        `     | `         zsh        `            |
-+-----------------------------------+-----------------------------------+
-:::
+\<tbody\>
+
+MIME Types
+
+[WikiProcessors](WikiProcessors)
+
+\<tt\>application/atom+xml\</tt\>
+
+`       xml      `
+
+\<tt\>application/json\</tt\>
+
+`       json      `
+
+\<tt\>application/msword\</tt\>
+
+`       doc dot      `
+
+\<tt\>application/pdf\</tt\>
+
+`       pdf      `
+
+\<tt\>application/postscript\</tt\>
+
+`       postscript ps      `
+
+\<tt\>application/rss+xml\</tt\>
+
+`       rss      `
+
+\<tt\>application/rtf\</tt\>
+
+`       rtf      `
+
+\<tt\>application/x-awk\</tt\>
+
+`       awk gawk mawk nawk      `
+
+\<tt\>application/x-befunge\</tt\>
+
+`       befunge      `
+
+\<tt\>application/x-brainfuck\</tt\>
+
+`       bf brainfuck      `
+
+\<tt\>application/x-clojure\</tt\>
+
+`       clj clojure      `
+
+\<tt\>application/x-coldfusion\</tt\>
+
+`       cfm      `
+
+\<tt\>application/x-csh\</tt\>
+
+`       csh tcsh      `
+
+\<tt\>application/x-cython\</tt\>
+
+`       cython pyx      `
+
+\<tt\>application/x-dos-batch\</tt\>
+
+`       bat      `
+
+\<tt\>application/x-ecl\</tt\>
+
+`       ecl      `
+
+\<tt\>application/x-evoque\</tt\>
+
+`       evoque      `
+
+\<tt\>application/x-fantom\</tt\>
+
+`       fan      `
+
+\<tt\>application/x-gooddata-maql\</tt\>
+
+`       maql      `
+
+\<tt\>application/x-httpd-lasso\[89\]\</tt\>
+
+`       html+lasso      `
+
+\<tt\>application/x-httpd-php5\</tt\>
+
+`       html+php      `
+
+\<tt\>application/x-hybris\</tt\>
+
+`       hy hybris      `
+
+\<tt\>application/x-jinja\</tt\>
+
+`       django jinja      `
+
+\<tt\>application/x-jsp\</tt\>
+
+`       jsp      `
+
+\<tt\>application/x-julia\</tt\>
+
+`       jl julia      `
+
+\<tt\>application/x-kid\</tt\>
+
+`       genshi kid xml+genshi xml+kid      `
+
+\<tt\>application/x-lua\</tt\>
+
+`       lua      `
+
+\<tt\>application/x-mako\</tt\>
+
+`       mako      `
+
+\<tt\>application/x-mason\</tt\>
+
+`       mason      `
+
+\<tt\>application/x-moonscript\</tt\>
+
+`       moon moonscript      `
+
+\<tt\>application/x-myghty\</tt\>
+
+`       myghty      `
+
+\<tt\>application/x-newlisp\</tt\>
+
+`       newlisp      `
+
+\<tt\>application/x-openedge\</tt\>
+
+`       abl openedge progress      `
+
+\<tt\>application/x-perl\</tt\>
+
+`       perl pl      `
+
+\<tt\>application/x-pygments-tokens\</tt\>
+
+`       raw      `
+
+\<tt\>application/x-pypylog\</tt\>
+
+`       pypy pypylog      `
+
+\<tt\>application/x-python\</tt\>
+
+`       py python sage      `
+
+\<tt\>application/x-python3\</tt\>
+
+`       py3 python3      `
+
+\<tt\>application/x-qml\</tt\>
+
+`       Qt Meta Language Qt modeling Language qml      `
+
+\<tt\>application/x-racket\</tt\>
+
+`       racket rkt      `
+
+\<tt\>application/x-ruby\</tt\>
+
+`       duby rb ruby      `
+
+\<tt\>application/x-ruby-templating\</tt\>
+
+`       erb      `
+
+\<tt\>application/x-scheme\</tt\>
+
+`       scheme scm      `
+
+\<tt\>application/x-sh-session\</tt\>
+
+`       shell-session      `
+
+\<tt\>application/x-shell-session\</tt\>
+
+`       console      `
+
+\<tt\>application/x-shellscript\</tt\>
+
+`       bash ksh sh      `
+
+\<tt\>application/x-smarty\</tt\>
+
+`       smarty      `
+
+\<tt\>application/x-spitfire\</tt\>
+
+`       cheetah spitfire      `
+
+\<tt\>application/x-ssp\</tt\>
+
+`       ssp      `
+
+\<tt\>application/x-standardml\</tt\>
+
+`       sml      `
+
+\<tt\>application/x-tcl\</tt\>
+
+`       tcl      `
+
+\<tt\>application/x-troff\</tt\>
+
+`       roff troff      `
+
+\<tt\>application/x-urbiscript\</tt\>
+
+`       urbiscript      `
+
+\<tt\>application/x-yaml\</tt\>
+
+`       yml      `
+
+\<tt\>application/xhtml+xml\</tt\>
+
+`       html      `
+
+\<tt\>application/xml+evoque\</tt\>
+
+`       xml+evoque      `
+
+\<tt\>application/xml+jinja\</tt\>
+
+`       xml+django xml+jinja      `
+
+\<tt\>application/xml+lasso\</tt\>
+
+`       xml+lasso      `
+
+\<tt\>application/xml+mako\</tt\>
+
+`       xml+mako      `
+
+\<tt\>application/xml+myghty\</tt\>
+
+`       xml+myghty      `
+
+\<tt\>application/xml+php\</tt\>
+
+`       xml+php      `
+
+\<tt\>application/xml+ruby\</tt\>
+
+`       xml+erb xml+ruby      `
+
+\<tt\>application/xml+smarty\</tt\>
+
+`       xml+smarty      `
+
+\<tt\>application/xml+spitfire\</tt\>
+
+`       xml+cheetah xml+spitfire      `
+
+\<tt\>application/xml+velocity\</tt\>
+
+`       xml+velocity      `
+
+\<tt\>application/xml-dtd\</tt\>
+
+`       dtd      `
+
+\<tt\>application/xquery\</tt\>
+
+`       xq xql xqm xquery xqy      `
+
+\<tt\>application/xsl+xml\</tt\>
+
+`       xsl      `
+
+\<tt\>application/xslt+xml\</tt\>
+
+`       xslt      `
+
+\<tt\>image/svg+xml\</tt\>
+
+`       svg      `
+
+\<tt\>image/x-icon\</tt\>
+
+`       ico      `
+
+\<tt\>model/vrml\</tt\>
+
+`       vrml wrl      `
+
+\<tt\>text/actionscript\</tt\>
+
+`       actionscript3 as3      `
+
+\<tt\>text/actionscript3\</tt\>
+
+`       actionscript as      `
+
+\<tt\>text/coffeescript\</tt\>
+
+`       coffee-script coffeescript      `
+
+\<tt\>text/css\</tt\>
+
+`       css      `
+
+\<tt\>text/css+genshi\</tt\>
+
+`       css+genshi css+genshitext      `
+
+\<tt\>text/css+jinja\</tt\>
+
+`       css+django css+jinja      `
+
+\<tt\>text/css+lasso\</tt\>
+
+`       css+lasso      `
+
+\<tt\>text/css+mako\</tt\>
+
+`       css+mako      `
+
+\<tt\>text/css+myghty\</tt\>
+
+`       css+myghty      `
+
+\<tt\>text/css+php\</tt\>
+
+`       css+php      `
+
+\<tt\>text/css+ruby\</tt\>
+
+`       css+erb css+ruby      `
+
+\<tt\>text/css+smarty\</tt\>
+
+`       css+smarty      `
+
+\<tt\>text/gettext\</tt\>
+
+`       po pot      `
+
+\<tt\>text/haxe\</tt\>
+
+`       haXe hx      `
+
+\<tt\>text/html\</tt\>
+
+`       htm      `
+
+\<tt\>text/html+evoque\</tt\>
+
+`       html+evoque      `
+
+\<tt\>text/html+genshi\</tt\>
+
+`       html+genshi html+kid      `
+
+\<tt\>text/html+jinja\</tt\>
+
+`       html+django html+jinja      `
+
+\<tt\>text/html+mako\</tt\>
+
+`       html+mako      `
+
+\<tt\>text/html+myghty\</tt\>
+
+`       html+myghty      `
+
+\<tt\>text/html+ruby\</tt\>
+
+`       html+erb html+ruby rhtml      `
+
+\<tt\>text/html+smarty\</tt\>
+
+`       html+smarty      `
+
+\<tt\>text/html+spitfire\</tt\>
+
+`       html+cheetah html+spitfire      `
+
+\<tt\>text/html+velocity\</tt\>
+
+`       html+velocity      `
+
+\<tt\>text/idl\</tt\>
+
+`       idl      `
+
+\<tt\>text/javascript\</tt\>
+
+`       javascript js      `
+
+\<tt\>text/javascript+genshi\</tt\>
+
+`       javascript+genshi javascript+genshitext js+genshi js+genshitext      `
+
+\<tt\>text/javascript+jinja\</tt\>
+
+`       javascript+django javascript+jinja js+django js+jinja      `
+
+\<tt\>text/javascript+lasso\</tt\>
+
+`       javascript+lasso js+lasso      `
+
+\<tt\>text/javascript+mako\</tt\>
+
+`       javascript+mako js+mako      `
+
+\<tt\>text/javascript+mygthy\</tt\>
+
+`       javascript+myghty js+myghty      `
+
+\<tt\>text/javascript+php\</tt\>
+
+`       javascript+php js+php      `
+
+\<tt\>text/javascript+ruby\</tt\>
+
+`       javascript+erb javascript+ruby js+erb js+ruby      `
+
+\<tt\>text/javascript+smarty\</tt\>
+
+`       javascript+smarty js+smarty      `
+
+\<tt\>text/javascript+spitfire\</tt\>
+
+`       javascript+cheetah javascript+spitfire js+cheetah js+spitfire      `
+
+\<tt\>text/livescript\</tt\>
+
+`       live-script livescript      `
+
+\<tt\>text/matlab\</tt\>
+
+`       matlab      `
+
+\<tt\>text/octave\</tt\>
+
+`       octave      `
+
+\<tt\>text/plain\</tt\>
+
+`       AUTHORS COPYING ChangeLog INSTALL README RELEASE TXT text txt      `
+
+\<tt\>text/prs.fallenstein.rst\</tt\>
+
+`       rest restructuredtext rst      `
+
+\<tt\>text/scilab\</tt\>
+
+`       scilab      `
+
+\<tt\>text/smali\</tt\>
+
+`       smali      `
+
+\<tt\>text/troff\</tt\>
+
+`       groff man nroff      `
+
+\<tt\>text/x-abap\</tt\>
+
+`       abap      `
+
+\<tt\>text/x-ada\</tt\>
+
+`       ada ada95ada2005 adb ads      `
+
+\<tt\>text/x-apacheconf\</tt\>
+
+`       aconf apache apacheconf      `
+
+\<tt\>text/x-asm\</tt\>
+
+`       asm      `
+
+\<tt\>text/x-asp\</tt\>
+
+`       asp      `
+
+\<tt\>text/x-aspectj\</tt\>
+
+`       aspectj      `
+
+\<tt\>text/x-asymptote\</tt\>
+
+`       asy asymptote      `
+
+\<tt\>text/x-autohotkey\</tt\>
+
+`       ahk      `
+
+\<tt\>text/x-autoit\</tt\>
+
+`       Autoit autoit      `
+
+\<tt\>text/x-bbcode\</tt\>
+
+`       bbcode      `
+
+\<tt\>text/x-bmx\</tt\>
+
+`       blitzmax bmax      `
+
+\<tt\>text/x-boo\</tt\>
+
+`       boo      `
+
+\<tt\>text/x-c++hdr\</tt\>
+
+`       H HH c++hdr hh hpp      `
+
+\<tt\>text/x-c++src\</tt\>
+
+`       C C++ CC c++ c++src cc cpp      `
+
+\<tt\>text/x-c-objdump\</tt\>
+
+`       c-objdump      `
+
+\<tt\>text/x-ceylon\</tt\>
+
+`       ceylon      `
+
+\<tt\>text/x-chdr\</tt\>
+
+`       chdr h      `
+
+\<tt\>text/x-cmake\</tt\>
+
+`       cmake      `
+
+\<tt\>text/x-cobol\</tt\>
+
+`       cobol      `
+
+\<tt\>text/x-common-lisp\</tt\>
+
+`       cl common-lisp      `
+
+\<tt\>text/x-coq\</tt\>
+
+`       coq      `
+
+\<tt\>text/x-cpp-objdump\</tt\>
+
+`       c++-objdumb cpp-objdump cxx-objdump      `
+
+\<tt\>text/x-crocsrc\</tt\>
+
+`       croc      `
+
+\<tt\>text/x-csharp\</tt\>
+
+`       C# c# cs csharp      `
+
+\<tt\>text/x-csrc\</tt\>
+
+`       c csrc xs      `
+
+\<tt\>text/x-cuda\</tt\>
+
+`       cu cuda      `
+
+\<tt\>text/x-d-objdump\</tt\>
+
+`       d-objdump      `
+
+\<tt\>text/x-dart\</tt\>
+
+`       dart      `
+
+\<tt\>text/x-dg\</tt\>
+
+`       dg      `
+
+\<tt\>text/x-diff\</tt\>
+
+`       patch      `
+
+\<tt\>text/x-dsrc\</tt\>
+
+`       d      `
+
+\<tt\>text/x-dylan\</tt\>
+
+`       dylan      `
+
+\<tt\>text/x-dylan-console\</tt\>
+
+`       dylan-console dylan-repl      `
+
+\<tt\>text/x-dylan-lid\</tt\>
+
+`       dylan-lid lid      `
+
+\<tt\>text/x-ecsrc\</tt\>
+
+`       ec      `
+
+\<tt\>text/x-eiffel\</tt\>
+
+`       e eiffel      `
+
+\<tt\>text/x-elisp\</tt\>
+
+`       el elisp      `
+
+\<tt\>text/x-elixir\</tt\>
+
+`       elixir ex exs      `
+
+\<tt\>text/x-elixir-shellsession\</tt\>
+
+`       iex      `
+
+\<tt\>text/x-erl-shellsession\</tt\>
+
+`       erl      `
+
+\<tt\>text/x-erlang\</tt\>
+
+`       erlang      `
+
+\<tt\>text/x-factor\</tt\>
+
+`       factor      `
+
+\<tt\>text/x-fancysrc\</tt\>
+
+`       fancy fy      `
+
+\<tt\>text/x-felix\</tt\>
+
+`       felix flx      `
+
+\<tt\>text/x-fortran\</tt\>
+
+`       f fortran      `
+
+\<tt\>text/x-fsharp\</tt\>
+
+`       fsharp      `
+
+\<tt\>text/x-gas\</tt\>
+
+`       gas      `
+
+\<tt\>text/x-genshi\</tt\>
+
+`       genshitext      `
+
+\<tt\>text/x-gherkin\</tt\>
+
+`       Cucumber Gherkin cucumber gherkin      `
+
+\<tt\>text/x-glslsrc\</tt\>
+
+`       glsl      `
+
+\<tt\>text/x-gnuplot\</tt\>
+
+`       gnuplot      `
+
+\<tt\>text/x-gooddata-cl\</tt\>
+
+`       gooddata-cl      `
+
+\<tt\>text/x-gosrc\</tt\>
+
+`       go      `
+
+\<tt\>text/x-gosu\</tt\>
+
+`       gosu      `
+
+\<tt\>text/x-gosu-template\</tt\>
+
+`       gst      `
+
+\<tt\>text/x-groovy\</tt\>
+
+`       groovy      `
+
+\<tt\>text/x-haml\</tt\>
+
+`       HAML haml      `
+
+\<tt\>text/x-haskell\</tt\>
+
+`       haskell hs      `
+
+\<tt\>text/x-idl\</tt\>
+
+`       ice      `
+
+\<tt\>text/x-inf\</tt\>
+
+`       inf      `
+
+\<tt\>text/x-ini\</tt\>
+
+`       cfg ini      `
+
+\<tt\>text/x-iokesrc\</tt\>
+
+`       ik ioke      `
+
+\<tt\>text/x-iosrc\</tt\>
+
+`       io      `
+
+\<tt\>text/x-irclog\</tt\>
+
+`       irc      `
+
+\<tt\>text/x-jade\</tt\>
+
+`       JADE jade      `
+
+\<tt\>text/x-java\</tt\>
+
+`       java      `
+
+\<tt\>text/x-java-properties\</tt\>
+
+`       properties      `
+
+\<tt\>text/x-jbst\</tt\>
+
+`       Duel Engine Duel View JBST JsonML+BST duel jbst      `
+
+\<tt\>text/x-kconfig\</tt\>
+
+`       kconfig kernel-config linux-config menuconfig      `
+
+\<tt\>text/x-koka\</tt\>
+
+`       koka      `
+
+\<tt\>text/x-kotlin\</tt\>
+
+`       kotlin      `
+
+\<tt\>text/x-lasso\</tt\>
+
+`       lasso lassoscript      `
+
+\<tt\>text/x-latex\</tt\>
+
+`       latex tex      `
+
+\<tt\>text/x-lighttpd-conf\</tt\>
+
+`       lighttpd lighty      `
+
+\<tt\>text/x-literate-haskell\</tt\>
+
+`       lhs literate-haskell      `
+
+\<tt\>text/x-llvm\</tt\>
+
+`       llvm      `
+
+\<tt\>text/x-logos\</tt\>
+
+`       logos      `
+
+\<tt\>text/x-logtalk\</tt\>
+
+`       logtalk      `
+
+\<tt\>text/x-m4\</tt\>
+
+`       m4      `
+
+\<tt\>text/x-mail\</tt\>
+
+`       mail      `
+
+\<tt\>text/x-makefile\</tt\>
+
+`       GNUMakefile Makefile bsdmake make makefile mf mk      `
+
+\<tt\>text/x-minidsrc\</tt\>
+
+`       minid      `
+
+\<tt\>text/x-modelica\</tt\>
+
+`       modelica      `
+
+\<tt\>text/x-modula2\</tt\>
+
+`       m2 modula2      `
+
+\<tt\>text/x-monkey\</tt\>
+
+`       monkey      `
+
+\<tt\>text/x-moocode\</tt\>
+
+`       moocode      `
+
+\<tt\>text/x-mysql\</tt\>
+
+`       mysql      `
+
+\<tt\>text/x-nasm\</tt\>
+
+`       nasm      `
+
+\<tt\>text/x-nemerle\</tt\>
+
+`       nemerle      `
+
+\<tt\>text/x-newspeak\</tt\>
+
+`       newspeak      `
+
+\<tt\>text/x-nginx-conf\</tt\>
+
+`       nginx      `
+
+\<tt\>text/x-nimrod\</tt\>
+
+`       nim nimrod      `
+
+\<tt\>text/x-nsis\</tt\>
+
+`       nsh nsi nsis      `
+
+\<tt\>text/x-objc\</tt\>
+
+`       m mm      `
+
+\<tt\>text/x-objdump\</tt\>
+
+`       objdump      `
+
+\<tt\>text/x-objective-c\</tt\>
+
+`       obj-c objc objective-c objectivec      `
+
+\<tt\>text/x-objective-c++\</tt\>
+
+`       obj-c++ objc++ objective-c++ objectivec++      `
+
+\<tt\>text/x-objective-j\</tt\>
+
+`       obj-j objective-j objectivej objj      `
+
+\<tt\>text/x-ocaml\</tt\>
+
+`       ml mli ocaml      `
+
+\<tt\>text/x-ooc\</tt\>
+
+`       ooc      `
+
+\<tt\>text/x-opa\</tt\>
+
+`       opa      `
+
+\<tt\>text/x-pascal\</tt\>
+
+`       delphi objectpascal pas pascal      `
+
+\<tt\>text/x-patch\</tt\>
+
+`       diff udiff      `
+
+\<tt\>text/x-perl\</tt\>
+
+`       PL pm      `
+
+\<tt\>text/x-php\</tt\>
+
+`       php php3 php4 php5      `
+
+\<tt\>text/x-plpgsql\</tt\>
+
+`       plpgsql      `
+
+\<tt\>text/x-postgresql\</tt\>
+
+`       postgres postgresql      `
+
+\<tt\>text/x-postgresql-psql\</tt\>
+
+`       postgres-console postgresql-console psql      `
+
+\<tt\>text/x-povray\</tt\>
+
+`       pov      `
+
+\<tt\>text/x-powershell\</tt\>
+
+`       posh powershell ps1      `
+
+\<tt\>text/x-prolog\</tt\>
+
+`       prolog      `
+
+\<tt\>text/x-psp\</tt\>
+
+`       psp      `
+
+\<tt\>text/x-pyrex\</tt\>
+
+`       pyrex      `
+
+\<tt\>text/x-python-doctest\</tt\>
+
+`       pycon      `
+
+\<tt\>text/x-python-traceback\</tt\>
+
+`       pytb      `
+
+\<tt\>text/x-python3-traceback\</tt\>
+
+`       py3tb      `
+
+\<tt\>text/x-r-doc\</tt\>
+
+`       rd      `
+
+\<tt\>text/x-r-profile\</tt\>
+
+`       r s splus      `
+
+\<tt\>text/x-rebol\</tt\>
+
+`       rebol      `
+
+\<tt\>text/x-rfc\</tt\>
+
+`       rfc      `
+
+\<tt\>text/x-robotframework\</tt\>
+
+`       RobotFramework robotframework      `
+
+\<tt\>text/x-rpm-spec\</tt\>
+
+`       spec      `
+
+\<tt\>text/x-ruby-shellsession\</tt\>
+
+`       irb rbcon      `
+
+\<tt\>text/x-rustsrc\</tt\>
+
+`       rust      `
+
+\<tt\>text/x-sass\</tt\>
+
+`       SASS sass      `
+
+\<tt\>text/x-scala\</tt\>
+
+`       scala      `
+
+\<tt\>text/x-scaml\</tt\>
+
+`       SCAML scaml      `
+
+\<tt\>text/x-scss\</tt\>
+
+`       scss      `
+
+\<tt\>text/x-smalltalk\</tt\>
+
+`       smalltalk squeak      `
+
+\<tt\>text/x-snobol\</tt\>
+
+`       snobol      `
+
+\<tt\>text/x-sourcepawn\</tt\>
+
+`       sp      `
+
+\<tt\>text/x-sql\</tt\>
+
+`       sql      `
+
+\<tt\>text/x-sqlite3-console\</tt\>
+
+`       sqlite3      `
+
+\<tt\>text/x-squidconf\</tt\>
+
+`       squid squid.conf squidconf      `
+
+\<tt\>text/x-systemverilog\</tt\>
+
+`       sv systemverilog      `
+
+\<tt\>text/x-tea\</tt\>
+
+`       tea      `
+
+\<tt\>text/x-textile\</tt\>
+
+`       textile txtl      `
+
+\<tt\>text/x-trac-wiki\</tt\>
+
+`       moin trac-wiki      `
+
+\<tt\>text/x-typescript\</tt\>
+
+`       ts      `
+
+\<tt\>text/x-vala\</tt\>
+
+`       vala vapi      `
+
+\<tt\>text/x-vba\</tt\>
+
+`       bas vb vb.net vba vbnet      `
+
+\<tt\>text/x-verilog\</tt\>
+
+`       v verilog      `
+
+\<tt\>text/x-vhdl\</tt\>
+
+`       vhd vhdl      `
+
+\<tt\>text/x-vim\</tt\>
+
+`       vim      `
+
+\<tt\>text/x-windows-registry\</tt\>
+
+`       registry      `
+
+\<tt\>text/x-xtend\</tt\>
+
+`       xtend      `
+
+\<tt\>text/x-yaml\</tt\>
+
+`       yaml      `
+
+\<tt\>text/x-zsh\</tt\>
+
+`       zsh      `
+
+\</tbody\>
+
+\</div\>
 
 Note that the rich content may be directly *rendered* instead of syntax
 highlighted. This usually depends on which auxiliary packages are
 installed and on which components are activated in your setup. For
-example a `     text/x-rst    ` document will be rendered via
-`     docutils    ` if it is installed and the
-`     trac.mimeview.rst.ReStructuredTextRenderer    ` is not disabled,
+example a \<tt\>text/x-rst\</tt\> document will be rendered via
+\<tt\>docutils\</tt\> if it is installed and the
+\<tt\>trac.mimeview.rst.ReStructuredTextRenderer\</tt\> is not disabled,
 and will be syntax highlighted otherwise.
 
 In a similar way, a document with the mimetype
-`     text/x-trac-wiki    ` is rendered using the Trac wiki formatter,
-unless the `     trac.mimeview.api.WikiTextRenderer    ` component is
+\<tt\>text/x-trac-wiki\</tt\> is rendered using the Trac wiki formatter,
+unless the \<tt\>trac.mimeview.api.WikiTextRenderer\</tt\> component is
 disabled.
 
 HTML documents are directly rendered only if the
-`     render_unsafe_html    ` settings are enabled in the
-[TracIni](TracIni){.wiki} (those settings are present in multiple
-sections, as there are different security concerns depending where the
-document comes from). If you want to ensure that an HTML document gets
-syntax highlighted and not rendered, use the `     text/xml    `
-mimetype.
+\<tt\>render\_unsafe\_html\</tt\> settings are enabled in the
+[TracIni](TracIni) (those settings are present in multiple sections, as
+there are different security concerns depending where the document comes
+from). If you want to ensure that an HTML document gets syntax
+highlighted and not rendered, use the \<tt\>text/xml\</tt\> mimetype.
 
 If mimetype such as \'svn:mime-type\' is set to \'text/plain\', there is
 no coloring even if file is known type like \'java\'.
 
-### List of Languages Supported, by Highlighter {#language-supported}
+\<h3 id=\"language-supported\"\>List of Languages Supported, by
+Highlighter\</h3\>
 
 This list is only indicative.
 
-+:---------------:+-----------------+-----------------+-----------------+
-|                 | SilverCity      | Enscript        | Pygments        |
-+-----------------+-----------------+-----------------+-----------------+
-| Ada             |                 | ✓               |                 |
-+-----------------+-----------------+-----------------+-----------------+
-| Asm             |                 | ✓               |                 |
-+-----------------+-----------------+-----------------+-----------------+
-| Apache Conf     |                 |                 | ✓               |
-+-----------------+-----------------+-----------------+-----------------+
-| ASP             | ✓               | ✓               |                 |
-+-----------------+-----------------+-----------------+-----------------+
-| C               | ✓               | ✓               | ✓               |
-+-----------------+-----------------+-----------------+-----------------+
-| C\#             |                 | ✓               | ✓               |
-|                 |                 | ^[(1)](TracSynt |                 |
-|                 |                 | axColoring#a1){ |                 |
-|                 |                 | .wiki}^         |                 |
-+-----------------+-----------------+-----------------+-----------------+
-| C++             | ✓               | ✓               | ✓               |
-+-----------------+-----------------+-----------------+-----------------+
-| CMake           | ?               | ?               | ✓               |
-+-----------------+-----------------+-----------------+-----------------+
-| Java            | ✓               | ✓               | ✓               |
-|                 | ^[(2)](TracSynt |                 |                 |
-|                 | axColoring#a2){ |                 |                 |
-|                 | .wiki}^         |                 |                 |
-+-----------------+-----------------+-----------------+-----------------+
-| Awk             |                 | ✓               |                 |
-+-----------------+-----------------+-----------------+-----------------+
-| Boo             |                 |                 | ✓               |
-+-----------------+-----------------+-----------------+-----------------+
-| CSS             | ✓               |                 | ✓               |
-+-----------------+-----------------+-----------------+-----------------+
-| Python Doctests |                 |                 | ✓               |
-+-----------------+-----------------+-----------------+-----------------+
-| Diff            |                 | ✓               | ✓               |
-+-----------------+-----------------+-----------------+-----------------+
-| Eiffel          |                 | ✓               |                 |
-+-----------------+-----------------+-----------------+-----------------+
-| Elisp           |                 | ✓               |                 |
-+-----------------+-----------------+-----------------+-----------------+
-| Fortran         |                 | ✓               | ✓               |
-|                 |                 | ^[(1)](TracSynt |                 |
-|                 |                 | axColoring#a1){ |                 |
-|                 |                 | .wiki}^         |                 |
-+-----------------+-----------------+-----------------+-----------------+
-| Haskell         |                 | ✓               | ✓               |
-+-----------------+-----------------+-----------------+-----------------+
-| Genshi          |                 |                 | ✓               |
-+-----------------+-----------------+-----------------+-----------------+
-| HTML            | ✓               | ✓               | ✓               |
-+-----------------+-----------------+-----------------+-----------------+
-| IDL             |                 | ✓               |                 |
-+-----------------+-----------------+-----------------+-----------------+
-| INI             |                 |                 | ✓               |
-+-----------------+-----------------+-----------------+-----------------+
-| Javascript      | ✓               | ✓               | ✓               |
-+-----------------+-----------------+-----------------+-----------------+
-| Lua             |                 |                 | ✓               |
-+-----------------+-----------------+-----------------+-----------------+
-| m4              |                 | ✓               |                 |
-+-----------------+-----------------+-----------------+-----------------+
-| Makefile        |                 | ✓               | ✓               |
-+-----------------+-----------------+-----------------+-----------------+
-| Mako            |                 |                 | ✓               |
-+-----------------+-----------------+-----------------+-----------------+
-| Matlab          |                 | ✓               | ✓               |
-| ^[(3)](TracSynt |                 |                 |                 |
-| axColoring#a3){ |                 |                 |                 |
-| .wiki}^         |                 |                 |                 |
-+-----------------+-----------------+-----------------+-----------------+
-| Mygthy          |                 |                 | ✓               |
-+-----------------+-----------------+-----------------+-----------------+
-| Objective-C     |                 | ✓               | ✓               |
-+-----------------+-----------------+-----------------+-----------------+
-| OCaml           |                 |                 | ✓               |
-+-----------------+-----------------+-----------------+-----------------+
-| Pascal          |                 | ✓               | ✓               |
-+-----------------+-----------------+-----------------+-----------------+
-| Perl            | ✓               | ✓               | ✓               |
-+-----------------+-----------------+-----------------+-----------------+
-| PHP             | ✓               |                 | ✓               |
-+-----------------+-----------------+-----------------+-----------------+
-| PSP             | ✓               |                 |                 |
-+-----------------+-----------------+-----------------+-----------------+
-| Pyrex           |                 | ✓               |                 |
-+-----------------+-----------------+-----------------+-----------------+
-| Python          | ✓               | ✓               | ✓               |
-+-----------------+-----------------+-----------------+-----------------+
-| Ruby            | ✓               | ✓               | ✓               |
-|                 |                 | ^[(1)](TracSynt |                 |
-|                 |                 | axColoring#a1){ |                 |
-|                 |                 | .wiki}^         |                 |
-+-----------------+-----------------+-----------------+-----------------+
-| Scheme          |                 | ✓               | ✓               |
-+-----------------+-----------------+-----------------+-----------------+
-| Shell           |                 | ✓               | ✓               |
-+-----------------+-----------------+-----------------+-----------------+
-| Smarty          |                 |                 | ✓               |
-+-----------------+-----------------+-----------------+-----------------+
-| SQL             | ✓               | ✓               | ✓               |
-+-----------------+-----------------+-----------------+-----------------+
-| Troff           |                 | ✓               | ✓               |
-+-----------------+-----------------+-----------------+-----------------+
-| TCL             |                 | ✓               |                 |
-+-----------------+-----------------+-----------------+-----------------+
-| Tex             |                 | ✓               | ✓               |
-+-----------------+-----------------+-----------------+-----------------+
-| Verilog         | ✓               | ✓               |                 |
-|                 | ^[(2)](TracSynt |                 |                 |
-|                 | axColoring#a2){ |                 |                 |
-|                 | .wiki}^         |                 |                 |
-+-----------------+-----------------+-----------------+-----------------+
-| VHDL            |                 | ✓               |                 |
-+-----------------+-----------------+-----------------+-----------------+
-| Visual Basic    |                 | ✓               | ✓               |
-+-----------------+-----------------+-----------------+-----------------+
-| VRML            |                 | ✓               |                 |
-+-----------------+-----------------+-----------------+-----------------+
-| XML             | ✓               |                 | ✓               |
-+-----------------+-----------------+-----------------+-----------------+
+\<tbody\>
 
-*[ (1) ]{#a1 .wikianchor} Not included in the Enscript distribution.
-Additional highlighting rules can be obtained for [[ ​ ]{.icon}
-Ruby](http://neugierig.org/software/ruby/){.ext-link} , [[ ​ ]{.icon}
-C\#](http://wiki.hasno.info/index.php/Csharp.st){.ext-link} , [[ ​
-]{.icon} Fortran
-90x/2003](http://wiki.hasno.info/index.php/F90.st){.ext-link}*
+SilverCity
 
-*[ (2) ]{#a2 .wikianchor} since Silvercity 0.9.7 released on 2006-11-23*
+Enscript
 
-*[ (3) ]{#a3 .wikianchor} By default `      .m     ` files are
-considered Objective-C files. In order to treat `      .m     ` files as
-MATLAB files, add \"text/matlab:m\" to the \"mime\_map\" setting in the
-[\[mimeviewer\] section of
-trac.ini](http://trac.sasview.org/wiki/TracIni#mimeviewer-section){.wiki}
-.*
+Pygments
 
-Extra Software {#ExtraSoftware}
---------------
+Ada
 
--   GNU Enscript --- [[ ​ ]{.icon}
-    http://directory.fsf.org/GNU/enscript.html](http://directory.fsf.org/GNU/enscript.html){.ext-link}
--   GNU Enscript for Windows --- [[ ​ ]{.icon}
-    http://gnuwin32.sourceforge.net/packages/enscript.htm](http://gnuwin32.sourceforge.net/packages/enscript.htm){.ext-link}
--   SilverCity --- [[ ​ ]{.icon}
-    http://silvercity.sf.net/](http://silvercity.sf.net/){.ext-link}
--   **Pygments --- [[ ​ ]{.icon}
-    http://pygments.org/](http://pygments.org/){.ext-link}**
+✓
 
-------------------------------------------------------------------------
+Asm
 
-See also: [WikiProcessors](WikiProcessors){.wiki} ,
-[WikiFormatting](WikiFormatting){.wiki} , [TracWiki](TracWiki){.wiki} ,
-[TracBrowser](TracBrowser){.wiki}
+✓
+
+Apache Conf
+
+✓
+
+ASP
+
+✓
+
+✓
+
+C
+
+✓
+
+✓
+
+✓
+
+C\#
+
+✓ \<sup\> [(1)](TracSyntaxColoring#a1) \</sup\>
+
+✓
+
+C++
+
+✓
+
+✓
+
+✓
+
+CMake
+
+?
+
+?
+
+✓
+
+Java
+
+✓ \<sup\> [(2)](TracSyntaxColoring#a2) \</sup\>
+
+✓
+
+✓
+
+Awk
+
+✓
+
+Boo
+
+✓
+
+CSS
+
+✓
+
+✓
+
+Python Doctests
+
+✓
+
+Diff
+
+✓
+
+✓
+
+Eiffel
+
+✓
+
+Elisp
+
+✓
+
+Fortran
+
+✓ \<sup\> [(1)](TracSyntaxColoring#a1) \</sup\>
+
+✓
+
+Haskell
+
+✓
+
+✓
+
+Genshi
+
+✓
+
+HTML
+
+✓
+
+✓
+
+✓
+
+IDL
+
+✓
+
+INI
+
+✓
+
+Javascript
+
+✓
+
+✓
+
+✓
+
+Lua
+
+✓
+
+m4
+
+✓
+
+Makefile
+
+✓
+
+✓
+
+Mako
+
+✓
+
+Matlab \<sup\> [(3)](TracSyntaxColoring#a3) \</sup\>
+
+✓
+
+✓
+
+Mygthy
+
+✓
+
+Objective-C
+
+✓
+
+✓
+
+OCaml
+
+✓
+
+Pascal
+
+✓
+
+✓
+
+Perl
+
+✓
+
+✓
+
+✓
+
+PHP
+
+✓
+
+✓
+
+PSP
+
+✓
+
+Pyrex
+
+✓
+
+Python
+
+✓
+
+✓
+
+✓
+
+Ruby
+
+✓
+
+✓ \<sup\> [(1)](TracSyntaxColoring#a1) \</sup\>
+
+✓
+
+Scheme
+
+✓
+
+✓
+
+Shell
+
+✓
+
+✓
+
+Smarty
+
+✓
+
+SQL
+
+✓
+
+✓
+
+✓
+
+Troff
+
+✓
+
+✓
+
+TCL
+
+✓
+
+Tex
+
+✓
+
+✓
+
+Verilog
+
+✓ \<sup\> [(2)](TracSyntaxColoring#a2) \</sup\>
+
+✓
+
+VHDL
+
+✓
+
+Visual Basic
+
+✓
+
+✓
+
+VRML
+
+✓
+
+XML
+
+✓
+
+✓
+
+\</tbody\>
+
+*\<span class=\"wikianchor\" id=\"a1\"\>(1)\</span\> Not included in the
+Enscript distribution. Additional highlighting rules can be obtained for
+[\<span
+class=\"icon\"\>​\</span\>Ruby](http://neugierig.org/software/ruby/) ,
+[\<span
+class=\"icon\"\>​\</span\>C\#](http://wiki.hasno.info/index.php/Csharp.st)
+, [\<span class=\"icon\"\>​\</span\>Fortran
+90x/2003](http://wiki.hasno.info/index.php/F90.st)*
+
+*\<span class=\"wikianchor\" id=\"a2\"\>(2)\</span\> since Silvercity
+0.9.7 released on 2006-11-23*
+
+*\<span class=\"wikianchor\" id=\"a3\"\>(3)\</span\> By default
+\<tt\>.m\</tt\> files are considered Objective-C files. In order to
+treat \<tt\>.m\</tt\> files as MATLAB files, add \"text/matlab:m\" to
+the \"mime\_map\" setting in the [\[mimeviewer\] section of
+trac.ini](http://trac.sasview.org/wiki/TracIni#mimeviewer-section) .*
+
+\<h2 id=\"ExtraSoftware\"\>Extra Software\</h2\>
+
+-   GNU Enscript --- [\<span
+    class=\"icon\"\>​\</span\>http://directory.fsf.org/GNU/enscript.html](http://directory.fsf.org/GNU/enscript.html)
+-   GNU Enscript for Windows --- [\<span
+    class=\"icon\"\>​\</span\>http://gnuwin32.sourceforge.net/packages/enscript.htm](http://gnuwin32.sourceforge.net/packages/enscript.htm)
+-   SilverCity --- [\<span
+    class=\"icon\"\>​\</span\>http://silvercity.sf.net/](http://silvercity.sf.net/)
+-   **Pygments --- [\<span
+    class=\"icon\"\>​\</span\>http://pygments.org/](http://pygments.org/)**
+
+\<hr /\>
+
+See also: [WikiProcessors](WikiProcessors) ,
+[WikiFormatting](WikiFormatting) , [TracWiki](TracWiki) ,
+[TracBrowser](TracBrowser)
+
+\</body\>\</html\>

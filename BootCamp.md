@@ -1,4 +1,4 @@
-### GOAL {#GOAL}
+\<html\>\<body\>\<h3 id=\"GOAL\"\>GOAL\</h3\>
 
 Lower entry barrier for new developers. Teach python basics, introduce
 to sasview code base, familiarize with github and other developers
@@ -6,11 +6,10 @@ tools, write up a simple plugin model. This training will be recommended
 before joining a code camp. Boot camps are supposed to be held regularly
 and both in Europe and US. The boot camp will most likely take two days.
 First day will be mostly introduction to python. Day 2 dedicated to
-specifically to [SasView?](SasView){.missing .wiki} . Experienced python
-programmers will skip Day 1. Target group: students, graduate students,
-postdocs.
+specifically to [SasView?](SasView) . Experienced python programmers
+will skip Day 1. Target group: students, graduate students, postdocs.
 
-### AGENDA (tentative) {#AGENDAtentative}
+\<h3 id=\"AGENDAtentative\"\>AGENDA (tentative)\</h3\>
 
 -   Day 1 (optional)
     -   Introduction to python (basics, jupyter notebook, math libraries
@@ -33,3 +32,5 @@ postdocs.
     -   SasView marketplace 15min
     -   Lunch
     -   Write your own model 4h
+
+\</body\>\</html\>

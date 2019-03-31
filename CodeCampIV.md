@@ -1,26 +1,25 @@
-SasView Code Camp-IV {#SasViewCodeCamp-IV}
-====================
+\<html\>\<body\>\<h1 id=\"SasViewCodeCamp-IV\"\>SasView Code
+Camp-IV\</h1\>
 
 *(Last edited: 05-Jan-2016)*
 
-Introduction {#Introduction}
-------------
+\<h2 id=\"Introduction\"\>Introduction\</h2\>
 
-The fourth [[ ​ ]{.icon} SasView](http://www.sasview.org/){.ext-link}
-Code Camp was held from March 15th to 22nd 2016, hosted by the [[ ​
-]{.icon} Reactor Institute
-Delft](http://www.tnw.tudelft.nl/en/cooperation/facilities/reactor-instituut-delft/){.ext-link}
-at [[ ​ ]{.icon} TU Delft](http://tudelft.nl){.ext-link} in The
+The fourth [\<span
+class=\"icon\"\>​\</span\>SasView](http://www.sasview.org/) Code Camp
+was held from March 15th to 22nd 2016, hosted by the [\<span
+class=\"icon\"\>​\</span\>Reactor Institute
+Delft](http://www.tnw.tudelft.nl/en/cooperation/facilities/reactor-instituut-delft/)
+at [\<span class=\"icon\"\>​\</span\>TU Delft](http://tudelft.nl) in The
 Netherlands.
 
 Local arrangements were made by Wim Bouwman with details on the
-[planning page](CodeCampIV_Planning){.wiki} .
+[planning page](CodeCampIV_Planning) .
 
-Initial Goals {#InitialGoals}
--------------
+\<h2 id=\"InitialGoals\"\>Initial Goals\</h2\>
 
-The primary goals of this code camp were those from the [[ ​ ]{.icon}
-roadmap](https://github.com/SasView/documents/blob/master/SasView%20Roadmap.md){.ext-link}
+The primary goals of this code camp were those from the [\<span
+class=\"icon\"\>​\</span\>roadmap](https://github.com/SasView/documents/blob/master/SasView%20Roadmap.md)
 , namely:
 
 -   Move models to new independent sasmodels package
@@ -83,42 +82,62 @@ focussed on the goal of delivering v4.0 of SasView, as per the roadmap.
 > documentation will be reviewed and the tutorial documentation will
 > begin to be redone.
 
-Participants {#Participants}
-------------
+\<h2 id=\"Participants\"\>Participants\</h2\>
 
-+-----------------------+-----------------------+-----------------------+
-| Paul Butler (NIST)    | Steve King (ISIS)     | Andrew Jackson (ESS)  |
-+-----------------------+-----------------------+-----------------------+
-| Jeff Krzywon (NIST)   | Richard Heenan (ISIS) | Torben Nielsen (ESS)  |
-+-----------------------+-----------------------+-----------------------+
-| Paul Kienzle (NIST)   | Wim Bouwman (DUT)     | Piotr Rozyczko (ESS)  |
-+-----------------------+-----------------------+-----------------------+
-| Adam Washington       | Jurrian Bakker (DUT)  | Wojciech Potrzebowski |
-| (Sheffield)           |                       | (ESS)                 |
-+-----------------------+-----------------------+-----------------------+
-| Miguel Gonzales (ILL) | Steven Parnell (DUT)  |                       |
-+-----------------------+-----------------------+-----------------------+
+\<tbody\>
 
-Progress and Outcomes {#ProgressandOutcomes}
----------------------
+Paul Butler (NIST)
+
+Steve King (ISIS)
+
+Andrew Jackson (ESS)
+
+Jeff Krzywon (NIST)
+
+Richard Heenan (ISIS)
+
+Torben Nielsen (ESS)
+
+Paul Kienzle (NIST)
+
+Wim Bouwman (DUT)
+
+Piotr Rozyczko (ESS)
+
+Adam Washington (Sheffield)
+
+Jurrian Bakker (DUT)
+
+Wojciech Potrzebowski (ESS)
+
+Miguel Gonzales (ILL)
+
+Steven Parnell (DUT)
+
+\</tbody\>
+
+\<h2 id=\"ProgressandOutcomes\"\>Progress and Outcomes\</h2\>
 
 This code camp brought together 14 developers working for 7 days on the
-[[ ​ ]{.icon} SasView](http://github.com/sasview/sasview){.ext-link} and
-[[ ​ ]{.icon} sasmodels](http://github.com/sasview/sasmodels){.ext-link}
+[\<span
+class=\"icon\"\>​\</span\>SasView](http://github.com/sasview/sasview)
+and [\<span
+class=\"icon\"\>​\</span\>sasmodels](http://github.com/sasview/sasmodels)
 code. Amongst the group were two new developers from ESS, Piotr Rozyczko
 and Wojciech Potrzebowski, and two new SESANS developers, Steven Parnell
 and Adam Washington.
 
 The camp began with updates from all the partner labs. ESS presented the
-planned work that will be done under the [[ ​ ]{.icon}
-SINE2020](http://sine2020.eu){.ext-link} EU funded project. The goals
-for SINE2020 are aligned with the SasView roadmap and focus on the
-separation of UI code from computational code, development of new UIs
-(CLI and GUI), and on optimisation of algorithms to enable real-time
-analysis during experiments. This funded effort will allow some tasks
-that had been foreseen for further along in the roadmap (new GUI work)
-to be brought forward. The advent of this new SasView targeted funding
-was welcomed as an exciting development in the evolution of the project.
+planned work that will be done under the [\<span
+class=\"icon\"\>​\</span\>SINE2020](http://sine2020.eu) EU funded
+project. The goals for SINE2020 are aligned with the SasView roadmap and
+focus on the separation of UI code from computational code, development
+of new UIs (CLI and GUI), and on optimisation of algorithms to enable
+real-time analysis during experiments. This funded effort will allow
+some tasks that had been foreseen for further along in the roadmap (new
+GUI work) to be brought forward. The advent of this new SasView targeted
+funding was welcomed as an exciting development in the evolution of the
+project.
 
 The focus of this code camp was getting the code base ready for a v4.0
 release where the primary focus is on delivering a simpler way for users
@@ -128,7 +147,7 @@ code to a point where it is available for users of the instruments in
 Delft and ISIS was another key goal.
 
 To achieve this, the development team was broken into [working
-groups](CodeCampIV_Planning_WorkingGroups){.wiki} focusing on:
+groups](CodeCampIV_Planning_WorkingGroups) focusing on:
 
 -   Implementation of SESANS fitting
 -   Development of the sasmodels package
@@ -156,26 +175,25 @@ all model calculations were now called from sasmodels. Some vestiges
 remain - in particular the easy sum/multi model framework is still from
 the old code - but this should be weeded out over the coming months.
 
-### Code Stats {#CodeStats}
+\<h3 id=\"CodeStats\"\>Code Stats\</h3\>
 
-Over the camp [ 30 ]{.query_count
-title="30 tickets for which changetime=2016-03-12..2016-03-25&status=closed&group=milestone&desc=1&max=0&order=id"}
+Over the camp \<span class=\"query\_count\" title=\"30 tickets for which
+changetime=2016-03-12..2016-03-25&status=closed&group=milestone&desc=1&max=0&order=id\"\>30\</span\>
 tickets related to the release 4.0 milestone were closed.
 
-Over the period of the camp, nine developers contributed to the [[ ​
-]{.icon} SasView code
-repository](http://github.com/sasview/sasview){.ext-link} . There were
-141 commits to all branches and master had 2,364 files changed with
-13,351 additions and 201,308 deletions.
+Over the period of the camp, nine developers contributed to the [\<span
+class=\"icon\"\>​\</span\>SasView code
+repository](http://github.com/sasview/sasview) . There were 141 commits
+to all branches and master had 2,364 files changed with 13,351 additions
+and 201,308 deletions.
 
-There were contributions from 11 developers to the [[ ​ ]{.icon}
-sasmodels code
-repository](http://github.com/sasview/sasmodels){.ext-link} . There were
-244 commits to all branches and master had 201 commits, with 301 files
+There were contributions from 11 developers to the [\<span
+class=\"icon\"\>​\</span\>sasmodels code
+repository](http://github.com/sasview/sasmodels) . There were 244
+commits to all branches and master had 201 commits, with 301 files
 changed and 11,538 additions and 7,489 deletions.
 
-Next Steps {#NextSteps}
-----------
+\<h2 id=\"NextSteps\"\>Next Steps\</h2\>
 
 We expect to produce an alpha release of 4.0 relatively soon to allow
 user testing of the new build using sasmodels. This will contain simple
@@ -190,333 +208,341 @@ The ESS developers will be following the SINE2020 project plan, with the
 next step being a redesign of the SasView-sascalc API as a first step to
 full separation of UI and calculation codes.
 
-Photos {#Photos}
-------
+\<h2 id=\"Photos\"\>Photos\</h2\>
 
-[[ ​ ]{.icon} All photos from the code camp on
-Flickr](https://www.flickr.com/gp/andrewjjackson/ZL874e){.ext-link}
+[\<span class=\"icon\"\>​\</span\>All photos from the code camp on
+Flickr](https://www.flickr.com/gp/andrewjjackson/ZL874e)
 
-[![](https://farm2.staticflickr.com/1570/25886176391_4fdc8fc3d6_n.jpg "https://farm2.staticflickr.com/1570/25886176391_4fdc8fc3d6_n.jpg")](https://farm2.staticflickr.com/1570/25886176391_4fdc8fc3d6_n.jpg)
-[![](https://farm2.staticflickr.com/1683/25348441694_9f093a9ecc_n.jpg "https://farm2.staticflickr.com/1683/25348441694_9f093a9ecc_n.jpg")](https://farm2.staticflickr.com/1683/25348441694_9f093a9ecc_n.jpg)
-[![](https://farm2.staticflickr.com/1694/25680359950_9e12bfe165_n.jpg "https://farm2.staticflickr.com/1694/25680359950_9e12bfe165_n.jpg")](https://farm2.staticflickr.com/1694/25680359950_9e12bfe165_n.jpg)
+[\<img
+src=\"https://farm2.staticflickr.com/1570/25886176391\_4fdc8fc3d6\_n.jpg\"
+alt=\"https://farm2.staticflickr.com/1570/25886176391\_4fdc8fc3d6\_n.jpg\"
+title=\"https://farm2.staticflickr.com/1570/25886176391\_4fdc8fc3d6\_n.jpg\"
+/\>](https://farm2.staticflickr.com/1570/25886176391_4fdc8fc3d6_n.jpg)
+[\<img
+src=\"https://farm2.staticflickr.com/1683/25348441694\_9f093a9ecc\_n.jpg\"
+alt=\"https://farm2.staticflickr.com/1683/25348441694\_9f093a9ecc\_n.jpg\"
+title=\"https://farm2.staticflickr.com/1683/25348441694\_9f093a9ecc\_n.jpg\"
+/\>](https://farm2.staticflickr.com/1683/25348441694_9f093a9ecc_n.jpg)
+[\<img
+src=\"https://farm2.staticflickr.com/1694/25680359950\_9e12bfe165\_n.jpg\"
+alt=\"https://farm2.staticflickr.com/1694/25680359950\_9e12bfe165\_n.jpg\"
+title=\"https://farm2.staticflickr.com/1694/25680359950\_9e12bfe165\_n.jpg\"
+/\>](https://farm2.staticflickr.com/1694/25680359950_9e12bfe165_n.jpg)
 
-Ticket Summary {#TicketSummary}
---------------
+\<h2 id=\"TicketSummary\"\>Ticket Summary\</h2\> \<h3
+id=\"Milestone4.0TicketsClosed\"\>Milestone 4.0 Tickets Closed\</h3\>
 
-### Milestone 4.0 Tickets Closed {#Milestone4.0TicketsClosed}
+\<div xmlns=\"http://www.w3.org/1999/xhtml\"\> \<h2
+class=\"report-result\"\>Milestone: SasView 4.0.0 \<span
+class=\"numrows\"\>(30 matches)\</span\>\</h2\> \<thead\> \</thead\>
+\<tbody\> \</tbody\>
 
-::: {xmlns="http://www.w3.org/1999/xhtml"}
-Milestone: SasView 4.0.0 [ (30 matches) ]{.numrows} {#milestone-sasview-4.0.0-30-matches .report-result}
----------------------------------------------------
+\<tbody\>
 
-+-------------+-------------+-------------+-------------+-------------+
-| [Ticket](ht | [Resolution | [Summary](h | [Owner](htt | [Reporter]( |
-| tp://trac.s | ](http://tr | ttp://trac. | p://trac.sa | http://trac |
-| asview.org/ | ac.sasview. | sasview.org | sview.org/q | .sasview.or |
-| query?statu | org/query?s | /query?stat | uery?status | g/query?sta |
-| s=closed&ch | tatus=close | us=closed&c | =closed&cha | tus=closed& |
-| angetime=20 | d&changetim | hangetime=2 | ngetime=201 | changetime= |
-| 16-03-12..2 | e=2016-03-1 | 016-03-12.. | 6-03-12..20 | 2016-03-12. |
-| 016-03-25&g | 2..2016-03- | 2016-03-25& | 16-03-25&gr | .2016-03-25 |
-| roup=milest | 25&group=mi | group=miles | oup=milesto | &group=mile |
-| one&max=0&c | lestone&max | tone&max=0& | ne&max=0&co | stone&max=0 |
-| ol=id&col=r | =0&col=id&c | col=id&col= | l=id&col=re | &col=id&col |
-| esolution&c | ol=resoluti | resolution& | solution&co | =resolution |
-| ol=summary& | on&col=summ | col=summary | l=summary&c | &col=summar |
-| col=owner&c | ary&col=own | &col=owner& | ol=owner&co | y&col=owner |
-| ol=reporter | er&col=repo | col=reporte | l=reporter& | &col=report |
-| &order=id " | rter&order= | r&order=sum | order=owner | er&order=re |
-| Sort by Tic | resolution  | mary "Sort  |  "Sort by O | porter "Sor |
-| ket (ascend | "Sort by Re | by Summary  | wner (ascen | t by Report |
-| ing)")      | solution (a | (ascending) | ding)")     | er (ascendi |
-|             | scending)") | ")          |             | ng)")       |
-+=============+=============+=============+=============+=============+
-| [\#556](/ti | fixed       | [4.0        |             | smk78       |
-| cket/556 "V |             | Windows     |             |             |
-| iew ticket" |             | local build |             |             |
-| ){.closed}  |             | is          |             |             |
-|             |             | broken](/ti |             |             |
-|             |             | cket/556 "V |             |             |
-|             |             | iew ticket" |             |             |
-|             |             | )           |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#547](/ti | fixed       | [Selecting  |             | smk78       |
-| cket/547 "V |             | an S(Q)     |             |             |
-| iew ticket" |             | causes      |             |             |
-| ){.closed}  |             | SasView     |             |             |
-|             |             | 4.0-alpha   |             |             |
-|             |             | to          |             |             |
-|             |             | hang](/tick |             |             |
-|             |             | et/547 "Vie |             |             |
-|             |             | w ticket")  |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#545](/ti | fixed       | [Integrated | smk78       | smk78       |
-| cket/545 "V |             | documentati |             |             |
-| iew ticket" |             | on          |             |             |
-| ){.closed}  |             | tocs need   |             |             |
-|             |             | manual      |             |             |
-|             |             | updating    |             |             |
-|             |             | when new    |             |             |
-|             |             | models are  |             |             |
-|             |             | added](/tic |             |             |
-|             |             | ket/545 "Vi |             |             |
-|             |             | ew ticket") |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#544](/ti | fixed       | [control    |             | ajj         |
-| cket/544 "V |             | order in    |             |             |
-| iew ticket" |             | which fit   |             |             |
-| ){.closed}  |             | parameters  |             |             |
-|             |             | appear in   |             |             |
-|             |             | gui for     |             |             |
-|             |             | user        |             |             |
-|             |             | supplied    |             |             |
-|             |             | models](/ti |             |             |
-|             |             | cket/544 "V |             |             |
-|             |             | iew ticket" |             |             |
-|             |             | )           |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#538](/ti | fixed       | [Need to    | krzywon     | butler      |
-| cket/538 "V |             | clean out   |             |             |
-| iew ticket" |             | old         |             |             |
-| ){.closed}  |             | sasmodels   |             |             |
-|             |             | infrastruct |             |             |
-|             |             | ure         |             |             |
-|             |             | from        |             |             |
-|             |             | SasView](/t |             |             |
-|             |             | icket/538 " |             |             |
-|             |             | View ticket |             |             |
-|             |             | ")          |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#533](/ti | fixed       | [Make       |             | ajj         |
-| cket/533 "V |             | polydispers |             |             |
-| iew ticket" |             | y           |             |             |
-| ){.closed}  |             | work in     |             |             |
-|             |             | sasview     |             |             |
-|             |             | with        |             |             |
-|             |             | sasmodels]( |             |             |
-|             |             | /ticket/533 |             |             |
-|             |             |  "View tick |             |             |
-|             |             | et")        |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#532](/ti | fixed       | [Handling   | gonzalezm   | ajj         |
-| cket/532 "V |             | of custom   |             |             |
-| iew ticket" |             | models via  |             |             |
-| ){.closed}  |             | sasmodels]( |             |             |
-|             |             | /ticket/532 |             |             |
-|             |             |  "View tick |             |             |
-|             |             | et")        |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#531](/ti | invalid     | [What\'s    |             | piotr       |
-| cket/531 "V |             | going on    |             |             |
-| iew ticket" |             | with fit    |             |             |
-| ){.closed}  |             | threads?](/ |             |             |
-|             |             | ticket/531  |             |             |
-|             |             | "View ticke |             |             |
-|             |             | t")         |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#515](/ti | fixed       | [SasView    |             | butler      |
-| cket/515 "V |             | Menu bar    |             |             |
-| iew ticket" |             | clarity](/t |             |             |
-| ){.closed}  |             | icket/515 " |             |             |
-|             |             | View ticket |             |             |
-|             |             | ")          |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#511](/ti | fixed       | [Restructur |             | butler      |
-| cket/511 "V |             | e           |             |             |
-| iew ticket" |             | Document    |             |             |
-| ){.closed}  |             | tree in     |             |             |
-|             |             | User        |             |             |
-|             |             | Documentati |             |             |
-|             |             | on](/ticket |             |             |
-|             |             | /511 "View  |             |             |
-|             |             | ticket")    |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#509](/ti | fixed       | [Replace    | wojciech    | wojciech    |
-| cket/509 "V |             | J1.c with   |             |             |
-| iew ticket" |             | cephes      |             |             |
-| ){.closed}  |             | implementat |             |             |
-|             |             | ion](/ticke |             |             |
-|             |             | t/509 "View |             |             |
-|             |             |  ticket")   |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#506](/ti | fixed       | [Fix        | ajj         | butler      |
-| cket/506 "V |             | loading of  |             |             |
-| iew ticket" |             | models in   |             |             |
-| ){.closed}  |             | models.py   |             |             |
-|             |             | and         |             |             |
-|             |             | autodiscove |             |             |
-|             |             | ry](/ticket |             |             |
-|             |             | /506 "View  |             |             |
-|             |             | ticket")    |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#505](/ti | fixed       | [List       |             | butler      |
-| cket/505 "V |             | modules     |             |             |
-| iew ticket" |             | needing     |             |             |
-| ){.closed}  |             | changing to |             |             |
-|             |             | accommodate |             |             |
-|             |             | sasmodels   |             |             |
-|             |             | new         |             |             |
-|             |             | structure]( |             |             |
-|             |             | /ticket/505 |             |             |
-|             |             |  "View tick |             |             |
-|             |             | et")        |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#498](/ti | fixed       | [\$HOME/.ma | ajj         | pkienzle    |
-| cket/498 "V |             | tplotlib    |             |             |
-| iew ticket" |             | conflicts]( |             |             |
-| ){.closed}  |             | /ticket/498 |             |             |
-|             |             |  "View tick |             |             |
-|             |             | et")        |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#484](/ti | fixed       | [lamellarPC | richardh    | pkienzle    |
-| cket/484 "V |             | is          |             |             |
-| iew ticket" |             | precision   |             |             |
-| ){.closed}  |             | limited](/t |             |             |
-|             |             | icket/484 " |             |             |
-|             |             | View ticket |             |             |
-|             |             | ")          |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#476](/ti | fixed       | [autogenera |             | pkienzle    |
-| cket/476 "V |             | te          |             |             |
-| iew ticket" |             | theory      |             |             |
-| ){.closed}  |             | curves for  |             |             |
-|             |             | sasmodels   |             |             |
-|             |             | documentati |             |             |
-|             |             | on](/ticket |             |             |
-|             |             | /476 "View  |             |             |
-|             |             | ticket")    |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#471](/ti | fixed       | [Remove     | butler      | butler      |
-| cket/471 "V |             | welcome     |             |             |
-| iew ticket" |             | menu item   |             |             |
-| ){.closed}  |             | from help   |             |             |
-|             |             | menu](/tick |             |             |
-|             |             | et/471 "Vie |             |             |
-|             |             | w ticket")  |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#456](/ti | fixed       | [Provide    |             | smk78       |
-| cket/456 "V |             | DREAM       |             |             |
-| iew ticket" |             | Results     |             |             |
-| ){.closed}  |             | Panel with  |             |             |
-|             |             | something   |             |             |
-|             |             | to identify |             |             |
-|             |             | data and    |             |             |
-|             |             | age of      |             |             |
-|             |             | results     |             |             |
-|             |             | shown](/tic |             |             |
-|             |             | ket/456 "Vi |             |             |
-|             |             | ew ticket") |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#439](/ti | fixed       | [Hayter     | richardh    | butler      |
-| cket/439 "V |             | Penfold MSA |             |             |
-| iew ticket" |             | code needs  |             |             |
-| ){.closed}  |             | checking](/ |             |             |
-|             |             | ticket/439  |             |             |
-|             |             | "View ticke |             |             |
-|             |             | t")         |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#434](/ti | fixed       | [Display    |             | smk78       |
-| cket/434 "V |             | which Fit   |             |             |
-| iew ticket" |             | Option      |             |             |
-| ){.closed}  |             | (optimizer) |             |             |
-|             |             | is in use   |             |             |
-|             |             | on the      |             |             |
-|             |             | FitPage](/t |             |             |
-|             |             | icket/434 " |             |             |
-|             |             | View ticket |             |             |
-|             |             | ")          |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#411](/ti | fixed       | [No stop    | piotr       | pkienzle    |
-| cket/411 "V |             | button on   |             |             |
-| iew ticket" |             | simultaneou |             |             |
-| ){.closed}  |             | s           |             |             |
-|             |             | fit](/ticke |             |             |
-|             |             | t/411 "View |             |             |
-|             |             |  ticket")   |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#410](/ti | fixed       | [error with | ajj         | butler      |
-| cket/410 "V |             | raspberry   |             |             |
-| iew ticket" |             | model](/tic |             |             |
-| ){.closed}  |             | ket/410 "Vi |             |             |
-|             |             | ew ticket") |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#377](/ti | fixed       | [HayterMSAs | pkienzle    | richardh    |
-| cket/377 "V |             | q           |             |             |
-| iew ticket" |             | erratic     |             |             |
-| ){.closed}  |             | results at  |             |             |
-|             |             | very small  |             |             |
-|             |             | Q and needs |             |             |
-|             |             | test on     |             |             |
-|             |             | Mac](/ticke |             |             |
-|             |             | t/377 "View |             |             |
-|             |             |  ticket")   |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#364](/ti | fixed       | [Possible   | smk78       | gonzalezm   |
-| cket/364 "V |             | inconsisten |             |             |
-| iew ticket" |             | cy          |             |             |
-| ){.closed}  |             | in          |             |             |
-|             |             | Poly\_Gauss |             |             |
-|             |             | Coil        |             |             |
-|             |             | model](/tic |             |             |
-|             |             | ket/364 "Vi |             |             |
-|             |             | ew ticket") |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#361](/ti | fixed       | [Check all  | richardh    | ajj         |
-| cket/361 "V |             | models for  |             |             |
-| iew ticket" |             | order of    |             |             |
-| ){.closed}  |             | parameters  |             |             |
-|             |             | being       |             |             |
-|             |             | passed](/ti |             |             |
-|             |             | cket/361 "V |             |             |
-|             |             | iew ticket" |             |             |
-|             |             | )           |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#348](/ti | fixed       | [control    | richardh    | richardh    |
-| cket/348 "V |             | order in    |             |             |
-| iew ticket" |             | which fit   |             |             |
-| ){.closed}  |             | parameters  |             |             |
-|             |             | appear in   |             |             |
-|             |             | gui](/ticke |             |             |
-|             |             | t/348 "View |             |             |
-|             |             |  ticket")   |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#347](/ti | fixed       | [lamellarFF | richardh    | richardh    |
-| cket/347 "V |             | HG          |             |             |
-| iew ticket" |             | investigate |             |             |
-| ){.closed}  |             | polydisp    |             |             |
-|             |             | integration |             |             |
-|             |             | ](/ticket/3 |             |             |
-|             |             | 47 "View ti |             |             |
-|             |             | cket")      |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#319](/ti | fixed       | [sasmodels  |             | ajj         |
-| cket/319 "V |             | unit        |             |             |
-| iew ticket" |             | testing](/t |             |             |
-| ){.closed}  |             | icket/319 " |             |             |
-|             |             | View ticket |             |             |
-|             |             | ")          |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#318](/ti | fixed       | [Integratio | smk78       | ajj         |
-| cket/318 "V |             | n           |             |             |
-| iew ticket" |             | of          |             |             |
-| ){.closed}  |             | sasmodels   |             |             |
-|             |             | documentati |             |             |
-|             |             | on          |             |             |
-|             |             | with        |             |             |
-|             |             | SasView](/t |             |             |
-|             |             | icket/318 " |             |             |
-|             |             | View ticket |             |             |
-|             |             | ")          |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-| [\#270](/ti | wontfix     | [Verify     |             | smk78       |
-| cket/270 "V |             | that BUMPS  |             |             |
-| iew ticket" |             | is          |             |             |
-| ){.closed}  |             | computing   |             |             |
-|             |             | reduced     |             |             |
-|             |             | chisq       |             |             |
-|             |             | correctly]( |             |             |
-|             |             | /ticket/270 |             |             |
-|             |             |  "View tick |             |             |
-|             |             | et")        |             |             |
-+-------------+-------------+-------------+-------------+-------------+
-:::
+[Ticket](http://trac.sasview.org/query?status=closed&changetime=2016-03-12..2016-03-25&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
+
+[Resolution](http://trac.sasview.org/query?status=closed&changetime=2016-03-12..2016-03-25&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=resolution "Sort by Resolution (ascending)")
+
+[Summary](http://trac.sasview.org/query?status=closed&changetime=2016-03-12..2016-03-25&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=summary "Sort by Summary (ascending)")
+
+[Owner](http://trac.sasview.org/query?status=closed&changetime=2016-03-12..2016-03-25&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=owner "Sort by Owner (ascending)")
+
+[Reporter](http://trac.sasview.org/query?status=closed&changetime=2016-03-12..2016-03-25&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
+
+[\#556](/ticket/556 "View ticket")
+
+fixed
+
+[4.0 Windows local build is broken](/ticket/556 "View ticket")
+
+smk78
+
+[\#547](/ticket/547 "View ticket")
+
+fixed
+
+[Selecting an S(Q) causes SasView 4.0-alpha to
+hang](/ticket/547 "View ticket")
+
+smk78
+
+[\#545](/ticket/545 "View ticket")
+
+fixed
+
+[Integrated documentation tocs need manual updating when new models are
+added](/ticket/545 "View ticket")
+
+smk78
+
+smk78
+
+[\#544](/ticket/544 "View ticket")
+
+fixed
+
+[control order in which fit parameters appear in gui for user supplied
+models](/ticket/544 "View ticket")
+
+ajj
+
+[\#538](/ticket/538 "View ticket")
+
+fixed
+
+[Need to clean out old sasmodels infrastructure from
+SasView](/ticket/538 "View ticket")
+
+krzywon
+
+butler
+
+[\#533](/ticket/533 "View ticket")
+
+fixed
+
+[Make polydispersy work in sasview with
+sasmodels](/ticket/533 "View ticket")
+
+ajj
+
+[\#532](/ticket/532 "View ticket")
+
+fixed
+
+[Handling of custom models via sasmodels](/ticket/532 "View ticket")
+
+gonzalezm
+
+ajj
+
+[\#531](/ticket/531 "View ticket")
+
+invalid
+
+[What\'s going on with fit threads?](/ticket/531 "View ticket")
+
+piotr
+
+[\#515](/ticket/515 "View ticket")
+
+fixed
+
+[SasView Menu bar clarity](/ticket/515 "View ticket")
+
+butler
+
+[\#511](/ticket/511 "View ticket")
+
+fixed
+
+[Restructure Document tree in User
+Documentation](/ticket/511 "View ticket")
+
+butler
+
+[\#509](/ticket/509 "View ticket")
+
+fixed
+
+[Replace J1.c with cephes implementation](/ticket/509 "View ticket")
+
+wojciech
+
+wojciech
+
+[\#506](/ticket/506 "View ticket")
+
+fixed
+
+[Fix loading of models in models.py and
+autodiscovery](/ticket/506 "View ticket")
+
+ajj
+
+butler
+
+[\#505](/ticket/505 "View ticket")
+
+fixed
+
+[List modules needing changing to accommodate sasmodels new
+structure](/ticket/505 "View ticket")
+
+butler
+
+[\#498](/ticket/498 "View ticket")
+
+fixed
+
+[\$HOME/.matplotlib conflicts](/ticket/498 "View ticket")
+
+ajj
+
+pkienzle
+
+[\#484](/ticket/484 "View ticket")
+
+fixed
+
+[lamellarPC is precision limited](/ticket/484 "View ticket")
+
+richardh
+
+pkienzle
+
+[\#476](/ticket/476 "View ticket")
+
+fixed
+
+[autogenerate theory curves for sasmodels
+documentation](/ticket/476 "View ticket")
+
+pkienzle
+
+[\#471](/ticket/471 "View ticket")
+
+fixed
+
+[Remove welcome menu item from help menu](/ticket/471 "View ticket")
+
+butler
+
+butler
+
+[\#456](/ticket/456 "View ticket")
+
+fixed
+
+[Provide DREAM Results Panel with something to identify data and age of
+results shown](/ticket/456 "View ticket")
+
+smk78
+
+[\#439](/ticket/439 "View ticket")
+
+fixed
+
+[Hayter Penfold MSA code needs checking](/ticket/439 "View ticket")
+
+richardh
+
+butler
+
+[\#434](/ticket/434 "View ticket")
+
+fixed
+
+[Display which Fit Option (optimizer) is in use on the
+FitPage](/ticket/434 "View ticket")
+
+smk78
+
+[\#411](/ticket/411 "View ticket")
+
+fixed
+
+[No stop button on simultaneous fit](/ticket/411 "View ticket")
+
+piotr
+
+pkienzle
+
+[\#410](/ticket/410 "View ticket")
+
+fixed
+
+[error with raspberry model](/ticket/410 "View ticket")
+
+ajj
+
+butler
+
+[\#377](/ticket/377 "View ticket")
+
+fixed
+
+[HayterMSAsq erratic results at very small Q and needs test on
+Mac](/ticket/377 "View ticket")
+
+pkienzle
+
+richardh
+
+[\#364](/ticket/364 "View ticket")
+
+fixed
+
+[Possible inconsistency in Poly\_GaussCoil
+model](/ticket/364 "View ticket")
+
+smk78
+
+gonzalezm
+
+[\#361](/ticket/361 "View ticket")
+
+fixed
+
+[Check all models for order of parameters being
+passed](/ticket/361 "View ticket")
+
+richardh
+
+ajj
+
+[\#348](/ticket/348 "View ticket")
+
+fixed
+
+[control order in which fit parameters appear in
+gui](/ticket/348 "View ticket")
+
+richardh
+
+richardh
+
+[\#347](/ticket/347 "View ticket")
+
+fixed
+
+[lamellarFFHG investigate polydisp
+integration](/ticket/347 "View ticket")
+
+richardh
+
+richardh
+
+[\#319](/ticket/319 "View ticket")
+
+fixed
+
+[sasmodels unit testing](/ticket/319 "View ticket")
+
+ajj
+
+[\#318](/ticket/318 "View ticket")
+
+fixed
+
+[Integration of sasmodels documentation with
+SasView](/ticket/318 "View ticket")
+
+smk78
+
+ajj
+
+[\#270](/ticket/270 "View ticket")
+
+wontfix
+
+[Verify that BUMPS is computing reduced chisq
+correctly](/ticket/270 "View ticket")
+
+smk78
+
+\</tbody\>
+
+\</div\>
+
+\</body\>\</html\>

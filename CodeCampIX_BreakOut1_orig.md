@@ -1,5 +1,5 @@
-Sasmodels Enhancement Discussion {#SasmodelsEnhancementDiscussion}
---------------------------------
+Sasmodels Enhancement Discussion Agenda {#SasmodelsEnhancementDiscussionAgenda}
+---------------------------------------
 
 -   From Roadmap
     -   reparametrization of models -
@@ -54,13 +54,16 @@ Minutes {#Minutes}
 -   How do we do this?
     -   Can we make a good interface for the user to do parameter
         mapping
-    -   Wojciech - the optimiser might have problems with that.
-    -   Non-fittable parameters
-        -   Involved with a constraint
-        -   Calculated outputs
-        -   See SLD profiles, see 3D shape
-    -   Narayan: Make sure that it is clear that constrained parameters
-        are visible and clear that they are constrained.
+        -   Wojciech - the optimiser might have problems with that if we
+            are not careful.
+    -   RKH: Would need non-fittable (static) parameters
+        -   PDB: this is also been needed with constraints
+        -   AJJ: Also been needed in calculated outputs
+        -   \"There is a ticket for that\"
+        -   Also other static output plots (see SLD profiles, see 3D
+            shape) would be nice .. though off-topic here.
+    -   Narayan: Make sure that all constrained parameters (fitable or
+        not) are visible and that it is clear that they are constrained.
     -   PDB: Actually should be easy to provide an on the fly
         reparameterization: Use a GUI tool like the Add Model Editor to
         provide parameters, any constraints and their relationship to
@@ -68,8 +71,8 @@ Minutes {#Minutes}
         model file: adding the conversion math at the beginning of the
         function. Essentially the infrastructure and a first order proof
         of concept already.
-    -   Start with a simple test, then maybe talk to Paul Kienzle
-    -   Think about GUI
+
+AGREED - Start with a simple test, then maybe talk to Paul Kienzle
 
 ### Include more complex structure factors {#Includemorecomplexstructurefactors}
 
@@ -77,77 +80,82 @@ Minutes {#Minutes}
     -   We don't have complex amplitudes
         -   Use case : Janus particles - but can cheat it with end
             capped cylinder
--   Beta
--   Locally monodisperse
--   More ways of dealing with structure factors \*pyPRISM - will be
-    implemented in
-    [SasView?](http://trac.sasview.org/wiki/CodeCampIX/SasView){.missing
-    .wiki} by Tyler Martin
--   Discussion of
-    [SasFit?](http://trac.sasview.org/wiki/CodeCampIX/SasFit){.missing
-    .wiki} /
-    [SasView?](http://trac.sasview.org/wiki/CodeCampIX/SasView){.missing
-    .wiki}
--   Models
--   OZ Solver
--   More ways of dealing with polydispersity
--   Orientation dependent Structure factors that depend on form factor
-    (amplitude)
-
-Write analytical ones Yun - only good for hard sphere and spherical
-particles Yun - Continuous distributions in OZ framework is hard Yun -
-should go for numerical solutions for more complex interaction
-potentials Yun - for e.g. mixture of latex and gold, need cross terms,
-so need complex amplitudes
-
+-   Discussion of SasFit / SasView
+    -   More ways of dealing with structure factors
+        -   Orientationally dependent structure factors
+            -   e.g. Beta - Now in SasView
+        -   Structure factors that depend on form factor (amplitude)
+        -   More ways of dealing with polydispersity
+            -   Beta - Now in SasView
+            -   Locally monodisperse
+    -   Other Models
+    -   OZ Solver
+-   pyPRISM - will be implemented in SasView by Tyler Martin
+-   Probably for most cases nee to just write analytical ones
+    -   Yun - Most cases will only be good for hard sphere and spherical
+        particles
+    -   Yun - Continuous distributions in OZ framework is hard
+    -   Yun - should go for numerical solutions for more complex
+        interaction potentials
+    -   Yun - for e.g. mixture of latex and gold, need cross terms, so
+        need complex amplitudes
 -   Sylvain - Finish decoupling approximation first? For spherical.
 
-ALL - AGREED last point
+AGREED - Finish decoupling and Prism before talking more. This then
+becomes lower priority, since what is left is both quite complicated and
+not easy to be general (i.e. each solution will work for a very small
+number of cases).
 
 ### Include material from Scatter {#IncludematerialfromScatter}
 
-Andrew has had student working on it. Difficult. Needs hypergeometric
-functions. MLZ have been working on it too - a few simple models. They
-have some proof of concept in Born Again Need to work out API to work
-with
-[SasView?](http://trac.sasview.org/wiki/CodeCampIX/SasView){.missing
-.wiki} Plan for this ... Aim for next Code Camp to have
-[BornAgain?](http://trac.sasview.org/wiki/CodeCampIX/BornAgain){.missing
-.wiki} team integrate their code. Check
-[SasFit?](http://trac.sasview.org/wiki/CodeCampIX/SasFit){.missing
-.wiki} - Joachim may have implemented already.
+-   Andrew has had student working on this. It is quite difficult. Key
+    is the use of hypergeometric functions. This might also be good for
+    integration speeds in general (see below).
+-   MLZ have been working on it too for a few simple models.
+    -   They have some proof of concept in Born Again
+    -   Need to work out API to work with
+        [SasView?](http://trac.sasview.org/wiki/CodeCampIX/SasView){.missing
+        .wiki}
+    -   Plan for this ... \*Aim for next Code Camp to have
+        [BornAgain?](http://trac.sasview.org/wiki/CodeCampIX/BornAgain){.missing
+        .wiki} team integrate their code. \*Check SasFit - Joachim may
+        have implemented already.
 
 ### 1D oriented data ... {#a1Dorienteddata}
 
-How to fit a slice from a 2D dataset Do we do it? How? Make special 1D
-models? Or cut 2D models? Speed ... ? Need to look at the speed ...=
-User interface ... ? How to show the slicer options to the user? Narayan
-/ Sylvain to find some example data. Maybe start with simulation and
-treat as real data to test process AJJ to make some simulated data and
-share with everyone.
+-   How to fit a slice from a 2D data sets (oriented objects, magnetic
+    scattering, etc.)
+-   Should we do it?
+    -   If we are going to provide live access to fast computers
+    -   If not too hard maybe do anyway .. a number of users with good
+        cases
+-   How would we do it?
+    -   Make special 1D models?
+    -   Or cut 2D models?
+-   Speed ... ?
+    -   Need to look at the speed ...=
+-   User interface ... ?
+    -   How to show the slicer options to the user?
+-   Narayan / Sylvain to find some example data.
+    -   Maybe start with simulation and treat as real data to test
+        process
+-   AJJ to make some simulated data and share with everyone.
 
 ### Project to do benchmarking of optimisers {#Projecttodobenchmarkingofoptimisers}
 
 -   Wojciech : Idea is that there is a summer student at ISIS working
     with Anders
-
-Mantid have been testing their optimisers seeing how they perform on
-different classes of problems. Want to do something similar for
-[SasView?](http://trac.sasview.org/wiki/CodeCampIX/SasView){.missing
-.wiki}
-
--   Test
-    [SasView?](http://trac.sasview.org/wiki/CodeCampIX/SasView){.missing
-    .wiki} optimisers against their defined problems
--   Identify classes of problems that would be representative for the
-    SANS community
-
-<!-- -->
-
--   AJJ - need to know the answer?
--   AJJ - how is SANS mathematically different from other test cases?
--   RKH - What about things where we have models that have multiple
-    possible simulations?
+    -   Mantid have been testing their optimisers seeing how they
+        perform on different classes of problems. \*Want to do something
+        similar for SasView
+        -   Test SasView optimisers against their defined problems
+        -   Identify classes of problems that would be representative
+            for the SANS community
+    -   AJJ - need to know the answer?
+    -   AJJ - how is SANS mathematically different from other test
+        cases?
+    -   RKH - What about things where we have models that have multiple
+        possible simulations?
 
 ### Computation speed and integration options and approaches {#Computationspeedandintegrationoptionsandapproaches}
 

@@ -1,5 +1,5 @@
-Accessibility Support in Trac {#AccessibilitySupportinTrac}
-=============================
+\<html\>\<body\>\<h1 id=\"AccessibilitySupportinTrac\"\>Accessibility
+Support in Trac\</h1\>
 
 Not every user has a graphic environment with a mouse or other pointing
 device. Some users rely on keyboard, alternative keyboard or voice input
@@ -13,26 +13,27 @@ preferences panel.
 Trac supports accessibility keys for the most common operations.
 
 -   on Linux platforms, press any of the keys listed below in
-    combination with the `      <Alt>     ` key
--   on a Mac, use the `      <ctrl>     ` key instead
--   on Windows, you need to hit `      <Shift> + <Alt> + <Key>     ` .
-    This works for most browsers (Firefox, Chrome, Safari and Internet
-    Explorer)
+    combination with the \<tt\>\<Alt\>\</tt\> key
+-   on a Mac, use the \<tt\>\<ctrl\>\</tt\> key instead
+-   on Windows, you need to hit \<tt\>\<Shift\> + \<Alt\> +
+    \<Key\>\</tt\>. This works for most browsers (Firefox, Chrome,
+    Safari and Internet Explorer)
 
-Global Access Keys {#GlobalAccessKeys}
-------------------
+\<h2 id=\"GlobalAccessKeys\"\>Global Access Keys\</h2\>
 
--   `      1     ` - [WikiStart](WikiStart){.wiki}
--   `      2     ` - [Timeline](TracTimeline){.wiki}
--   `      3     ` - [Roadmap](TracRoadmap){.wiki}
--   `      4     ` - [Search](TracSearch){.wiki}
--   `      6     ` - [Trac Guide / Documentation](TracGuide){.wiki}
--   `      7     ` - [New Ticket](TracTickets){.wiki}
--   `      9     ` - [About Trac](http://trac.sasview.org/about)
--   `      0     ` - This page
--   `      e     ` - Edit this page
--   `      f     ` - Search
+-   \<tt\>1\</tt\> - [WikiStart](WikiStart)
+-   \<tt\>2\</tt\> - [Timeline](TracTimeline)
+-   \<tt\>3\</tt\> - [Roadmap](TracRoadmap)
+-   \<tt\>4\</tt\> - [Search](TracSearch)
+-   \<tt\>6\</tt\> - [Trac Guide / Documentation](TracGuide)
+-   \<tt\>7\</tt\> - [New Ticket](TracTickets)
+-   \<tt\>9\</tt\> - [About Trac](http://trac.sasview.org/about)
+-   \<tt\>0\</tt\> - This page
+-   \<tt\>e\</tt\> - Edit this page
+-   \<tt\>f\</tt\> - Search
 
-------------------------------------------------------------------------
+\<hr /\>
 
-See also: [TracGuide](TracGuide){.wiki}
+See also: [TracGuide](TracGuide)
+
+\</body\>\</html\>

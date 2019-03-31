@@ -1,12 +1,12 @@
-SESANS Analysis Work Package {#SESANSAnalysisWorkPackage}
-============================
+\<html\>\<body\>\<h1 id=\"SESANSAnalysisWorkPackage\"\>SESANS Analysis
+Work Package\</h1\>
 
 The aim of this work package is to add the ability to analyse SESANS
 data using SasView. The long-term goal is to enable co-analysis of SANS
 and SESANS data as SESANS can be used (as with USANS) to extend the size
 range of an experiment into the micron size range.
 
-### Code Camp VI Tasks {#CodeCampVITasks}
+\<h3 id=\"CodeCampVITasks\"\>Code Camp VI Tasks\</h3\>
 
 1.  Data format (Adam Washington, Jurrian Bakker and Joachim
     Kohlbrecher)
@@ -24,11 +24,11 @@ range of an experiment into the micron size range.
 4.  Write chapter for PhD thesis on inclusion of SESANS analysis in
     sasview (Jurrian Bakker)
 
-### Code Camp IV Tasks {#CodeCampIVTasks}
+\<h3 id=\"CodeCampIVTasks\"\>Code Camp IV Tasks\</h3\>
 
 Expanding on the work completed during Code Camp III, the goals and
-tasks for [[ ​ ]{.icon} Code Camp
-IV](http://sasview.org/wiki/CodeCampIVPlanning){.ext-link} are:
+tasks for [\<span class=\"icon\"\>​\</span\>Code Camp
+IV](http://sasview.org/wiki/CodeCampIVPlanning) are:
 
 1.  Confirm Code Camp III work still functions as expected - COMPLETE
     1.  Scripting confirmed to work on Windows and Linux
@@ -73,7 +73,7 @@ IV](http://sasview.org/wiki/CodeCampIVPlanning){.ext-link} are:
     3.  GUI Sketches
 6.  GUI Coding
 
-### Code Camp III Tasks {#CodeCampIIITasks}
+\<h3 id=\"CodeCampIIITasks\"\>Code Camp III Tasks\</h3\>
 
 Work completed during [Code Camp III](CodeCampIII) :
 
@@ -82,14 +82,16 @@ Work completed during [Code Camp III](CodeCampIII) :
 3.  Henkel transform method created
 4.  SESANS fitting using the SphereModel with BUMPS in fitting scripts
 5.  A report of the work done including a short tutorial on using the
-    SphereModel script [[ ​ ]{.icon}
-    PDF](http://sasview.org/attachment/wiki/CodeCampIII/SESANSinSASVIEW5.pdf){.ext-link}
-    [HTML](DevNotes_Projects_sesans_SESANSCodeCampIIIStatusReport){.wiki}
+    SphereModel script [\<span
+    class=\"icon\"\>​\</span\>PDF](http://sasview.org/attachment/wiki/CodeCampIII/SESANSinSASVIEW5.pdf)
+    [HTML](DevNotes_Projects_sesans_SESANSCodeCampIIIStatusReport)
 
-### Developers {#Developers}
+\<h3 id=\"Developers\"\>Developers\</h3\>
 
 -   Wim Bouwman (DUT)
 -   Jurrian Bakker (DUT)
 -   Andrew Jackson (ESS)
 -   Adam Washington (ISIS)
 -   Steve Parnell
+
+\</body\>\</html\>

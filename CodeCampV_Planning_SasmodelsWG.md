@@ -1,15 +1,12 @@
-CodeCampV Working Group Sasmodels {#CodeCampVWorkingGroupSasmodels}
----------------------------------
-
-### Team {#Team}
+\<html\>\<body\>\<h2 id=\"CodeCampVWorkingGroupSasmodels\"\>CodeCampV
+Working Group Sasmodels\</h2\> \<h3 id=\"Team\"\>Team\</h3\>
 
 -   Wojciech Potrzebowski
 -   Dirk Honecker
 -   Richard Heenan
 -   Mathieu Doucet
 
-Tickets {#Tickets}
--------
+\<h2 id=\"Tickets\"\>Tickets\</h2\>
 
 [\#548](http://trac.sasview.org/ticket/548)
 [\#662](http://trac.sasview.org/ticket/662)
@@ -44,3 +41,5 @@ integration: Models hosting, suppling F(q) !Sasmodels atributes
 
 [\#665](http://trac.sasview.org/ticket/665) - seems to be working
 requires some extra testing on different platform (Windows)
+
+\</body\>\</html\>

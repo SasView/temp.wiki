@@ -1,5 +1,7 @@
+\<html\>\<body\>
+
 -   [Link here to some ideas from Richard, now sent to
-    tickets](CodeCampV_Planning_WorkingGroups_Richard){.wiki}
+    tickets](CodeCampV_Planning_WorkingGroups_Richard)
 
 <!-- -->
 
@@ -70,10 +72,12 @@ write a new model..... (sigh).
     show P(Q), show unsmeared\" etc as appropriate, with these
     auto-updating. Would have to remove them if S(Q) is removed from the
     model.
--   Note a \"rescaled S(Q)\", multiplied by 10 ^n^ , can be useful on
-    some types of plot, though frequently on a log(I(Q)) plot it looks
-    rather flat!
+-   Note a \"rescaled S(Q)\", multiplied by 10\<sup\>n\</sup\>, can be
+    useful on some types of plot, though frequently on a log(I(Q)) plot
+    it looks rather flat!
 -   It would be nice to be able to click on a data point on a graph and
     get its x,y or x,y,z co-ordinates. May or may not want to keep the
     current ability to get x,y of any point on the plot by mousing over
     it.
+
+\</body\>\</html\>

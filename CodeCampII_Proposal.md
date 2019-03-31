@@ -1,18 +1,20 @@
-SasView Code Camp-II Planning {#SasViewCodeCamp-IIPlanning}
-=============================
+\<html\>\<body\>\<h1 id=\"SasViewCodeCamp-IIPlanning\"\>SasView Code
+Camp-II Planning\</h1\>
 
 *(Last edited: 25-Mar-2014)*
 
-\
+\<br /\>
 
 **Where**
 
-Code Camp-II will be held at the [[ ​ ]{.icon} Rutherford Appleton
-Laboratory](http://www.stfc.ac.uk/2489.aspx){.ext-link} (RAL), UK, home
-to [[ ​ ]{.icon} ISIS](http://www.isis.stfc.ac.uk/){.ext-link} & the [[
-​ ]{.icon} Diamond Light Source](http://www.diamond.ac.uk/){.ext-link} .
+Code Camp-II will be held at the [\<span
+class=\"icon\"\>​\</span\>Rutherford Appleton
+Laboratory](http://www.stfc.ac.uk/2489.aspx) (RAL), UK, home to [\<span
+class=\"icon\"\>​\</span\>ISIS](http://www.isis.stfc.ac.uk/) & the
+[\<span class=\"icon\"\>​\</span\>Diamond Light
+Source](http://www.diamond.ac.uk/) .
 
-\
+\<br /\>
 
 **When**
 
@@ -24,32 +26,35 @@ following week.
 It is planned that there will be a \'meet-and-greet\' over dinner on the
 evening of Sunday 30 March.
 
-\
+\<br /\>
 
 **Getting to/from RAL**
 
-The nearest international airport is London Heathrow ( [[ ​ ]{.icon}
-LHR](http://www.heathrowairport.com/){.ext-link} ). Journey time by car
-or taxi (latter is \~£120 one way) is approximately 50 min.
+The nearest international airport is London Heathrow ( [\<span
+class=\"icon\"\>​\</span\>LHR](http://www.heathrowairport.com/) ).
+Journey time by car or taxi (latter is \~£120 one way) is approximately
+50 min.
 
 The nearest railway station is Didcot Parkway (DID) on the mainline from
 London Paddington (PAD), about 15 min from Reading (RDG). Journey time
 to Didcot from Paddington is approximately 45 min. For service
-information see the [[ ​ ]{.icon} National
-Rail](http://www.nationalrail.co.uk/){.ext-link} website.
+information see the [\<span class=\"icon\"\>​\</span\>National
+Rail](http://www.nationalrail.co.uk/) website.
 
-Paddington is connected to Heathrow by the [[ ​ ]{.icon} Heathrow
-Express](https://www.heathrowexpress.com/){.ext-link} rail service.
+Paddington is connected to Heathrow by the [\<span
+class=\"icon\"\>​\</span\>Heathrow
+Express](https://www.heathrowexpress.com/) rail service.
 
-Reading is connected to Heathrow by the [[ ​ ]{.icon} Rail
-Air](http://www.railair.com/){.ext-link} coach service.
+Reading is connected to Heathrow by the [\<span
+class=\"icon\"\>​\</span\>Rail Air](http://www.railair.com/) coach
+service.
 
 Taxis between Didcot at RAL cost \~£12, or there is a bus service
-(service numbers [[ ​ ]{.icon}
-32/X1/X32](http://www.thames-travel.co.uk/timetables-fares/oxfordshire-and-reading/x32/){.ext-link}
+(service numbers [\<span
+class=\"icon\"\>​\</span\>32/X1/X32](http://www.thames-travel.co.uk/timetables-fares/oxfordshire-and-reading/x32/)
 ). Get off at the Harwell Campus Bus Station.
 
-\
+\<br /\>
 
 **Taxis**
 
@@ -58,34 +63,35 @@ do airport transfers. To assist you, here is a list taken from Google
 (in the order the search engine returned them; no particular endorsement
 is implied):
 
-Pryors Taxis [[ ​ ]{.icon}
-www.pryors.co.uk](http://www.pryors.co.uk){.ext-link} 01235 812345
+Pryors Taxis [\<span
+class=\"icon\"\>​\</span\>www.pryors.co.uk](http://www.pryors.co.uk)
+01235 812345
 
-Star Cars Of Didcot [[ ​ ]{.icon}
-www.taxi-didcot.co.uk](http://www.taxi-didcot.co.uk){.ext-link} 07702
-800999
+Star Cars Of Didcot [\<span
+class=\"icon\"\>​\</span\>www.taxi-didcot.co.uk](http://www.taxi-didcot.co.uk)
+07702 800999
 
-Go Green Taxis Ltd [[ ​ ]{.icon}
-www.gogreentaxisltd.co.uk](http://www.gogreentaxisltd.co.uk){.ext-link}
+Go Green Taxis Ltd [\<span
+class=\"icon\"\>​\</span\>www.gogreentaxisltd.co.uk](http://www.gogreentaxisltd.co.uk)
 01235 811100
 
-Harold\'s Cars [[ ​ ]{.icon}
-www.haroldstaxis.co.uk](http://www.haroldstaxis.co.uk){.ext-link} 01235
-512345
+Harold\'s Cars [\<span
+class=\"icon\"\>​\</span\>www.haroldstaxis.co.uk](http://www.haroldstaxis.co.uk)
+01235 512345
 
 Huggies Taxis Didcot 07837 457730
 
-Freedom Taxi Services [[ ​ ]{.icon}
-www.freedomtaxiservices.co.uk](http://www.freedomtaxiservices.co.uk){.ext-link}
+Freedom Taxi Services [\<span
+class=\"icon\"\>​\</span\>www.freedomtaxiservices.co.uk](http://www.freedomtaxiservices.co.uk)
 07739 814181
 
 Bobs Of Didcot 01235 512121
 
-HF Driving Service [[ ​ ]{.icon}
-www.didcottaxi.co.uk](http://www.didcottaxi.co.uk){.ext-link} 01235 470
-016
+HF Driving Service [\<span
+class=\"icon\"\>​\</span\>www.didcottaxi.co.uk](http://www.didcottaxi.co.uk)
+01235 470 016
 
-\
+\<br /\>
 
 **Purpose of the Code Camp**
 
@@ -94,14 +100,14 @@ www.didcottaxi.co.uk](http://www.didcottaxi.co.uk){.ext-link} 01235 470
     expert environment
 -   To shape the future development of SasView
 
-\
+\<br /\>
 
 **Local Organiser**
 
-[[ ​ ]{.icon} Dr Stephen
-King](http://www.isis.stfc.ac.uk/People/stephen_king5779.html){.ext-link}
+[\<span class=\"icon\"\>​\</span\>Dr Stephen
+King](http://www.isis.stfc.ac.uk/People/stephen_king5779.html)
 
-\
+\<br /\>
 
 **Cost**
 
@@ -109,7 +115,7 @@ There is no registration fee for the Camp. Participants will be
 responsible for their own travel, accommodation, and subsistence (meals)
 costs. Refreshments will be provided.
 
-\
+\<br /\>
 
 **Formalities**
 
@@ -119,49 +125,51 @@ and wireless network access.** Please email the Local Organiser your
 arrival and departure dates.
 
 A Site Pass is not necessary to access the Visitor
-[Guesthouse](CodeCampII_Proposal#anchor1){.wiki} , but is necessary to
-access the RAL Restaurant!
+[Guesthouse](CodeCampII_Proposal#anchor1) , but is necessary to access
+the RAL Restaurant!
 
 **The registration deadline is March 1 2014.**
 
 *NOTE: Please would internal participants also contact the Local
 Organiser so that a track can be kept on attendance*
 
-\
+\<br /\>
 
 **Accommodation**
 
 There is only limited accommodation in the immediate vicinity of RAL and
 so if participants *do not* wish to commute each day they are strongly
-encouraged to use the RAL Visitor Guesthouse, [[ ​ ]{.icon} \'Ridgeway
-House\'](http://www.stfc.ac.uk/1442.aspx){.ext-link} . **Please note:
-Ridgeway is now fully booked (17 Dec).**
+encouraged to use the RAL Visitor Guesthouse, [\<span
+class=\"icon\"\>​\</span\>\'Ridgeway
+House\'](http://www.stfc.ac.uk/1442.aspx) . **Please note: Ridgeway is
+now fully booked (17 Dec).**
 
-The suggested alternative accommodation is at the [[ ​ ]{.icon}
-\'Premier
-Inn\'](http://www.premierinn.com/en/checkHotel/DIDAPP/oxford-south-didcot){.ext-link}
+The suggested alternative accommodation is at the [\<span
+class=\"icon\"\>​\</span\>\'Premier
+Inn\'](http://www.premierinn.com/en/checkHotel/DIDAPP/oxford-south-didcot)
 (a chain motel) at the Milton Interchange, Milton, Nr Didcot, Oxon OX14
 4TX. This is 4 miles from RAL and 2 miles from the centre of Didcot (but
-does have its own 'pub'/restaurant -- and even a [[ ​ ]{.icon}
-MacDonalds](http://www.mcdonalds.co.uk/ukhome/Restaurants/restaurant_locator.html){.ext-link}
+does have its own 'pub'/restaurant -- and even a [\<span
+class=\"icon\"\>​\</span\>MacDonalds](http://www.mcdonalds.co.uk/ukhome/Restaurants/restaurant_locator.html)
 next door for our North American participants!).
 
-At least one participant has chosen to stay at the [[ ​ ]{.icon} Four
-Pillars
-Hotel](http://oxford-abingdon-hotel.four-pillars.co.uk/){.ext-link} in
-Abingdon. This is 8 miles from RAL and 1 mile from the centre of
-Abingdon. This option really requires a hire car (there is a bus but the
-journey is \~1 hour). *NOTE: There is also a Four Pillars Hotel in
-Oxford; you DO NOT want that one* !
+At least one participant has chosen to stay at the [\<span
+class=\"icon\"\>​\</span\>Four Pillars
+Hotel](http://oxford-abingdon-hotel.four-pillars.co.uk/) in Abingdon.
+This is 8 miles from RAL and 1 mile from the centre of Abingdon. This
+option really requires a hire car (there is a bus but the journey is \~1
+hour). *NOTE: There is also a Four Pillars Hotel in Oxford; you DO NOT
+want that one* !
 
 If you do not mind sharing an apartment (with separate bedrooms!) with
-another participant you might consider the [[ ​ ]{.icon} Chilton
-Apartments](http://www.chiltonapartments.co.uk/){.ext-link} . The
-village of Chilton is 1 mile from RAL and you could easily walk in. If
-this option interests you, talk to Paul Butler. *NOTE: There are no
-shops/stores in Chilton, but there is a pub* !
+another participant you might consider the [\<span
+class=\"icon\"\>​\</span\>Chilton
+Apartments](http://www.chiltonapartments.co.uk/) . The village of
+Chilton is 1 mile from RAL and you could easily walk in. If this option
+interests you, talk to Paul Butler. *NOTE: There are no shops/stores in
+Chilton, but there is a pub* !
 
-\
+\<br /\>
 
 **Housekeeping**
 
@@ -174,7 +182,7 @@ The venue is equipped with wireless networking (including Eduroam), a
 limited number of fixed network sockets (if needed), and a data
 projector.
 
-\
+\<br /\>
 
 **Participants**
 
@@ -192,3 +200,5 @@ As they registered!
 -   Miguel Gonzalez (ILL) - confirmed (leaving early)
 -   Richard Heenan (ISIS) - confirmed
 -   Anders Markvardsen (ISIS) - confirmed (part week only)
+
+\</body\>\</html\>

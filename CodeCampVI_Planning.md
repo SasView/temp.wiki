@@ -1,21 +1,16 @@
-Code Camp VI Planning {#CodeCampVIPlanning}
-=====================
-
-Dates {#Dates}
------
+\<html\>\<body\>\<h1 id=\"CodeCampVIPlanning\"\>Code Camp VI
+Planning\</h1\> \<h2 id=\"Dates\"\>Dates\</h2\>
 
 The sixth SasView Code Camp was held at the ESRF and the Institut Laue
 Langevin (ILL) in Grenoble, France from 4th to 11th April 2017.
 
-Schedule {#Schedule}
---------
+\<h2 id=\"Schedule\"\>Schedule\</h2\>
 
-[Tickets to be addressed at code
-camp](CodeCampVI_Planning_Tickets){.wiki}
+[Tickets to be addressed at code camp](CodeCampVI_Planning_Tickets)
 
-[Work done at the code camp](CodeCampVI_Planning_WorkDone){.wiki}
+[Work done at the code camp](CodeCampVI_Planning_WorkDone)
 
-[Code Camp Working Groups](CodeCampVI_Planning_WorkingGroups){.wiki}
+[Code Camp Working Groups](CodeCampVI_Planning_WorkingGroups)
 
 **ESRF MD 1.21**
 
@@ -30,16 +25,16 @@ Tuesday 4
 -   9:00 Welcome and admin orientations (Miguel/Claudio)
 -   9:15 **Brief** introductions round the table
 -   9:45 ESS GUI project update - Piotr
--   10:15 [ short ]{.underline} coffee break
+-   10:15 \<span class=\"underline\"\>short\</span\> coffee break
 -   10:45 work plan discussion - v4.2 goals and working groups and rules
     of engagement (AJJ, PDB, SMK)
 -   12:00 Lunch - cantine
--   13:00 [Parallel Session I](DevIntroTutorial){.wiki} - New
-    Contributor Introduction to SasView (PDB,AJJ,SMK,WP) in MD 1.21
-    -   Git Introduction : [[ ​ ]{.icon}
-        http://rogerdudler.github.io/git-guide/](http://rogerdudler.github.io/git-guide/){.ext-link}
-    -   Git Cheat Sheet : [[ ​ ]{.icon}
-        http://rogerdudler.github.io/git-guide/files/git\_cheat\_sheet.pdf](http://rogerdudler.github.io/git-guide/files/git_cheat_sheet.pdf){.ext-link}
+-   13:00 [Parallel Session I](DevIntroTutorial) - New Contributor
+    Introduction to SasView (PDB,AJJ,SMK,WP) in MD 1.21
+    -   Git Introduction : [\<span
+        class=\"icon\"\>​\</span\>http://rogerdudler.github.io/git-guide/](http://rogerdudler.github.io/git-guide/)
+    -   Git Cheat Sheet : [\<span
+        class=\"icon\"\>​\</span\>http://rogerdudler.github.io/git-guide/files/git\_cheat\_sheet.pdf](http://rogerdudler.github.io/git-guide/files/git_cheat_sheet.pdf)
 -   13:00 Parallel Session II - Coding and design team meetings in SB401
     and SB030
 -   16:00 short break
@@ -91,13 +86,11 @@ Tuesday 11
 -   12:30 Lunch
 -   13:30 Final work for those with late flights/next day flights
 
-Travel and Accommodation {#TravelandAccommodation}
-------------------------
+\<h2 id=\"TravelandAccommodation\"\>Travel and Accommodation\</h2\> \<h3
+id=\"HotelSuggestion\"\>Hotel Suggestion\</h3\>
 
-### Hotel Suggestion {#HotelSuggestion}
-
-The code camp hotel is Royal Hotel ( [[ ​ ]{.icon}
-http://www.royalhotelgrenoble.com](http://www.royalhotelgrenoble.com){.ext-link}
+The code camp hotel is Royal Hotel ( [\<span
+class=\"icon\"\>​\</span\>http://www.royalhotelgrenoble.com](http://www.royalhotelgrenoble.com)
 ).
 
 The hotel is near the train station. The rate is 65.90 euros/night,
@@ -113,7 +106,8 @@ Please confirm your reservation individually by emailing the hotel
 soon as possible, in particular if your incoming or departure dates are
 different, and in any case no later than March 15th.
 
-### Getting to/from the Hotel and the Polygone Scientifique {#GettingtofromtheHotelandthePolygoneScientifique}
+\<h3 id=\"GettingtofromtheHotelandthePolygoneScientifique\"\>Getting
+to/from the Hotel and the Polygone Scientifique\</h3\>
 
 The hotel is situated at 2 rue Gabriel Peri, just 20 meters from the
 Avenue Alsace-Lorraine. The easiest way to get to the ILL is to take the
@@ -123,106 +117,210 @@ Presqu\'ile. You get off at the last stop and walk about 500 m heading
 North along the Avenue des Martyrs until reaching the entrance of the
 EPN (ILL-ESRF-EMBL-IBS) campus to your left.
 
-Contact Information {#ContactInformation}
--------------------
+\<h2 id=\"ContactInformation\"\>Contact Information\</h2\>
 
 Miguel A. Gonzalez (phone +33 476 20 71 66 / +33 606 41 13 87)
 
 Secretary: Brigitte Dubouloz (phone +33 476 20 72 26)
 
-Entrance to the ILL {#EntrancetotheILL}
--------------------
+\<h2 id=\"EntrancetotheILL\"\>Entrance to the ILL\</h2\>
 
-Please check if you have an account in the ILL User Club ( [[ ​ ]{.icon}
-http://userclub.ill.eu](http://userclub.ill.eu){.ext-link} ). If not,
-create one in order to be added to the ILL database, so that we can
-request your entrance permission. Bring your passport when you arrive to
-the ILL.
+Please check if you have an account in the ILL User Club ( [\<span
+class=\"icon\"\>​\</span\>http://userclub.ill.eu](http://userclub.ill.eu)
+). If not, create one in order to be added to the ILL database, so that
+we can request your entrance permission. Bring your passport when you
+arrive to the ILL.
 
-Participants (tentative) {#Participantstentative}
-------------------------
+\<h2 id=\"Participantstentative\"\>Participants (tentative)\</h2\>
 
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Participa | Affiliati | Arrival   | Departure | Hotel     | Car       |
-| nt        | on        |           |           |           |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Paul      | NIST      |           |           | Le Royal  | No        |
-| Butler    |           |           |           |           |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Dirk      | ILL       |           |           |           |           |
-| Honecker  |           |           |           |           |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Andrew    | ESS       | 2nd April | 11th      | Royal     | No        |
-| Jackson   |           | (SK 617   | April     | Hotel     |           |
-|           |           | GVA       | (SN3592   |           |           |
-|           |           | 18:40)    | LYS       |           |           |
-|           |           |           | 18:55)    |           |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Wojciech  | ESS       | 3rd April | 11th      | Royal     | No        |
-| Potrzebow |           | (GVA      | April     | Hotel     |           |
-| ski       |           | 19:30)    | (LYS      | Grenoble  |           |
-|           |           |           | 17:45)    |           |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Piotr     | ESS       | 3rd April | 11th      | Royal     | No        |
-| Rozyczko  |           | (GVA      | April     | Hotel     |           |
-|           |           | 19:30)    | (LYS      | Grenoble  |           |
-|           |           |           | 17:45)    |           |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Ricardo   | ORNL      | 31 Mars   | 12 April  | Royal     | No        |
-| M. F.     |           | (LYS      | (LYS      | Hotel     |           |
-| Leal      |           | 10:50)    | 10:40)    |           |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Steve     | ISIS      | 2nd April | 11th      | Royal     | Not       |
-| King      |           | (LYS      | April     | Hotel     | unless    |
-|           |           | 16:50)    | (LYS      |           | anyone    |
-|           |           |           | 17:45)    |           | thinks we |
-|           |           |           |           |           | need one? |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Richard   | ISIS      | 2nd April | 11th      | Royal     |           |
-| Heenan    |           | (LYS      | April     | Hotel     |           |
-|           |           | 16:50)    | (LYS      |           |           |
-|           |           |           | 17:45)    |           |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Adam      | ISIS      | 2nd April | 11th      | Royal     |           |
-| Washingto |           | (LYS      | April     | Hotel     |           |
-| n         |           | 16:50)    | (LYS      |           |           |
-|           |           |           | 17:45)    |           |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Tim Snow  | DLS       | 2nd April | 11th      | Le Royal  | No        |
-|           |           |           | April     | Hotel     |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Jeff      | NIST      | 3rd April | 11th      | Royal     | No        |
-| Krzywon   |           | (GVA      | April     | Hotel     |           |
-|           |           | 07:40)    | (GVA      | Grenoble  |           |
-|           |           |           | 11:45)    |           |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Wim       | Delft     | 3rd April | 7th April | Royal     | No        |
-| Bouwman   |           | (LYS      | (LYS      | Hotel     |           |
-|           |           | 13:20)    | 9:55)     | Grenoble  |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Miguel A. | ILL       |           |           |           |           |
-| Gonzalez  |           |           |           |           |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Paul      | NIST      | 2 April   | 12 April  | Royal     | No        |
-| Kienzle   |           | (GVA      | (GVA      | Hotel     |           |
-|           |           | 07:40)    | 11:45)    | Grenoble  |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Marco     | ILL       |           |           |           |           |
-| Adamo     |           |           |           |           |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Sylvain   | ILL       |           |           |           |           |
-| Prevost   |           |           |           |           |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Claudio   | ESRF      |           |           |           |           |
-| Ferrero   |           |           |           |           |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Joachim   | PSI       | 4th April | 5th April | Royal     |           |
-| Kohlbrech |           |           |           | Hotel     |           |
-| er        |           |           |           |           |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Paavo     | ILL       |           |           |           |           |
-| Penttila  |           |           |           |           |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Lionel    | ILL       |           |           |           |           |
-| Porcar    |           |           |           |           |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
+\<tbody\>
+
+Participant
+
+Affiliation
+
+Arrival
+
+Departure
+
+Hotel
+
+Car
+
+Paul Butler
+
+NIST
+
+Le Royal
+
+No
+
+Dirk Honecker
+
+ILL
+
+Andrew Jackson
+
+ESS
+
+2nd April (SK 617 GVA 18:40)
+
+11th April (SN3592 LYS 18:55)
+
+Royal Hotel
+
+No
+
+Wojciech Potrzebowski
+
+ESS
+
+3rd April (GVA 19:30)
+
+11th April (LYS 17:45)
+
+Royal Hotel Grenoble
+
+No
+
+Piotr Rozyczko
+
+ESS
+
+3rd April (GVA 19:30)
+
+11th April (LYS 17:45)
+
+Royal Hotel Grenoble
+
+No
+
+Ricardo M. F. Leal
+
+ORNL
+
+31 Mars (LYS 10:50)
+
+12 April (LYS 10:40)
+
+Royal Hotel
+
+No
+
+Steve King
+
+ISIS
+
+2nd April (LYS 16:50)
+
+11th April (LYS 17:45)
+
+Royal Hotel
+
+Not unless anyone thinks we need one?
+
+Richard Heenan
+
+ISIS
+
+2nd April (LYS 16:50)
+
+11th April (LYS 17:45)
+
+Royal Hotel
+
+Adam Washington
+
+ISIS
+
+2nd April (LYS 16:50)
+
+11th April (LYS 17:45)
+
+Royal Hotel
+
+Tim Snow
+
+DLS
+
+2nd April
+
+11th April
+
+Le Royal Hotel
+
+No
+
+Jeff Krzywon
+
+NIST
+
+3rd April (GVA 07:40)
+
+11th April (GVA 11:45)
+
+Royal Hotel Grenoble
+
+No
+
+Wim Bouwman
+
+Delft
+
+3rd April (LYS 13:20)
+
+7th April (LYS 9:55)
+
+Royal Hotel Grenoble
+
+No
+
+Miguel A. Gonzalez
+
+ILL
+
+Paul Kienzle
+
+NIST
+
+2 April (GVA 07:40)
+
+12 April (GVA 11:45)
+
+Royal Hotel Grenoble
+
+No
+
+Marco Adamo
+
+ILL
+
+Sylvain Prevost
+
+ILL
+
+Claudio Ferrero
+
+ESRF
+
+Joachim Kohlbrecher
+
+PSI
+
+4th April
+
+5th April
+
+Royal Hotel
+
+Paavo Penttila
+
+ILL
+
+Lionel Porcar
+
+ILL
+
+\</tbody\>
+
+\</body\>\</html\>

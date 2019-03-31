@@ -1,34 +1,34 @@
-The Trac Repository Browser {#TheTracRepositoryBrowser}
-===========================
+\<html\>\<body\>\<h1 id=\"TheTracRepositoryBrowser\"\>The Trac
+Repository Browser\</h1\>
 
-::: {.wiki-toc}
-#### Table of Contents
+\<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
 
--   [Index](TracGuide){.False}
--   [Installation](TracInstall){.False}
--   [Customization](TracInterfaceCustomization){.False}
--   [Plugins](TracPlugins){.False}
--   [Upgrading](TracUpgrade){.False}
--   [Configuration](TracIni){.False}
--   [Administration](TracAdmin){.False}
--   [Backup](TracBackup){.False}
--   [Logging](TracLogging){.False}
--   [Permissions](TracPermissions){.False}
--   [The Wiki](TracWiki){.False}
--   [Wiki Formatting](WikiFormatting){.False}
--   [Timeline](TracTimeline){.False}
--   [Repository Browser](TracBrowser){.False}
--   [Revision Log](TracRevisionLog){.False}
--   [Changesets](TracChangeset){.False}
--   [Tickets](TracTickets){.False}
--   [Workflow](TracWorkflow){.False}
--   [Roadmap](TracRoadmap){.False}
--   [Ticket Queries](TracQuery){.False}
--   [Batch Modify](TracBatchModify){.False}
--   [Reports](TracReports){.False}
--   [RSS Support](TracRss){.False}
--   [Notification](TracNotification){.False}
-:::
+-   [Index](TracGuide)
+-   [Installation](TracInstall)
+-   [Customization](TracInterfaceCustomization)
+-   [Plugins](TracPlugins)
+-   [Upgrading](TracUpgrade)
+-   [Configuration](TracIni)
+-   [Administration](TracAdmin)
+-   [Backup](TracBackup)
+-   [Logging](TracLogging)
+-   [Permissions](TracPermissions)
+-   [The Wiki](TracWiki)
+-   [Wiki Formatting](WikiFormatting)
+-   [Timeline](TracTimeline)
+-   [Repository Browser](TracBrowser)
+-   [Revision Log](TracRevisionLog)
+-   [Changesets](TracChangeset)
+-   [Tickets](TracTickets)
+-   [Workflow](TracWorkflow)
+-   [Roadmap](TracRoadmap)
+-   [Ticket Queries](TracQuery)
+-   [Batch Modify](TracBatchModify)
+-   [Reports](TracReports)
+-   [RSS Support](TracRss)
+-   [Notification](TracNotification)
+
+\</div\>
 
 The Trac repository browser can be used to browse specific revisions of
 directories and files stored in the repositories associated with the
@@ -43,9 +43,9 @@ repository. When such a default repository is present, its top-level
 files and directories are also listed, in a **Default Repository**
 section placed before the repository index. If the default repository is
 the only repository associated with the Trac environment the
-**Repository Index** will be omitted
-^[(1)](http://trac.sasview.org/wiki/TracBrowser#note-multirepos){.wiki}^
-.
+**Repository Index** will be omitted \<sup\>
+[(1)](http://trac.sasview.org/wiki/TracBrowser#note-multirepos)
+\</sup\>.
 
 Directory entries are displayed in a list with sortable columns. The
 list entries can be sorted by *Name* , *Size* , *Age* or *Author* by
@@ -55,11 +55,11 @@ clicking on a given column header again.
 The browser can be used to navigate through the directory structure by
 clicking on the directory names. Clicking on a file name will show the
 contents of the file. Clicking on the revision number of a file or
-directory will take you to the [TracRevisionLog](TracRevisionLog){.wiki}
-for that file. Note that there\'s also a *Revision Log* navigation link
-that will do the same for the path currently being examined. Clicking on
-the *diff* icon after revision number will display the changes made to
-the files modified in that revision. Clicking on the *Age* of the file -
+directory will take you to the [TracRevisionLog](TracRevisionLog) for
+that file. Note that there\'s also a *Revision Log* navigation link that
+will do the same for the path currently being examined. Clicking on the
+*diff* icon after revision number will display the changes made to the
+files modified in that revision. Clicking on the *Age* of the file -
 will take you to that changeset in the timeline.
 
 It\'s also possible to browse directories or files as they were in
@@ -69,10 +69,9 @@ selected using the *View revision* input field at the top of the page.
 
 The color bar next to the *Age* column gives a visual indication of the
 age of the last change to a file or directory, following the convention
-that **[ blue ]{style="color:#88f"}** is oldest and **[ red
-]{style="color:#f88"}** is newest, but this can be
-[configured](http://trac.sasview.org/wiki/TracIni#browser-section){.wiki}
-.
+that **\<span style=\"color:\#88f\"\>blue\</span\>** is oldest and
+**\<span style=\"color:\#f88\"\>red\</span\>** is newest, but this can
+be [configured](http://trac.sasview.org/wiki/TracIni#browser-section) .
 
 At the top of the browser page, there\'s a *Visit* drop-down menu which
 you can use to select some interesting places in the repository, for
@@ -80,64 +79,65 @@ example branches or tags. This is sometimes referred to as the *browser
 quickjump* facility. The precise meaning and content of this menu
 depends on your repository backend. For Subversion, this list contains
 by default the top-level trunk directory and sub-directories of the
-top-level branches and tags directories ( `     /trunk    ` ,
-`     /branches/*    ` , and `     /tags/*    ` ). This can be
-[configured](http://trac.sasview.org/wiki/TracIni#svn-section){.wiki}
-for more advanced cases.
+top-level branches and tags directories (\<tt\>/trunk\</tt\>,
+\<tt\>/branches/\*\</tt\>, and \<tt\>/tags/\*\</tt\>). This can be
+[configured](http://trac.sasview.org/wiki/TracIni#svn-section) for more
+advanced cases.
 
 If you\'re using a Javascript enabled browser, you\'ll be able to expand
 and collapse directories in-place by clicking on the arrow head at the
-right side of a directory. Alternatively, the [[ ​ ]{.icon}
-keyboard](http://trac.edgewall.org/intertrac/TracKeys "TracKeys in Trac project trac"){.ext-link}
+right side of a directory. Alternatively, the [\<span
+class=\"icon\"\>​\</span\>keyboard](http://trac.edgewall.org/intertrac/TracKeys "TracKeys in Trac project trac")
 can also be used for this:
 
--   use `      'j'     ` and `      'k'     ` to select the next or
+-   use \<tt\>\'j\'\</tt\> and \<tt\>\'k\'\</tt\> to select the next or
     previous entry, starting with the first
--   `      'o'     ` (open) to toggle between expanded and collapsed
+-   \<tt\>\'o\'\</tt\> (open) to toggle between expanded and collapsed
     state of the selected directory or for visiting the selected file
--   `      'v'     ` (view, visit) and `      '<Enter>'     ` , same as
-    above
--   `      'r'     ` can be used to force the reload of an already
+-   \<tt\>\'v\'\</tt\> (view, visit) and \<tt\>\'\<Enter\>\'\</tt\>,
+    same as above
+-   \<tt\>\'r\'\</tt\> can be used to force the reload of an already
     expanded directory
--   `      'A'     ` can be used to directly visit a file in annotate
+-   \<tt\>\'A\'\</tt\> can be used to directly visit a file in annotate
     (blame) mode
--   `      'L'     ` to view the log for the selected entry
+-   \<tt\>\'L\'\</tt\> to view the log for the selected entry
 
-If no row has been selected using `     'j'    ` or `     'k'    ` these
-keys will operate on the entry under the mouse.
+If no row has been selected using \<tt\>\'j\'\</tt\> or
+\<tt\>\'k\'\</tt\> these keys will operate on the entry under the mouse.
 
 For the Subversion backend, some advanced additional features are
 available:
 
--   The `      svn:needs-lock     ` property will be displayed
--   Support for the `      svn:mergeinfo     ` property showing the
+-   The \<tt\>svn:needs-lock\</tt\> property will be displayed
+-   Support for the \<tt\>svn:mergeinfo\</tt\> property showing the
     merged and eligible information
--   Support for browsing the `      svn:externals     ` property (which
+-   Support for browsing the \<tt\>svn:externals\</tt\> property (which
     can be
-    [configured](http://trac.sasview.org/wiki/TracIni#svn:externals-section){.wiki}
+    [configured](http://trac.sasview.org/wiki/TracIni#svn:externals-section)
     )
--   The `      svn:mime-type     ` property is used to select the syntax
+-   The \<tt\>svn:mime-type\</tt\> property is used to select the syntax
     highlighter for rendering the file. For example, setting
-    `      svn:mime-type     ` to `      text/html     ` will ensure the
+    \<tt\>svn:mime-type\</tt\> to \<tt\>text/html\</tt\> will ensure the
     file is highlighted as HTML, regardless of the file extension. It
     also allows selecting the character encoding used in the file
     content. For example, if the file content is encoded in UTF-8, set
-    `      svn:mime-type     ` to `      text/html;charset=utf-8     ` .
-    The `      charset=     ` specification overrides the default
-    encoding defined in the `      default_charset     ` option of the
-    `      [trac]     ` section of
-    [trac.ini](http://trac.sasview.org/wiki/TracIni#trac-section){.wiki}
-    .
+    \<tt\>svn:mime-type\</tt\> to \<tt\>text/html;charset=utf-8\</tt\>.
+    The \<tt\>charset=\</tt\> specification overrides the default
+    encoding defined in the \<tt\>default\_charset\</tt\> option of the
+    \<tt\>\[trac\]\</tt\> section of
+    [trac.ini](http://trac.sasview.org/wiki/TracIni#trac-section) .
 
-------------------------------------------------------------------------
+\<hr /\> \<div style=\"font-size:85%\" class=\"wikipage\"\>
 
-::: {.wikipage style="font-size:85%"}
-[ (1) ]{#note-multirepos .wikianchor} This means that after upgrading a
-single-repository Trac of version 0.11 (or below) to a multi-repository
-Trac (0.12), the repository browser will look and feel the same, that
-single repository becoming automatically the \"default\" repository.
-:::
+\<span class=\"wikianchor\" id=\"note-multirepos\"\>(1)\</span\> This
+means that after upgrading a single-repository Trac of version 0.11 (or
+below) to a multi-repository Trac (0.12), the repository browser will
+look and feel the same, that single repository becoming automatically
+the \"default\" repository.
 
-See also: [TracGuide](TracGuide){.wiki} ,
-[TracChangeset](TracChangeset){.wiki} ,
-[TracFineGrainedPermissions](TracFineGrainedPermissions){.wiki}
+\</div\>
+
+See also: [TracGuide](TracGuide) , [TracChangeset](TracChangeset) ,
+[TracFineGrainedPermissions](TracFineGrainedPermissions)
+
+\</body\>\</html\>

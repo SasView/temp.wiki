@@ -1,571 +1,553 @@
-[TracAdmin](TracAdmin){.wiki} {#TracAdmin}
-=============================
+\<html\>\<body\>\<h1 id=\"TracAdmin\"\> [TracAdmin](TracAdmin) \</h1\>
 
-::: {.wiki-toc}
-#### Table of Contents
+\<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
 
--   [Index](TracGuide){.False}
--   [Installation](TracInstall){.False}
--   [Customization](TracInterfaceCustomization){.False}
--   [Plugins](TracPlugins){.False}
--   [Upgrading](TracUpgrade){.False}
--   [Configuration](TracIni){.False}
--   [Administration](TracAdmin){.False}
--   [Backup](TracBackup){.False}
--   [Logging](TracLogging){.False}
--   [Permissions](TracPermissions){.False}
--   [The Wiki](TracWiki){.False}
--   [Wiki Formatting](WikiFormatting){.False}
--   [Timeline](TracTimeline){.False}
--   [Repository Browser](TracBrowser){.False}
--   [Revision Log](TracRevisionLog){.False}
--   [Changesets](TracChangeset){.False}
--   [Tickets](TracTickets){.False}
--   [Workflow](TracWorkflow){.False}
--   [Roadmap](TracRoadmap){.False}
--   [Ticket Queries](TracQuery){.False}
--   [Batch Modify](TracBatchModify){.False}
--   [Reports](TracReports){.False}
--   [RSS Support](TracRss){.False}
--   [Notification](TracNotification){.False}
-:::
+-   [Index](TracGuide)
+-   [Installation](TracInstall)
+-   [Customization](TracInterfaceCustomization)
+-   [Plugins](TracPlugins)
+-   [Upgrading](TracUpgrade)
+-   [Configuration](TracIni)
+-   [Administration](TracAdmin)
+-   [Backup](TracBackup)
+-   [Logging](TracLogging)
+-   [Permissions](TracPermissions)
+-   [The Wiki](TracWiki)
+-   [Wiki Formatting](WikiFormatting)
+-   [Timeline](TracTimeline)
+-   [Repository Browser](TracBrowser)
+-   [Revision Log](TracRevisionLog)
+-   [Changesets](TracChangeset)
+-   [Tickets](TracTickets)
+-   [Workflow](TracWorkflow)
+-   [Roadmap](TracRoadmap)
+-   [Ticket Queries](TracQuery)
+-   [Batch Modify](TracBatchModify)
+-   [Reports](TracReports)
+-   [RSS Support](TracRss)
+-   [Notification](TracNotification)
+
+\</div\>
 
 Trac is distributed with a powerful command-line configuration tool.
 This tool can be used to configure and customize your Trac-installation
 to better fit your needs.
 
 Some of those operations can also be performed via the *Admin* web
-interface, an updated version of the [[ ​ ]{.icon}
-WebAdmin](http://trac.edgewall.org/intertrac/WebAdmin "WebAdmin in Trac project trac"){.ext-link}
+interface, an updated version of the [\<span
+class=\"icon\"\>​\</span\>WebAdmin](http://trac.edgewall.org/intertrac/WebAdmin "WebAdmin in Trac project trac")
 plugin now integrated within Trac (since version 0.11).
 
-Usage {#Usage}
------
+\<h2 id=\"Usage\"\>Usage\</h2\>
 
-For nearly every `     trac-admin    ` command, you\'ll need to specify
-the path to the [TracEnvironment](TracEnvironment){.wiki} that you want
+For nearly every \<tt\>trac-admin\</tt\> command, you\'ll need to
+specify the path to the [TracEnvironment](TracEnvironment) that you want
 to administer as the first argument, for example:
 
-``` {.wiki}
-trac-admin /path/to/projenv wiki list
-```
+    trac-admin /path/to/projenv wiki list
 
-The only exception is for the `     help    ` command, but even in this
-case if you omit the environment, you\'ll only get a very succinct list
-of commands ( `     help    ` and `     initenv    ` ), the same list
-you\'d get when invoking `     trac-admin    ` alone. Also,
-`     trac-admin --version    ` will tell you about the Trac version
+The only exception is for the \<tt\>help\</tt\> command, but even in
+this case if you omit the environment, you\'ll only get a very succinct
+list of commands (\<tt\>help\</tt\> and \<tt\>initenv\</tt\>), the same
+list you\'d get when invoking \<tt\>trac-admin\</tt\> alone. Also,
+\<tt\>trac-admin \--version\</tt\> will tell you about the Trac version
 (e.g. 0.12) corresponding to the program.
 
 If you want to get a comprehensive list of the available commands and
 sub-commands, you need to specify an existing environment:
 
-``` {.wiki}
-trac-admin /path/to/projenv help
-```
+    trac-admin /path/to/projenv help
 
 Some commands have a more detailed help, which you can access by
-specifying the command\'s name as a subcommand for `     help    ` :
+specifying the command\'s name as a subcommand for \<tt\>help\</tt\>:
 
-``` {.wiki}
-trac-admin /path/to/projenv help <command>
-```
+    trac-admin /path/to/projenv help <command>
 
-### `     trac-admin <targetdir> initenv    ` {#initenv}
+\<h3 id=\"initenv\"\>\<tt\>trac-admin \<targetdir\>
+initenv\</tt\>\</h3\>
 
 This subcommand is very important as it\'s the one used to create a
-[TracEnvironment](TracEnvironment){.wiki} in the specified
-`     <targetdir>    ` . That directory must not exist prior to the
+[TracEnvironment](TracEnvironment) in the specified
+\<tt\>\<targetdir\>\</tt\>. That directory must not exist prior to the
 call.
 
-``` {.wiki}
-initenv [<projectname> <db> [<repostype> <repospath>]]
+    initenv [<projectname> <db> [<repostype> <repospath>]]
 
-    Create and initialize a new environment
+        Create and initialize a new environment
 
-    If no arguments are given, then the required parameters are requested
-    interactively.
+        If no arguments are given, then the required parameters are requested
+        interactively.
 
-    One or more optional arguments --inherit=PATH can be used to specify the
-    "[inherit] file" option at environment creation time, so that only the
-    options not already specified in one of the global configuration files are
-    written to the conf/trac.ini file of the newly created environment.
-    Relative paths are resolved relative to the "conf" directory of the new
-    environment.
-```
+        One or more optional arguments --inherit=PATH can be used to specify the
+        "[inherit] file" option at environment creation time, so that only the
+        options not already specified in one of the global configuration files are
+        written to the conf/trac.ini file of the newly created environment.
+        Relative paths are resolved relative to the "conf" directory of the new
+        environment.
 
-It supports an extra `     --inherit    ` option, which can be used to
-specify a global configuration file which can be used share settings
+It supports an extra \<tt\>\--inherit\</tt\> option, which can be used
+to specify a global configuration file which can be used share settings
 between several environments. You can also inherit from a shared
-configuration afterwards, by setting the `     [inherit] file    `
-option in the `     conf/trac.ini    ` file in your newly created
+configuration afterwards, by setting the \<tt\>\[inherit\] file\</tt\>
+option in the \<tt\>conf/trac.ini\</tt\> file in your newly created
 environment, but the advantage of specifying the inherited configuration
 file at environment creation time is that only the options *not* already
 specified in the global configuration file will be written in the
-created environment\'s `     conf/trac.ini    ` file. See
-[TracIni\#GlobalConfiguration](TracIni#GlobalConfiguration){.wiki} .
+created environment\'s \<tt\>conf/trac.ini\</tt\> file. See
+[TracIni\#GlobalConfiguration](TracIni#GlobalConfiguration) .
 
-Note that in version 0.11 of Trac, `     initenv    ` lost an extra last
-argument `     <templatepath>    ` , which was used in previous versions
-to point to the `     templates    ` folder. If you are using the
-one-liner \'
-`     trac-admin /path/to/trac/ initenv <projectname> <db> <repostype> <repospath>    `
-\' in the above and getting an error that reads **\'
-`      Wrong number of arguments to initenv: 4     `** \', then this is
-because you\'re using a `     trac-admin    ` script from an **older**
-version of Trac.
+Note that in version 0.11 of Trac, \<tt\>initenv\</tt\> lost an extra
+last argument \<tt\>\<templatepath\>\</tt\>, which was used in previous
+versions to point to the \<tt\>templates\</tt\> folder. If you are using
+the one-liner \'\<tt\>trac-admin /path/to/trac/ initenv \<projectname\>
+\<db\> \<repostype\> \<repospath\>\</tt\>\' in the above and getting an
+error that reads **\'\<tt\>Wrong number of arguments to initenv:
+4\</tt\>** \', then this is because you\'re using a
+\<tt\>trac-admin\</tt\> script from an **older** version of Trac.
 
-Interactive Mode {#InteractiveMode}
-----------------
+\<h2 id=\"InteractiveMode\"\>Interactive Mode\</h2\>
 
 When passing the environment path as the only argument,
-`     trac-admin    ` starts in interactive mode. Commands can then be
+\<tt\>trac-admin\</tt\> starts in interactive mode. Commands can then be
 executed on the selected environment using the prompt, which offers
 tab-completion (on non-Windows environments, and when the Python
-`     readline    ` module is available) and automatic repetition of the
-last command issued.
+\<tt\>readline\</tt\> module is available) and automatic repetition of
+the last command issued.
 
 Once you\'re in interactive mode, you can also get help on specific
 commands or subsets of commands:
 
-For example, to get an explanation of the `     resync    ` command,
+For example, to get an explanation of the \<tt\>resync\</tt\> command,
 run:
 
-``` {.wiki}
-> help resync
-```
+    > help resync
 
 To get help on all the Wiki-related commands, run:
 
-``` {.wiki}
-> help wiki
-```
+    > help wiki
 
-Full Command Reference {#FullCommandReference}
-----------------------
+\<h2 id=\"FullCommandReference\"\>Full Command Reference\</h2\>
 
 You\'ll find below the detailed help for all the commands available by
-default in `     trac-admin    ` . Note that this may not match the list
-given by `     trac-admin <yourenv> help    ` , as the commands
+default in \<tt\>trac-admin\</tt\>. Note that this may not match the
+list given by \<tt\>trac-admin \<yourenv\> help\</tt\>, as the commands
 pertaining to components disabled in that environment won\'t be
 available and conversely some plugins activated in the environment can
 add their own commands.
 
-``` {.wiki}
-help 
+    help 
 
-    Show documentation
+        Show documentation
 
-initenv [<projectname> <db> [<repostype> <repospath>]]
+    initenv [<projectname> <db> [<repostype> <repospath>]]
 
-    Create and initialize a new environment
+        Create and initialize a new environment
 
-    If no arguments are given, then the required parameters are requested
-    interactively.
+        If no arguments are given, then the required parameters are requested
+        interactively.
 
-    One or more optional arguments --inherit=PATH can be used to specify the
-    "[inherit] file" option at environment creation time, so that only the
-    options not already specified in one of the global configuration files are
-    written to the conf/trac.ini file of the newly created environment.
-    Relative paths are resolved relative to the "conf" directory of the new
-    environment.
+        One or more optional arguments --inherit=PATH can be used to specify the
+        "[inherit] file" option at environment creation time, so that only the
+        options not already specified in one of the global configuration files are
+        written to the conf/trac.ini file of the newly created environment.
+        Relative paths are resolved relative to the "conf" directory of the new
+        environment.
 
-attachment add <realm:id> <path> [author] [description]
+    attachment add <realm:id> <path> [author] [description]
 
-    Attach a file to a resource
+        Attach a file to a resource
 
-    The resource is identified by its realm and identifier. The attachment will
-    be named according to the base name of the file.
+        The resource is identified by its realm and identifier. The attachment will
+        be named according to the base name of the file.
 
-attachment export <realm:id> <name> [destination]
+    attachment export <realm:id> <name> [destination]
 
-    Export an attachment from a resource to a file or stdout
+        Export an attachment from a resource to a file or stdout
 
-    The resource is identified by its realm and identifier. If no destination
-    is specified, the attachment is output to stdout.
+        The resource is identified by its realm and identifier. If no destination
+        is specified, the attachment is output to stdout.
 
-attachment list <realm:id>
+    attachment list <realm:id>
 
-    List attachments of a resource
+        List attachments of a resource
 
-    The resource is identified by its realm and identifier.
+        The resource is identified by its realm and identifier.
 
-attachment remove <realm:id> <name>
+    attachment remove <realm:id> <name>
 
-    Remove an attachment from a resource
+        Remove an attachment from a resource
 
-    The resource is identified by its realm and identifier.
+        The resource is identified by its realm and identifier.
 
-changeset added <repos> <rev> [rev] [...]
+    changeset added <repos> <rev> [rev] [...]
 
-    Notify trac about changesets added to a repository
+        Notify trac about changesets added to a repository
 
-    This command should be called from a post-commit hook. It will trigger a
-    cache update and notify components about the addition.
+        This command should be called from a post-commit hook. It will trigger a
+        cache update and notify components about the addition.
 
-changeset modified <repos> <rev> [rev] [...]
+    changeset modified <repos> <rev> [rev] [...]
 
-    Notify trac about changesets modified in a repository
+        Notify trac about changesets modified in a repository
 
-    This command should be called from a post-revprop hook after revision
-    properties like the commit message, author or date have been changed. It
-    will trigger a cache update for the given revisions and notify components
-    about the change.
+        This command should be called from a post-revprop hook after revision
+        properties like the commit message, author or date have been changed. It
+        will trigger a cache update for the given revisions and notify components
+        about the change.
 
-component add <name> <owner>
+    component add <name> <owner>
 
-    Add a new component
+        Add a new component
 
-component chown <name> <owner>
+    component chown <name> <owner>
 
-    Change component ownership
+        Change component ownership
 
-component list 
+    component list 
 
-    Show available components
+        Show available components
 
-component remove <name>
+    component remove <name>
 
-    Remove/uninstall a component
+        Remove/uninstall a component
 
-component rename <name> <newname>
+    component rename <name> <newname>
 
-    Rename a component
+        Rename a component
 
-config get <section> <option>
+    config get <section> <option>
 
-    Get the value of the given option in "trac.ini"
+        Get the value of the given option in "trac.ini"
 
-config remove <section> <option>
+    config remove <section> <option>
 
-    Remove the specified option from "trac.ini"
+        Remove the specified option from "trac.ini"
 
-config set <section> <option> <value>
+    config set <section> <option> <value>
 
-    Set the value for the given option in "trac.ini"
+        Set the value for the given option in "trac.ini"
 
-deploy <directory>
+    deploy <directory>
 
-    Extract static resources from Trac and all plugins
+        Extract static resources from Trac and all plugins
 
-hotcopy <backupdir> [--no-database]
+    hotcopy <backupdir> [--no-database]
 
-    Make a hot backup copy of an environment
+        Make a hot backup copy of an environment
 
-    The database is backed up to the 'db' directory of the destination, unless
-    the --no-database option is specified.
+        The database is backed up to the 'db' directory of the destination, unless
+        the --no-database option is specified.
 
-milestone add <name> [due]
+    milestone add <name> [due]
 
-    Add milestone
+        Add milestone
 
-milestone completed <name> <completed>
+    milestone completed <name> <completed>
 
-    Set milestone complete date
+        Set milestone complete date
 
-    The <completed> date must be specified in the "YYYY-MM-DD" format.
-    Alternatively, "now" can be used to set the completion date to the current
-    time. To remove the completion date from a milestone, specify an empty
-    string ("").
+        The <completed> date must be specified in the "YYYY-MM-DD" format.
+        Alternatively, "now" can be used to set the completion date to the current
+        time. To remove the completion date from a milestone, specify an empty
+        string ("").
 
-milestone due <name> <due>
+    milestone due <name> <due>
 
-    Set milestone due date
+        Set milestone due date
 
-    The <due> date must be specified in the "YYYY-MM-DD" format. Alternatively,
-    "now" can be used to set the due date to the current time. To remove the
-    due date from a milestone, specify an empty string ("").
+        The <due> date must be specified in the "YYYY-MM-DD" format. Alternatively,
+        "now" can be used to set the due date to the current time. To remove the
+        due date from a milestone, specify an empty string ("").
 
-milestone list 
+    milestone list 
 
-    Show milestones
+        Show milestones
 
-milestone remove <name>
+    milestone remove <name>
 
-    Remove milestone
+        Remove milestone
 
-milestone rename <name> <newname>
+    milestone rename <name> <newname>
 
-    Rename milestone
+        Rename milestone
 
-permission add <user> <action> [action] [...]
+    permission add <user> <action> [action] [...]
 
-    Add a new permission rule
+        Add a new permission rule
 
-permission export [file]
+    permission export [file]
 
-    Export permission rules to a file or stdout as CSV
+        Export permission rules to a file or stdout as CSV
 
-permission import [file]
+    permission import [file]
 
-    Import permission rules from a file or stdin as CSV
+        Import permission rules from a file or stdin as CSV
 
-permission list [user]
+    permission list [user]
 
-    List permission rules
+        List permission rules
 
-permission remove <user> <action> [action] [...]
+    permission remove <user> <action> [action] [...]
 
-    Remove a permission rule
+        Remove a permission rule
 
-priority add <value>
+    priority add <value>
 
-    Add a priority value option
+        Add a priority value option
 
-priority change <value> <newvalue>
+    priority change <value> <newvalue>
 
-    Change a priority value
+        Change a priority value
 
-priority list 
+    priority list 
 
-    Show possible ticket priorities
+        Show possible ticket priorities
 
-priority order <value> up|down
+    priority order <value> up|down
 
-    Move a priority value up or down in the list
+        Move a priority value up or down in the list
 
-priority remove <value>
+    priority remove <value>
 
-    Remove a priority value
+        Remove a priority value
 
-repository add <repos> <dir> [type]
+    repository add <repos> <dir> [type]
 
-    Add a source repository
+        Add a source repository
 
-repository alias <name> <target>
+    repository alias <name> <target>
 
-    Create an alias for a repository
+        Create an alias for a repository
 
-repository list 
+    repository list 
 
-    List source repositories
+        List source repositories
 
-repository remove <repos>
+    repository remove <repos>
 
-    Remove a source repository
+        Remove a source repository
 
-repository resync <repos> [rev]
+    repository resync <repos> [rev]
 
-    Re-synchronize trac with repositories
+        Re-synchronize trac with repositories
 
-    When [rev] is specified, only that revision is synchronized. Otherwise, the
-    complete revision history is synchronized. Note that this operation can
-    take a long time to complete. If synchronization gets interrupted, it can
-    be resumed later using the `sync` command.
+        When [rev] is specified, only that revision is synchronized. Otherwise, the
+        complete revision history is synchronized. Note that this operation can
+        take a long time to complete. If synchronization gets interrupted, it can
+        be resumed later using the `sync` command.
 
-    To synchronize all repositories, specify "*" as the repository.
+        To synchronize all repositories, specify "*" as the repository.
 
-repository set <repos> <key> <value>
+    repository set <repos> <key> <value>
 
-    Set an attribute of a repository
+        Set an attribute of a repository
 
-    The following keys are supported: alias, description, dir, hidden, name,
-    type, url
+        The following keys are supported: alias, description, dir, hidden, name,
+        type, url
 
-repository sync <repos> [rev]
+    repository sync <repos> [rev]
 
-    Resume synchronization of repositories
+        Resume synchronization of repositories
 
-    It works like `resync`, except that it doesn't clear the already
-    synchronized changesets, so it's a better way to resume an interrupted
-    `resync`.
+        It works like `resync`, except that it doesn't clear the already
+        synchronized changesets, so it's a better way to resume an interrupted
+        `resync`.
 
-    See `resync` help for detailed usage.
+        See `resync` help for detailed usage.
 
-resolution add <value>
+    resolution add <value>
 
-    Add a resolution value option
+        Add a resolution value option
 
-resolution change <value> <newvalue>
+    resolution change <value> <newvalue>
 
-    Change a resolution value
+        Change a resolution value
 
-resolution list 
+    resolution list 
 
-    Show possible ticket resolutions
+        Show possible ticket resolutions
 
-resolution order <value> up|down
+    resolution order <value> up|down
 
-    Move a resolution value up or down in the list
+        Move a resolution value up or down in the list
 
-resolution remove <value>
+    resolution remove <value>
 
-    Remove a resolution value
+        Remove a resolution value
 
-session add <sid[:0|1]> [name] [email]
+    session add <sid[:0|1]> [name] [email]
 
-    Create a session for the given sid
+        Create a session for the given sid
 
-    Populates the name and email attributes for the given session. Adding a
-    suffix ':0' to the sid makes the session unauthenticated, and a suffix ':1'
-    makes it authenticated (the default if no suffix is specified).
+        Populates the name and email attributes for the given session. Adding a
+        suffix ':0' to the sid makes the session unauthenticated, and a suffix ':1'
+        makes it authenticated (the default if no suffix is specified).
 
-session delete <sid[:0|1]> [...]
+    session delete <sid[:0|1]> [...]
 
-    Delete the session of the specified sid
+        Delete the session of the specified sid
 
-    An sid suffix ':0' operates on an unauthenticated session with the given
-    sid, and a suffix ':1' on an authenticated session (the default).
-    Specifying the sid 'anonymous' will delete all anonymous sessions.
+        An sid suffix ':0' operates on an unauthenticated session with the given
+        sid, and a suffix ':1' on an authenticated session (the default).
+        Specifying the sid 'anonymous' will delete all anonymous sessions.
 
-session list [sid[:0|1]] [...]
+    session list [sid[:0|1]] [...]
 
-    List the name and email for the given sids
+        List the name and email for the given sids
 
-    Specifying the sid 'anonymous' lists all unauthenticated sessions, and
-    'authenticated' all authenticated sessions. '*' lists all sessions, and is
-    the default if no sids are given.
+        Specifying the sid 'anonymous' lists all unauthenticated sessions, and
+        'authenticated' all authenticated sessions. '*' lists all sessions, and is
+        the default if no sids are given.
 
-    An sid suffix ':0' operates on an unauthenticated session with the given
-    sid, and a suffix ':1' on an authenticated session (the default).
+        An sid suffix ':0' operates on an unauthenticated session with the given
+        sid, and a suffix ':1' on an authenticated session (the default).
 
-session purge <age>
+    session purge <age>
 
-    Purge all anonymous sessions older than the given age
+        Purge all anonymous sessions older than the given age
 
-    Age may be specified as a relative time like "90 days ago", or in YYYYMMDD
-    format.
+        Age may be specified as a relative time like "90 days ago", or in YYYYMMDD
+        format.
 
-session set <name|email> <sid[:0|1]> <value>
+    session set <name|email> <sid[:0|1]> <value>
 
-    Set the name or email attribute of the given sid
+        Set the name or email attribute of the given sid
 
-    An sid suffix ':0' operates on an unauthenticated session with the given
-    sid, and a suffix ':1' on an authenticated session (the default).
+        An sid suffix ':0' operates on an unauthenticated session with the given
+        sid, and a suffix ':1' on an authenticated session (the default).
 
-severity add <value>
+    severity add <value>
 
-    Add a severity value option
+        Add a severity value option
 
-severity change <value> <newvalue>
+    severity change <value> <newvalue>
 
-    Change a severity value
+        Change a severity value
 
-severity list 
+    severity list 
 
-    Show possible ticket severities
+        Show possible ticket severities
 
-severity order <value> up|down
+    severity order <value> up|down
 
-    Move a severity value up or down in the list
+        Move a severity value up or down in the list
 
-severity remove <value>
+    severity remove <value>
 
-    Remove a severity value
+        Remove a severity value
 
-ticket remove <number>
+    ticket remove <number>
 
-    Remove ticket
+        Remove ticket
 
-ticket_type add <value>
+    ticket_type add <value>
 
-    Add a ticket type
+        Add a ticket type
 
-ticket_type change <value> <newvalue>
+    ticket_type change <value> <newvalue>
 
-    Change a ticket type
+        Change a ticket type
 
-ticket_type list 
+    ticket_type list 
 
-    Show possible ticket types
+        Show possible ticket types
 
-ticket_type order <value> up|down
+    ticket_type order <value> up|down
 
-    Move a ticket type up or down in the list
+        Move a ticket type up or down in the list
 
-ticket_type remove <value>
+    ticket_type remove <value>
 
-    Remove a ticket type
+        Remove a ticket type
 
-upgrade 
+    upgrade 
 
-    Upgrade database to current version
+        Upgrade database to current version
 
-version add <name> [time]
+    version add <name> [time]
 
-    Add version
+        Add version
 
-version list 
+    version list 
 
-    Show versions
+        Show versions
 
-version remove <name>
+    version remove <name>
 
-    Remove version
+        Remove version
 
-version rename <name> <newname>
+    version rename <name> <newname>
 
-    Rename version
+        Rename version
 
-version time <name> <time>
+    version time <name> <time>
 
-    Set version date
+        Set version date
 
-    The <time> must be specified in the "YYYY-MM-DD" format. Alternatively,
-    "now" can be used to set the version date to the current time. To remove
-    the date from a version, specify an empty string ("").
+        The <time> must be specified in the "YYYY-MM-DD" format. Alternatively,
+        "now" can be used to set the version date to the current time. To remove
+        the date from a version, specify an empty string ("").
 
-wiki dump <directory> [page] [...]
+    wiki dump <directory> [page] [...]
 
-    Export wiki pages to files named by title
+        Export wiki pages to files named by title
 
-    Individual wiki page names can be specified after the directory. A name
-    ending with a * means that all wiki pages starting with that prefix should
-    be dumped. If no name is specified, all wiki pages are dumped.
+        Individual wiki page names can be specified after the directory. A name
+        ending with a * means that all wiki pages starting with that prefix should
+        be dumped. If no name is specified, all wiki pages are dumped.
 
-wiki export <page> [file]
+    wiki export <page> [file]
 
-    Export wiki page to file or stdout
+        Export wiki page to file or stdout
 
-wiki import <page> [file]
+    wiki import <page> [file]
 
-    Import wiki page from file or stdin
+        Import wiki page from file or stdin
 
-wiki list 
+    wiki list 
 
-    List wiki pages
+        List wiki pages
 
-wiki load <path> [...]
+    wiki load <path> [...]
 
-    Import wiki pages from files
+        Import wiki pages from files
 
-    If a given path is a file, it is imported as a page with the name of the
-    file. If a path is a directory, all files in that directory are imported.
+        If a given path is a file, it is imported as a page with the name of the
+        file. If a path is a directory, all files in that directory are imported.
 
-wiki remove <page>
+    wiki remove <page>
 
-    Remove wiki page
+        Remove wiki page
 
-wiki rename <page> <new_name>
+    wiki rename <page> <new_name>
 
-    Rename wiki page
+        Rename wiki page
 
-wiki replace <path> [...]
+    wiki replace <path> [...]
 
-    Replace the content of wiki pages from files (DANGEROUS!)
+        Replace the content of wiki pages from files (DANGEROUS!)
 
-    This command replaces the content of the last version of one or more wiki
-    pages with new content. The previous content is lost, and no new entry is
-    created in the page history. The metadata of the page (time, author) is not
-    changed either.
+        This command replaces the content of the last version of one or more wiki
+        pages with new content. The previous content is lost, and no new entry is
+        created in the page history. The metadata of the page (time, author) is not
+        changed either.
 
-    If a given path is a file, it is imported as a page with the name of the
-    file. If a path is a directory, all files in that directory are imported.
+        If a given path is a file, it is imported as a page with the name of the
+        file. If a path is a directory, all files in that directory are imported.
 
-    WARNING: This operation results in the loss of the previous content and
-    cannot be undone. It may be advisable to backup the current content using
-    "wiki dump" beforehand.
+        WARNING: This operation results in the loss of the previous content and
+        cannot be undone. It may be advisable to backup the current content using
+        "wiki dump" beforehand.
 
-wiki upgrade 
+    wiki upgrade 
 
-    Upgrade default wiki pages to current version
-```
+        Upgrade default wiki pages to current version
 
-------------------------------------------------------------------------
+\<hr /\>
 
-See also: [TracGuide](TracGuide){.wiki} ,
-[TracBackup](TracBackup){.wiki} ,
-[TracPermissions](TracPermissions){.wiki} ,
-[TracEnvironment](TracEnvironment){.wiki} , [TracIni](TracIni){.wiki} ,
-[[ ​ ]{.icon}
-TracMigrate](http://trac.edgewall.org/intertrac/TracMigrate "TracMigrate in Trac project trac"){.ext-link}
+See also: [TracGuide](TracGuide) , [TracBackup](TracBackup) ,
+[TracPermissions](TracPermissions) , [TracEnvironment](TracEnvironment)
+, [TracIni](TracIni) , [\<span
+class=\"icon\"\>​\</span\>TracMigrate](http://trac.edgewall.org/intertrac/TracMigrate "TracMigrate in Trac project trac")
+
+\</body\>\</html\>

@@ -1,59 +1,56 @@
-Trac Reports {#TracReports}
-============
+\<html\>\<body\>\<h1 id=\"TracReports\"\>Trac Reports\</h1\>
 
-::: {.wiki-toc}
-#### Table of Contents
+\<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
 
--   [Index](TracGuide){.False}
--   [Installation](TracInstall){.False}
--   [Customization](TracInterfaceCustomization){.False}
--   [Plugins](TracPlugins){.False}
--   [Upgrading](TracUpgrade){.False}
--   [Configuration](TracIni){.False}
--   [Administration](TracAdmin){.False}
--   [Backup](TracBackup){.False}
--   [Logging](TracLogging){.False}
--   [Permissions](TracPermissions){.False}
--   [The Wiki](TracWiki){.False}
--   [Wiki Formatting](WikiFormatting){.False}
--   [Timeline](TracTimeline){.False}
--   [Repository Browser](TracBrowser){.False}
--   [Revision Log](TracRevisionLog){.False}
--   [Changesets](TracChangeset){.False}
--   [Tickets](TracTickets){.False}
--   [Workflow](TracWorkflow){.False}
--   [Roadmap](TracRoadmap){.False}
--   [Ticket Queries](TracQuery){.False}
--   [Batch Modify](TracBatchModify){.False}
--   [Reports](TracReports){.False}
--   [RSS Support](TracRss){.False}
--   [Notification](TracNotification){.False}
-:::
+-   [Index](TracGuide)
+-   [Installation](TracInstall)
+-   [Customization](TracInterfaceCustomization)
+-   [Plugins](TracPlugins)
+-   [Upgrading](TracUpgrade)
+-   [Configuration](TracIni)
+-   [Administration](TracAdmin)
+-   [Backup](TracBackup)
+-   [Logging](TracLogging)
+-   [Permissions](TracPermissions)
+-   [The Wiki](TracWiki)
+-   [Wiki Formatting](WikiFormatting)
+-   [Timeline](TracTimeline)
+-   [Repository Browser](TracBrowser)
+-   [Revision Log](TracRevisionLog)
+-   [Changesets](TracChangeset)
+-   [Tickets](TracTickets)
+-   [Workflow](TracWorkflow)
+-   [Roadmap](TracRoadmap)
+-   [Ticket Queries](TracQuery)
+-   [Batch Modify](TracBatchModify)
+-   [Reports](TracReports)
+-   [RSS Support](TracRss)
+-   [Notification](TracNotification)
+
+\</div\>
 
 The Trac reports module provides a simple, yet powerful reporting
 facility to present information about tickets in the Trac database.
 
 Rather than have its own report definition format,
-[TracReports](TracReports){.wiki} relies on standard SQL
-`     SELECT    ` statements for custom report definition.
+[TracReports](TracReports) relies on standard SQL \<tt\>SELECT\</tt\>
+statements for custom report definition.
 
 > **Note:** *The report module is being phased out in its current form
 > because it seriously limits the ability of the Trac team to make
 > adjustments to the underlying database schema. We believe that the
-> [query module](TracQuery){.wiki} is a good replacement that provides
-> more flexibility and better usability. While there are certain reports
-> that cannot yet be handled by the query module, we intend to further
+> [query module](TracQuery) is a good replacement that provides more
+> flexibility and better usability. While there are certain reports that
+> cannot yet be handled by the query module, we intend to further
 > enhance it so that at some point the reports module can be completely
 > removed. This also means that there will be no major enhancements to
 > the report module anymore.*
 
 > *You can already completely replace the reports module by the query
-> module simply by disabling the former in [trac.ini](TracIni){.wiki} :*
+> module simply by disabling the former in [trac.ini](TracIni) :*
 >
-> ``` {.wiki}
-> [components]
-> trac.ticket.report.* = disabled
-> ```
+>     [components]
+>     trac.ticket.report.* = disabled
 >
 > *This will make the query module the default handler for the "View
 > Tickets" navigation item. We encourage you to try this configuration
@@ -65,14 +62,13 @@ A report consists of these basic parts:
 -   **ID** --- Unique (sequential) identifier
 -   **Title** --- Descriptive title
 -   **Description** --- A brief description of the report, in
-    [WikiFormatting](WikiFormatting){.wiki} text.
+    [WikiFormatting](WikiFormatting) text.
 -   **Report Body** --- List of results from report query, formatted
     according to the methods described below.
 -   **Footer** --- Links to alternative download formats for this
     report.
 
-Changing Sort Order {#ChangingSortOrder}
--------------------
+\<h2 id=\"ChangingSortOrder\"\>Changing Sort Order\</h2\>
 
 Simple reports - ungrouped reports to be specific - can be changed to be
 sorted by any column simply by clicking the column header.
@@ -80,8 +76,7 @@ sorted by any column simply by clicking the column header.
 If a column header is a hyperlink (red), click the column you would like
 to sort by. Clicking the same header again reverses the order.
 
-Changing Report Numbering {#ChangingReportNumbering}
--------------------------
+\<h2 id=\"ChangingReportNumbering\"\>Changing Report Numbering\</h2\>
 
 There may be instances where you need to change the ID of the report,
 perhaps to organize the reports better. At present this requires changes
@@ -98,9 +93,7 @@ Changing the ID changes the shown order and number in the *Available
 Reports* list and the report\'s perma-link. This is done by running
 something like:
 
-``` {.wiki}
-update report set id=5 where id=3;
-```
+    update report set id=5 where id=3;
 
 Keep in mind that the integrity has to be maintained (i.e., ID has to be
 unique, and you don\'t want to exceed the max, since that\'s managed by
@@ -109,8 +102,7 @@ SQLite someplace).
 You may also need to update or remove the report number stored in the
 report or query.
 
-Navigating Tickets {#NavigatingTickets}
-------------------
+\<h2 id=\"NavigatingTickets\"\>Navigating Tickets\</h2\>
 
 Clicking on one of the report results will take you to that ticket. You
 can navigate through the results by clicking the *Next Ticket* or
@@ -122,45 +114,43 @@ the results using the *Next/Previous/Back to Report* links after saving
 your results, but when you return to the report, there will be no hint
 about what has changed, as would happen if you were navigating a list of
 tickets obtained from a query (see
-[TracQuery\#NavigatingTickets](TracQuery#NavigatingTickets){.wiki} ).
-*(since 0.11)*
+[TracQuery\#NavigatingTickets](TracQuery#NavigatingTickets) ). *(since
+0.11)*
 
-Alternative Download Formats {#AlternativeDownloadFormats}
-----------------------------
+\<h2 id=\"AlternativeDownloadFormats\"\>Alternative Download
+Formats\</h2\>
 
 Aside from the default HTML view, reports can also be exported in a
 number of alternative formats. At the bottom of the report page, you
 will find a list of available data formats. Click the desired link to
 download the alternative report format.
 
-### Comma-delimited - CSV (Comma Separated Values) {#Comma-delimited-CSVCommaSeparatedValues}
+\<h3 id=\"Comma-delimited-CSVCommaSeparatedValues\"\>Comma-delimited -
+CSV (Comma Separated Values)\</h3\>
 
 Export the report as plain text, each row on its own line, columns
 separated by a single comma (\',\'). **Note:** The output is fully
 escaped so carriage returns, line feeds, and commas will be preserved in
 the output.
 
-### Tab-delimited {#Tab-delimited}
+\<h3 id=\"Tab-delimited\"\>Tab-delimited\</h3\>
 
 Like above, but uses tabs (\\t) instead of comma.
 
-### RSS - XML Content Syndication {#RSS-XMLContentSyndication}
+\<h3 id=\"RSS-XMLContentSyndication\"\>RSS - XML Content
+Syndication\</h3\>
 
 All reports support syndication using XML/RSS 2.0. To subscribe to an
 RSS feed, click the orange \'XML\' icon at the bottom of the page. See
-[TracRss](TracRss){.wiki} for general information on RSS support in
-Trac.
+[TracRss](TracRss) for general information on RSS support in Trac.
 
-------------------------------------------------------------------------
-
-Creating Custom Reports {#CreatingCustomReports}
------------------------
+\<hr /\> \<h2 id=\"CreatingCustomReports\"\>Creating Custom
+Reports\</h2\>
 
 *Creating a custom report requires a comfortable knowledge of SQL.*
 
-**Note that you need to set up
-[permissions](TracPermissions#Reports){.wiki} in order to see the
-buttons for adding or editing reports.**
+**Note that you need to set up [permissions](TracPermissions#Reports) in
+order to see the buttons for adding or editing reports.**
 
 A report is basically a single named SQL query, executed and presented
 by Trac. Reports can be viewed and created from a custom SQL expression
@@ -169,8 +159,7 @@ directly in the web interface.
 Typically, a report consists of a SELECT-expression from the \'ticket\'
 table, using the available columns and sorting the way you want it.
 
-Ticket columns {#Ticketcolumns}
---------------
+\<h2 id=\"Ticketcolumns\"\>Ticket columns\</h2\>
 
 The *ticket* table has the following columns:
 
@@ -192,57 +181,49 @@ The *ticket* table has the following columns:
 -   description
 -   keywords
 
-See [TracTickets](TracTickets){.wiki} for a detailed description of the
-column fields.
+See [TracTickets](TracTickets) for a detailed description of the column
+fields.
 
 Example: **All active tickets, sorted by priority and time**
 
-``` {.wiki}
-SELECT id AS ticket, status, severity, priority, owner, 
-       time AS created, summary FROM ticket 
-  WHERE status IN ('new', 'assigned', 'reopened')
-  ORDER BY priority, time
-```
+    SELECT id AS ticket, status, severity, priority, owner, 
+           time AS created, summary FROM ticket 
+      WHERE status IN ('new', 'assigned', 'reopened')
+      ORDER BY priority, time
 
-Advanced Reports: Dynamic Variables {#AdvancedReports:DynamicVariables}
------------------------------------
+\<h2 id=\"AdvancedReports:DynamicVariables\"\>Advanced Reports: Dynamic
+Variables\</h2\>
 
 For more flexible reports, Trac supports the use of *dynamic variables*
 in report SQL statements. In short, dynamic variables are *special*
 strings that are replaced by custom data before query execution.
 
-### Using Variables in a Query {#UsingVariablesinaQuery}
+\<h3 id=\"UsingVariablesinaQuery\"\>Using Variables in a Query\</h3\>
 
 The syntax for dynamic variables is simple, any upper case word
 beginning with \'\$\' is considered a variable.
 
 Example:
 
-``` {.wiki}
-SELECT id AS ticket,summary FROM ticket WHERE priority=$PRIORITY
-```
+    SELECT id AS ticket,summary FROM ticket WHERE priority=$PRIORITY
 
 To assign a value to \$PRIORITY when viewing the report, you must define
 it as an argument in the report URL, leaving out the leading \'\$\'.
 
 Example:
 
-``` {.wiki}
- http://trac.edgewall.org/reports/14?PRIORITY=high
-```
+     http://trac.edgewall.org/reports/14?PRIORITY=high
 
 To use multiple variables, separate them with an \'&\'.
 
 Example:
 
-``` {.wiki}
- http://trac.edgewall.org/reports/14?PRIORITY=high&SEVERITY=critical
-```
+     http://trac.edgewall.org/reports/14?PRIORITY=high&SEVERITY=critical
 
 Dynamic variables can also be used in the report title and description
 (since 1.1.1).
 
-### Special/Constant Variables {#SpecialConstantVariables}
+\<h3 id=\"SpecialConstantVariables\"\>Special/Constant Variables\</h3\>
 
 There is one dynamic variable whose value is set automatically (the URL
 does not have to be changed) to allow practical reports.
@@ -251,25 +232,24 @@ does not have to be changed) to allow practical reports.
 
 Example ( *List all tickets assigned to me* ):
 
-``` {.wiki}
-SELECT id AS ticket,summary FROM ticket WHERE owner=$USER
-```
+    SELECT id AS ticket,summary FROM ticket WHERE owner=$USER
 
-Advanced Reports: Custom Formatting {#AdvancedReports:CustomFormatting}
------------------------------------
+\<h2 id=\"AdvancedReports:CustomFormatting\"\>Advanced Reports: Custom
+Formatting\</h2\>
 
 Trac is also capable of more advanced reports, including custom layouts,
 result grouping and user-defined CSS styles. To create such reports,
 we\'ll use specialized SQL statements to control the output of the Trac
 report engine.
 
-### Special Columns {#SpecialColumns}
+\<h3 id=\"SpecialColumns\"\>Special Columns\</h3\>
 
-To format reports, [TracReports](TracReports){.wiki} looks for \'magic\'
-column names in the query result. These \'magic\' names are processed
-and affect the layout and style of the final report.
+To format reports, [TracReports](TracReports) looks for \'magic\' column
+names in the query result. These \'magic\' names are processed and
+affect the layout and style of the final report.
 
-### Automatically formatted columns {#Automaticallyformattedcolumns}
+\<h3 id=\"Automaticallyformattedcolumns\"\>Automatically formatted
+columns\</h3\>
 
 -   **ticket** --- Ticket ID number. Becomes a hyperlink to that ticket.
 -   **id** --- same as **ticket** above when **realm** is not set
@@ -283,220 +263,206 @@ and affect the layout and style of the final report.
 
 **Example:**
 
-``` {.wiki}
-SELECT id AS ticket, created, status, summary FROM ticket 
-```
+    SELECT id AS ticket, created, status, summary FROM ticket 
 
 Those columns can also be defined but marked as hidden, see
-[below](http://trac.sasview.org/wiki/TracReports#column-syntax){.wiki} .
+[below](http://trac.sasview.org/wiki/TracReports#column-syntax) .
 
-See [[ ​ ]{.icon}
-trac:wiki/CookBook/Configuration/Reports](http://trac.edgewall.org/intertrac/wiki/CookBook/Configuration/Reports "wiki/CookBook/Configuration/Reports in Trac project trac"){.ext-link}
+See [\<span
+class=\"icon\"\>​\</span\>trac:wiki/CookBook/Configuration/Reports](http://trac.edgewall.org/intertrac/wiki/CookBook/Configuration/Reports "wiki/CookBook/Configuration/Reports in Trac project trac")
 for some example of creating reports for realms other than *ticket* .
 
-### Custom formatting columns {#Customformattingcolumns}
+\<h3 id=\"Customformattingcolumns\"\>Custom formatting columns\</h3\>
 
 Columns whose names begin and end with 2 underscores (Example:
-**`      __color__     `** ) are assumed to be *formatting hints* ,
+**\<tt\>\_\_color\_\_\</tt\>** ) are assumed to be *formatting hints* ,
 affecting the appearance of the row.
 
--   **`       __group__      `** --- Group results based on values in
+-   **\<tt\>\_\_group\_\_\</tt\>** --- Group results based on values in
     this column. Each group will have its own header and table.
--   **`       __grouplink__      `** --- Make the header of each group a
-    link to the specified URL. The URL is taken from the first row of
+-   **\<tt\>\_\_grouplink\_\_\</tt\>** --- Make the header of each group
+    a link to the specified URL. The URL is taken from the first row of
     each group.
--   **`       __color__      `** --- Should be a numeric value ranging
+-   **\<tt\>\_\_color\_\_\</tt\>** --- Should be a numeric value ranging
     from 1 to 5 to select a pre-defined row color. Typically used to
-    color rows by issue priority.
-    ::: {style="margin-left:7.5em"}
-    Defaults: [ Color 1
-    ]{style="border: none; color: #333; background: transparent; font-size: 85%; background: #fdc; border-color: #e88; color: #a22"}
-    [ Color 2
-    ]{style="border: none; color: #333; background: transparent; font-size: 85%; background: #ffb; border-color: #eea; color: #880"}
-    [ Color 3
-    ]{style="border: none; color: #333; background: transparent; font-size: 85%; background: #fbfbfb; border-color: #ddd; color: #444"}
-    [ Color 4
-    ]{style="border: none; color: #333; background: transparent; font-size: 85%; background: #e7ffff; border-color: #cee; color: #099"}
-    [ Color 5
-    ]{style="border: none; color: #333; background: transparent; font-size: 85%; background: #e7eeff; border-color: #cde; color: #469"}
-    :::
-
--   **`       __style__      `** --- A custom CSS style expression to
-    use on the `      <tr>     ` element of the current row.
--   **`       __class__      `** --- Zero or more space-separated CSS
-    class names to be set on the `      <tr>     ` element of the
+    color rows by issue priority. \<div
+    style=\"margin-left:7.5em\"\>Defaults: \<span style=\"border: none;
+    color: \#333; background: transparent; font-size: 85%; background:
+    \#fdc; border-color: \#e88; color: \#a22\"\>Color 1\</span\> \<span
+    style=\"border: none; color: \#333; background: transparent;
+    font-size: 85%; background: \#ffb; border-color: \#eea; color:
+    \#880\"\>Color 2\</span\> \<span style=\"border: none; color: \#333;
+    background: transparent; font-size: 85%; background: \#fbfbfb;
+    border-color: \#ddd; color: \#444\"\>Color 3\</span\> \<span
+    style=\"border: none; color: \#333; background: transparent;
+    font-size: 85%; background: \#e7ffff; border-color: \#cee; color:
+    \#099\"\>Color 4\</span\> \<span style=\"border: none; color: \#333;
+    background: transparent; font-size: 85%; background: \#e7eeff;
+    border-color: \#cde; color: \#469\"\>Color 5\</span\> \</div\>
+-   **\<tt\>\_\_style\_\_\</tt\>** --- A custom CSS style expression to
+    use on the \<tt\>\<tr\>\</tt\> element of the current row.
+-   **\<tt\>\_\_class\_\_\</tt\>** --- Zero or more space-separated CSS
+    class names to be set on the \<tt\>\<tr\>\</tt\> element of the
     current row. These classes are added to the class name derived from
-    `      __color__     ` and the odd / even indicator.
+    \<tt\>\_\_color\_\_\</tt\> and the odd / even indicator.
 
 **Example:** *List active tickets, grouped by milestone, group header
 linked to milestone page, colored by priority*
 
-``` {.wiki}
-SELECT p.value AS __color__,
-     t.milestone AS __group__,
-     '../milestone/' || t.milestone AS __grouplink__,
-     (CASE owner WHEN 'daniel' THEN 'font-weight: bold; background: red;' ELSE '' END) AS __style__,
-       t.id AS ticket, summary
-  FROM ticket t,enum p
-  WHERE t.status IN ('new', 'assigned', 'reopened') 
-    AND p.name=t.priority AND p.type='priority'
-  ORDER BY t.milestone, p.value, t.severity, t.time
-```
+    SELECT p.value AS __color__,
+         t.milestone AS __group__,
+         '../milestone/' || t.milestone AS __grouplink__,
+         (CASE owner WHEN 'daniel' THEN 'font-weight: bold; background: red;' ELSE '' END) AS __style__,
+           t.id AS ticket, summary
+      FROM ticket t,enum p
+      WHERE t.status IN ('new', 'assigned', 'reopened') 
+        AND p.name=t.priority AND p.type='priority'
+      ORDER BY t.milestone, p.value, t.severity, t.time
 
 **Note:** A table join is used to match *ticket* priorities with their
 numeric representation from the *enum* table.
 
-### Changing layout of report rows {#column-syntax}
+\<h3 id=\"column-syntax\"\>Changing layout of report rows\</h3\>
 
 By default, all columns on each row are display on a single row in the
 HTML report, possibly formatted according to the descriptions above.
 However, it\'s also possible to create multi-line report entries.
 
--   **`       column_      `** --- *Break row after this* . By appending
+-   **\<tt\>column\_\</tt\>** --- *Break row after this* . By appending
     an underscore (\'\_\') to the column name, the remaining columns
     will be continued on a second line.
 
 <!-- -->
 
--   **`       _column_      `** --- *Full row* . By adding an underscore
+-   **\<tt\>\_column\_\</tt\>** --- *Full row* . By adding an underscore
     (\'\_\') both at the beginning and the end of a column name, the
     data will be shown on a separate row.
 
 <!-- -->
 
--   **`       _column      `** --- *Hide data* . Prepending an
-    underscore (\'\_\') to a column name instructs Trac to hide the
-    contents from the HTML output. This is useful for information to be
-    visible only if downloaded in other formats (like CSV or RSS/XML).
-    This can be used to hide any kind of column, even important ones
-    required for identifying the resource, e.g. `      id as _id     `
-    will hide the **Id** column but the link to the ticket will be
-    present.
+-   **\<tt\>\_column\</tt\>** --- *Hide data* . Prepending an underscore
+    (\'\_\') to a column name instructs Trac to hide the contents from
+    the HTML output. This is useful for information to be visible only
+    if downloaded in other formats (like CSV or RSS/XML). This can be
+    used to hide any kind of column, even important ones required for
+    identifying the resource, e.g. \<tt\>id as \_id\</tt\> will hide the
+    **Id** column but the link to the ticket will be present.
 
 **Example:** *List active tickets, grouped by milestone, colored by
 priority, with description and multi-line layout*
 
-``` {.wiki}
-SELECT p.value AS __color__,
-       t.milestone AS __group__,
-       (CASE owner 
-          WHEN 'daniel' THEN 'font-weight: bold; background: red;' 
-          ELSE '' END) AS __style__,
-       t.id AS ticket, summary AS summary_,             -- ## Break line here
-       component,version, severity, milestone, status, owner,
-       time AS created, changetime AS modified,         -- ## Dates are formatted
-       description AS _description_,                    -- ## Uses a full row
-       changetime AS _changetime, reporter AS _reporter -- ## Hidden from HTML output
-  FROM ticket t,enum p
-  WHERE t.status IN ('new', 'assigned', 'reopened') 
-    AND p.name=t.priority AND p.type='priority'
-  ORDER BY t.milestone, p.value, t.severity, t.time
-```
+    SELECT p.value AS __color__,
+           t.milestone AS __group__,
+           (CASE owner 
+              WHEN 'daniel' THEN 'font-weight: bold; background: red;' 
+              ELSE '' END) AS __style__,
+           t.id AS ticket, summary AS summary_,             -- ## Break line here
+           component,version, severity, milestone, status, owner,
+           time AS created, changetime AS modified,         -- ## Dates are formatted
+           description AS _description_,                    -- ## Uses a full row
+           changetime AS _changetime, reporter AS _reporter -- ## Hidden from HTML output
+      FROM ticket t,enum p
+      WHERE t.status IN ('new', 'assigned', 'reopened') 
+        AND p.name=t.priority AND p.type='priority'
+      ORDER BY t.milestone, p.value, t.severity, t.time
 
-### Reporting on custom fields {#Reportingoncustomfields}
+\<h3 id=\"Reportingoncustomfields\"\>Reporting on custom fields\</h3\>
 
 If you have added custom fields to your tickets (a feature since v0.8,
-see [TracTicketsCustomFields](TracTicketsCustomFields){.wiki} ), you can
-write a SQL query to cover them. You\'ll need to make a join on the
+see [TracTicketsCustomFields](TracTicketsCustomFields) ), you can write
+a SQL query to cover them. You\'ll need to make a join on the
 ticket\_custom table, but this isn\'t especially easy.
 
 If you have tickets in the database *before* you declare the extra
 fields in trac.ini, there will be no associated data in the
 ticket\_custom table. To get around this, use SQL\'s \"LEFT OUTER JOIN\"
-clauses. See [[ ​ ]{.icon}
-TracIniReportCustomFieldSample](http://trac.edgewall.org/intertrac/TracIniReportCustomFieldSample "TracIniReportCustomFieldSample in Trac project trac"){.ext-link}
+clauses. See [\<span
+class=\"icon\"\>​\</span\>TracIniReportCustomFieldSample](http://trac.edgewall.org/intertrac/TracIniReportCustomFieldSample "TracIniReportCustomFieldSample in Trac project trac")
 for some examples.
 
-### A note about SQL rewriting {#rewriting}
+\<h3 id=\"rewriting\"\>A note about SQL rewriting\</h3\>
 
 Beyond the relatively trivial replacement of dynamic variables, the SQL
 query is also altered in order to support two features of the reports:
 
 1.  [changing the sort
-    order](http://trac.sasview.org/wiki/TracReports#sort-order){.wiki}
+    order](http://trac.sasview.org/wiki/TracReports#sort-order)
 2.  pagination support (limitation of the number of result rows
     displayed on each page)
 
 In order to support the first feature, the sort column is inserted in
-the `     ORDER BY    ` clause in the first position or in the second
-position if a `     __group__    ` column is specified (an
-`     ORDER BY    ` clause is created if needed). In order to support
-pagination, a `     LIMIT ... OFFSET ...    ` clause is appended. The
-query might be too complex for the automatic rewrite to work correctly,
-resulting in an erroneous query. In this case you still have the
-possibility to control exactly how the rewrite is done by manually
+the \<tt\>ORDER BY\</tt\> clause in the first position or in the second
+position if a \<tt\>\_\_group\_\_\</tt\> column is specified (an
+\<tt\>ORDER BY\</tt\> clause is created if needed). In order to support
+pagination, a \<tt\>LIMIT \... OFFSET \...\</tt\> clause is appended.
+The query might be too complex for the automatic rewrite to work
+correctly, resulting in an erroneous query. In this case you still have
+the possibility to control exactly how the rewrite is done by manually
 inserting the following tokens:
 
--   `      @SORT_COLUMN@     ` , the place where the name of the
+-   \<tt\>\@SORT\_COLUMN@\</tt\>, the place where the name of the
     selected sort column will be inserted,
--   `      @LIMIT_OFFSET@     ` , the place where the pagination support
-    clause will be added
+-   \<tt\>\@LIMIT\_OFFSET@\</tt\>, the place where the pagination
+    support clause will be added
 
-Note that if you write them after an SQL comment, `     --    ` ,
+Note that if you write them after an SQL comment, \<tt\>\--\</tt\>,
 you\'ll effectively disable rewriting if this is what you want!
 
 Let\'s take an example, consider the following SQL query:
 
-``` {.wiki}
--- ## 4: Assigned, Active Tickets by Owner ## --
+    -- ## 4: Assigned, Active Tickets by Owner ## --
 
--- 
--- List assigned tickets, group by ticket owner, sorted by priority.
--- 
+    -- 
+    -- List assigned tickets, group by ticket owner, sorted by priority.
+    -- 
 
-SELECT p.value AS __color__,
-   owner AS __group__,
-   id AS ticket, summary, component, milestone, t.type AS type, severity, time AS created,
-   changetime AS _changetime, description AS _description,
-   reporter AS _reporter
-  FROM ticket t,enum p
-  WHERE status = 'assigned'
-AND p.name=t.priority AND p.type='priority'
-  ORDER BY __group__, p.value, severity, time
-```
+    SELECT p.value AS __color__,
+       owner AS __group__,
+       id AS ticket, summary, component, milestone, t.type AS type, severity, time AS created,
+       changetime AS _changetime, description AS _description,
+       reporter AS _reporter
+      FROM ticket t,enum p
+      WHERE status = 'assigned'
+    AND p.name=t.priority AND p.type='priority'
+      ORDER BY __group__, p.value, severity, time
 
 The automatic rewrite will be the following (4 rows per page, page 2,
-sorted by `     component    ` ):
+sorted by \<tt\>component\</tt\>):
 
-``` {.wiki}
-SELECT p.value AS __color__,
-   owner AS __group__,
-   id AS ticket, summary, component, milestone, t.type AS type, severity, time AS created,
-   changetime AS _changetime, description AS _description,
-   reporter AS _reporter
-  FROM ticket t,enum p
-  WHERE status = 'assigned'
-AND p.name=t.priority AND p.type='priority'
-  ORDER BY __group__ ASC, `component` ASC,  __group__, p.value, severity, time
- LIMIT 4 OFFSET 4
-```
+    SELECT p.value AS __color__,
+       owner AS __group__,
+       id AS ticket, summary, component, milestone, t.type AS type, severity, time AS created,
+       changetime AS _changetime, description AS _description,
+       reporter AS _reporter
+      FROM ticket t,enum p
+      WHERE status = 'assigned'
+    AND p.name=t.priority AND p.type='priority'
+      ORDER BY __group__ ASC, `component` ASC,  __group__, p.value, severity, time
+     LIMIT 4 OFFSET 4
 
 The equivalent SQL query with the rewrite tokens would have been:
 
-``` {.wiki}
-SELECT p.value AS __color__,
-   owner AS __group__,
-   id AS ticket, summary, component, milestone, t.type AS type, severity, time AS created,
-   changetime AS _changetime, description AS _description,
-   reporter AS _reporter
-  FROM ticket t,enum p
-  WHERE status = 'assigned'
-AND p.name=t.priority AND p.type='priority'
-  ORDER BY __group__, @SORT_COLUMN@, p.value, severity, time
-@LIMIT_OFFSET@
-```
+    SELECT p.value AS __color__,
+       owner AS __group__,
+       id AS ticket, summary, component, milestone, t.type AS type, severity, time AS created,
+       changetime AS _changetime, description AS _description,
+       reporter AS _reporter
+      FROM ticket t,enum p
+      WHERE status = 'assigned'
+    AND p.name=t.priority AND p.type='priority'
+      ORDER BY __group__, @SORT_COLUMN@, p.value, severity, time
+    @LIMIT_OFFSET@
 
 If you want to always sort first by priority and only then by the user
-selected sort column, simply use the following `     ORDER BY    `
+selected sort column, simply use the following \<tt\>ORDER BY\</tt\>
 clause:
 
-``` {.wiki}
-  ORDER BY __group__, p.value, @SORT_COLUMN@, severity, time
-```
+      ORDER BY __group__, p.value, @SORT_COLUMN@, severity, time
 
-------------------------------------------------------------------------
+\<hr /\>
 
-See also: [TracTickets](TracTickets){.wiki} ,
-[TracQuery](TracQuery){.wiki} , [TracGuide](TracGuide){.wiki} , [[ ​
-]{.icon} Query Language Understood by
-SQLite](http://www.sqlite.org/lang_expr.html){.ext-link}
+See also: [TracTickets](TracTickets) , [TracQuery](TracQuery) ,
+[TracGuide](TracGuide) , [\<span class=\"icon\"\>​\</span\>Query
+Language Understood by SQLite](http://www.sqlite.org/lang_expr.html)
+
+\</body\>\</html\>

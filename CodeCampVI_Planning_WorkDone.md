@@ -1,14 +1,22 @@
-Code Camp VI Work Done {#CodeCampVIWorkDone}
-======================
+\<html\>\<body\>\<h1 id=\"CodeCampVIWorkDone\"\>Code Camp VI Work
+Done\</h1\>
 
 **Tickets Created and Addressed During the Code Camp**
 
-::: {xmlns="http://www.w3.org/1999/xhtml"}
-Milestone: SasView 4.1.1 [ (5 matches) ]{.numrows} {#milestone-sasview-4.1.1-5-matches .report-result}
---------------------------------------------------
+\<div xmlns=\"http://www.w3.org/1999/xhtml\"\> \<h2
+class=\"report-result\"\>Milestone: SasView 4.1.1 \<span
+class=\"numrows\"\>(5 matches)\</span\>\</h2\> \<thead\> \</thead\>
+\<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
+\</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
+\</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
+\</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
+\</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
+\</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
+\</tbody\>
+
+\<tbody\>
 
 [Ticket](http://trac.sasview.org/query?time=2017-03-31..2017-04-15&or&changetime=2017-03-31..2017-04-15&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
-:::
 
 [Resolution](http://trac.sasview.org/query?time=2017-03-31..2017-04-15&or&changetime=2017-03-31..2017-04-15&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=resolution "Sort by Resolution (ascending)")
 
@@ -18,7 +26,7 @@ Milestone: SasView 4.1.1 [ (5 matches) ]{.numrows} {#milestone-sasview-4.1.1-5-m
 
 [Reporter](http://trac.sasview.org/query?time=2017-03-31..2017-04-15&or&changetime=2017-03-31..2017-04-15&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
 
-[\#955](/ticket/955 "View ticket"){.closed}
+[\#955](/ticket/955 "View ticket")
 
 fixed
 
@@ -28,7 +36,7 @@ ajj
 
 smk78
 
-[\#948](/ticket/948 "View ticket"){.closed}
+[\#948](/ticket/948 "View ticket")
 
 fixed
 
@@ -36,7 +44,7 @@ fixed
 
 pkienzle
 
-[\#938](/ticket/938 "View ticket"){.closed}
+[\#938](/ticket/938 "View ticket")
 
 fixed
 
@@ -47,7 +55,7 @@ krzywon
 
 butler
 
-[\#929](/ticket/929 "View ticket"){.closed}
+[\#929](/ticket/929 "View ticket")
 
 fixed
 
@@ -57,7 +65,7 @@ krzywon
 
 Adamo
 
-[\#918](/ticket/918 "View ticket"){.closed}
+[\#918](/ticket/918 "View ticket")
 
 fixed
 
@@ -67,8 +75,8 @@ krzywon
 
 krzywon
 
-Milestone: SasView 4.2.0 [ (23 matches) ]{.numrows} {#milestone-sasview-4.2.0-23-matches .report-result}
----------------------------------------------------
+\<h2 class=\"report-result\"\>Milestone: SasView 4.2.0 \<span
+class=\"numrows\"\>(23 matches)\</span\>\</h2\>
 
 [Ticket](http://trac.sasview.org/query?time=2017-03-31..2017-04-15&or&changetime=2017-03-31..2017-04-15&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -80,7 +88,7 @@ Milestone: SasView 4.2.0 [ (23 matches) ]{.numrows} {#milestone-sasview-4.2.0-23
 
 [Reporter](http://trac.sasview.org/query?time=2017-03-31..2017-04-15&or&changetime=2017-03-31..2017-04-15&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
 
-[\#954](/ticket/954 "View ticket"){.closed}
+[\#954](/ticket/954 "View ticket")
 
 duplicate
 
@@ -89,7 +97,7 @@ results](/ticket/954 "View ticket")
 
 pkienzle
 
-[\#950](/ticket/950 "View ticket"){.closed}
+[\#950](/ticket/950 "View ticket")
 
 fixed
 
@@ -100,7 +108,7 @@ krzywon
 
 andyfaff
 
-[\#943](/ticket/943 "View ticket"){.closed}
+[\#943](/ticket/943 "View ticket")
 
 fixed
 
@@ -109,7 +117,7 @@ selected](/ticket/943 "View ticket")
 
 butler
 
-[\#935](/ticket/935 "View ticket"){.closed}
+[\#935](/ticket/935 "View ticket")
 
 fixed
 
@@ -117,7 +125,7 @@ fixed
 
 smk78
 
-[\#934](/ticket/934 "View ticket"){.closed}
+[\#934](/ticket/934 "View ticket")
 
 fixed
 
@@ -127,7 +135,7 @@ ajj
 
 smk78
 
-[\#932](/ticket/932 "View ticket"){.closed}
+[\#932](/ticket/932 "View ticket")
 
 fixed
 
@@ -138,7 +146,7 @@ ajj
 
 butler
 
-[\#931](/ticket/931 "View ticket"){.closed}
+[\#931](/ticket/931 "View ticket")
 
 fixed
 
@@ -149,7 +157,7 @@ ajj
 
 ajj
 
-[\#930](/ticket/930 "View ticket"){.closed}
+[\#930](/ticket/930 "View ticket")
 
 fixed
 
@@ -160,7 +168,7 @@ butler
 
 pkienzle
 
-[\#923](/ticket/923 "View ticket"){.closed}
+[\#923](/ticket/923 "View ticket")
 
 fixed
 
@@ -168,7 +176,7 @@ fixed
 
 ajj
 
-[\#922](/ticket/922 "View ticket"){.closed}
+[\#922](/ticket/922 "View ticket")
 
 fixed
 
@@ -179,7 +187,7 @@ GitHub \<noreply\@github.com\>
 
 butler
 
-[\#921](/ticket/921 "View ticket"){.closed}
+[\#921](/ticket/921 "View ticket")
 
 fixed
 
@@ -189,7 +197,7 @@ ajj
 
 ajj
 
-[\#920](/ticket/920 "View ticket"){.closed}
+[\#920](/ticket/920 "View ticket")
 
 fixed
 
@@ -200,7 +208,7 @@ ricardo
 
 ricardo
 
-[\#916](/ticket/916 "View ticket"){.closed}
+[\#916](/ticket/916 "View ticket")
 
 fixed
 
@@ -210,7 +218,7 @@ ricardo
 
 ricardo
 
-[\#915](/ticket/915 "View ticket"){.closed}
+[\#915](/ticket/915 "View ticket")
 
 fixed
 
@@ -220,7 +228,7 @@ krzywon
 
 richardh
 
-[\#913](/ticket/913 "View ticket"){.closed}
+[\#913](/ticket/913 "View ticket")
 
 fixed
 
@@ -231,7 +239,7 @@ smk78
 
 smk78
 
-[\#912](/ticket/912 "View ticket"){.closed}
+[\#912](/ticket/912 "View ticket")
 
 fixed
 
@@ -242,7 +250,7 @@ ajj
 
 smk78
 
-[\#875](/ticket/875 "View ticket"){.closed}
+[\#875](/ticket/875 "View ticket")
 
 fixed
 
@@ -252,7 +260,7 @@ butler
 
 smk78
 
-[\#854](/ticket/854 "View ticket"){.closed}
+[\#854](/ticket/854 "View ticket")
 
 fixed
 
@@ -261,7 +269,7 @@ perspective](/ticket/854 "View ticket")
 
 pkienzle
 
-[\#852](/ticket/852 "View ticket"){.closed}
+[\#852](/ticket/852 "View ticket")
 
 fixed
 
@@ -272,7 +280,7 @@ richardh
 
 richardh
 
-[\#838](/ticket/838 "View ticket"){.closed}
+[\#838](/ticket/838 "View ticket")
 
 fixed
 
@@ -282,7 +290,7 @@ wojciech
 
 tim
 
-[\#695](/ticket/695 "View ticket"){.closed}
+[\#695](/ticket/695 "View ticket")
 
 fixed
 
@@ -292,7 +300,7 @@ gonzalezm
 
 dirk
 
-[\#685](/ticket/685 "View ticket"){.closed}
+[\#685](/ticket/685 "View ticket")
 
 fixed
 
@@ -302,7 +310,7 @@ ajj
 
 smk78
 
-[\#645](/ticket/645 "View ticket"){.closed}
+[\#645](/ticket/645 "View ticket")
 
 fixed
 
@@ -313,8 +321,8 @@ butler
 
 butler
 
-Milestone: SasView 5.0.0 [ (9 matches) ]{.numrows} {#milestone-sasview-5.0.0-9-matches .report-result}
---------------------------------------------------
+\<h2 class=\"report-result\"\>Milestone: SasView 5.0.0 \<span
+class=\"numrows\"\>(9 matches)\</span\>\</h2\>
 
 [Ticket](http://trac.sasview.org/query?time=2017-03-31..2017-04-15&or&changetime=2017-03-31..2017-04-15&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -389,8 +397,8 @@ pkienzle
 
 richardh
 
-Milestone: Admin Tasks [ (8 matches) ]{.numrows} {#milestone-admin-tasks-8-matches .report-result}
-------------------------------------------------
+\<h2 class=\"report-result\"\>Milestone: Admin Tasks \<span
+class=\"numrows\"\>(8 matches)\</span\>\</h2\>
 
 [Ticket](http://trac.sasview.org/query?time=2017-03-31..2017-04-15&or&changetime=2017-03-31..2017-04-15&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -402,7 +410,7 @@ Milestone: Admin Tasks [ (8 matches) ]{.numrows} {#milestone-admin-tasks-8-match
 
 [Reporter](http://trac.sasview.org/query?time=2017-03-31..2017-04-15&or&changetime=2017-03-31..2017-04-15&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
 
-[\#927](/ticket/927 "View ticket"){.closed}
+[\#927](/ticket/927 "View ticket")
 
 fixed
 
@@ -412,7 +420,7 @@ trnielsen
 
 smk78
 
-[\#925](/ticket/925 "View ticket"){.closed}
+[\#925](/ticket/925 "View ticket")
 
 fixed
 
@@ -430,7 +438,7 @@ tools](/ticket/914 "View ticket")
 
 ajj
 
-[\#874](/ticket/874 "View ticket"){.closed}
+[\#874](/ticket/874 "View ticket")
 
 fixed
 
@@ -441,7 +449,7 @@ ajj
 
 ajj
 
-[\#809](/ticket/809 "View ticket"){.closed}
+[\#809](/ticket/809 "View ticket")
 
 fixed
 
@@ -449,7 +457,7 @@ fixed
 
 wojciech
 
-[\#759](/ticket/759 "View ticket"){.closed}
+[\#759](/ticket/759 "View ticket")
 
 fixed
 
@@ -459,7 +467,7 @@ ajj
 
 ajj
 
-[\#731](/ticket/731 "View ticket"){.closed}
+[\#731](/ticket/731 "View ticket")
 
 fixed
 
@@ -477,8 +485,8 @@ ajj
 
 ajj
 
-Milestone: SasView 4.3.0 [ (5 matches) ]{.numrows} {#milestone-sasview-4.3.0-5-matches .report-result}
---------------------------------------------------
+\<h2 class=\"report-result\"\>Milestone: SasView 4.3.0 \<span
+class=\"numrows\"\>(5 matches)\</span\>\</h2\>
 
 [Ticket](http://trac.sasview.org/query?time=2017-03-31..2017-04-15&or&changetime=2017-03-31..2017-04-15&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -521,8 +529,8 @@ smk78
 
 pkienzle
 
-Milestone: SasView Next Release +1 [ (11 matches) ]{.numrows} {#milestone-sasview-next-release-1-11-matches .report-result}
--------------------------------------------------------------
+\<h2 class=\"report-result\"\>Milestone: SasView Next Release +1 \<span
+class=\"numrows\"\>(11 matches)\</span\>\</h2\>
 
 [Ticket](http://trac.sasview.org/query?time=2017-03-31..2017-04-15&or&changetime=2017-03-31..2017-04-15&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -534,7 +542,7 @@ Milestone: SasView Next Release +1 [ (11 matches) ]{.numrows} {#milestone-sasvie
 
 [Reporter](http://trac.sasview.org/query?time=2017-03-31..2017-04-15&or&changetime=2017-03-31..2017-04-15&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
 
-[\#947](/ticket/947 "View ticket"){.closed}
+[\#947](/ticket/947 "View ticket")
 
 fixed
 
@@ -553,7 +561,7 @@ ajj
 
 ajj
 
-[\#522](/ticket/522 "View ticket"){.closed}
+[\#522](/ticket/522 "View ticket")
 
 fixed
 
@@ -561,7 +569,7 @@ fixed
 
 butler
 
-[\#521](/ticket/521 "View ticket"){.closed}
+[\#521](/ticket/521 "View ticket")
 
 fixed
 
@@ -569,7 +577,7 @@ fixed
 
 butler
 
-[\#520](/ticket/520 "View ticket"){.closed}
+[\#520](/ticket/520 "View ticket")
 
 fixed
 
@@ -577,7 +585,7 @@ fixed
 
 butler
 
-[\#519](/ticket/519 "View ticket"){.closed}
+[\#519](/ticket/519 "View ticket")
 
 fixed
 
@@ -585,7 +593,7 @@ fixed
 
 butler
 
-[\#518](/ticket/518 "View ticket"){.closed}
+[\#518](/ticket/518 "View ticket")
 
 fixed
 
@@ -593,7 +601,7 @@ fixed
 
 butler
 
-[\#517](/ticket/517 "View ticket"){.closed}
+[\#517](/ticket/517 "View ticket")
 
 fixed
 
@@ -601,7 +609,7 @@ fixed
 
 butler
 
-[\#516](/ticket/516 "View ticket"){.closed}
+[\#516](/ticket/516 "View ticket")
 
 fixed
 
@@ -609,7 +617,7 @@ fixed
 
 butler
 
-[\#387](/ticket/387 "View ticket"){.closed}
+[\#387](/ticket/387 "View ticket")
 
 fixed
 
@@ -619,7 +627,7 @@ smk78
 
 butler
 
-[\#230](/ticket/230 "View ticket"){.closed}
+[\#230](/ticket/230 "View ticket")
 
 fixed
 
@@ -628,8 +636,8 @@ used](/ticket/230 "View ticket")
 
 ajj
 
-Milestone: SasView WishList [ (2 matches) ]{.numrows} {#milestone-sasview-wishlist-2-matches .report-result}
------------------------------------------------------
+\<h2 class=\"report-result\"\>Milestone: SasView WishList \<span
+class=\"numrows\"\>(2 matches)\</span\>\</h2\>
 
 [Ticket](http://trac.sasview.org/query?time=2017-03-31..2017-04-15&or&changetime=2017-03-31..2017-04-15&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -649,7 +657,7 @@ awashington
 
 awashington
 
-[\#48](/ticket/48 "View ticket"){.closed}
+[\#48](/ticket/48 "View ticket")
 
 fixed
 
@@ -658,8 +666,8 @@ use](/ticket/48 "View ticket")
 
 anonymous
 
-Milestone: sasmodels 1.0 [ (3 matches) ]{.numrows} {#milestone-sasmodels-1.0-3-matches .report-result}
---------------------------------------------------
+\<h2 class=\"report-result\"\>Milestone: sasmodels 1.0 \<span
+class=\"numrows\"\>(3 matches)\</span\>\</h2\>
 
 [Ticket](http://trac.sasview.org/query?time=2017-03-31..2017-04-15&or&changetime=2017-03-31..2017-04-15&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -671,7 +679,7 @@ Milestone: sasmodels 1.0 [ (3 matches) ]{.numrows} {#milestone-sasmodels-1.0-3-m
 
 [Reporter](http://trac.sasview.org/query?time=2017-03-31..2017-04-15&or&changetime=2017-03-31..2017-04-15&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
 
-[\#952](/ticket/952 "View ticket"){.closed}
+[\#952](/ticket/952 "View ticket")
 
 fixed
 
@@ -682,7 +690,7 @@ ajj
 
 richardh
 
-[\#951](/ticket/951 "View ticket"){.closed}
+[\#951](/ticket/951 "View ticket")
 
 fixed
 
@@ -693,7 +701,7 @@ richardh
 
 richardh
 
-[\#909](/ticket/909 "View ticket"){.closed}
+[\#909](/ticket/909 "View ticket")
 
 fixed
 
@@ -703,8 +711,8 @@ krzywon
 
 butler
 
-Milestone: sasmodels Next Release +1 [ (2 matches) ]{.numrows} {#milestone-sasmodels-next-release-1-2-matches .report-result}
---------------------------------------------------------------
+\<h2 class=\"report-result\"\>Milestone: sasmodels Next Release +1
+\<span class=\"numrows\"\>(2 matches)\</span\>\</h2\>
 
 [Ticket](http://trac.sasview.org/query?time=2017-03-31..2017-04-15&or&changetime=2017-03-31..2017-04-15&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -716,7 +724,7 @@ Milestone: sasmodels Next Release +1 [ (2 matches) ]{.numrows} {#milestone-sasmo
 
 [Reporter](http://trac.sasview.org/query?time=2017-03-31..2017-04-15&or&changetime=2017-03-31..2017-04-15&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
 
-[\#944](/ticket/944 "View ticket"){.closed}
+[\#944](/ticket/944 "View ticket")
 
 duplicate
 
@@ -733,8 +741,8 @@ svg](/ticket/926 "View ticket")
 
 pkienzle
 
-Milestone: sasmodels WishList [ (2 matches) ]{.numrows} {#milestone-sasmodels-wishlist-2-matches .report-result}
--------------------------------------------------------
+\<h2 class=\"report-result\"\>Milestone: sasmodels WishList \<span
+class=\"numrows\"\>(2 matches)\</span\>\</h2\>
 
 [Ticket](http://trac.sasview.org/query?time=2017-03-31..2017-04-15&or&changetime=2017-03-31..2017-04-15&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -762,3 +770,9 @@ parameters](/ticket/940 "View ticket")
 pkienzle
 
 richardh
+
+\</tbody\>
+
+\</div\>
+
+\</body\>\</html\>
