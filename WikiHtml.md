@@ -170,7 +170,9 @@ everywhere.
 
 Wiki Markup Display {{{\#!table class=\"\" \|\| 0\|\| 1\|\| 2\|\| \|\|
 10\|\| 20\|\| 30\|\| \|\| 11\|\| 22\|\| 33\|\| \|\|\|\|\|\|= numbers
-=\|\| }}} 0 1 2 10 20 30 11 22 33 numbers
+=\|\| }}}
+
+0 1 2 10 20 30 11 22 33 numbers
 
 Other classes can be specified as alternatives (remember that you can
 define your own in
@@ -178,7 +180,9 @@ define your own in
 
 Wiki Markup Display {{{\#!table class=\"listing\" \|\| 0\|\| 1\|\| 2\|\|
 \|\| 10\|\| 20\|\| 30\|\| \|\| 11\|\| 22\|\| 33\|\| \|\|\|\|\|\|=
-numbers =\|\| }}} 0 1 2 10 20 30 11 22 33 numbers
+numbers =\|\| }}}
+
+0 1 2 10 20 30 11 22 33 numbers
 
 HTML comments
 -------------

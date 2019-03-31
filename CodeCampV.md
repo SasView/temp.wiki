@@ -184,9 +184,9 @@ Photos
 
 [​All photos from the code camp on Flickr](https://flic.kr/s/aHskJrKEMo)
 
-[](https://c2.staticflickr.com/6/5751/30181537281_e0590738ec_n.jpg)
-[](https://c5.staticflickr.com/9/8419/30232050876_82ae34ae08_n.jpg)
-[](https://c8.staticflickr.com/9/8560/30267014415_7605539c24_n.jpg)
+[![](https://c2.staticflickr.com/6/5751/30181537281_e0590738ec_n.jpg)](https://c2.staticflickr.com/6/5751/30181537281_e0590738ec_n.jpg)
+[![](https://c5.staticflickr.com/9/8419/30232050876_82ae34ae08_n.jpg)](https://c5.staticflickr.com/9/8419/30232050876_82ae34ae08_n.jpg)
+[![](https://c8.staticflickr.com/9/8560/30267014415_7605539c24_n.jpg)](https://c8.staticflickr.com/9/8560/30267014415_7605539c24_n.jpg)
 
 Ticket Summary
 --------------

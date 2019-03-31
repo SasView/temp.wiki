@@ -36,9 +36,9 @@ chloride](https://en.wikipedia.org/wiki/Choline_chloride) and
 [​urea](https://en.wikipedia.org/wiki/Urea) .
 
 Sodium Dodecyl SulfateCholine ChlorideUrea
-[](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1C/kemm37_sds.png)
-[](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1C/kemm37_choline.png)
-[](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1C/kemm37_urea.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1C/kemm37_sds.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1C/kemm37_sds.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1C/kemm37_choline.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1C/kemm37_choline.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1C/kemm37_urea.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1C/kemm37_urea.png)
 
 **TASK 11:** If you haven\'t already done so download the SANS data :
 [SwednessSasViewTutorialData.zip](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1C/SwednessSasViewTutorialData.zip "Attachment 'SwednessSasViewTutorialData.zip' in Tutorials/Swedness/Lab1C")
@@ -49,7 +49,7 @@ you have placed the data.
 You should now have a folder called \"Subtracted\" containing a set of
 files named as follows:
 
-[](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1C/kemm37_datafileslist.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1C/kemm37_datafileslist.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1C/kemm37_datafileslist.png)
 
 The data are SANS curves collected on SANS2D at ISIS and D22 at ILL for
 samples of protonated (normal) SDS in 1:2 d9-choline chloride:d4-urea.
@@ -75,7 +75,7 @@ data for task 14.
 
 The scattering length density is given by
 
-[](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1C/kemm37_sld.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1C/kemm37_sld.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1C/kemm37_sld.png)
 
 Scattering lengths of relevant elements:
 
@@ -106,7 +106,7 @@ get the same answer!
 Remember that in mixtures, we use the volume fraction of each component
 to calculate the overall scattering length density:
 
-[](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1C/kemm37_volumefraction_sld.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1C/kemm37_volumefraction_sld.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1C/kemm37_volumefraction_sld.png)
 
 ### 5.3 Fitting the data
 

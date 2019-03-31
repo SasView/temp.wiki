@@ -124,7 +124,9 @@ Latviešu valoda arī strādā!
 ### Lithuanian
 
 Sudalyvaukime ir mes. Ar veikia lietuviškos raidės? ąčęėįšųūž ĄČĘĖĮŠŲŪŽ
-Žinoma, kad veikia Kas tie mes?
+Žinoma, kad veikia
+![](http://trac.sasview.org/chrome/wikiextras-icons-16/smiley.png) Kas
+tie mes?
 
 ### Persian (Farsi)
 

@@ -70,9 +70,9 @@ the server (just the correct permissions for your user account). **Use
 at least one lowercase character in user names, as all-uppercase names
 are reserved for permissions.**
 
-1.  [](http://trac.sasview.org/chrome/site/../common/guide/admin.png)
-2.  [](http://trac.sasview.org/chrome/site/../common/guide/admin-permissions.png)
-3.  [](http://trac.sasview.org/chrome/site/../common/guide/admin-permissions-TICKET_ADMIN.png)
+1.  [![](http://trac.sasview.org/chrome/site/../common/guide/admin.png)](http://trac.sasview.org/chrome/site/../common/guide/admin.png)
+2.  [![](http://trac.sasview.org/chrome/site/../common/guide/admin-permissions.png)](http://trac.sasview.org/chrome/site/../common/guide/admin-permissions.png)
+3.  [![](http://trac.sasview.org/chrome/site/../common/guide/admin-permissions-TICKET_ADMIN.png)](http://trac.sasview.org/chrome/site/../common/guide/admin-permissions-TICKET_ADMIN.png)
 
 An easy way to quickly secure a new Trac install is to run the above
 command on the anonymous user, install the

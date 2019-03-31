@@ -107,7 +107,9 @@ said) \> (he replied)
 (he replied)
 
 [Tables](WikiFormatting#Tables) \|\|= Table Header =\|\| Cell \|\|
-\|\|\|\| (details below) \|\| Table Header Cell (details below)
+\|\|\|\| (details below) \|\|
+
+Table Header Cell (details below)
 
 [Links](WikiFormatting#Links)
 
@@ -147,7 +149,7 @@ one](http://trac.sasview.org/ticket/1 "defect: fittingview: pdf should be disabl
 !WikiFormatting wiki:WikiFormatting, WikiFormatting \`{{{-}}}\` triple
 curly brackets {{{-}}} triple curly brackets
 [Images](WikiFormatting#Images) \[\[Image( *link* )\]\]
-[](http://trac.sasview.org/chrome/site/../common/trac_logo_mini.png)
+[![](http://trac.sasview.org/chrome/site/../common/trac_logo_mini.png)](http://trac.sasview.org/chrome/site/../common/trac_logo_mini.png)
 
 [Macros](WikiFormatting#Macros)
 
@@ -353,7 +355,9 @@ Tables
 Simple tables can be created like this:
 
 Wiki Markup Display \|\|Cell 1\|\|Cell 2\|\|Cell 3\|\| \|\|Cell
-4\|\|Cell 5\|\|Cell 6\|\| Cell 1Cell 2Cell 3 Cell 4Cell 5Cell 6
+4\|\|Cell 5\|\|Cell 6\|\|
+
+Cell 1Cell 2Cell 3 Cell 4Cell 5Cell 6
 
 Cell headings can be specified by wrapping the content in a pair of
 \'=\' characters. Note that the \'=\' characters have to stick to the
@@ -361,13 +365,17 @@ cell separators, like this:
 
 Wiki Markup Display \|\| \|\|= stable =\|\|= latest =\|\| \|\|= 0.10
 =\|\| 0.10.5 \|\| 0.10.6dev\|\| \|\|= 0.11 =\|\| 0.11.6 \|\|
-0.11.7dev\|\| stable latest 0.10 0.10.5 0.10.6dev 0.11 0.11.6 0.11.7dev
+0.11.7dev\|\|
+
+stable latest 0.10 0.10.5 0.10.6dev 0.11 0.11.6 0.11.7dev
 
 Finally, specifying an empty cell means that the next non empty cell
 will span the empty cells. For example:
 
 Wiki Markup Display \|\| 1 \|\| 2 \|\| 3 \|\| \|\|\|\| 1-2 \|\| 3 \|\|
-\|\| 1 \|\|\|\| 2-3 \|\| \|\|\|\|\|\| 1-2-3 \|\| 1 2 3 1-2 3 1 2-3 1-2-3
+\|\| 1 \|\|\|\| 2-3 \|\| \|\|\|\|\|\| 1-2-3 \|\|
+
+1 2 3 1-2 3 1 2-3 1-2-3
 
 Note that if the content of a cell \"sticks\" to one side of the cell
 and only one, then the text will be aligned on that side. Example:
@@ -375,9 +383,10 @@ and only one, then the text will be aligned on that side. Example:
 Wiki Markup Display \|\|=Text =\|\|= Numbers =\|\| \|\|left align \|\|
 1.0\|\| \|\| center \|\| 4.5\|\| \|\| right align\|\| 4.5\|\| \|\|
 default alignment \|\| 2.5\|\| \|\|default\|\| 2.5\|\| \|\| default \|\|
-2.5\|\| \|\| default \|\| 2.5\|\| Text Numbers left align 1.0 center 4.5
-right align 4.5 default alignment 2.5 default 2.5 default 2.5 default
-2.5
+2.5\|\| \|\| default \|\| 2.5\|\|
+
+Text Numbers left align 1.0 center 4.5 right align 4.5 default alignment
+2.5 default 2.5 default 2.5 default 2.5
 
 If contrary to the example above, the cells in your table contain more
 text, it might be convenient to spread a table row over multiple lines
@@ -388,9 +397,11 @@ line.
 Wiki Markup \|\| this is column 1 \[http://trac.edgewall.org/newticket
 new ticket\] \|\| \\ \|\| this is column 2
 \[http://trac.edgewall.org/roadmap the road ahead\] \|\| \\ \|\| that\'s
-column 3 and last one \|\| Display this is column 1 [​new
-ticket](http://trac.edgewall.org/newticket) this is column 2 [​the road
-ahead](http://trac.edgewall.org/roadmap) that\'s column 3 and last one
+column 3 and last one \|\| Display
+
+this is column 1 [​new ticket](http://trac.edgewall.org/newticket) this
+is column 2 [​the road ahead](http://trac.edgewall.org/roadmap) that\'s
+column 3 and last one
 
 ### Complex Tables
 
@@ -505,8 +516,10 @@ anchor:
 
 Optionally, a label can be given to the anchor:
 
-\[\[=\#point1 \'\'\'Point 1\'\'\'\]\] Wiki Markup Display \[\#point2
-jump to the second point\] \... Point2: \[=\#point2\] Jump here
+\[\[=\#point1 \'\'\'Point 1\'\'\'\]\]
+
+Wiki Markup Display \[\#point2 jump to the second point\] \... Point2:
+\[=\#point2\] Jump here
 
 [jump to the second point](WikiFormatting#point2)
 
@@ -559,7 +572,7 @@ resources:
 
 Wiki Markup Display \[\[Image(htdocs:../common/trac\_logo\_mini.png)\]\]
 
-[](http://trac.sasview.org/chrome/site/../common/trac_logo_mini.png)
+[![](http://trac.sasview.org/chrome/site/../common/trac_logo_mini.png)](http://trac.sasview.org/chrome/site/../common/trac_logo_mini.png)
 
 See [WikiMacros](WikiMacros) for further documentation on the
 \[\[Image()\]\] macro, which has several useful options (title=, link=,
@@ -668,6 +681,7 @@ here }}} see ;-)
 Nothing to
 
 see
+![](http://trac.sasview.org/chrome/wikiextras-icons-16/smiley-wink.png)
 
 Miscellaneous
 -------------

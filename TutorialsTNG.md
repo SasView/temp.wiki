@@ -104,8 +104,9 @@ The Tool For The Job
 
 If we agree that we shall provide some Tutorial *documents* then, to
 ease production, maximise buy-in, and encourage Community contributions
-where applicable, we need a production platform that is *free* ,
-intuitive (ie, WYSIWYG), and suitable for version control using TRAC.
+where applicable, we need a production platform that is *free*
+![](http://trac.sasview.org/chrome/wikiextras-icons-16/exclamation-red.png)
+, intuitive (ie, WYSIWYG), and suitable for version control using TRAC.
 (The current Tutorial is written in Microsoft Powerpoint which only
 meets one of these criteria).
 

@@ -146,5 +146,7 @@ Release 4.2
 <!-- -->
 
 -   Sylvain Prevost
+    ![](http://trac.sasview.org/chrome/wikiextras-icons-16/question.png)
 -   Lionel Porcar
+    ![](http://trac.sasview.org/chrome/wikiextras-icons-16/question.png)
 -   Paavo Penttila

@@ -44,8 +44,8 @@ here: [KEMM37/InstallSasView](KEMM37_InstallSasView)
 **TASK 1:** Start SasView. The application should open and look
 something like the images below.
 
-[](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_sasviewmac.png)
-[](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_sasviewwin.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/kemm37_sasviewmac.png)](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_sasviewmac.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/kemm37_sasviewwin.png)](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_sasviewwin.png)
 SasView 4.1.2 on Mac OS SasView 4.1.2 on Windows 10
 
 The SasView user interface contains 4 main areas:
@@ -99,8 +99,8 @@ that tab, choose the model category \"Sphere\" and the model \"sphere\".
 The fit panel and a plot panel that appears should look like the
 following:
 
-[](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_fitpage1_1.png)
-[](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_sphere.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/kemm37_fitpage1_1.png)](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_fitpage1_1.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/kemm37_sphere.png)](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_sphere.png)
 
 **TASK 5:** Change the parameters and note the changes in the scattering
 pattern.
@@ -138,8 +138,8 @@ tab, choose the model category \"Cylinder\" and the model \"cylinder\".
 The fit panel and a plot panel that appears should look like the
 following:
 
-[](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_fitpage2_1.png)
-[](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_cylinder.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/kemm37_fitpage2_1.png)](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_fitpage2_1.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/kemm37_cylinder.png)](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_cylinder.png)
 
 **TASK 7:** Change the parameters and note the changes in the scattering
 pattern.
@@ -233,9 +233,9 @@ chloride](https://en.wikipedia.org/wiki/Choline_chloride) and
 [​urea](https://en.wikipedia.org/wiki/Urea) .
 
 Sodium Dodecyl SulfateCholine ChlorideUrea
-[](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_sds.png)
-[](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_choline.png)
-[](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_urea.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/kemm37_sds.png)](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_sds.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/kemm37_choline.png)](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_choline.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/kemm37_urea.png)](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_urea.png)
 
 **TASK 11:** Download the SANS data :
 [KUSasViewTutorialData.zip](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/KUSasViewTutorialData.zip "Attachment 'KUSasViewTutorialData.zip' in Tutorials/KU/SAS")
@@ -246,7 +246,7 @@ you have placed the data.
 You should now have a folder called \"Subtracted\" containing a set of
 files named as follows:
 
-[](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_datafileslist.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/kemm37_datafileslist.png)](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_datafileslist.png)
 
 The data are SANS curves collected on SANS2D at ISIS and D22 at ILL for
 samples of protonated (normal) SDS in 1:2 d9-choline chloride:d4-urea.
@@ -272,7 +272,7 @@ data for task 14.
 
 The scattering length density is given by
 
-[](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_sld.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/kemm37_sld.png)](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_sld.png)
 
 Scattering lengths of relevant elements:
 
@@ -303,7 +303,7 @@ get the same answer!
 Remember that in mixtures, we use the volume fraction of each component
 to calculate the overall scattering length density:
 
-[](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_volumefraction_sld.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/kemm37_volumefraction_sld.png)](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_volumefraction_sld.png)
 
 ### 3.5 Loading data and Subtracting a Solvent Background
 
@@ -322,7 +322,7 @@ From the \"Tools\" menu, select \"Data Operation\".
 
 You should have a window that looks something like this:
 
-[](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_dataoperation.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/kemm37_dataoperation.png)](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_dataoperation.png)
 
 Give your output data set a name of your choosing in the \"Output Data
 Name\" box
@@ -369,7 +369,7 @@ Locate the folder where you placed the data, select all the files in the
 The Available Data section of the Data Explorer should look something
 like:
 
-[](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_loaddata.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/kemm37_loaddata.png)](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_loaddata.png)
 
 **TASK 17:** Plot the loaded data
 
@@ -381,7 +381,7 @@ Click the \"New Plot\" button in the Data Explorer.
 A new window should appear with a plot of the data that looks something
 like:
 
-[](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_dataplot.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/kemm37_dataplot.png)](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_dataplot.png)
 
 **TASK 18:** Examining the Data.
 

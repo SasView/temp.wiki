@@ -38,8 +38,8 @@ here: [KEMM37/InstallSasView](KEMM37_InstallSasView)
 **TASK 1:** Start SasView. The application should open and look
 something like the images below.
 
-[](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1A/kemm37_sasviewmac.png)
-[](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1A/kemm37_sasviewwin.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/KEMM37/Lab1A/kemm37_sasviewmac.png)](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1A/kemm37_sasviewmac.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/KEMM37/Lab1A/kemm37_sasviewwin.png)](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1A/kemm37_sasviewwin.png)
 SasView 4.1.2 on Mac OS SasView 4.1.2 on Windows 10
 
 The SasView user interface contains 4 main areas:
@@ -93,8 +93,8 @@ that tab, choose the model category \"Sphere\" and the model \"sphere\".
 The fit panel and a plot panel that appears should look like the
 following:
 
-[](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1A/kemm37_fitpage1_1.png)
-[](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1A/kemm37_sphere.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/KEMM37/Lab1A/kemm37_fitpage1_1.png)](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1A/kemm37_fitpage1_1.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/KEMM37/Lab1A/kemm37_sphere.png)](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1A/kemm37_sphere.png)
 
 **TASK 5:** Change the parameters and note the changes in the scattering
 pattern.
@@ -132,8 +132,8 @@ tab, choose the model category \"Cylinder\" and the model \"cylinder\".
 The fit panel and a plot panel that appears should look like the
 following:
 
-[](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1A/kemm37_fitpage2_1.png)
-[](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1A/kemm37_cylinder.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/KEMM37/Lab1A/kemm37_fitpage2_1.png)](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1A/kemm37_fitpage2_1.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/KEMM37/Lab1A/kemm37_cylinder.png)](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1A/kemm37_cylinder.png)
 
 **TASK 7:** Change the parameters and note the changes in the scattering
 pattern.

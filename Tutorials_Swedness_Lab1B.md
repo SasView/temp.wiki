@@ -39,9 +39,9 @@ chloride](https://en.wikipedia.org/wiki/Choline_chloride) and
 [​urea](https://en.wikipedia.org/wiki/Urea) .
 
 Sodium Dodecyl SulfateCholine ChlorideUrea
-[](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_sds.png)
-[](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_choline.png)
-[](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_urea.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_sds.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_sds.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_choline.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_choline.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_urea.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_urea.png)
 
 **TASK 11:** If you haven\'t already done so, download the SANS data :
 [SwednessSasViewTutorialData.zip](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1B/SwednessSasViewTutorialData.zip "Attachment 'SwednessSasViewTutorialData.zip' in Tutorials/Swedness/Lab1B")
@@ -52,7 +52,7 @@ you have placed the data.
 You should now have a folder called \"Subtracted\" containing a set of
 files named as follows:
 
-[](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_datafileslist.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_datafileslist.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_datafileslist.png)
 
 The data are SANS curves collected on SANS2D at ISIS and D22 at ILL for
 samples of protonated (normal) SDS in 1:2 d9-choline chloride:d4-urea.
@@ -89,7 +89,7 @@ Locate the folder where you placed the data, select all the files in the
 The Available Data section of the Data Explorer should look something
 like:
 
-[](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_loaddata.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_loaddata.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_loaddata.png)
 
 **TASK 16:** Plot the loaded data
 
@@ -101,7 +101,7 @@ Click the \"New Plot\" button in the Data Explorer.
 A new window should appear with a plot of the data that looks something
 like:
 
-[](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_dataplot.png)
+[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_dataplot.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_dataplot.png)
 
 **TASK 17:** Examining the Data.
 

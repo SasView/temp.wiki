@@ -324,6 +324,7 @@ its correct operation.
 It may be possible to work around this with mod\_rewrite, but I failed
 to get this working. In all, it is more hassle than it is worth. Stick
 to the provided instructions.
+![](http://trac.sasview.org/chrome/wikiextras-icons-16/smiley.png)
 
 A success story: For me it worked out-of-box, with following trivial
 config:

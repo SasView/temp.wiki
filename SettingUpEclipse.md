@@ -30,7 +30,7 @@ NB: Eclipse requires Java SE!
 -   Then, you have to go to *File ‣ Import* , and choose the File System
     option:
 
-[](http://1.bp.blogspot.com/_SDci0Pf3tzU/SVokhZBDNfI/AAAAAAAAEbg/_2sVRjA-PCM/s400/Import+Eclipse.jpg)
+[![](http://1.bp.blogspot.com/_SDci0Pf3tzU/SVokhZBDNfI/AAAAAAAAEbg/_2sVRjA-PCM/s400/Import+Eclipse.jpg)](http://1.bp.blogspot.com/_SDci0Pf3tzU/SVokhZBDNfI/AAAAAAAAEbg/_2sVRjA-PCM/s400/Import+Eclipse.jpg)
 
 -   Select the directory where your files are located and the input
     Folder, and click finish.
@@ -45,4 +45,4 @@ NB: Eclipse requires Java SE!
     needed for debugging purposes.
 -   Open sansview.py and hit the run button.
 
-[](http://i.imgur.com/DTu5A.png)
+[![](http://i.imgur.com/DTu5A.png)](http://i.imgur.com/DTu5A.png)

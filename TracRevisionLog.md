@@ -86,8 +86,8 @@ For each revision log entry, there are 7 columns:
 3.  The **Revision** number, displayed as \@xyz. This is a link to the
     [TracBrowser](TracBrowser) , using the displayed revision as the
     base line. Next to it, you can see a little \"wheel\" icon
-    [](http://trac.sasview.org/chrome/site/../common/changeset.png) ,
-    which is clickable and leads to the [TracChangeset](TracChangeset)
+    [![](http://trac.sasview.org/chrome/site/../common/changeset.png)](http://trac.sasview.org/chrome/site/../common/changeset.png)
+    , which is clickable and leads to the [TracChangeset](TracChangeset)
     view for that revision.
 4.  The **Date** at which the change was made. The date is displayed as
     the time elapsed from the date of the revision. The time elapsed is

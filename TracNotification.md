@@ -271,9 +271,11 @@ table, when using MS Outlook.
 
 \#42: testing\
 \-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\--\
+
 Reporter:jonas\@example.com Owner:anonymous Type:defect Status:assigned
 Priority:lowest Milestone:0.9 Component:report system Severity:major
 Resolution: Keywords:
+
 \-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\--\
 Changes:\
 \* component: changset view =\> search system\

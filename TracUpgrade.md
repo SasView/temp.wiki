@@ -318,6 +318,7 @@ setting. If you choose to do so, be wary that you will need to repeat
 your changes manually on a copy of the new templates when you upgrade to
 a new release of Trac (even a minor one), as the templates will likely
 evolve. So keep a diff around
+![](http://trac.sasview.org/chrome/wikiextras-icons-16/smiley-wink.png)
 
 The preferred way to perform
 [TracInterfaceCustomization](TracInterfaceCustomization) is to write a

@@ -165,9 +165,9 @@ Photos
 [​All photos from the code camp on
 Flickr](https://www.flickr.com/gp/andrewjjackson/ZL874e)
 
-[](https://farm2.staticflickr.com/1570/25886176391_4fdc8fc3d6_n.jpg)
-[](https://farm2.staticflickr.com/1683/25348441694_9f093a9ecc_n.jpg)
-[](https://farm2.staticflickr.com/1694/25680359950_9e12bfe165_n.jpg)
+[![](https://farm2.staticflickr.com/1570/25886176391_4fdc8fc3d6_n.jpg)](https://farm2.staticflickr.com/1570/25886176391_4fdc8fc3d6_n.jpg)
+[![](https://farm2.staticflickr.com/1683/25348441694_9f093a9ecc_n.jpg)](https://farm2.staticflickr.com/1683/25348441694_9f093a9ecc_n.jpg)
+[![](https://farm2.staticflickr.com/1694/25680359950_9e12bfe165_n.jpg)](https://farm2.staticflickr.com/1694/25680359950_9e12bfe165_n.jpg)
 
 Ticket Summary
 --------------
