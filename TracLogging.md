@@ -3,30 +3,30 @@ Trac Logging
 
 Table of Contents
 
--   [Index](TracGuide.md)
--   [Installation](TracInstall.md)
--   [Customization](TracInterfaceCustomization.md)
--   [Plugins](TracPlugins.md)
--   [Upgrading](TracUpgrade.md)
--   [Configuration](TracIni.md)
--   [Administration](TracAdmin.md)
--   [Backup](TracBackup.md)
--   [Logging](TracLogging.md)
--   [Permissions](TracPermissions.md)
--   [The Wiki](TracWiki.md)
--   [Wiki Formatting](WikiFormatting.md)
--   [Timeline](TracTimeline.md)
--   [Repository Browser](TracBrowser.md)
--   [Revision Log](TracRevisionLog.md)
--   [Changesets](TracChangeset.md)
--   [Tickets](TracTickets.md)
--   [Workflow](TracWorkflow.md)
--   [Roadmap](TracRoadmap.md)
--   [Ticket Queries](TracQuery.md)
--   [Batch Modify](TracBatchModify.md)
--   [Reports](TracReports.md)
--   [RSS Support](TracRss.md)
--   [Notification](TracNotification.md)
+-   [Index](TracGuide)
+-   [Installation](TracInstall)
+-   [Customization](TracInterfaceCustomization)
+-   [Plugins](TracPlugins)
+-   [Upgrading](TracUpgrade)
+-   [Configuration](TracIni)
+-   [Administration](TracAdmin)
+-   [Backup](TracBackup)
+-   [Logging](TracLogging)
+-   [Permissions](TracPermissions)
+-   [The Wiki](TracWiki)
+-   [Wiki Formatting](WikiFormatting)
+-   [Timeline](TracTimeline)
+-   [Repository Browser](TracBrowser)
+-   [Revision Log](TracRevisionLog)
+-   [Changesets](TracChangeset)
+-   [Tickets](TracTickets)
+-   [Workflow](TracWorkflow)
+-   [Roadmap](TracRoadmap)
+-   [Ticket Queries](TracQuery)
+-   [Batch Modify](TracBatchModify)
+-   [Reports](TracReports)
+-   [RSS Support](TracRss)
+-   [Notification](TracNotification)
 
 Trac supports logging of system messages using the standard [​logging
 module](http://docs.python.org/library/logging.html) that comes with
@@ -47,10 +47,10 @@ specified with the log\_file option in
 [trac.ini](http://trac.sasview.org/wiki/TracIni#logging-section) .
 Relative paths in log\_file are resolved relative to the log directory
 of the environment. **stderr** Output all log entries to console (
-[tracd](TracStandalone.md) only). **syslog** (UNIX) Send all log
-messages to the local syslogd via named pipe /dev/log. By default,
-syslog will write them to the file /var/log/messages. **eventlog**
-(Windows) Use the system\'s NT Event Log for Trac logging.
+[tracd](TracStandalone) only). **syslog** (UNIX) Send all log messages
+to the local syslogd via named pipe /dev/log. By default, syslog will
+write them to the file /var/log/messages. **eventlog** (Windows) Use the
+system\'s NT Event Log for Trac logging.
 
 Log Levels
 ----------
@@ -69,8 +69,8 @@ etc.
 
 Note that starting with Trac 0.11.5 you can in addition enable logging
 of SQL statements, at debug level. This is turned off by default, as
-it\'s very verbose (set \[trac\] debug\_sql = yes in
-[TracIni](TracIni.md) to activate).
+it\'s very verbose (set \[trac\] debug\_sql = yes in [TracIni](TracIni)
+to activate).
 
 Log Format
 ----------
@@ -105,5 +105,5 @@ log\_format = Trac\[\$(basename)s:\$(module)s\] \$(levelname)s:
 
 ------------------------------------------------------------------------
 
-See also: [TracIni](TracIni.md) , [TracGuide](TracGuide.md) ,
-[TracEnvironment](TracEnvironment.md)
+See also: [TracIni](TracIni) , [TracGuide](TracGuide) ,
+[TracEnvironment](TracEnvironment)

@@ -13,8 +13,8 @@ Trac with FastCGI
 =================
 
 [​FastCGI](http://www.fastcgi.com/) interface allows Trac to remain
-resident much like with [mod\_python](TracModPython.md) or
-[mod\_wsgi](TracModWSGI.md) . It is faster than external CGI interfaces
+resident much like with [mod\_python](TracModPython) or
+[mod\_wsgi](TracModWSGI) . It is faster than external CGI interfaces
 which must start a new process for each request. Additionally, it is
 supported by much wider variety of web servers.
 
@@ -50,8 +50,8 @@ There are two FastCGI modules commonly available for Apache:
 mod\_fastcgi and mod\_fcgid (preferred). The latter is more up-to-date.
 
 The following sections focus on the FCGI specific setup, see also
-[TracModWSGI](TracModWSGI.md) for configuring the authentication in
-Apache.
+[TracModWSGI](TracModWSGI#ConfiguringAuthentication) for configuring the
+authentication in Apache.
 
 Regardless of which cgi module is used, be sure the web server has
 executable permissions on the cgi-bin folder. While FastCGI will throw
@@ -74,7 +74,7 @@ Setting FastCgiIpcDir is optional if the default is suitable. Note that
 the LoadModule line must be after the IfModule group.
 
 Configure ScriptAlias or similar options as described in
-[TracCgi](TracCgi.md) , but calling trac.fcgi instead of trac.cgi.
+[TracCgi](TracCgi) , but calling trac.fcgi instead of trac.cgi.
 
 Add the following to the Apache configuration file (below the
 FastCgiIpcDir line) if you intend to set up the TRAC\_ENV as an overall
@@ -90,7 +90,7 @@ TRAC\_ENV\_PARENT\_DIR=/parent/dir/of/projects
 
 ### Set up with mod\_fcgid
 
-Configure ScriptAlias (see [TracCgi](TracCgi.md) for details), but call
+Configure ScriptAlias (see [TracCgi](TracCgi) for details), but call
 trac.fcgi instead of trac.cgi. Note that slash at the end - it is
 important.
 
@@ -107,8 +107,8 @@ DefaultInitEnv TRAC\_ENV /path/to/env/trac/
 
 A better method to specify path to Trac environment is to embed the path
 into trac.fcgi script itself. That doesn\'t require configuration of
-server environment variables, works for both [FastCgi?](FastCgi.md)
-modules (and for [​lighttpd](http://www.lighttpd.net/) and CGI as well):
+server environment variables, works for both [FastCgi?](FastCgi) modules
+(and for [​lighttpd](http://www.lighttpd.net/) and CGI as well):
 
 import os os.environ\[\'TRAC\_ENV\'\] = \"/path/to/projectenv\"
 
@@ -294,8 +294,8 @@ For details about languages specification see
 question 2.13.
 
 Other important information like the [mapping static resources
-advices](TracInstall.md) are useful for non-fastcgi specific
-installation aspects. \]
+advices](TracInstall#MappingStaticResources) are useful for non-fastcgi
+specific installation aspects. \]
 
 Relaunch lighttpd, and browse to http://yourhost.example.org/trac to
 access Trac.
@@ -450,7 +450,6 @@ ticket \#T6224
 
 ------------------------------------------------------------------------
 
-See also: [TracGuide](TracGuide.md) , [TracInstall](TracInstall.md) ,
-[ModWSGI](TracModWSGI.md) , [CGI](TracCgi.md) ,
-[ModPython](TracModPython.md) ,
+See also: [TracGuide](TracGuide) , [TracInstall](TracInstall) ,
+[ModWSGI](TracModWSGI) , [CGI](TracCgi) , [ModPython](TracModPython) ,
 [​TracNginxRecipe](http://trac.edgewall.org/intertrac/TracNginxRecipe "TracNginxRecipe in Trac project trac")

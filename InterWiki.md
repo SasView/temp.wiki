@@ -1,5 +1,5 @@
-Support for [InterWiki](InterWiki.md) links
-===========================================
+Support for [InterWiki](InterWiki) links
+========================================
 
 *(since
 [​0.10](http://trac.edgewall.org/intertrac/milestone%3A0.10 "milestone:0.10 in Trac project trac")
@@ -8,12 +8,11 @@ Support for [InterWiki](InterWiki.md) links
 Definition
 ----------
 
-An [InterWiki](InterWiki.md) link can be used for referring to a Wiki
-page located in another Wiki system, and by extension, to any object
-located in any other Web application, provided a simple URL mapping can
-be done.
+An [InterWiki](InterWiki) link can be used for referring to a Wiki page
+located in another Wiki system, and by extension, to any object located
+in any other Web application, provided a simple URL mapping can be done.
 
-At the extreme, [InterWiki](InterWiki.md) prefixes can even be used to
+At the extreme, [InterWiki](InterWiki) prefixes can even be used to
 simply introduce links to new protocols, such as tsvn: used by
 [​TortoiseSvn](http://trac.edgewall.org/intertrac/TortoiseSvn "TortoiseSvn in Trac project trac")
 .
@@ -25,30 +24,29 @@ Link Syntax
 
 The link is composed by the targeted Wiki (or system) name, followed by
 a colon (e.g. MeatBall:), followed by a page specification in the
-target. Note that, as for [InterTrac](InterTrac.md) prefixes,
-**[InterWiki](InterWiki.md) prefixes are case insensitive** .
+target. Note that, as for [InterTrac](InterTrac) prefixes,
+**[InterWiki](InterWiki) prefixes are case insensitive** .
 
 The target Wiki URL is looked up in the \[interwiki\] section of
-[TracIni](TracIni.md) or in the [InterMapTxt](InterMapTxt.md) wiki page,
+[TracIni](TracIni) or in the [InterMapTxt](InterMapTxt) wiki page,
 modeled after
 [​MeatBall:InterMapTxt](http://www.usemod.com/cgi-bin/mb.pl?InterMapTxt "InterMapTxt in MeatBall")
 . If a prefix is defined in both the \[interwiki\] section and
-[InterMapTxt](InterMapTxt.md) , the \[interwiki\] section takes
-precedence.
+[InterMapTxt](InterMapTxt) , the \[interwiki\] section takes precedence.
 
-In addition to traditional [InterWiki](InterWiki.md) links, where the
+In addition to traditional [InterWiki](InterWiki) links, where the
 target is simply *appended* to the URL, Trac supports parametric
-[InterWiki](InterWiki.md) URLs: identifiers \$1, \$2, \... in the URL
-will be replaced by corresponding arguments. The argument list is formed
-by splitting the page identifier using the \":\" separator.
+[InterWiki](InterWiki) URLs: identifiers \$1, \$2, \... in the URL will
+be replaced by corresponding arguments. The argument list is formed by
+splitting the page identifier using the \":\" separator.
 
 ### \[interwiki\]
 
-Every option in the \[interwiki\] section in [TracIni](TracIni.md)
-defines one [InterWiki](InterWiki.md) prefix. The option name defines
-the prefix. The option value defines the URL, optionally followed by a
-description separated from the URL by whitespace. Parametric URLs are
-supported as well.
+Every option in the \[interwiki\] section in [TracIni](TracIni) defines
+one [InterWiki](InterWiki) prefix. The option name defines the prefix.
+The option value defines the URL, optionally followed by a description
+separated from the URL by whitespace. Parametric URLs are supported as
+well.
 
 **Example:**
 
@@ -59,8 +57,7 @@ tsvn = tsvn: Interact with TortoiseSvn
 Examples
 --------
 
-If the following is an excerpt of the [InterMapTxt](InterMapTxt.md)
-page:
+If the following is an excerpt of the [InterMapTxt](InterMapTxt) page:
 
 = InterMapTxt = == This is the place for defining InterWiki prefixes ==
 Currently active prefixes: \[\[InterWiki\]\] This page is modelled after
@@ -87,4 +84,4 @@ Then,
 
 ------------------------------------------------------------------------
 
-See also: [InterTrac](InterTrac.md) , [InterMapTxt](InterMapTxt.md)
+See also: [InterTrac](InterTrac) , [InterMapTxt](InterMapTxt)

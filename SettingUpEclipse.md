@@ -24,7 +24,7 @@ NB: Eclipse requires Java SE!
 -   Make sure that you are in PyDev mode. You can see this in the top
     right corner of Eclipse.
 -   Setup a new project. *File ‣ New ‣ PyDev Project* . Name it
-    something sensible like [SasView?](SasView.md) Project. Leave all
+    something sensible like [SasView?](SasView) Project. Leave all
     options as default but make sure the option \"Create \'src\' folder
     and add it to the PYTHONPATH\" is selected.
 -   Then, you have to go to *File ‣ Import* , and choose the File System

@@ -1,7 +1,7 @@
 Build Servers
 -------------
 
-Builds of [SasView?](DevNotes_Obsolete_SasView.md) , both release and
+Builds of [SasView?](DevNotes_Obsolete_SasView) , both release and
 trunk, are automated using Jenkins
 [​http://www.jenkins-ci.org](http://www.jenkins-ci.org) on a number of
 servers:

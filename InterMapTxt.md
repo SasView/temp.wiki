@@ -1,8 +1,8 @@
-[InterMapTxt](InterMapTxt.md)
-=============================
+[InterMapTxt](InterMapTxt)
+==========================
 
-This is the place for defining [InterWiki](InterWiki.md) prefixes
------------------------------------------------------------------
+This is the place for defining [InterWiki](InterWiki) prefixes
+--------------------------------------------------------------
 
 This page was modelled after the
 [​MeatBall:InterMapTxt](http://www.usemod.com/cgi-bin/mb.pl?InterMapTxt "InterMapTxt in MeatBall")
@@ -17,7 +17,7 @@ interpreted as a list of InterWiki specifications:
 prefix \<space\> URL \[\<space\> \# comment\]
 
 By using \$1, \$2, etc. within the URL, it is possible to create
-[InterWiki](InterWiki.md) links which support multiple arguments, e.g.
+[InterWiki](InterWiki) links which support multiple arguments, e.g.
 Trac:ticket:40. The URL itself can be optionally followed by a comment,
 which will subsequently be used for decorating the links using that
 prefix.

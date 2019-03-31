@@ -248,7 +248,7 @@ Tasks - **ALL DONE**
     restructuring and implementation is - **DONE**
 -   Get Sphinx to collect all RST documentation in various folders and
     create user documentation pushed to website on every build AND
-    available in [SasView?](CodeCampIII_ScheduleAndWork_SasView.md)
+    available in [SasView?](CodeCampIII_ScheduleAndWork_SasView)
     application directly - **Peter Parker: DONE**
 -   copy all model documentation to ReST files - **Steve King: DONE**
 -   copy all remaining documentation into ReST files (except for PDF

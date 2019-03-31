@@ -2,10 +2,10 @@ Swedness SANS Course - SANS Data Analysis using SasView
 =======================================================
 
 **Table of Contents** [4. Rapid Evaluation of SANS
-data](Tutorials_Swedness_Lab1B.md) [4.1 Background
-Information](Tutorials_Swedness_Lab1B.md) [4.2 Evaluation of the SANS
-data](Tutorials_Swedness_Lab1B.md) . [4.3 Guiner and Kratky
-Plots](Tutorials_Swedness_Lab1B.md)
+data](Tutorials_Swedness_Lab1B#section4) [4.1 Background
+Information](Tutorials_Swedness_Lab1B#section41) [4.2 Evaluation of the
+SANS data](Tutorials_Swedness_Lab1B#section42) . [4.3 Guiner and Kratky
+Plots](Tutorials_Swedness_Lab1B#section43)
 
 5. Rapid Evaluation of SANS data
 --------------------------------
@@ -15,8 +15,8 @@ exercise - taken from a study of surfactant self assembly in deep
 eutectic solvents (DES).
 
 If you are continuing directly from the first part of the exercise -
-\"Familiarisation with [SasView?](Tutorials_Swedness_SasView.md) and
-Data Handling\" you can skip to TASK 17, otherwise start with TASK 10.
+\"Familiarisation with [SasView?](Tutorials_Swedness_SasView) and Data
+Handling\" you can skip to TASK 17, otherwise start with TASK 10.
 
 **TASK 10:** Restart SasView
 
@@ -140,7 +140,7 @@ What\'s Next?
 -------------
 
 You can now move on to the next exercise [SLD Calculation and Data
-Fitting](Tutorials_Swedness_Lab1C.md)
+Fitting](Tutorials_Swedness_Lab1C)
 
 Resources
 ---------

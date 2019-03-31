@@ -53,7 +53,7 @@ conda update -n base -c defaults conda
 
 Otherwise, depending on the installed versions, the following error
 might interrupt the installation of the packages required for
-[SasView?](DevNotes_DevGuide_SasView.md) :
+[SasView?](DevNotes_DevGuide_SasView) :
 
 ERROR conda.core.link:\_execute(507): An error occurred while installing
 package \'conda-forge::ipykernel-X.Y.Z-py36\_0\'. PermissionError(13,

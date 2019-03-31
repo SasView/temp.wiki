@@ -3,42 +3,42 @@ Trac Reports
 
 Table of Contents
 
--   [Index](TracGuide.md)
--   [Installation](TracInstall.md)
--   [Customization](TracInterfaceCustomization.md)
--   [Plugins](TracPlugins.md)
--   [Upgrading](TracUpgrade.md)
--   [Configuration](TracIni.md)
--   [Administration](TracAdmin.md)
--   [Backup](TracBackup.md)
--   [Logging](TracLogging.md)
--   [Permissions](TracPermissions.md)
--   [The Wiki](TracWiki.md)
--   [Wiki Formatting](WikiFormatting.md)
--   [Timeline](TracTimeline.md)
--   [Repository Browser](TracBrowser.md)
--   [Revision Log](TracRevisionLog.md)
--   [Changesets](TracChangeset.md)
--   [Tickets](TracTickets.md)
--   [Workflow](TracWorkflow.md)
--   [Roadmap](TracRoadmap.md)
--   [Ticket Queries](TracQuery.md)
--   [Batch Modify](TracBatchModify.md)
--   [Reports](TracReports.md)
--   [RSS Support](TracRss.md)
--   [Notification](TracNotification.md)
+-   [Index](TracGuide)
+-   [Installation](TracInstall)
+-   [Customization](TracInterfaceCustomization)
+-   [Plugins](TracPlugins)
+-   [Upgrading](TracUpgrade)
+-   [Configuration](TracIni)
+-   [Administration](TracAdmin)
+-   [Backup](TracBackup)
+-   [Logging](TracLogging)
+-   [Permissions](TracPermissions)
+-   [The Wiki](TracWiki)
+-   [Wiki Formatting](WikiFormatting)
+-   [Timeline](TracTimeline)
+-   [Repository Browser](TracBrowser)
+-   [Revision Log](TracRevisionLog)
+-   [Changesets](TracChangeset)
+-   [Tickets](TracTickets)
+-   [Workflow](TracWorkflow)
+-   [Roadmap](TracRoadmap)
+-   [Ticket Queries](TracQuery)
+-   [Batch Modify](TracBatchModify)
+-   [Reports](TracReports)
+-   [RSS Support](TracRss)
+-   [Notification](TracNotification)
 
 The Trac reports module provides a simple, yet powerful reporting
 facility to present information about tickets in the Trac database.
 
 Rather than have its own report definition format,
-[TracReports](TracReports.md) relies on standard SQL SELECT statements
-for custom report definition.
+[TracReports](TracReports) relies on standard SQL SELECT statements for
+custom report definition.
 
 **Note:** *The report module is being phased out in its current form
 because it seriously limits the ability of the Trac team to make
 adjustments to the underlying database schema. We believe that the
-[query module](TracQuery.md) is a good replacement that provides more
+[query module](TracQuery) is a good replacement that provides more
 flexibility and better usability. While there are certain reports that
 cannot yet be handled by the query module, we intend to further enhance
 it so that at some point the reports module can be completely removed.
@@ -46,7 +46,7 @@ This also means that there will be no major enhancements to the report
 module anymore.*
 
 *You can already completely replace the reports module by the query
-module simply by disabling the former in [trac.ini](TracIni.md) :*
+module simply by disabling the former in [trac.ini](TracIni) :*
 
 \[components\] trac.ticket.report.\* = disabled
 
@@ -59,7 +59,7 @@ A report consists of these basic parts:
 -   **ID** --- Unique (sequential) identifier
 -   **Title** --- Descriptive title
 -   **Description** --- A brief description of the report, in
-    [WikiFormatting](WikiFormatting.md) text.
+    [WikiFormatting](WikiFormatting) text.
 -   **Report Body** --- List of results from report query, formatted
     according to the methods described below.
 -   **Footer** --- Links to alternative download formats for this
@@ -114,7 +114,8 @@ the results using the *Next/Previous/Back to Report* links after saving
 your results, but when you return to the report, there will be no hint
 about what has changed, as would happen if you were navigating a list of
 tickets obtained from a query (see
-[TracQuery\#NavigatingTickets](TracQuery.md) ). *(since 0.11)*
+[TracQuery\#NavigatingTickets](TracQuery#NavigatingTickets) ). *(since
+0.11)*
 
 Alternative Download Formats
 ----------------------------
@@ -139,7 +140,7 @@ Like above, but uses tabs (\\t) instead of comma.
 
 All reports support syndication using XML/RSS 2.0. To subscribe to an
 RSS feed, click the orange \'XML\' icon at the bottom of the page. See
-[TracRss](TracRss.md) for general information on RSS support in Trac.
+[TracRss](TracRss) for general information on RSS support in Trac.
 
 ------------------------------------------------------------------------
 
@@ -148,7 +149,7 @@ Creating Custom Reports
 
 *Creating a custom report requires a comfortable knowledge of SQL.*
 
-**Note that you need to set up [permissions](TracPermissions.md) in
+**Note that you need to set up [permissions](TracPermissions#Reports) in
 order to see the buttons for adding or editing reports.**
 
 A report is basically a single named SQL query, executed and presented
@@ -181,8 +182,8 @@ The *ticket* table has the following columns:
 -   description
 -   keywords
 
-See [TracTickets](TracTickets.md) for a detailed description of the
-column fields.
+See [TracTickets](TracTickets) for a detailed description of the column
+fields.
 
 Example: **All active tickets, sorted by priority and time**
 
@@ -243,9 +244,9 @@ report engine.
 
 ### Special Columns
 
-To format reports, [TracReports](TracReports.md) looks for \'magic\'
-column names in the query result. These \'magic\' names are processed
-and affect the layout and style of the final report.
+To format reports, [TracReports](TracReports) looks for \'magic\' column
+names in the query result. These \'magic\' names are processed and
+affect the layout and style of the final report.
 
 ### Automatically formatted columns
 
@@ -342,8 +343,8 @@ p.type=\'priority\' ORDER BY t.milestone, p.value, t.severity, t.time
 ### Reporting on custom fields
 
 If you have added custom fields to your tickets (a feature since v0.8,
-see [TracTicketsCustomFields](TracTicketsCustomFields.md) ), you can
-write a SQL query to cover them. You\'ll need to make a join on the
+see [TracTicketsCustomFields](TracTicketsCustomFields) ), you can write
+a SQL query to cover them. You\'ll need to make a join on the
 ticket\_custom table, but this isn\'t especially easy.
 
 If you have tickets in the database *before* you declare the extra
@@ -418,6 +419,6 @@ ORDER BY \_\_group\_\_, p.value, \@SORT\_COLUMN@, severity, time
 
 ------------------------------------------------------------------------
 
-See also: [TracTickets](TracTickets.md) , [TracQuery](TracQuery.md) ,
-[TracGuide](TracGuide.md) , [​Query Language Understood by
+See also: [TracTickets](TracTickets) , [TracQuery](TracQuery) ,
+[TracGuide](TracGuide) , [​Query Language Understood by
 SQLite](http://www.sqlite.org/lang_expr.html)

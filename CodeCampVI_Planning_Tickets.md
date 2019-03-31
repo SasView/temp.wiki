@@ -4,7 +4,8 @@ Work Plan for Code Camp VI
 The primary work plan consists of the tickets that the team have [marked
 as blocker or critical for
 release](http://trac.sasview.org/wiki/CodeCampVI/Planning/Tickets#TicketsMarkedCriticalorBlockerforRelease4.2)
-and [SESANS sub-project tasks](CodeCampVI_Planning_Tickets.md) . Also by
+and [SESANS sub-project
+tasks](CodeCampVI_Planning_Tickets#SESANSIntegrationTickets) . Also by
 start of code camp (and during the camp) some bugs in 4.1.0 were
 identified which can and should be fixed for a patch release 4.1.1. This
 patch release should come out shortly after the code camp.
@@ -18,7 +19,7 @@ issues](http://trac.sasview.org/wiki/CodeCampVI/Planning/Tickets#OtherTicketsfor
 can be looked at.
 
 As tickets are closed or updated during the Code Camp they will appear
-on the [work done list](CodeCampVI_Planning_WorkDone.md) .
+on the [work done list](CodeCampVI_Planning_WorkDone) .
 
 Tickets Marked for Release 4.1.1
 --------------------------------

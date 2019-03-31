@@ -10,11 +10,11 @@ Langevin (ILL) in Grenoble, France from 4th to 11th April 2017.
 Schedule
 --------
 
-[Tickets to be addressed at code camp](CodeCampVI_Planning_Tickets.md)
+[Tickets to be addressed at code camp](CodeCampVI_Planning_Tickets)
 
-[Work done at the code camp](CodeCampVI_Planning_WorkDone.md)
+[Work done at the code camp](CodeCampVI_Planning_WorkDone)
 
-[Code Camp Working Groups](CodeCampVI_Planning_WorkingGroups.md)
+[Code Camp Working Groups](CodeCampVI_Planning_WorkingGroups)
 
 **ESRF MD 1.21**
 
@@ -33,7 +33,7 @@ Tuesday 4
 -   10:45 work plan discussion - v4.2 goals and working groups and rules
     of engagement (AJJ, PDB, SMK)
 -   12:00 Lunch - cantine
--   13:00 [Parallel Session I](DevIntroTutorial.md) - New Contributor
+-   13:00 [Parallel Session I](DevIntroTutorial) - New Contributor
     Introduction to SasView (PDB,AJJ,SMK,WP) in MD 1.21
     -   Git Introduction :
         [​http://rogerdudler.github.io/git-guide/](http://rogerdudler.github.io/git-guide/)

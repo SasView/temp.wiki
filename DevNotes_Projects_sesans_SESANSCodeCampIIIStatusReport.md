@@ -90,8 +90,8 @@ a separator elegantly avoids problems with whitespaces and special
 characters when parsing the data (keeps the dataloader code short,
 simple and flexible).
 
-[DataFileTitle?](DevNotes_Projects_sesans_DataFileTitle.md) Polystyrene
-of Markus Strobl, Full Sine, ++ only
+[DataFileTitle?](DevNotes_Projects_sesans_DataFileTitle) Polystyrene of
+Markus Strobl, Full Sine, ++ only
 
 Sample Polystyrene 2 um in 53% H2O, 47% D2O
 
@@ -102,7 +102,7 @@ Operator CPD
 
 Date ma 7 jul 2014 18:54:43
 
-[ScanType?](DevNotes_Projects_sesans_ScanType.md) sine one element scan
+[ScanType?](DevNotes_Projects_sesans_ScanType) sine one element scan
 
 Thickness \[mm\] 2
 
@@ -228,8 +228,8 @@ Appendix 1: Installation Guide
 
 For the moment, Sasview, and with it, the SESANS fitting module can only
 be used on Windows operating systems. Firstly, follow the \[
-[AnacondaSetup?](DevNotes_Projects_sesans_AnacondaSetup.md) \]. Be sure
-to create a Github account if you have none. After completing the
+[AnacondaSetup?](DevNotes_Projects_sesans_AnacondaSetup) \]. Be sure to
+create a Github account if you have none. After completing the
 installation of sasview, perform the following steps:
 
 Clone the sasmodels package from github by entering the following into

@@ -7,7 +7,7 @@ itself, mainly through the [​mailing
 list](http://trac.edgewall.org/intertrac/MailingList "MailingList in Trac project trac")
 and the [​project
 wiki](http://trac.edgewall.org/intertrac/ "Trac project trac") . The
-latter is the authoritative source for the [TracGuide](TracGuide.md)
+latter is the authoritative source for the [TracGuide](TracGuide)
 (administrator and user guides for Trac).
 
 There is also an [​IRC

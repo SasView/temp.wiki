@@ -10,10 +10,10 @@ Pros
 
 -   Fewer dependencies: You don\'t need to install apache or any other
     web-server.
--   Fast: Should be almost as fast as the
-    [mod\_python](TracModPython.md) version (and much faster than the
-    [CGI](TracCgi.md) ), even more so since version 0.12 where the
-    HTTP/1.1 version of the protocol is enabled by default
+-   Fast: Should be almost as fast as the [mod\_python](TracModPython)
+    version (and much faster than the [CGI](TracCgi) ), even more so
+    since version 0.12 where the HTTP/1.1 version of the protocol is
+    enabled by default
 -   Automatic reloading: For development, Tracd can be used in
     *auto\_reload* mode, which will automatically restart the server
     whenever you make a change to the code (in Trac itself or in a
@@ -197,8 +197,8 @@ attempt an import crypt first, but there is no such package for Python
 2.6. Only SHA-1 passwords (since Trac 1.0) work without this module.
 
 To create a .htpasswd file use Apache\'s htpasswd command (see
-[below](TracStandalone.md) for a method to create these files without
-using Apache):
+[below](TracStandalone#GeneratingPasswordsWithoutApache) for a method to
+create these files without using Apache):
 
 \$ sudo htpasswd -c /path/to/env/.htpasswd username
 
@@ -232,7 +232,7 @@ password to enter for each user that you create. For the name of the
 password file, you can use whatever you like, but if you use something
 like users.htdigest it will remind you what the file contains. As a
 suggestion, put it in your \<projectname\>/conf folder along with the
-[trac.ini](TracIni.md) file.
+[trac.ini](TracIni) file.
 
 Note that you can start tracd without the \--auth argument, but if you
 click on the *Login* link you will get an error.
@@ -324,12 +324,12 @@ is accessed by URLs like \<project\_URL\>/chrome/site/\....
 Example: given a \$TRAC\_ENV/htdocs/software-0.1.tar.gz file, the
 corresponding relative URL would be
 /\<project\_name\>/chrome/site/software-0.1.tar.gz, which in turn can be
-written as htdocs:software-0.1.tar.gz ( [TracLinks](TracLinks.md)
-syntax) or \[/\<project\_name\>/chrome/site/software-0.1.tar.gz\]
-(relative link syntax).
+written as htdocs:software-0.1.tar.gz ( [TracLinks](TracLinks) syntax)
+or \[/\<project\_name\>/chrome/site/software-0.1.tar.gz\] (relative link
+syntax).
 
-*Support for htdocs: [TracLinks](TracLinks.md) syntax was added in
-version 0.10*
+*Support for htdocs: [TracLinks](TracLinks) syntax was added in version
+0.10*
 
 ### Using tracd behind a proxy
 
@@ -385,7 +385,7 @@ obey\_remote\_user\_header = BoolOption(\'trac\',
 self.obey\_remote\_user\_header and req.get\_header(\'Remote-User\'):
 return req.get\_header(\'Remote-User\') return None
 
-Add this new parameter to your [TracIni](TracIni.md) :
+Add this new parameter to your [TracIni](TracIni) :
 
 \... \[trac\] \... obey\_remote\_user\_header = true \...
 
@@ -394,8 +394,8 @@ Run tracd:
 tracd -p 8101 -r -s proxified \--base-path=/project/proxified
 
 Note that if you want to install this plugin for all projects, you have
-to put it in your [global plugins\_dir](TracPlugins.md) and enable it in
-your global trac.ini.
+to put it in your [global plugins\_dir](TracPlugins#Plugindiscovery) and
+enable it in your global trac.ini.
 
 Global config (e.g. /srv/trac/conf/trac.ini):
 
@@ -415,7 +415,7 @@ Tracd supports serving projects with different base urls than
 
 ------------------------------------------------------------------------
 
-See also: [TracInstall](TracInstall.md) , [TracCgi](TracCgi.md) ,
-[TracModPython](TracModPython.md) , [TracGuide](TracGuide.md) ,
-[​Running tracd.exe as a Windows
+See also: [TracInstall](TracInstall) , [TracCgi](TracCgi) ,
+[TracModPython](TracModPython) , [TracGuide](TracGuide) , [​Running
+tracd.exe as a Windows
 service](http://trac.edgewall.org/intertrac/TracOnWindowsStandalone%23RunningTracdasservice "TracOnWindowsStandalone#RunningTracdasservice in Trac project trac")

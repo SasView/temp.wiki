@@ -75,7 +75,7 @@ are:
 
 ### Code Camp III Tasks
 
-Work completed during [Code Camp III](CodeCampIII.md) :
+Work completed during [Code Camp III](CodeCampIII) :
 
 1.  Data format defined.
 2.  SESANS 1D data object defined and SESANS data loader created.
@@ -84,7 +84,7 @@ Work completed during [Code Camp III](CodeCampIII.md) :
 5.  A report of the work done including a short tutorial on using the
     SphereModel script
     [​PDF](http://sasview.org/attachment/wiki/CodeCampIII/SESANSinSASVIEW5.pdf)
-    [HTML](DevNotes_Projects_sesans_SESANSCodeCampIIIStatusReport.md)
+    [HTML](DevNotes_Projects_sesans_SESANSCodeCampIIIStatusReport)
 
 ### Developers
 

@@ -3,30 +3,30 @@ Viewing Revision Logs
 
 Table of Contents
 
--   [Index](TracGuide.md)
--   [Installation](TracInstall.md)
--   [Customization](TracInterfaceCustomization.md)
--   [Plugins](TracPlugins.md)
--   [Upgrading](TracUpgrade.md)
--   [Configuration](TracIni.md)
--   [Administration](TracAdmin.md)
--   [Backup](TracBackup.md)
--   [Logging](TracLogging.md)
--   [Permissions](TracPermissions.md)
--   [The Wiki](TracWiki.md)
--   [Wiki Formatting](WikiFormatting.md)
--   [Timeline](TracTimeline.md)
--   [Repository Browser](TracBrowser.md)
--   [Revision Log](TracRevisionLog.md)
--   [Changesets](TracChangeset.md)
--   [Tickets](TracTickets.md)
--   [Workflow](TracWorkflow.md)
--   [Roadmap](TracRoadmap.md)
--   [Ticket Queries](TracQuery.md)
--   [Batch Modify](TracBatchModify.md)
--   [Reports](TracReports.md)
--   [RSS Support](TracRss.md)
--   [Notification](TracNotification.md)
+-   [Index](TracGuide)
+-   [Installation](TracInstall)
+-   [Customization](TracInterfaceCustomization)
+-   [Plugins](TracPlugins)
+-   [Upgrading](TracUpgrade)
+-   [Configuration](TracIni)
+-   [Administration](TracAdmin)
+-   [Backup](TracBackup)
+-   [Logging](TracLogging)
+-   [Permissions](TracPermissions)
+-   [The Wiki](TracWiki)
+-   [Wiki Formatting](WikiFormatting)
+-   [Timeline](TracTimeline)
+-   [Repository Browser](TracBrowser)
+-   [Revision Log](TracRevisionLog)
+-   [Changesets](TracChangeset)
+-   [Tickets](TracTickets)
+-   [Workflow](TracWorkflow)
+-   [Roadmap](TracRoadmap)
+-   [Ticket Queries](TracQuery)
+-   [Batch Modify](TracBatchModify)
+-   [Reports](TracReports)
+-   [RSS Support](TracRss)
+-   [Notification](TracNotification)
 
 When you browse the repository, it\'s always possible to query the
 *Revision Log* view corresponding to the path you\'re currently seeing.
@@ -77,17 +77,18 @@ For each revision log entry, there are 7 columns:
 
 1.  The first column contains a pair of radio buttons and should be used
     for selecting the *old* and the *new* revisions that will be used
-    for [viewing the actual changes](TracRevisionLog.md) .
+    for [viewing the actual
+    changes](TracRevisionLog#viewingtheactualchanges) .
 2.  A color code (similar to the one used for the
-    [changesets](TracChangeset.md) ) indicating kind of change. Clicking
-    on this column refreshes the revision log so that it restarts with
-    this change.
+    [changesets](TracChangeset#ChangesetHeader) ) indicating kind of
+    change. Clicking on this column refreshes the revision log so that
+    it restarts with this change.
 3.  The **Revision** number, displayed as \@xyz. This is a link to the
-    [TracBrowser](TracBrowser.md) , using the displayed revision as the
+    [TracBrowser](TracBrowser) , using the displayed revision as the
     base line. Next to it, you can see a little \"wheel\" icon
     [](http://trac.sasview.org/chrome/site/../common/changeset.png) ,
-    which is clickable and leads to the
-    [TracChangeset](TracChangeset.md) view for that revision.
+    which is clickable and leads to the [TracChangeset](TracChangeset)
+    view for that revision.
 4.  The **Date** at which the change was made. The date is displayed as
     the time elapsed from the date of the revision. The time elapsed is
     displayed as the number of hours, days, weeks, months, or years.
@@ -103,7 +104,7 @@ The *View changes\...* buttons (placed above and below the list of
 changes, on the left side) will show the set of differences
 corresponding to the aggregated changes starting from the *old* revision
 (first radio-button) to the *new* revision (second radio-button), in the
-[TracChangeset](TracChangeset.md) view.
+[TracChangeset](TracChangeset) view.
 
 Note that the *old* revision doesn\'t need to be actually *older* than
 the *new* revision: it simply gives a base for the diff. It\'s therefore
@@ -128,9 +129,9 @@ The revision log also provides a RSS feed to monitor the changes. To
 subscribe to a RSS feed for a file or directory, open its revision log
 in the browser and click the orange \'XML\' icon at the bottom of the
 page. For more information on RSS support in Trac, see
-[TracRss](TracRss.md) .
+[TracRss](TracRss) .
 
 ------------------------------------------------------------------------
 
-See also: [TracBrowser](TracBrowser.md) ,
-[TracChangeset](TracChangeset.md) , [TracGuide](TracGuide.md)
+See also: [TracBrowser](TracBrowser) , [TracChangeset](TracChangeset) ,
+[TracGuide](TracGuide)

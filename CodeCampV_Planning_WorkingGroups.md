@@ -14,8 +14,8 @@ New GUI
 -   Piotr Rozyczko
 -   David Mannicke
 
-[Sasmodels](CodeCampV_Planning_SasmodelsWG.md)
-----------------------------------------------
+[Sasmodels](CodeCampV_Planning_SasmodelsWG)
+-------------------------------------------
 
 -   Addressing sasmodels issues and tickets
 -   Key enhancements from ticket list
@@ -88,4 +88,4 @@ SESANS
 -   Wim Bouwman
 -   Jurrian Bakker
 
-[SESANSAnalysis](SESANSAnalysis.md)
+[SESANSAnalysis](SESANSAnalysis)

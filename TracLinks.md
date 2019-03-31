@@ -3,52 +3,52 @@ Trac Links
 
 Table of Contents
 
--   [Index](TracGuide.md)
--   [Installation](TracInstall.md)
--   [Customization](TracInterfaceCustomization.md)
--   [Plugins](TracPlugins.md)
--   [Upgrading](TracUpgrade.md)
--   [Configuration](TracIni.md)
--   [Administration](TracAdmin.md)
--   [Backup](TracBackup.md)
--   [Logging](TracLogging.md)
--   [Permissions](TracPermissions.md)
--   [The Wiki](TracWiki.md)
--   [Wiki Formatting](WikiFormatting.md)
--   [Timeline](TracTimeline.md)
--   [Repository Browser](TracBrowser.md)
--   [Revision Log](TracRevisionLog.md)
--   [Changesets](TracChangeset.md)
--   [Tickets](TracTickets.md)
--   [Workflow](TracWorkflow.md)
--   [Roadmap](TracRoadmap.md)
--   [Ticket Queries](TracQuery.md)
--   [Batch Modify](TracBatchModify.md)
--   [Reports](TracReports.md)
--   [RSS Support](TracRss.md)
--   [Notification](TracNotification.md)
+-   [Index](TracGuide)
+-   [Installation](TracInstall)
+-   [Customization](TracInterfaceCustomization)
+-   [Plugins](TracPlugins)
+-   [Upgrading](TracUpgrade)
+-   [Configuration](TracIni)
+-   [Administration](TracAdmin)
+-   [Backup](TracBackup)
+-   [Logging](TracLogging)
+-   [Permissions](TracPermissions)
+-   [The Wiki](TracWiki)
+-   [Wiki Formatting](WikiFormatting)
+-   [Timeline](TracTimeline)
+-   [Repository Browser](TracBrowser)
+-   [Revision Log](TracRevisionLog)
+-   [Changesets](TracChangeset)
+-   [Tickets](TracTickets)
+-   [Workflow](TracWorkflow)
+-   [Roadmap](TracRoadmap)
+-   [Ticket Queries](TracQuery)
+-   [Batch Modify](TracBatchModify)
+-   [Reports](TracReports)
+-   [RSS Support](TracRss)
+-   [Notification](TracNotification)
 
-[TracLinks](TracLinks.md) are a fundamental feature of Trac, because
-they allow easy hyperlinking between the various entities in the
+[TracLinks](TracLinks) are a fundamental feature of Trac, because they
+allow easy hyperlinking between the various entities in the
 system---such as tickets, reports, changesets, Wiki pages, milestones,
-and source files---from anywhere [WikiFormatting](WikiFormatting.md) is
+and source files---from anywhere [WikiFormatting](WikiFormatting) is
 used.
 
-[TracLinks](TracLinks.md) are generally of the form **type:id** (where
-*id* represents the number, name or path of the item) though some
-frequently used kinds of items also have short-hand notations.
+[TracLinks](TracLinks) are generally of the form **type:id** (where *id*
+represents the number, name or path of the item) though some frequently
+used kinds of items also have short-hand notations.
 
-Where to use [TracLinks](TracLinks.md)
---------------------------------------
+Where to use [TracLinks](TracLinks)
+-----------------------------------
 
-You can use [TracLinks](TracLinks.md) in:
+You can use [TracLinks](TracLinks) in:
 
 -   Source code (Subversion) commit messages
 -   Wiki pages
 -   Full descriptions for tickets, reports and milestones
 
 and any other text fields explicitly marked as supporting
-[WikiFormatting](WikiFormatting.md) .
+[WikiFormatting](WikiFormatting) .
 
 Overview
 --------
@@ -65,7 +65,7 @@ diff:tags/trac-0.9.2/wiki-default//tags/trac-0.9.3/wiki-default or
 diff:trunk/trac\@3538//sandbox/vc-refactoring\@3539
 Filessource:trunk/COPYING, source:/trunk/COPYING\@200 (at version 200),
 source:/trunk/COPYING\@200\#L25 (at version 200, line 25) Wiki pages
-[CamelCase](CamelCase.md) or [wiki:CamelCase](CamelCase.md) Parent page
+[CamelCase](CamelCase) or [wiki:CamelCase](CamelCase) Parent page
 [..](http://trac.sasview.org/wiki) Tickets
 [\#1](http://trac.sasview.org/ticket/1 "defect: fittingview: pdf should be disabled on linux (closed: fixed)")
 or
@@ -94,11 +94,11 @@ or
 Files source:trunk/COPYING , source:/trunk/COPYING\@200 (at version
 200), source:/trunk/COPYING\@200\#L25 (at version 200, line 25)
 
-**Note:** The [wiki:CamelCase](CamelCase.md) form is rarely used, but it
+**Note:** The [wiki:CamelCase](CamelCase) form is rarely used, but it
 can be convenient to refer to pages whose names do not follow
-[WikiPageNames](WikiPageNames.md) rules, i.e., single words,
-non-alphabetic characters, etc. See [WikiPageNames](WikiPageNames.md)
-for more about features specific to links to Wiki page names.
+[WikiPageNames](WikiPageNames) rules, i.e., single words, non-alphabetic
+characters, etc. See [WikiPageNames](WikiPageNames) for more about
+features specific to links to Wiki page names.
 
 Trac links using the full (non-shorthand) notation can also be given a
 custom link title like this: \[ticket:1 This is a link to ticket number
@@ -120,7 +120,7 @@ or
 wiki is the default if the namespace part of a full link is omitted:
 \[SandBox the sandbox\] or \[\[SandBox\|the sandbox\]\]
 
-[the sandbox](SandBox.md) or [the sandbox](SandBox.md)
+[the sandbox](SandBox) or [the sandbox](SandBox)
 
 The short form *realm:target* can also be wrapped within a \<\...\>
 pair,\
@@ -131,14 +131,14 @@ which allow for arbitrary characters (i.e. anything but \>)
 [wiki:Strange(page@!)?](http://trac.sasview.org/wiki/Strange(page?version=!))
 \>
 
-[TracLinks](TracLinks.md) are a very simple idea, but actually allow
-quite a complex network of information. In practice, it\'s very
-intuitive and simple to use, and we\'ve found the \"link trail\"
-extremely helpful to better understand what\'s happening in a project or
-why a particular change was made.
+[TracLinks](TracLinks) are a very simple idea, but actually allow quite
+a complex network of information. In practice, it\'s very intuitive and
+simple to use, and we\'ve found the \"link trail\" extremely helpful to
+better understand what\'s happening in a project or why a particular
+change was made.
 
-Advanced use of [TracLinks](TracLinks.md)
------------------------------------------
+Advanced use of [TracLinks](TracLinks)
+--------------------------------------
 
 ### Relative links
 
@@ -162,7 +162,7 @@ page to a sibling page, use a \'../\':
 
 \[../Sibling see next sibling\] or \[\[../Sibling\|see next sibling\]\]
 
-[see next sibling?](Sibling.md) or [see next sibling?](Sibling.md)
+[see next sibling?](Sibling) or [see next sibling?](Sibling)
 
 But in practice you often won\'t need to add the ../ prefix to link to a
 sibling page. For resolving the location of a wiki link, it\'s the
@@ -170,7 +170,7 @@ target page closest in the hierarchy to the page where the link is
 written which will be selected. So for example, within a sub-hierarchy,
 a sibling page will be targeted in preference to a toplevel page. This
 makes it easy to copy or move pages to a sub-hierarchy by
-[renaming](WikiNewPage.md) without having to adapt the links.
+[renaming](WikiNewPage#renaming) without having to adapt the links.
 
 In order to link explicitly to a toplevel Wiki page, use the wiki:/
 prefix. Be careful **not** to use the / prefix alone, as this
@@ -192,7 +192,8 @@ To create a link to a specific anchor in a page, use \'\#\':
 
 \[\#Linkanchors Link anchors\] or \[\[\#Linkanchors\|Link anchors\]\]
 
-[Link anchors](TracLinks.md) or [Link anchors](TracLinks.md)
+[Link anchors](TracLinks#Linkanchors) or [Link
+anchors](TracLinks#Linkanchors)
 
 Hint: when you move your mouse over the title of a section, a \'¶\'
 character will be displayed. This is a link to that specific section and
@@ -250,34 +251,34 @@ ISystemInfoProvider\]
 or
 [​ISystemInfoProvider](http://trac.edgewall.org/intertrac/source%3Atrunk/trac/env.py%23/ISystemInfoProvider "source:trunk/trac/env.py#/ISystemInfoProvider in Trac project trac")
 
-### [InterWiki](InterWiki.md) links
+### [InterWiki](InterWiki) links
 
 Other prefixes can be defined freely and made to point to resources in
 other Web applications. The definition of those prefixes as well as the
 URLs of the corresponding Web applications is defined in a special Wiki
-page, the [InterMapTxt](InterMapTxt.md) page. Note that while this could
-be used to create links to other Trac environments, there\'s a more
+page, the [InterMapTxt](InterMapTxt) page. Note that while this could be
+used to create links to other Trac environments, there\'s a more
 specialized way to register other Trac environments which offers greater
 flexibility.
 
-### [InterTrac](InterTrac.md) links
+### [InterTrac](InterTrac) links
 
-This can be seen as a kind of [InterWiki](InterWiki.md) link specialized
+This can be seen as a kind of [InterWiki](InterWiki) link specialized
 for targeting other Trac projects.
 
 Any type of Trac link can be written in one Trac environment and
 actually refer to resources in another Trac environment. All that is
 required is to prefix the Trac link with the name of the other Trac
 environment followed by a colon. The other Trac environment must be
-registered on the [InterTrac](InterTrac.md) page.
+registered on the [InterTrac](InterTrac) page.
 
-A distinctive advantage of [InterTrac](InterTrac.md) links over
-[InterWiki](InterWiki.md) links is that the shorthand form of Trac links
+A distinctive advantage of [InterTrac](InterTrac) links over
+[InterWiki](InterWiki) links is that the shorthand form of Trac links
 (e.g. {}, r, \#) can also be used. For example if T was set as an alias
 for Trac, links to Trac tickets can be written \#T234, links to Trac
 changesets can be written [​\[trac
 1508\]](http://trac.edgewall.org/intertrac/changeset%3A1508 "changeset:1508 in Trac project trac")
-. See [InterTrac](InterTrac.md) for the complete details.
+. See [InterTrac](InterTrac) for the complete details.
 
 ### Server-relative links
 
@@ -303,9 +304,9 @@ but on the same host), use the // prefix ( *Changed in 0.11* ):
 
 Display: [Register Here](/register) or [Register Here](/register)
 
-### Quoting space in [TracLinks](TracLinks.md)
+### Quoting space in [TracLinks](TracLinks)
 
-Immediately after a [TracLinks](TracLinks.md) prefix, targets containing
+Immediately after a [TracLinks](TracLinks) prefix, targets containing
 space characters should be enclosed in a pair of quotes or double
 quotes. Examples:
 
@@ -347,8 +348,8 @@ same way as they would be for the corresponding URL. Some examples:
 -   \[/newticket?summary=Add+short+description+here create a ticket with
     URL with spaces\]
 
-[TracLinks](TracLinks.md) Reference
------------------------------------
+[TracLinks](TracLinks) Reference
+--------------------------------
 
 The following sections describe the individual link types in detail, as
 well as notes on advanced usage of links.
@@ -405,16 +406,17 @@ the following syntax:
 ### htdocs: links
 
 Use htdocs:path/to/file to reference files in the htdocs directory of
-the Trac environment, the [web resource directory](TracEnvironment.md) .
+the Trac environment, the [web resource
+directory](TracEnvironment#DirectoryStructure) .
 
 ### query: links
 
-See [TracQuery\#UsingTracLinks](TracQuery.md) and
+See [TracQuery\#UsingTracLinks](TracQuery#UsingTracLinks) and
 [\#ticket:links](http://trac.sasview.org/wiki/TracLinks#ticket:links) .
 
 ### search: links
 
-See [TracSearch\#SearchLinks](TracSearch.md)
+See [TracSearch\#SearchLinks](TracSearch#SearchLinks)
 
 ### ticket: links
 
@@ -452,9 +454,9 @@ Examples:
 
 ### wiki: links
 
-See [WikiPageNames](WikiPageNames.md) and [quoting space in
-TracLinks](TracLinks.md) above. It is possible to create a link to a
-specific page revision using the syntax
+See [WikiPageNames](WikiPageNames) and [quoting space in
+TracLinks](TracLinks#QuotingspaceinTracLinks) above. It is possible to
+create a link to a specific page revision using the syntax
 [WikiStart\@1](http://trac.sasview.org/wiki/WikiStart?version=1) .
 
 ### Version Control related links
@@ -560,6 +562,6 @@ log:repos/branches or \[20-40/repos\].
 
 ------------------------------------------------------------------------
 
-See also: [WikiFormatting](WikiFormatting.md) , [TracWiki](TracWiki.md)
-, [WikiPageNames](WikiPageNames.md) , [InterTrac](InterTrac.md) ,
-[InterWiki](InterWiki.md)
+See also: [WikiFormatting](WikiFormatting) , [TracWiki](TracWiki) ,
+[WikiPageNames](WikiPageNames) , [InterTrac](InterTrac) ,
+[InterWiki](InterWiki)

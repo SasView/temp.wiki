@@ -1,5 +1,5 @@
-[TracLinks](TracLinks.md) in reStructuredText
-=============================================
+[TracLinks](TracLinks) in reStructuredText
+==========================================
 
 This document illustrates how to use the :trac: role in
 reStructuredText. The page is written like:
@@ -44,8 +44,7 @@ Examples:
     [diff:tags/trac-0.9.2/wiki-default//tags/trac-0.9.3/wiki-default](http://trac.sasview.org/changeset?new_path=tags%2Ftrac-0.9.3%2Fwiki-default&old_path=tags%2Ftrac-0.9.2%2Fwiki-default)
     or
     [diff:trunk/trac\@3538//sandbox/vc-refactoring/trac\@3539](http://trac.sasview.org/changeset?new=3539&new_path=sandbox%2Fvc-refactoring%2Ftrac&old=3538&old_path=trunk%2Ftrac)
--   Wiki pages: [CamelCase](CamelCase.md) or
-    [wiki:CamelCase](CamelCase.md)
+-   Wiki pages: [CamelCase](CamelCase) or [wiki:CamelCase](CamelCase)
 -   Milestones: [milestone:1.0](http://trac.sasview.org/milestone/1.0)
 -   Attachment: [attachment:ticket:944:attachment.1073.diff](#)
 -   Files: [source:trunk/COPYING](#)
@@ -74,5 +73,5 @@ See [this ticket](#) .
 
 ------------------------------------------------------------------------
 
-See also: [WikiRestructuredText](WikiRestructuredText.md) ,
-[TracLinks](TracLinks.md)
+See also: [WikiRestructuredText](WikiRestructuredText) ,
+[TracLinks](TracLinks)

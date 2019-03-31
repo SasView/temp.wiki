@@ -78,4 +78,4 @@ Building the Help Docs
 ----------------------
 
 The process for building the help docs has been steadily evolving. The
-latest instructions might be found [here](BuildDocs.md)
+latest instructions might be found [here](BuildDocs)

@@ -9,7 +9,7 @@ and the [​Institut Laue Langevin (ILL)](http://www.ill.eu) in Grenoble,
 France from 4th to 11th April 2017.
 
 Local arrangements were made by Miguel Gonzales with details on the
-[planning page](CodeCampVI_Planning.md) .
+[planning page](CodeCampVI_Planning) .
 
 Initial Goals Participants Progress and Outcomes
 ------------------------------------------------

@@ -3,43 +3,43 @@ Trac Permissions
 
 Table of Contents
 
--   [Index](TracGuide.md)
--   [Installation](TracInstall.md)
--   [Customization](TracInterfaceCustomization.md)
--   [Plugins](TracPlugins.md)
--   [Upgrading](TracUpgrade.md)
--   [Configuration](TracIni.md)
--   [Administration](TracAdmin.md)
--   [Backup](TracBackup.md)
--   [Logging](TracLogging.md)
--   [Permissions](TracPermissions.md)
--   [The Wiki](TracWiki.md)
--   [Wiki Formatting](WikiFormatting.md)
--   [Timeline](TracTimeline.md)
--   [Repository Browser](TracBrowser.md)
--   [Revision Log](TracRevisionLog.md)
--   [Changesets](TracChangeset.md)
--   [Tickets](TracTickets.md)
--   [Workflow](TracWorkflow.md)
--   [Roadmap](TracRoadmap.md)
--   [Ticket Queries](TracQuery.md)
--   [Batch Modify](TracBatchModify.md)
--   [Reports](TracReports.md)
--   [RSS Support](TracRss.md)
--   [Notification](TracNotification.md)
+-   [Index](TracGuide)
+-   [Installation](TracInstall)
+-   [Customization](TracInterfaceCustomization)
+-   [Plugins](TracPlugins)
+-   [Upgrading](TracUpgrade)
+-   [Configuration](TracIni)
+-   [Administration](TracAdmin)
+-   [Backup](TracBackup)
+-   [Logging](TracLogging)
+-   [Permissions](TracPermissions)
+-   [The Wiki](TracWiki)
+-   [Wiki Formatting](WikiFormatting)
+-   [Timeline](TracTimeline)
+-   [Repository Browser](TracBrowser)
+-   [Revision Log](TracRevisionLog)
+-   [Changesets](TracChangeset)
+-   [Tickets](TracTickets)
+-   [Workflow](TracWorkflow)
+-   [Roadmap](TracRoadmap)
+-   [Ticket Queries](TracQuery)
+-   [Batch Modify](TracBatchModify)
+-   [Reports](TracReports)
+-   [RSS Support](TracRss)
+-   [Notification](TracNotification)
 
 Trac uses a simple, case sensitive, permission system to control what
 users can and can\'t access.
 
-Permission privileges are managed using the [trac-admin](TracAdmin.md)
-tool or (new in version 0.11) the *General / Permissions* panel in the
+Permission privileges are managed using the [trac-admin](TracAdmin) tool
+or (new in version 0.11) the *General / Permissions* panel in the
 *Admin* tab of the web interface.
 
 In addition to the default permission policy described in this page, it
 is possible to activate additional permission policies by enabling
 plugins and listing them in the \[trac\] permission\_policies
-configuration entry in the [TracIni](TracIni.md) . See
-[TracFineGrainedPermissions](TracFineGrainedPermissions.md) for more
+configuration entry in the [TracIni](TracIni) . See
+[TracFineGrainedPermissions](TracFineGrainedPermissions) for more
 details.
 
 Non-authenticated users accessing the system are assigned the name
@@ -94,31 +94,30 @@ names are case-sensitive** ):
 ### Repository Browser
 
 BROWSER\_VIEW View directory listings in the [repository
-browser](TracBrowser.md) LOG\_VIEW View revision logs of files and
-directories in the [repository browser](TracBrowser.md) FILE\_VIEW View
-files in the [repository browser](TracBrowser.md) CHANGESET\_VIEW View
-[repository check-ins](TracChangeset.md)
+browser](TracBrowser) LOG\_VIEW View revision logs of files and
+directories in the [repository browser](TracBrowser) FILE\_VIEW View
+files in the [repository browser](TracBrowser) CHANGESET\_VIEW View
+[repository check-ins](TracChangeset)
 
 ### Ticket System
 
-TICKET\_VIEW View existing [tickets](TracTickets.md) and perform [ticket
-queries](TracQuery.md) TICKET\_CREATE Create new
-[tickets](TracTickets.md) TICKET\_APPEND Add comments or attachments to
-[tickets](TracTickets.md) TICKET\_CHGPROP Modify
-[ticket](TracTickets.md) properties (priority, assignment, keywords,
-etc.) with the following exceptions: edit description field, add/remove
-other users from cc field when logged in, and set email to pref
-TICKET\_MODIFY Includes both TICKET\_APPEND and TICKET\_CHGPROP, and in
-addition allows resolving [tickets](TracTickets.md) . Tickets can be
-assigned to users through a [drop-down
+TICKET\_VIEW View existing [tickets](TracTickets) and perform [ticket
+queries](TracQuery) TICKET\_CREATE Create new [tickets](TracTickets)
+TICKET\_APPEND Add comments or attachments to [tickets](TracTickets)
+TICKET\_CHGPROP Modify [ticket](TracTickets) properties (priority,
+assignment, keywords, etc.) with the following exceptions: edit
+description field, add/remove other users from cc field when logged in,
+and set email to pref TICKET\_MODIFY Includes both TICKET\_APPEND and
+TICKET\_CHGPROP, and in addition allows resolving [tickets](TracTickets)
+. Tickets can be assigned to users through a [drop-down
 list](http://trac.sasview.org/wiki/TracTickets#Assign-toasDrop-DownList)
 when the list of possible owners has been restricted. TICKET\_EDIT\_CC
 Full modify cc field TICKET\_EDIT\_DESCRIPTION Modify description field
 TICKET\_EDIT\_COMMENT Modify comments TICKET\_BATCH\_MODIFY [Batch
-modify](TracBatchModify.md) tickets TICKET\_ADMIN All TICKET\_\*
+modify](TracBatchModify) tickets TICKET\_ADMIN All TICKET\_\*
 permissions, plus the deletion of ticket attachments and modification of
 the reporter and description fields. It also allows managing ticket
-properties in the [WebAdmin?](WebAdmin.md) panel.
+properties in the [WebAdmin?](WebAdmin) panel.
 
 Attention: the \"view tickets\" button appears with the REPORT\_VIEW
 permission.
@@ -129,8 +128,8 @@ MILESTONE\_VIEW View milestones and assign tickets to milestones.
 MILESTONE\_CREATE Create a new milestone MILESTONE\_MODIFY Modify
 existing milestones MILESTONE\_DELETE Delete milestones MILESTONE\_ADMIN
 All MILESTONE\_\* permissions ROADMAP\_VIEW View the
-[roadmap](TracRoadmap.md) page, is not (yet) the same as
-MILESTONE\_VIEW, see
+[roadmap](TracRoadmap) page, is not (yet) the same as MILESTONE\_VIEW,
+see
 [​\#4292](http://trac.edgewall.org/intertrac/%234292 "#4292 in Trac project trac")
 ROADMAP\_ADMIN to be removed with
 [​\#3022](http://trac.edgewall.org/intertrac/%233022 "#3022 in Trac project trac")
@@ -138,19 +137,18 @@ ROADMAP\_ADMIN to be removed with
 
 ### Reports
 
-REPORT\_VIEW View [reports](TracReports.md) , i.e. the \"view tickets\"
+REPORT\_VIEW View [reports](TracReports) , i.e. the \"view tickets\"
 link. REPORT\_SQL\_VIEW View the underlying SQL query of a
-[report](TracReports.md) REPORT\_CREATE Create new
-[reports](TracReports.md) REPORT\_MODIFY Modify existing
-[reports](TracReports.md) REPORT\_DELETE Delete
-[reports](TracReports.md) REPORT\_ADMIN All REPORT\_\* permissions
+[report](TracReports) REPORT\_CREATE Create new [reports](TracReports)
+REPORT\_MODIFY Modify existing [reports](TracReports) REPORT\_DELETE
+Delete [reports](TracReports) REPORT\_ADMIN All REPORT\_\* permissions
 
 ### Wiki System
 
-WIKI\_VIEW View existing [wiki](TracWiki.md) pages WIKI\_CREATE Create
-new [wiki](TracWiki.md) pages WIKI\_MODIFY Change [wiki](TracWiki.md)
-pages WIKI\_RENAME Rename [wiki](TracWiki.md) pages WIKI\_DELETE Delete
-[wiki](TracWiki.md) pages and attachments WIKI\_ADMIN All WIKI\_\*
+WIKI\_VIEW View existing [wiki](TracWiki) pages WIKI\_CREATE Create new
+[wiki](TracWiki) pages WIKI\_MODIFY Change [wiki](TracWiki) pages
+WIKI\_RENAME Rename [wiki](TracWiki) pages WIKI\_DELETE Delete
+[wiki](TracWiki) pages and attachments WIKI\_ADMIN All WIKI\_\*
 permissions, plus the management of *readonly* pages.
 
 ### Permissions
@@ -161,11 +159,10 @@ permissions
 
 ### Others
 
-TIMELINE\_VIEW View the [timeline](TracTimeline.md) page SEARCH\_VIEW
-View and execute [search](TracSearch.md) queries CONFIG\_VIEW Enables
-additional pages on *About Trac* that show the current configuration or
-the list of installed plugins EMAIL\_VIEW Shows email addresses even if
-[trac
+TIMELINE\_VIEW View the [timeline](TracTimeline) page SEARCH\_VIEW View
+and execute [search](TracSearch) queries CONFIG\_VIEW Enables additional
+pages on *About Trac* that show the current configuration or the list of
+installed plugins EMAIL\_VIEW Shows email addresses even if [trac
 show\_email\_addresses](http://trac.sasview.org/wiki/TracIni#trac-section)
 configuration option is false
 
@@ -184,7 +181,7 @@ component in the admin panel.
 Granting Privileges
 -------------------
 
-You grant privileges to users using [trac-admin](TracAdmin.md) . The
+You grant privileges to users using [trac-admin](TracAdmin) . The
 current set of privileges can be listed with the following command:
 
 \$ trac-admin /path/to/projenv permission list
@@ -282,5 +279,5 @@ TICKET\_CREATE TICKET\_MODIFY WIKI\_CREATE WIKI\_MODIFY
 
 ------------------------------------------------------------------------
 
-See also: [TracAdmin](TracAdmin.md) , [TracGuide](TracGuide.md) and
-[TracFineGrainedPermissions](TracFineGrainedPermissions.md)
+See also: [TracAdmin](TracAdmin) , [TracGuide](TracGuide) and
+[TracFineGrainedPermissions](TracFineGrainedPermissions)

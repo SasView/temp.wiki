@@ -1,11 +1,11 @@
 KEMM37 Lab 1B - SANS Data Analysis using SasView
 ================================================
 
-**Table of Contents** [3. Fitting SANS data](KEMM37_Lab1B.md) [3.1
-Background Information](KEMM37_Lab1B.md) [3.2 Calculating Scattering
-Length Density](KEMM37_Lab1B.md) [3.3 Loading and Plotting the
-data](KEMM37_Lab1B.md) [3.4 Fitting the data](KEMM37_Lab1B.md)
-[Resources](KEMM37_Lab1B.md)
+**Table of Contents** [3. Fitting SANS data](KEMM37_Lab1B#section3) [3.1
+Background Information](KEMM37_Lab1B#section31) [3.2 Calculating
+Scattering Length Density](KEMM37_Lab1B#section32) [3.3 Loading and
+Plotting the data](KEMM37_Lab1B#section33) [3.4 Fitting the
+data](KEMM37_Lab1B#section34) [Resources](KEMM37_Lab1B#resources)
 
 3. Fitting SANS data
 --------------------
@@ -221,7 +221,7 @@ What\'s Next?
 -------------
 
 You can now move on to finishing your lab report - details are here :
-[KEMM37 Lab 1 Report](KEMM37_Report.md)
+[KEMM37 Lab 1 Report](KEMM37_Report)
 
 Resources
 ---------

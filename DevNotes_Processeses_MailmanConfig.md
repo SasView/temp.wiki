@@ -16,7 +16,7 @@ Useful links:
 
 Install PostSRSd (
 [​https://github.com/roehling/postsrsd](https://github.com/roehling/postsrsd)
-) from [GitHub?](DevNotes_Processeses_GitHub.md) (instructions from
+) from [GitHub?](DevNotes_Processeses_GitHub) (instructions from
 [​https://www.mind-it.info/2014/02/22/forward-postfix-spf-srs/](https://www.mind-it.info/2014/02/22/forward-postfix-spf-srs/)
 )
 
@@ -43,7 +43,7 @@ from
 [​https://github.com/dpocock/mailmen](https://github.com/dpocock/mailmen)
 - a tarball of the code is attached to this page for posterity, and the
 instructions are as follows (copied from
-[GitHub?](DevNotes_Processeses_GitHub.md) and modified based on
+[GitHub?](DevNotes_Processeses_GitHub) and modified based on
 experience):
 
 The aim of this script is to rapidly deploy multiple copies of Mailman

@@ -3,39 +3,39 @@ The Trac Roadmap
 
 Table of Contents
 
--   [Index](TracGuide.md)
--   [Installation](TracInstall.md)
--   [Customization](TracInterfaceCustomization.md)
--   [Plugins](TracPlugins.md)
--   [Upgrading](TracUpgrade.md)
--   [Configuration](TracIni.md)
--   [Administration](TracAdmin.md)
--   [Backup](TracBackup.md)
--   [Logging](TracLogging.md)
--   [Permissions](TracPermissions.md)
--   [The Wiki](TracWiki.md)
--   [Wiki Formatting](WikiFormatting.md)
--   [Timeline](TracTimeline.md)
--   [Repository Browser](TracBrowser.md)
--   [Revision Log](TracRevisionLog.md)
--   [Changesets](TracChangeset.md)
--   [Tickets](TracTickets.md)
--   [Workflow](TracWorkflow.md)
--   [Roadmap](TracRoadmap.md)
--   [Ticket Queries](TracQuery.md)
--   [Batch Modify](TracBatchModify.md)
--   [Reports](TracReports.md)
--   [RSS Support](TracRss.md)
--   [Notification](TracNotification.md)
+-   [Index](TracGuide)
+-   [Installation](TracInstall)
+-   [Customization](TracInterfaceCustomization)
+-   [Plugins](TracPlugins)
+-   [Upgrading](TracUpgrade)
+-   [Configuration](TracIni)
+-   [Administration](TracAdmin)
+-   [Backup](TracBackup)
+-   [Logging](TracLogging)
+-   [Permissions](TracPermissions)
+-   [The Wiki](TracWiki)
+-   [Wiki Formatting](WikiFormatting)
+-   [Timeline](TracTimeline)
+-   [Repository Browser](TracBrowser)
+-   [Revision Log](TracRevisionLog)
+-   [Changesets](TracChangeset)
+-   [Tickets](TracTickets)
+-   [Workflow](TracWorkflow)
+-   [Roadmap](TracRoadmap)
+-   [Ticket Queries](TracQuery)
+-   [Batch Modify](TracBatchModify)
+-   [Reports](TracReports)
+-   [RSS Support](TracRss)
+-   [Notification](TracNotification)
 
-The roadmap provides a view on the [ticket system](TracTickets.md) that
+The roadmap provides a view on the [ticket system](TracTickets) that
 helps planning and managing the future development of a project.
 
 The Roadmap View
 ----------------
 
 Basically, the roadmap is just a list of future milestones. You can add
-a description to milestones (using [WikiFormatting](WikiFormatting.md) )
+a description to milestones (using [WikiFormatting](WikiFormatting) )
 describing main objectives, for example. In addition, tickets targeted
 for a milestone are aggregated, and the ratio between active and
 resolved tickets is displayed as a milestone progress bar. It is
@@ -52,7 +52,7 @@ The Milestone View
 ------------------
 
 You can add a description for each milestone (using
-[WikiFormatting](WikiFormatting.md) ) describing main objectives, for
+[WikiFormatting](WikiFormatting) ) describing main objectives, for
 example. In addition, tickets targeted for a milestone are aggregated,
 and the ratio between active and resolved tickets is displayed as a
 milestone progress bar. It is possible to further [​customise the ticket
@@ -63,7 +63,7 @@ It is possible to drill down into this simple statistic by viewing the
 individual milestone pages. By default, the active/resolved ratio will
 be grouped and displayed by component. You can also regroup the status
 by other criteria, such as ticket owner or severity. Ticket numbers are
-linked to [custom queries](TracQuery.md) listing corresponding tickets.
+linked to [custom queries](TracQuery) listing corresponding tickets.
 
 Roadmap Administration
 ----------------------
@@ -117,6 +117,6 @@ More information about iCalendar can be found at
 
 ------------------------------------------------------------------------
 
-See also: [TracTickets](TracTickets.md) , [TracReports](TracReports.md)
-, [TracQuery](TracQuery.md) ,
+See also: [TracTickets](TracTickets) , [TracReports](TracReports) ,
+[TracQuery](TracQuery) ,
 [​TracRoadmapCustomGroups](http://trac.edgewall.org/intertrac/TracRoadmapCustomGroups "TracRoadmapCustomGroups in Trac project trac")

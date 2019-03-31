@@ -161,7 +161,7 @@ for user john
 *See the man page for htpasswd for full documentation.*
 
 After you\'ve created the users, you can set their permissions using
-[TracPermissions](TracPermissions.md) .
+[TracPermissions](TracPermissions) .
 
 Now, you\'ll need to enable authentication against the password file in
 the Apache configuration:
@@ -277,7 +277,7 @@ See also:
     documentation for mod\_ldap, which provides connection pooling and a
     shared cache.
 -   [​TracHacks:LdapPlugin](http://trac-hacks.org/wiki/LdapPlugin) for
-    storing [TracPermissions](TracPermissions.md) in LDAP.
+    storing [TracPermissions](TracPermissions) in LDAP.
 
 ### Using SSPI Authentication
 
@@ -450,8 +450,9 @@ wiki page.*
 ### Other resources
 
 For more troubleshooting tips, see also the [mod\_python
-troubleshooting](TracModPython.md) section, as most Apache-related
-issues are quite similar, plus discussion of potential [​application
+troubleshooting](TracModPython#Troubleshooting) section, as most
+Apache-related issues are quite similar, plus discussion of potential
+[​application
 issues](http://code.google.com/p/modwsgi/wiki/ApplicationIssues) when
 using mod\_wsgi. The wsgi page also has a [​Integration With
 Trac](http://code.google.com/p/modwsgi/wiki/IntegrationWithTrac)
@@ -459,6 +460,6 @@ document.
 
 ------------------------------------------------------------------------
 
-See also: [TracGuide](TracGuide.md) , [TracInstall](TracInstall.md) ,
-[FastCGI](TracFastCgi.md) , [ModPython](TracModPython.md) ,
+See also: [TracGuide](TracGuide) , [TracInstall](TracInstall) ,
+[FastCGI](TracFastCgi) , [ModPython](TracModPython) ,
 [​TracNginxRecipe](http://trac.edgewall.org/intertrac/TracNginxRecipe "TracNginxRecipe in Trac project trac")

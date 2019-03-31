@@ -8,7 +8,7 @@ tickets.
 Configuration
 -------------
 
-Configuring custom ticket fields is done in the [trac.ini](TracIni.md)
+Configuring custom ticket fields is done in the [trac.ini](TracIni)
 file. All field definitions should be under a section named
 \[ticket-custom\].
 
@@ -28,7 +28,7 @@ The example below should help to explain the syntax.
     -   format: One of:
         -   plain for plain text
         -   wiki to interpret the content as
-            [WikiFormatting](WikiFormatting.md) ( *since 0.11.3* )
+            [WikiFormatting](WikiFormatting) ( *since 0.11.3* )
         -   reference to treat the content as a queryable value ( *since
             1.0* )
         -   list to interpret the content as a list of queryable values,
@@ -54,8 +54,7 @@ The example below should help to explain the syntax.
     -   rows: Height in lines.
     -   order: Sort order placement.
     -   format: Either plain for plain text or wiki to interpret the
-        content as [WikiFormatting](WikiFormatting.md) . ( *since
-        0.11.3* )
+        content as [WikiFormatting](WikiFormatting) . ( *since 0.11.3* )
 
 ### Sample Config
 
@@ -134,4 +133,4 @@ IN ( SELECT ticket FROM ticket\_custom WHERE name = \'request\_source\'
 
 ------------------------------------------------------------------------
 
-See also: [TracTickets](TracTickets.md) , [TracIni](TracIni.md)
+See also: [TracTickets](TracTickets) , [TracIni](TracIni)

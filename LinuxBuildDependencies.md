@@ -3,7 +3,7 @@ SansView Trac Site
 
 The following are the SasView dependencies installed on Ubuntu 14.04.
 They can be obtained from Ubuntu repository or via pip, see for details
-on installation [LinuxBuild](LinuxBuild.md) :
+on installation [LinuxBuild](LinuxBuild) :
 
 -   Python 2.7
 -   xhtml2pdf 3.0

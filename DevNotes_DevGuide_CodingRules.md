@@ -10,20 +10,20 @@ suggest the guideline for future developers within SasView community.
 The following document is divided into subsections (Some of these needs
 to be written)
 
--   [Golden Rule](DevNotes_DevGuide_CodingRules.md)
--   [Coding Standards](DevNotes_DevGuide_CodingRules.md)
-    -   [Docstring](DevNotes_DevGuide_CodingRules.md)
-    -   [Naming](DevNotes_DevGuide_CodingRules.md)
-    -   [Imports](DevNotes_DevGuide_CodingRules.md)
-    -   [Exception Handling](DevNotes_DevGuide_CodingRules.md)
-    -   [Coding Style](DevNotes_DevGuide_CodingRules.md)
--   [Testing](DevNotes_DevGuide_CodingRules.md)
--   [GIT](DevNotes_DevGuide_CodingRules.md)
--   [Code reviews](DevNotes_DevGuide_CodingRules.md)
--   [Code Editors](DevNotes_DevGuide_CodingRules.md)
--   [API interface](DevNotes_DevGuide_CodingRules.md)
+-   [Golden Rule](DevNotes_DevGuide_CodingRules#point1)
+-   [Coding Standards](DevNotes_DevGuide_CodingRules#point2)
+    -   [Docstring](DevNotes_DevGuide_CodingRules#point3)
+    -   [Naming](DevNotes_DevGuide_CodingRules#point4)
+    -   [Imports](DevNotes_DevGuide_CodingRules#point5)
+    -   [Exception Handling](DevNotes_DevGuide_CodingRules#point6)
+    -   [Coding Style](DevNotes_DevGuide_CodingRules#point7)
+-   [Testing](DevNotes_DevGuide_CodingRules#point8)
+-   [GIT](DevNotes_DevGuide_CodingRules#point9)
+-   [Code reviews](DevNotes_DevGuide_CodingRules#point10)
+-   [Code Editors](DevNotes_DevGuide_CodingRules#point11)
+-   [API interface](DevNotes_DevGuide_CodingRules#point12)
 -   [GUI guidelines (to be included in the
-    future)](DevNotes_DevGuide_CodingRules.md)
+    future)](DevNotes_DevGuide_CodingRules#point13)
 
 Golden Rule:
 ------------

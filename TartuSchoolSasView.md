@@ -1,17 +1,19 @@
 Exercise 9 - SANS Data Analysis using SasView
 =============================================
 
-**Table of Contents** [Introduction](TartuSchoolSasView.md) [1.
-Familiarisation with SasView](TartuSchoolSasView.md) [2. Exploring
-geometrical models](TartuSchoolSasView.md) [2.1
-Spheres](TartuSchoolSasView.md) [2.2 Cylinders](TartuSchoolSasView.md)
-[2.3 Polydispersity](TartuSchoolSasView.md) [3. Fitting SANS
-data](TartuSchoolSasView.md) [3.1 Background
-Information](TartuSchoolSasView.md) [3.2 Calculating Scattering Length
-Density](TartuSchoolSasView.md) [3.3 Loading, Plotting, and Examining
-the data](TartuSchoolSasView.md) [3.4 Guinier and Kratky
-Plots](TartuSchoolSasView.md) [3.5 Fitting the
-data](TartuSchoolSasView.md) [Resources](TartuSchoolSasView.md)
+**Table of Contents** [Introduction](TartuSchoolSasView#intro) [1.
+Familiarisation with SasView](TartuSchoolSasView#section1) [2. Exploring
+geometrical models](TartuSchoolSasView#section2) [2.1
+Spheres](TartuSchoolSasView#section21) [2.2
+Cylinders](TartuSchoolSasView#section22) [2.3
+Polydispersity](TartuSchoolSasView#section23) [3. Fitting SANS
+data](TartuSchoolSasView#section3) [3.1 Background
+Information](TartuSchoolSasView#section31) [3.2 Calculating Scattering
+Length Density](TartuSchoolSasView#section32) [3.3 Loading, Plotting,
+and Examining the data](TartuSchoolSasView#section33) [3.4 Guinier and
+Kratky Plots](TartuSchoolSasView#section34) [3.5 Fitting the
+data](TartuSchoolSasView#section35)
+[Resources](TartuSchoolSasView#resources)
 
 Introduction
 ------------
@@ -24,18 +26,18 @@ SANS data and attempt to fit models to the data in SasView.
 
 The exercise is divided into 3 sections:
 
-1.  [Familiarisation with SasView](TartuSchoolSasView.md)
-2.  [Exploring geometrical models](TartuSchoolSasView.md)
-3.  [Fitting SANS data](TartuSchoolSasView.md)
+1.  [Familiarisation with SasView](TartuSchoolSasView#section1)
+2.  [Exploring geometrical models](TartuSchoolSasView#section2)
+3.  [Fitting SANS data](TartuSchoolSasView#section3)
 
 Before beginning the exercise, you must first ensure that SasView is
 installed. If you have not done so already, follow [these installation
-instructions](TartuSchoolSasViewInstall.md) .
+instructions](TartuSchoolSasViewInstall) .
 
 Tasks you should perform are shown thus:
 
 **TASK 0:** Install SasView. Installation instructions can be found
-here: [TartuSchoolSasViewInstall](TartuSchoolSasViewInstall.md)
+here: [TartuSchoolSasViewInstall](TartuSchoolSasViewInstall)
 
 1. Familiarisation with SasView
 -------------------------------

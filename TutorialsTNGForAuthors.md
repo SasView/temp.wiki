@@ -1,8 +1,8 @@
 SasView Tutorials: The Next Generation - Author Instructions
 ============================================================
 
-Click [here](TutorialsTNGForAuthors.md) to jump straight to the current
-list of Tutorials.
+Click [here](TutorialsTNGForAuthors#Tutorials) to jump straight to the
+current list of Tutorials.
 
 Software
 --------

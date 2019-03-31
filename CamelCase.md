@@ -3,7 +3,7 @@ CamelCase
 
 New words created by smashing together capitalized words.
 
-[CamelCase](CamelCase.md) is the original wiki convention for creating
+[CamelCase](CamelCase) is the original wiki convention for creating
 hyperlinks, with the additional requirement that the capitals are
 followed by a lower-case letter; hence "AlabamA" and "ABc" will not be
 links.
@@ -11,33 +11,33 @@ links.
 Customizing the Wiki behavior
 -----------------------------
 
-Some people dislike linking by [CamelCase](CamelCase.md) . While Trac
+Some people dislike linking by [CamelCase](CamelCase) . While Trac
 remains faithful to the original Wiki style, it provides a number of
 ways to accomodate users with different preferences:
 
 -   There\'s an option (ignore\_missing\_pages in the
     [\[wiki\]](http://trac.sasview.org/wiki/TracIni#wiki-section)
-    section of [TracIni](TracIni.md) ) to simply ignore links to missing
-    pages when the link is written using the [CamelCase](CamelCase.md)
+    section of [TracIni](TracIni) ) to simply ignore links to missing
+    pages when the link is written using the [CamelCase](CamelCase)
     style, instead of that word being replaced by a gray link followed
     by a question mark.\
-    That can be useful when [CamelCase](CamelCase.md) style is used to
-    name code artifacts like class names and there\'s no corresponding
-    page for them.
+    That can be useful when [CamelCase](CamelCase) style is used to name
+    code artifacts like class names and there\'s no corresponding page
+    for them.
 -   There\'s an option (split\_page\_names in the
     [\[wiki\]](http://trac.sasview.org/wiki/TracIni#wiki-section)
-    section of [TracIni](TracIni.md) ) to automatically insert space
-    characters between the words of a [CamelCase](CamelCase.md) link
-    when rendering the link.
+    section of [TracIni](TracIni) ) to automatically insert space
+    characters between the words of a [CamelCase](CamelCase) link when
+    rendering the link.
 -   Creation of explicit Wiki links is also easy, see
-    [WikiPageNames](WikiPageNames.md) for details.
+    [WikiPageNames](WikiPageNames) for details.
 -   In addition, Wiki formatting can be disabled completely in some
     places (e.g. when rendering commit log messages). See
     wiki\_format\_messages in the
     [\[changeset\]](http://trac.sasview.org/wiki/TracIni#changeset-section)
-    section of [TracIni](TracIni.md) .
+    section of [TracIni](TracIni) .
 
-See [TracIni](TracIni.md) for more information on the available options.
+See [TracIni](TracIni) for more information on the available options.
 
 More information on CamelCase
 -----------------------------
@@ -47,6 +47,5 @@ More information on CamelCase
 
 ------------------------------------------------------------------------
 
-See also: [WikiPageNames](WikiPageNames.md) ,
-[WikiNewPage](WikiNewPage.md) , [WikiFormatting](WikiFormatting.md) ,
-[TracWiki](TracWiki.md)
+See also: [WikiPageNames](WikiPageNames) , [WikiNewPage](WikiNewPage) ,
+[WikiFormatting](WikiFormatting) , [TracWiki](TracWiki)

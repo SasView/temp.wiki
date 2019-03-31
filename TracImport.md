@@ -42,7 +42,7 @@ Bugzilla
 --------
 
 [​BugzillaIssueTrackingPlugin](http://trac-hacks.org/wiki/BugzillaIssueTrackingPlugin)
-integrates Bugzilla into Trac keeping [TracLinks](TracLinks.md)
+integrates Bugzilla into Trac keeping [TracLinks](TracLinks)
 
 Ticket data can be imported from Bugzilla using the
 [​bugzilla2trac.py](http://trac.edgewall.org/browser/trunk/contrib/bugzilla2trac.py)
@@ -154,6 +154,6 @@ for severity and priority are swapped.
 
 See also:
 
--   to import/export wiki pages: [TracAdmin](TracAdmin.md) ,
--   to export tickets: [TracTickets](TracTickets.md) ,
-    [TracQuery](TracQuery.md)
+-   to import/export wiki pages: [TracAdmin](TracAdmin) ,
+-   to export tickets: [TracTickets](TracTickets) ,
+    [TracQuery](TracQuery)

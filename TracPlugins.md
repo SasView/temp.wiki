@@ -3,46 +3,46 @@ Trac plugins
 
 Table of Contents
 
--   [Index](TracGuide.md)
--   [Installation](TracInstall.md)
--   [Customization](TracInterfaceCustomization.md)
--   [Plugins](TracPlugins.md)
--   [Upgrading](TracUpgrade.md)
--   [Configuration](TracIni.md)
--   [Administration](TracAdmin.md)
--   [Backup](TracBackup.md)
--   [Logging](TracLogging.md)
--   [Permissions](TracPermissions.md)
--   [The Wiki](TracWiki.md)
--   [Wiki Formatting](WikiFormatting.md)
--   [Timeline](TracTimeline.md)
--   [Repository Browser](TracBrowser.md)
--   [Revision Log](TracRevisionLog.md)
--   [Changesets](TracChangeset.md)
--   [Tickets](TracTickets.md)
--   [Workflow](TracWorkflow.md)
--   [Roadmap](TracRoadmap.md)
--   [Ticket Queries](TracQuery.md)
--   [Batch Modify](TracBatchModify.md)
--   [Reports](TracReports.md)
--   [RSS Support](TracRss.md)
--   [Notification](TracNotification.md)
+-   [Index](TracGuide)
+-   [Installation](TracInstall)
+-   [Customization](TracInterfaceCustomization)
+-   [Plugins](TracPlugins)
+-   [Upgrading](TracUpgrade)
+-   [Configuration](TracIni)
+-   [Administration](TracAdmin)
+-   [Backup](TracBackup)
+-   [Logging](TracLogging)
+-   [Permissions](TracPermissions)
+-   [The Wiki](TracWiki)
+-   [Wiki Formatting](WikiFormatting)
+-   [Timeline](TracTimeline)
+-   [Repository Browser](TracBrowser)
+-   [Revision Log](TracRevisionLog)
+-   [Changesets](TracChangeset)
+-   [Tickets](TracTickets)
+-   [Workflow](TracWorkflow)
+-   [Roadmap](TracRoadmap)
+-   [Ticket Queries](TracQuery)
+-   [Batch Modify](TracBatchModify)
+-   [Reports](TracReports)
+-   [RSS Support](TracRss)
+-   [Notification](TracNotification)
 
 From version 0.9 onwards, Trac is extensible with
 [​plugins](http://trac.edgewall.org/intertrac/PluginList "PluginList in Trac project trac")
 . Plugin functionality is based on the [​component
 architecture](http://trac.edgewall.org/intertrac/TracDev/ComponentArchitecture "TracDev/ComponentArchitecture in Trac project trac")
 , with peculiarities described in the [plugin
-development?](TracDev_PluginDevelopment.md) page.
+development?](TracDev_PluginDevelopment) page.
 
 Plugin discovery
 ----------------
 
 From the user\'s point of view, a plugin is either a standalone .py file
 or an .egg package. Trac looks for plugins in the global shared plugins
-directory (see [Global Configuration](TracIni.md) ) and in the plugins
-directory of the local [TracEnvironment](TracEnvironment.md) .
-Components defined in globally-installed plugins should be explicitly
+directory (see [Global Configuration](TracIni#GlobalConfiguration) ) and
+in the plugins directory of the local [TracEnvironment](TracEnvironment)
+. Components defined in globally-installed plugins should be explicitly
 enabled in the
 [\[components\]](http://trac.sasview.org/wiki/TracIni#components-section)
 section of the trac.ini file.
@@ -88,10 +88,10 @@ You should have a \*.egg file. Examine the output of running python to
 find where this was created.
 
 Once you have the plugin archive, copy it into the plugins directory of
-the [project environment](TracEnvironment.md) . Also, make sure that the
+the [project environment](TracEnvironment) . Also, make sure that the
 web server has sufficient permissions to read the plugin egg. Then
 restart the web server. If you are running as a [\"tracd\" standalone
-server](TracStandalone.md) , restart tracd (kill and run again).
+server](TracStandalone) , restart tracd (kill and run again).
 
 To uninstall a plugin installed this way, remove the egg from the
 plugins directory and restart the web server.
@@ -141,9 +141,10 @@ egg (complete with .egg extension) and containing its uncompressed
 contents.
 
 Trac also searches for plugins installed in the shared plugins directory
-*(since 0.10)* ; see [TracIni\#GlobalConfiguration](TracIni.md) . This
-is a convenient way to share the installation of plugins across several,
-but not all, environments.
+*(since 0.10)* ; see
+[TracIni\#GlobalConfiguration](TracIni#GlobalConfiguration) . This is a
+convenient way to share the installation of plugins across several, but
+not all, environments.
 
 From source
 
@@ -155,7 +156,7 @@ http://svn.edgewall.com/repos/trac/plugins/0.12/spam-filter-captcha
 Enabling the plugin
 
 Unlike plugins installed per-environment, you\'ll have to explicitly
-enable globally installed plugins via [trac.ini](TracIni.md) . This also
+enable globally installed plugins via [trac.ini](TracIni) . This also
 applies to plugins installed in the shared plugins directory, i.e. the
 path specified in the \[inherit\] plugins\_dir configuration option.
 
@@ -208,10 +209,10 @@ To do this from the Apache configuration, use the SetEnv directive:
 
 SetEnv PYTHON\_EGG\_CACHE /path/to/dir
 
-This works whether you\'re using the [CGI](TracCgi.md) or the
-[mod\_python](TracModPython.md) front-end. Put this directive next to
-where you set the path to the [Trac environment](TracEnvironment.md) ,
-i.e. in the same \<Location\> block.
+This works whether you\'re using the [CGI](TracCgi) or the
+[mod\_python](TracModPython) front-end. Put this directive next to where
+you set the path to the [Trac environment](TracEnvironment) , i.e. in
+the same \<Location\> block.
 
 For example (for CGI):
 
@@ -227,7 +228,7 @@ Or (for mod\_python):
 for Apache. In this case the SetEnv directive can also be used in the
 mod\_python Location block.*
 
-For [FastCGI](TracFastCgi.md) , you\'ll need to -initial-env option, or
+For [FastCGI](TracFastCgi) , you\'ll need to -initial-env option, or
 whatever is provided by your web server for setting environment
 variables.
 
@@ -272,7 +273,7 @@ HTML preview page instead.
 
 If you install a plugin globally (i.e., *not* inside the plugins
 directory of the Trac project environment), you must explicitly enable
-it in [trac.ini](TracIni.md) . Make sure that:
+it in [trac.ini](TracIni) . Make sure that:
 
 -   \...you actually added the necessary line(s) to the \[components\]
     section.
@@ -285,8 +286,8 @@ Trac must be able to read the .egg file.
 
 ### Check the log files
 
-Enable [logging](TracLogging.md) and set the log level to DEBUG, then
-watch the log file for messages about loading plugins.
+Enable [logging](TracLogging) and set the log level to DEBUG, then watch
+the log file for messages about loading plugins.
 
 ### Verify you have proper permissions
 
@@ -335,7 +336,7 @@ and ask away!
 Web-based plugin administration
 -------------------------------
 
-The [WebAdmin?](WebAdmin.md) plugin (part of the core since 0.11) offers
+The [WebAdmin?](WebAdmin) plugin (part of the core since 0.11) offers
 limited support for plugin configuration through the web to users with
 TRAC\_ADMIN permission:
 
@@ -352,7 +353,7 @@ available either.
 
 ------------------------------------------------------------------------
 
-See also [TracGuide](TracGuide.md) , [​plugin
+See also [TracGuide](TracGuide) , [​plugin
 list](http://trac.edgewall.org/intertrac/PluginList "PluginList in Trac project trac")
 , [​component
 architecture](http://trac.edgewall.org/intertrac/TracDev/ComponentArchitecture "TracDev/ComponentArchitecture in Trac project trac")

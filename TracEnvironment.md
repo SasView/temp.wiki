@@ -8,7 +8,7 @@ Creating an Environment
 -----------------------
 
 A new Trac environment is created using [trac-admin\'s
-initenv](TracAdmin.md) :
+initenv](TracAdmin#initenv) :
 
 \$ trac-admin /path/to/myproject initenv
 
@@ -35,12 +35,14 @@ connection string (explained below).
     authentication (see
     [​\#7163](http://trac.edgewall.org/intertrac/%237163 "#7163 in Trac project trac")
     ).
--   [TracPlugins](TracPlugins.md) located in a [shared plugins
+-   [TracPlugins](TracPlugins) located in a [shared plugins
     folder](http://trac.sasview.org/wiki/TracIni#inherit-section) that
-    is defined in an [inherited configuration](TracIni.md) are currently
-    not loaded during creation, and hence, if they need to create extra
-    tables for example, you\'ll need to [upgrade the
-    environment](TracUpgrade.md) before being able to use it.
+    is defined in an [inherited
+    configuration](TracIni#GlobalConfiguration) are currently not loaded
+    during creation, and hence, if they need to create extra tables for
+    example, you\'ll need to [upgrade the
+    environment](TracUpgrade#UpgradetheTracEnvironment) before being
+    able to use it.
 
 Database Connection Strings
 ---------------------------
@@ -50,7 +52,7 @@ Since version 0.9, Trac supports both [​SQLite](http://sqlite.org/) and
 support for [​MySQL](http://mysql.com/) was added in 0.10. The default
 is to use SQLite, which is probably sufficient for most projects. The
 database file is then stored in the environment directory, and can
-easily be [backed up](TracBackup.md) together with the rest of the
+easily be [backed up](TracBackup) together with the rest of the
 environment.
 
 ### SQLite Connection String
@@ -134,8 +136,8 @@ Source Code Repository
 Since version 0.12, a single Trac environment can be connected to more
 than one repository. There are many different ways to connect
 repositories to an environment, see
-[TracRepositoryAdmin](TracRepositoryAdmin.md) . This page also details
-the various attributes that can be set for a repository (like type, url,
+[TracRepositoryAdmin](TracRepositoryAdmin) . This page also details the
+various attributes that can be set for a repository (like type, url,
 description).
 
 In Trac 0.12 trac-admin no longer asks questions related to
@@ -173,22 +175,22 @@ directories:
 -   VERSION - Contains the environment version identifier.
 -   attachments - Attachments to wiki pages and tickets are stored here.
 -   conf
-    -   trac.ini - Main configuration file. See [TracIni](TracIni.md) .
+    -   trac.ini - Main configuration file. See [TracIni](TracIni) .
 -   db
     -   trac.db - The SQLite database (if you\'re using SQLite).
 -   htdocs - directory containing web resources, which can be referenced
     in Genshi templates using /htdocs/site/\... URLs. *(since 0.11)*
 -   log - default directory for log files, if logging is turned on and a
     relative path is given.
--   plugins - Environment-specific [plugins](TracPlugins.md) (Python
-    eggs or single file plugins, since
+-   plugins - Environment-specific [plugins](TracPlugins) (Python eggs
+    or single file plugins, since
     [​0.10](http://trac.edgewall.org/intertrac/milestone%3A0.10 "milestone:0.10 in Trac project trac")
     )
 -   templates - Custom Genshi environment-specific templates. *(since
     0.11)*
     -   site.html - method to customize header, footer, and style,
         described in
-        [TracInterfaceCustomization\#SiteAppearance](TracInterfaceCustomization.md)
+        [TracInterfaceCustomization\#SiteAppearance](TracInterfaceCustomization#SiteAppearance)
 
 ### Caveat: don\'t confuse a *Trac environment directory* with the *source code repository directory*
 
@@ -199,5 +201,5 @@ not and *must not* be located at the same place.
 
 ------------------------------------------------------------------------
 
-See also: [TracAdmin](TracAdmin.md) , [TracBackup](TracBackup.md) ,
-[TracIni](TracIni.md) , [TracGuide](TracGuide.md)
+See also: [TracAdmin](TracAdmin) , [TracBackup](TracBackup) ,
+[TracIni](TracIni) , [TracGuide](TracGuide)

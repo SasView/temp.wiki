@@ -2,7 +2,7 @@ Using HTML in Wiki Text
 =======================
 
 Trac supports inserting HTML into any wiki context, accomplished using
-the \#!html [WikiProcessor](WikiProcessors.md) .
+the \#!html [WikiProcessor](WikiProcessors) .
 
 However a constraint is that this HTML has to be well-formed. In
 particular you can\'t insert a start tag in an \#!html block, resume
@@ -80,7 +80,7 @@ bottom margin of the contents, add the compact class to the \#!div.
 Another predefined class besides wikipage and compact is important,
 which can be used to make a paragraph stand out. Extra CSS classes can
 be defined via the site/style.css file for example, see
-[TracInterfaceCustomization\#SiteAppearance](TracInterfaceCustomization.md)
+[TracInterfaceCustomization\#SiteAppearance](TracInterfaceCustomization#SiteAppearance)
 .
 
 For spans, you should rather use the Macro call syntax:
@@ -88,7 +88,7 @@ For spans, you should rather use the Macro call syntax:
 Wiki Markup Hello \[\[span(\'\'WORLD\'\' (click \[\#anchor here\]),
 style=color: green; font-size: 120%, id=anchor)\]\]! Display
 
-Hello *WORLD* (click [here](WikiHtml.md) )!
+Hello *WORLD* (click [here](WikiHtml#anchor) )!
 
 How to use \#!td and other table related processors
 ---------------------------------------------------
@@ -142,7 +142,7 @@ RightContent
 
 Pick the style the more appropriate to your content
 
-See [WikiFormatting\#Tables](WikiFormatting.md) for details on the
+See [WikiFormatting\#Tables](WikiFormatting#Tables) for details on the
 pipe-based table syntax.
 
 If one needs to add some attributes to the table itself\...
@@ -173,7 +173,8 @@ Wiki Markup Display {{{\#!table class=\"\" \|\| 0\|\| 1\|\| 2\|\| \|\|
 =\|\| }}} 0 1 2 10 20 30 11 22 33 numbers
 
 Other classes can be specified as alternatives (remember that you can
-define your own in [site/style.css](TracInterfaceCustomization.md) ).
+define your own in
+[site/style.css](TracInterfaceCustomization#SiteAppearance) ).
 
 Wiki Markup Display {{{\#!table class=\"listing\" \|\| 0\|\| 1\|\| 2\|\|
 \|\| 10\|\| 20\|\| 30\|\| \|\| 11\|\| 22\|\| 33\|\| \|\|\|\|\|\|=
@@ -205,6 +206,6 @@ More Information
 
 ------------------------------------------------------------------------
 
-See also: [WikiProcessors](WikiProcessors.md) ,
-[WikiFormatting](WikiFormatting.md) ,
-[WikiRestructuredText](WikiRestructuredText.md)
+See also: [WikiProcessors](WikiProcessors) ,
+[WikiFormatting](WikiFormatting) ,
+[WikiRestructuredText](WikiRestructuredText)

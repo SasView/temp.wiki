@@ -14,9 +14,9 @@ it, as to not frustrate the visitor with broken links when coming to the
 site from a search engine.
 
 In this situation, chances are that you actually wanted to
-[rename](WikiNewPage.md) the page instead of doing a copy + delete. The
-*Rename* operation also offers you the possibility to create a
-redirection page. A redirection page is a short page that contains a
+[rename](WikiNewPage#renaming) the page instead of doing a copy +
+delete. The *Rename* operation also offers you the possibility to create
+a redirection page. A redirection page is a short page that contains a
 link such as "See SomeOtherPage".
 
 However, deleting specific versions or even complete pages can make
@@ -24,5 +24,4 @@ sense to remove spam or other abusive submissions.
 
 ------------------------------------------------------------------------
 
-See also: [TracWiki](TracWiki.md) ,
-[TracPermissions](TracPermissions.md)
+See also: [TracWiki](TracWiki) , [TracPermissions](TracPermissions)

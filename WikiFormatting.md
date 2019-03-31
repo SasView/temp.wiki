@@ -1,32 +1,32 @@
-[WikiFormatting](WikiFormatting.md)
-===================================
+[WikiFormatting](WikiFormatting)
+================================
 
 Table of Contents
 
--   [Index](TracGuide.md)
--   [Installation](TracInstall.md)
--   [Customization](TracInterfaceCustomization.md)
--   [Plugins](TracPlugins.md)
--   [Upgrading](TracUpgrade.md)
--   [Configuration](TracIni.md)
--   [Administration](TracAdmin.md)
--   [Backup](TracBackup.md)
--   [Logging](TracLogging.md)
--   [Permissions](TracPermissions.md)
--   [The Wiki](TracWiki.md)
--   [Wiki Formatting](WikiFormatting.md)
--   [Timeline](TracTimeline.md)
--   [Repository Browser](TracBrowser.md)
--   [Revision Log](TracRevisionLog.md)
--   [Changesets](TracChangeset.md)
--   [Tickets](TracTickets.md)
--   [Workflow](TracWorkflow.md)
--   [Roadmap](TracRoadmap.md)
--   [Ticket Queries](TracQuery.md)
--   [Batch Modify](TracBatchModify.md)
--   [Reports](TracReports.md)
--   [RSS Support](TracRss.md)
--   [Notification](TracNotification.md)
+-   [Index](TracGuide)
+-   [Installation](TracInstall)
+-   [Customization](TracInterfaceCustomization)
+-   [Plugins](TracPlugins)
+-   [Upgrading](TracUpgrade)
+-   [Configuration](TracIni)
+-   [Administration](TracAdmin)
+-   [Backup](TracBackup)
+-   [Logging](TracLogging)
+-   [Permissions](TracPermissions)
+-   [The Wiki](TracWiki)
+-   [Wiki Formatting](WikiFormatting)
+-   [Timeline](TracTimeline)
+-   [Repository Browser](TracBrowser)
+-   [Revision Log](TracRevisionLog)
+-   [Changesets](TracChangeset)
+-   [Tickets](TracTickets)
+-   [Workflow](TracWorkflow)
+-   [Roadmap](TracRoadmap)
+-   [Ticket Queries](TracQuery)
+-   [Batch Modify](TracBatchModify)
+-   [Reports](TracReports)
+-   [RSS Support](TracRss)
+-   [Notification](TracNotification)
 
 Wiki markup is a core feature in Trac, tightly integrating all the other
 parts of Trac into a flexible and powerful whole.
@@ -38,7 +38,7 @@ popular Wikis, especially [​MoinMoin](http://moinmo.in/) and
 .
 
 This page will give you an in-depth explanation of the wiki markup
-available anywhere [WikiFormatting](WikiFormatting.md) is allowed.
+available anywhere [WikiFormatting](WikiFormatting) is allowed.
 
 The *Cheat sheet* below gives you a quick overview for the most common
 syntax, each link in the *Category* column will lead you to the more
@@ -47,80 +47,79 @@ detailed explanation later in this page.
 A few other wiki pages present the advanced features of the Trac wiki
 markup in more depth:
 
--   [TracLinks](TracLinks.md) covers all the possible ways to refer
+-   [TracLinks](TracLinks) covers all the possible ways to refer
     precisely to any Trac resource or parts thereof,
--   [WikiPageNames](WikiPageNames.md) talks about the various names a
-    wiki page can take, [CamelCase](CamelCase.md) or not
--   [WikiMacros](WikiMacros.md) lists the macros available for
-    generating dynamic content,
--   [WikiProcessors](WikiProcessors.md) and [WikiHtml](WikiHtml.md)
-    details how parts of the wiki text can be processed in special ways
+-   [WikiPageNames](WikiPageNames) talks about the various names a wiki
+    page can take, [CamelCase](CamelCase) or not
+-   [WikiMacros](WikiMacros) lists the macros available for generating
+    dynamic content,
+-   [WikiProcessors](WikiProcessors) and [WikiHtml](WikiHtml) details
+    how parts of the wiki text can be processed in special ways
 
 Cheat sheet
 -----------
 
 **Category** **Wiki Markup** **Display**
 
-[Font Styles](WikiFormatting.md)
+[Font Styles](WikiFormatting#FontStyles)
 
 \'\'\'bold\'\'\', \'\'italic\'\', \'\'\'\'\'Wikipedia style\'\'\'\'\'
 **bold** , *italic* , ***Wikipedia style*** \`monospaced (\'\'other
 markup ignored\'\')\` monospaced (\'\'other markup ignored\'\')
 \*\*bold\*\*, //italic//, \*\*//!WikiCreole style//\*\* **bold** ,
-*italic* , ***WikiCreole style*** [Headings](WikiFormatting.md) == Level
-2 == === Level 3 \^(\[\#hn note\])\^
+*italic* , ***WikiCreole style*** [Headings](WikiFormatting#Headings) ==
+Level 2 == === Level 3 \^(\[\#hn note\])\^
 
 Level 2
 -------
 
-### Level 3 ^(\ [note](WikiFormatting.md)\ )^
+### Level 3 ^(\ [note](WikiFormatting#hn)\ )^
 
-[Paragraphs](WikiFormatting.md) First paragraph on multiple lines.
-Second paragraph.
+[Paragraphs](WikiFormatting#Paragraphs) First paragraph on multiple
+lines. Second paragraph.
 
 First paragraph on multiple lines.
 
 Second paragraph.
 
-[Lists](WikiFormatting.md) \* bullets list on multiple lines 1. nested
-list a. different numbering styles
+[Lists](WikiFormatting#Lists) \* bullets list on multiple lines 1.
+nested list a. different numbering styles
 
 -   bullets list on multiple lines
     1.  nested list
         1.  different numbering styles
 
-[Definition Lists](WikiFormatting.md)
+[Definition Lists](WikiFormatting#DefinitionLists)
 
 term:: definition on multiple lines termdefinition on multiple lines
-[Preformatted Text](WikiFormatting.md) {{{ multiple lines, \'\'no
-wiki\'\' white space respected }}} multiple lines, \'\'no wiki\'\' white
-space respected [Blockquotes](WikiFormatting.md) if there\'s some
-leading space the text is quoted
+[Preformatted Text](WikiFormatting#PreformattedText) {{{ multiple lines,
+\'\'no wiki\'\' white space respected }}} multiple lines, \'\'no
+wiki\'\' white space respected [Blockquotes](WikiFormatting#Blockquotes)
+if there\'s some leading space the text is quoted
 
 if there\'s some leading space the text is quoted
 
-[Discussion Citations](WikiFormatting.md) \>\> \... (I said) \> (he
-replied)
+[Discussion Citations](WikiFormatting#DiscussionCitations) \>\> \... (I
+said) \> (he replied)
 
 \... (I said)
 
 (he replied)
 
-[Tables](WikiFormatting.md) \|\|= Table Header =\|\| Cell \|\| \|\|\|\|
-(details below) \|\| Table Header Cell (details below)
+[Tables](WikiFormatting#Tables) \|\|= Table Header =\|\| Cell \|\|
+\|\|\|\| (details below) \|\| Table Header Cell (details below)
 
-[Links](WikiFormatting.md)
+[Links](WikiFormatting#Links)
 
 http://trac.edgewall.org
 [​http://trac.edgewall.org](http://trac.edgewall.org) WikiFormatting
-(CamelCase) [WikiFormatting](WikiFormatting.md) (
-[CamelCase](CamelCase.md) )
+(CamelCase) [WikiFormatting](WikiFormatting) ( [CamelCase](CamelCase) )
 
-[TracLinks](WikiFormatting.md)
+[TracLinks](WikiFormatting#TracLinks)
 
 wiki:WikiFormatting, wiki:\"WikiFormatting\"
-[wiki:WikiFormatting](WikiFormatting.md) ,
-[wiki:\"WikiFormatting\"](WikiFormatting.md) \#1 (ticket), \[1\]
+[wiki:WikiFormatting](WikiFormatting) ,
+[wiki:\"WikiFormatting\"](WikiFormatting) \#1 (ticket), \[1\]
 (changeset), {1} (report)
 [\#1](http://trac.sasview.org/ticket/1 "defect: fittingview: pdf should be disabled on linux (closed: fixed)")
 (ticket), \[1\] (changeset), [{1}](http://trac.sasview.org/report/1)
@@ -137,31 +136,32 @@ Ticket \[\[ticket:1\]\], \[\[ticket:1\|ticket one\]\] Ticket
 , [ticket
 one](http://trac.sasview.org/ticket/1 "defect: fittingview: pdf should be disabled on linux (closed: fixed)")
 
-[Setting Anchors](WikiFormatting.md)
+[Setting Anchors](WikiFormatting#SettingAnchors)
 
 \[=\#point1 (1)\] First\... (1) First\... see \[\#point1 (1)\] see
-[(1)](WikiFormatting.md)
+[(1)](WikiFormatting#point1)
 
-[Escaping Markup](WikiFormatting.md)
+[Escaping Markup](WikiFormatting#Escaping)
 
 !\'\' doubled quotes \'\' doubled quotes !wiki:WikiFormatting,
 !WikiFormatting wiki:WikiFormatting, WikiFormatting \`{{{-}}}\` triple
-curly brackets {{{-}}} triple curly brackets [Images](WikiFormatting.md)
-\[\[Image( *link* )\]\]
+curly brackets {{{-}}} triple curly brackets
+[Images](WikiFormatting#Images) \[\[Image( *link* )\]\]
 [](http://trac.sasview.org/chrome/site/../common/trac_logo_mini.png)
 
-[Macros](WikiFormatting.md)
+[Macros](WikiFormatting#Macros)
 
 \[\[MacroList(\*)\]\] *(short list of all available macros)*
 \[\[Image?\]\] *(help for the Image macro)*
-[Processors](WikiFormatting.md) {{{ \#!div style=\"font-size: 80%\" Code
-highlighting: {{{\#!python hello = lambda: \"world\" }}} }}}
+[Processors](WikiFormatting#Processors) {{{ \#!div style=\"font-size:
+80%\" Code highlighting: {{{\#!python hello = lambda: \"world\" }}} }}}
 
 Code highlighting:
 
-hello = lambda: \"world\" [Comments](WikiFormatting.md) {{{\#!comment
-Note to Editors: \... }}} [Miscellaneous](WikiFormatting.md) Line
-\[\[br\]\] break Line \\\\ break \-\-\--
+hello = lambda: \"world\" [Comments](WikiFormatting#Comments)
+{{{\#!comment Note to Editors: \... }}}
+[Miscellaneous](WikiFormatting#Miscellaneous) Line \[\[br\]\] break Line
+\\\\ break \-\-\--
 
 Line\
 break Line\
@@ -313,7 +313,7 @@ Wiki Markup Display {{{ def HelloWorld(): print \'\'\'Hello World\'\'\'
 }}} def HelloWorld(): print \'\'\'Hello World\'\'\'
 
 Note that this kind of block is also used for selecting lines that
-should be processed through [WikiProcessors](WikiProcessors.md) .
+should be processed through [WikiProcessors](WikiProcessors) .
 
 Blockquotes
 -----------
@@ -403,30 +403,29 @@ tables](http://trac.sasview.org/wiki/WikiFormatting#Processors-example-tables)
 Links
 -----
 
-Hyperlinks are automatically created for
-[WikiPageNames](WikiPageNames.md) and URLs. WikiPageLinks can be
-disabled by prepending an exclamation mark \"!\" character, such as
-!WikiPageLink.
+Hyperlinks are automatically created for [WikiPageNames](WikiPageNames)
+and URLs. WikiPageLinks can be disabled by prepending an exclamation
+mark \"!\" character, such as !WikiPageLink.
 
 Wiki Markup Display TitleIndex, http://www.edgewall.com/, !NotAlink
 
-[TitleIndex](TitleIndex.md) ,
+[TitleIndex](TitleIndex) ,
 [​http://www.edgewall.com/](http://www.edgewall.com/) , NotAlink
 
 Links can be given a more descriptive title by writing the link followed
 by a space and a title and all this inside square brackets. If the
 descriptive title is omitted, then the explicit prefix is discarded,
 unless the link is an external link. This can be useful for wiki pages
-not adhering to the [WikiPageNames](WikiPageNames.md) convention.
+not adhering to the [WikiPageNames](WikiPageNames) convention.
 
 Wiki Markup Display \* \[http://www.edgewall.com Edgewall Software\] \*
 \[wiki:TitleIndex Title Index\] \* \[wiki:TitleIndex\] \*
 \[wiki:ISO9000\]
 
 -   [​Edgewall Software](http://www.edgewall.com)
--   [Title Index](TitleIndex.md)
--   [TitleIndex](TitleIndex.md)
--   [ISO9000?](ISO9000.md)
+-   [Title Index](TitleIndex)
+-   [TitleIndex](TitleIndex)
+-   [ISO9000?](ISO9000)
 
 Following the
 [​WikiCreole](http://trac.edgewall.org/intertrac/WikiCreole "WikiCreole in Trac project trac")
@@ -440,18 +439,18 @@ Index\]\] \* \[\[wiki:TitleIndex\]\] \'\'\' but not !\[\[TitleIndex\]\]!
 \'\'\' \* \[\[ISO9000\]\]
 
 -   [​Edgewall Software](http://www.edgewall.com)
--   [Title Index](TitleIndex.md) or even [Title Index](TitleIndex.md)
--   [TitleIndex](TitleIndex.md) **but not \[\[TitleIndex\]\]!**
--   [ISO9000?](ISO9000.md)
+-   [Title Index](TitleIndex) or even [Title Index](TitleIndex)
+-   [TitleIndex](TitleIndex) **but not \[\[TitleIndex\]\]!**
+-   [ISO9000?](ISO9000)
 
 **Note** : the
 [​WikiCreole](http://trac.edgewall.org/intertrac/WikiCreole "WikiCreole in Trac project trac")
 style for links is quick to type and certainly looks familiar as it\'s
 the one used on Wikipedia and in many other wikis. Unfortunately it
-conflicts with the syntax for [macros](WikiFormatting.md) . So in the
-rare case when you need to refer to a page which is named after a macro
-(typical examples being [TitleIndex](TitleIndex.md) ,
-[InterTrac](InterTrac.md) and [InterWiki](InterWiki.md) ), by writing
+conflicts with the syntax for [macros](WikiFormatting#Macros) . So in
+the rare case when you need to refer to a page which is named after a
+macro (typical examples being [TitleIndex](TitleIndex) ,
+[InterTrac](InterTrac) and [InterWiki](InterWiki) ), by writing
 \[\[TitleIndex\]\] you will actually call the macro instead of linking
 to the page.
 
@@ -475,12 +474,12 @@ Trac:ticket:1 - Changesets: \[Trac1\] or Trac:changeset:1
     [report:1](http://trac.sasview.org/report/1)
 -   Changesets: r1 , \[1\] or changeset:1
 -   \...
--   targeting other Trac instances, so called [InterTrac](InterTrac.md)
+-   targeting other Trac instances, so called [InterTrac](InterTrac)
     links:
     -   Tickets: \#Trac1 or Trac:ticket:1
     -   Changesets: \[Trac1\] or Trac:changeset:1
 
-There are many more flavors of Trac links, see [TracLinks](TracLinks.md)
+There are many more flavors of Trac links, see [TracLinks](TracLinks)
 for more in-depth information and a reference for all the default link
 resolvers.
 
@@ -495,7 +494,7 @@ identify a position in the document:
 \[=\#point1\]
 
 This syntax was chosen to match the format for explicitly naming the
-header id [documented above](WikiFormatting.md) . For example:
+header id [documented above](WikiFormatting#Headings) . For example:
 
 == Long title == \#title
 
@@ -509,7 +508,7 @@ Optionally, a label can be given to the anchor:
 \[\[=\#point1 \'\'\'Point 1\'\'\'\]\] Wiki Markup Display \[\#point2
 jump to the second point\] \... Point2: \[=\#point2\] Jump here
 
-[jump to the second point](WikiFormatting.md)
+[jump to the second point](WikiFormatting#point2)
 
 \...
 
@@ -519,10 +518,10 @@ For more complex anchors (e.g. when a custom title is wanted), one can
 use the Span macro, e.g. \[\[span(id=point2, class=wikianchor,
 title=Point 2, \^(2)\^)\]\].
 
-Escaping Links, [WikiPageNames](WikiPageNames.md) and other Markup
-------------------------------------------------------------------
+Escaping Links, [WikiPageNames](WikiPageNames) and other Markup
+---------------------------------------------------------------
 
-You may avoid making hyperlinks out of [TracLinks](TracLinks.md) by
+You may avoid making hyperlinks out of [TracLinks](TracLinks) by
 preceding an expression with a single \"!\" (exclamation mark).
 
 Wiki Markup Display !NoHyperLink !\#42 is not a link Various forms of
@@ -554,7 +553,7 @@ resources:
     attachment on another page)
 -   \[\[Image(ticket:1:picture.gif)\]\] (file attached to a ticket)
 -   \[\[Image(htdocs:picture.gif)\]\] (referring to a file inside the
-    [environment](TracEnvironment.md) htdocs directory)
+    [environment](TracEnvironment) htdocs directory)
 -   \[\[Image(source:/trunk/trac/htdocs/trac\_logo\_mini.png)\]\] (a
     file in repository)
 
@@ -562,7 +561,7 @@ Wiki Markup Display \[\[Image(htdocs:../common/trac\_logo\_mini.png)\]\]
 
 [](http://trac.sasview.org/chrome/site/../common/trac_logo_mini.png)
 
-See [WikiMacros](WikiMacros.md) for further documentation on the
+See [WikiMacros](WikiMacros) for further documentation on the
 \[\[Image()\]\] macro, which has several useful options (title=, link=,
 etc.)
 
@@ -575,16 +574,16 @@ Wiki Markup Display \[\[RecentChanges(Trac,3)\]\]
 
 ### Oct 5, 2016
 
--   [TracNavigation](TracNavigation.md) (
+-   [TracNavigation](TracNavigation) (
     [diff](http://trac.sasview.org/wiki/TracNavigation?action=diff&version=4)
     )
--   [TracIni](TracIni.md) (
+-   [TracIni](TracIni) (
     [diff](http://trac.sasview.org/wiki/TracIni?action=diff&version=4) )
--   [TracModPython](TracModPython.md) (
+-   [TracModPython](TracModPython) (
     [diff](http://trac.sasview.org/wiki/TracModPython?action=diff&version=3)
     )
 
-See [WikiMacros](WikiMacros.md) for more information, and a list of
+See [WikiMacros](WikiMacros) for more information, and a list of
 installed macros.
 
 The detailed help for a specific macro can also be obtained more
@@ -607,9 +606,9 @@ Processors
 ----------
 
 Trac supports alternative markup formats using
-[WikiProcessors](WikiProcessors.md) . For example, processors are used
-to write pages in [reStructuredText](WikiRestructuredText.md) or
-[HTML](WikiHtml.md) .
+[WikiProcessors](WikiProcessors) . For example, processors are used to
+write pages in [reStructuredText](WikiRestructuredText) or
+[HTML](WikiHtml) .
 
 Wiki Markup Display
 
@@ -655,7 +654,7 @@ must be at the third level now\...
 Even when you don\'t have complex markup, this form of table cells can
 be convenient to write content on multiple lines.
 
-See [WikiProcessors](WikiProcessors.md) for more information.
+See [WikiProcessors](WikiProcessors) for more information.
 
 Comments
 --------

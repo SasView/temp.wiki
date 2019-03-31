@@ -2,8 +2,9 @@ Syntax Coloring of Source Code
 ==============================
 
 Trac supports language-specific syntax highlighting of source code
-within wiki formatted text in [wiki processors](WikiProcessors.md)
-blocks and in the [repository browser](TracBrowser.md) .
+within wiki formatted text in [wiki
+processors](WikiProcessors#CodeHighlightingSupport) blocks and in the
+[repository browser](TracBrowser) .
 
 To do this, Trac uses external libraries with support for a great number
 of programming languages.
@@ -21,9 +22,9 @@ following packages:
     [​problematic](http://trac.edgewall.org/wiki/TracFaq#why-is-my-css-code-not-being-highlighted-even-though-i-have-silvercity-installed)
 
 To activate syntax coloring, simply install either one (or more) of
-these packages (see [\#ExtraSoftware](TracSyntaxColoring.md) section
-below). If none of these packages is available, Trac will display the
-data as plain text.
+these packages (see [\#ExtraSoftware](TracSyntaxColoring#ExtraSoftware)
+section below). If none of these packages is available, Trac will
+display the data as plain text.
 
 ### About Pygments
 
@@ -48,7 +49,7 @@ Syntax Coloring Support
 
 ### Known MIME Types
 
-MIME Types [WikiProcessors](WikiProcessors.md)
+MIME Types [WikiProcessors](WikiProcessors)
 application/atom+xmlxmlapplication/jsonjsonapplication/msworddoc
 dotapplication/pdfpdfapplication/postscriptpostscript
 psapplication/rss+xmlrssapplication/rtfrtfapplication/x-awkawk gawk mawk
@@ -169,7 +170,7 @@ rendered using the Trac wiki formatter, unless the
 trac.mimeview.api.WikiTextRenderer component is disabled.
 
 HTML documents are directly rendered only if the render\_unsafe\_html
-settings are enabled in the [TracIni](TracIni.md) (those settings are
+settings are enabled in the [TracIni](TracIni) (those settings are
 present in multiple sections, as there are different security concerns
 depending where the document comes from). If you want to ensure that an
 HTML document gets syntax highlighted and not rendered, use the text/xml
@@ -183,15 +184,15 @@ no coloring even if file is known type like \'java\'.
 This list is only indicative.
 
 SilverCity Enscript Pygments Ada ✓ Asm ✓ Apache Conf ✓ ASP ✓ ✓ C ✓ ✓ ✓
-C\# ✓ ^[(1)](TracSyntaxColoring.md)^ ✓ C++ ✓ ✓ ✓ CMake ? ? ✓ Java ✓
-^[(2)](TracSyntaxColoring.md)^ ✓ ✓ Awk ✓ Boo ✓ CSS ✓ ✓ Python Doctests ✓
-Diff ✓ ✓ Eiffel ✓ Elisp ✓ Fortran ✓ ^[(1)](TracSyntaxColoring.md)^ ✓
+C\# ✓ ^[(1)](TracSyntaxColoring#a1)^ ✓ C++ ✓ ✓ ✓ CMake ? ? ✓ Java ✓
+^[(2)](TracSyntaxColoring#a2)^ ✓ ✓ Awk ✓ Boo ✓ CSS ✓ ✓ Python Doctests ✓
+Diff ✓ ✓ Eiffel ✓ Elisp ✓ Fortran ✓ ^[(1)](TracSyntaxColoring#a1)^ ✓
 Haskell ✓ ✓ Genshi ✓ HTML ✓ ✓ ✓ IDL ✓ INI ✓ Javascript ✓ ✓ ✓ Lua ✓ m4 ✓
-Makefile ✓ ✓ Mako ✓ Matlab ^[(3)](TracSyntaxColoring.md)^ ✓ ✓ Mygthy ✓
+Makefile ✓ ✓ Mako ✓ Matlab ^[(3)](TracSyntaxColoring#a3)^ ✓ ✓ Mygthy ✓
 Objective-C ✓ ✓ OCaml ✓ Pascal ✓ ✓ Perl ✓ ✓ ✓ PHP ✓ ✓ PSP ✓ Pyrex ✓
-Python ✓ ✓ ✓ Ruby ✓ ✓ ^[(1)](TracSyntaxColoring.md)^ ✓ Scheme ✓ ✓ Shell
+Python ✓ ✓ ✓ Ruby ✓ ✓ ^[(1)](TracSyntaxColoring#a1)^ ✓ Scheme ✓ ✓ Shell
 ✓ ✓ Smarty ✓ SQL ✓ ✓ ✓ Troff ✓ ✓ TCL ✓ Tex ✓ ✓ Verilog ✓
-^[(2)](TracSyntaxColoring.md)^ ✓ VHDL ✓ Visual Basic ✓ ✓ VRML ✓ XML ✓ ✓
+^[(2)](TracSyntaxColoring#a2)^ ✓ VHDL ✓ Visual Basic ✓ ✓ VRML ✓ XML ✓ ✓
 
 *(1) Not included in the Enscript distribution. Additional highlighting
 rules can be obtained for [​Ruby](http://neugierig.org/software/ruby/) ,
@@ -218,6 +219,6 @@ Extra Software
 
 ------------------------------------------------------------------------
 
-See also: [WikiProcessors](WikiProcessors.md) ,
-[WikiFormatting](WikiFormatting.md) , [TracWiki](TracWiki.md) ,
-[TracBrowser](TracBrowser.md)
+See also: [WikiProcessors](WikiProcessors) ,
+[WikiFormatting](WikiFormatting) , [TracWiki](TracWiki) ,
+[TracBrowser](TracBrowser)

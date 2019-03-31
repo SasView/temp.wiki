@@ -19,7 +19,7 @@ the results rather than the most relevant result.
 ----------------------
 
 For quick access to various project resources, the quick-search field at
-the top of every page can be used to enter a [wiki link](TracLinks.md) ,
+the top of every page can be used to enter a [wiki link](TracLinks) ,
 which will take you directly to the resource identified by that link.
 
 For example:
@@ -49,5 +49,5 @@ search: links:
 
 ------------------------------------------------------------------------
 
-See also: [TracGuide](TracGuide.md) , [TracLinks](TracLinks.md) ,
-[TracQuery](TracQuery.md)
+See also: [TracGuide](TracGuide) , [TracLinks](TracLinks) ,
+[TracQuery](TracQuery)

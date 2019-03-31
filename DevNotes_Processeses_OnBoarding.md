@@ -1,8 +1,8 @@
 New developer onboarding checklist
 ==================================
 
-[Instructions for new developers](NewDevInst.md) accounts to set up
--------------------------------------------------------------------
+[Instructions for new developers](NewDevInst) accounts to set up
+----------------------------------------------------------------
 
 -   GitHub account - if developer does not have one should sign up. They
     can then be added as developers to the SasView project.

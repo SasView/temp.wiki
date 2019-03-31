@@ -13,11 +13,11 @@ through the end of the day on October 11th.
 Schedule
 --------
 
-[Tickets to be addressed at code camp](CodeCampV_Planning_Tickets.md)
+[Tickets to be addressed at code camp](CodeCampV_Planning_Tickets)
 
-[Work done at the code camp](CodeCampV_Planning_WorkDone.md)
+[Work done at the code camp](CodeCampV_Planning_WorkDone)
 
-[Code Camp Working Groups](CodeCampV_Planning_WorkingGroups.md)
+[Code Camp Working Groups](CodeCampV_Planning_WorkingGroups)
 
 Tuesday 4
 

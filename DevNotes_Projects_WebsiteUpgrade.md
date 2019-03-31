@@ -1,3 +1,2 @@
-See
-[DevNotes/Obsolete/WebsiteUpgrade](DevNotes_Obsolete_WebsiteUpgrade.md)
+See [DevNotes/Obsolete/WebsiteUpgrade](DevNotes_Obsolete_WebsiteUpgrade)
 .

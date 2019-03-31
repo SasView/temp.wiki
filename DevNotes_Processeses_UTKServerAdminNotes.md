@@ -29,7 +29,7 @@ Admin Activity
 -   Almost certainly has been admin activity since a year ago \...
     probably should have been documented.
 -   Adding mail server and mailman for sasview.org and canvas.org :
-    [MailmanConfig](DevNotes_Processeses_MailmanConfig.md)
+    [MailmanConfig](DevNotes_Processeses_MailmanConfig)
 
 ### 2016-09-07
 

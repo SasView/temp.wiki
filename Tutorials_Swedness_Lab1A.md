@@ -1,14 +1,14 @@
 Swedness SANS Course - SANS Data Analysis using SasView
 =======================================================
 
-**Table of Contents** [Introduction](Tutorials_Swedness_Lab1A.md) [1.
-Familiarisation with SasView](Tutorials_Swedness_Lab1A.md) [2. Exploring
-geometrical models](Tutorials_Swedness_Lab1A.md) [2.1
-Spheres](Tutorials_Swedness_Lab1A.md) [2.2
-Cylinders](Tutorials_Swedness_Lab1A.md) [2.3
-Polydispersity](Tutorials_Swedness_Lab1A.md) [2.4
-Resolution](Tutorials_Swedness_Lab1A.md) [3. Handling SANS
-Data](Tutorials_Swedness_Lab1A.md)
+**Table of Contents** [Introduction](Tutorials_Swedness_Lab1A#intro) [1.
+Familiarisation with SasView](Tutorials_Swedness_Lab1A#section1) [2.
+Exploring geometrical models](Tutorials_Swedness_Lab1A#section2) [2.1
+Spheres](Tutorials_Swedness_Lab1A#section21) [2.2
+Cylinders](Tutorials_Swedness_Lab1A#section22) [2.3
+Polydispersity](Tutorials_Swedness_Lab1A#section23) [2.4
+Resolution](Tutorials_Swedness_Lab1A#section24) [3. Handling SANS
+Data](Tutorials_Swedness_Lab1A#section3)
 
 Introduction
 ------------
@@ -22,18 +22,18 @@ to the data in SasView.
 
 This first exercise is divided into 3 sections:
 
-1.  [Familiarisation with SasView](Tutorials_Swedness_Lab1A.md)
-2.  [Exploring geometrical models](Tutorials_Swedness_Lab1A.md)
-3.  [Handling SANS Data](Tutorials_Swedness_Lab1A.md)
+1.  [Familiarisation with SasView](Tutorials_Swedness_Lab1A#section1)
+2.  [Exploring geometrical models](Tutorials_Swedness_Lab1A#section2)
+3.  [Handling SANS Data](Tutorials_Swedness_Lab1A#section3)
 
 Before beginning the exercise, you must first ensure that SasView is
 installed. If you have not done so already, follow [these installation
-instructions](KEMM37_InstallSasView.md) .
+instructions](KEMM37_InstallSasView) .
 
 Tasks you should perform are shown thus:
 
 **TASK 0:** Install SasView. Installation instructions can be found
-here: [KEMM37/InstallSasView](KEMM37_InstallSasView.md)
+here: [KEMM37/InstallSasView](KEMM37_InstallSasView)
 
 1. Familiarisation with SasView
 -------------------------------
@@ -347,4 +347,4 @@ What\'s Next?
 -------------
 
 You can now move on to the second lab session looking at evaluation of
-data : [Data Analysis II Rapid Evaluation](Tutorials_Swedness_Lab1B.md)
+data : [Data Analysis II Rapid Evaluation](Tutorials_Swedness_Lab1B)

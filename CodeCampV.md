@@ -9,7 +9,7 @@ Source](http://neutrons.ornl.gov) , Oak Ridge, Tennessee from 4th to
 11th October, 2016
 
 Local arrangements were made by Mathieu Doucet with details on the
-[planning page](CodeCampV_Planning.md) .
+[planning page](CodeCampV_Planning) .
 
 Initial Goals
 -------------
@@ -23,8 +23,8 @@ through its SINE2020 funding to work on refactoring the GUI, an activity
 targeted for 2019 in the roadmap, makes moot some of the smaller GUI
 enhancements envisaged earlier. Further, the final release of SasView
 version 4.0, completing the work from the [previous Code Camp in
-Delft](CodeCampIV.md) , was released just prior to the code camp. The
-plan was presented to the developers and after a brief disscussion the
+Delft](CodeCampIV) , was released just prior to the code camp. The plan
+was presented to the developers and after a brief disscussion the
 primary goals for the code camp, which will be translated to the next
 update to the
 [​roadmap](https://github.com/SasView/documents/blob/master/SasView%20Roadmap.md)
@@ -109,7 +109,7 @@ smooth transition as the time approaches.
 To focus the work for the code camp, the management team made proposed
 we target late 2016 for a v4.1 release of the features discussed and
 agreed. In order to achieve this, the development team was placed in
-[groups?](CodeCampVWorkingGroups.md) focusing on:
+[groups?](CodeCampVWorkingGroups) focusing on:
 
 -   New GUI
 -   SESANS analysis integration

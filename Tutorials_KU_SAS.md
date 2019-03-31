@@ -1,17 +1,19 @@
 Exercise 9 - SANS Data Analysis using SasView
 =============================================
 
-**Table of Contents** [Introduction](Tutorials_KU_SAS.md) [1.
-Familiarisation with SasView](Tutorials_KU_SAS.md) [2. Exploring
-geometrical models](Tutorials_KU_SAS.md) [2.1
-Spheres](Tutorials_KU_SAS.md) [2.2 Cylinders](Tutorials_KU_SAS.md) [2.3
-Polydispersity](Tutorials_KU_SAS.md) [2.4
-Resolution](Tutorials_KU_SAS.md) [3. Fitting SANS
-data](Tutorials_KU_SAS.md) [3.1 Background
-Information](Tutorials_KU_SAS.md) [3.2 Calculating Scattering Length
-Density](Tutorials_KU_SAS.md) [3.3 Loading and Plotting the
-data](Tutorials_KU_SAS.md) [3.4 Fitting the data](Tutorials_KU_SAS.md)
-[Resources](Tutorials_KU_SAS.md)
+**Table of Contents** [Introduction](Tutorials_KU_SAS#intro) [1.
+Familiarisation with SasView](Tutorials_KU_SAS#section1) [2. Exploring
+geometrical models](Tutorials_KU_SAS#section2) [2.1
+Spheres](Tutorials_KU_SAS#section21) [2.2
+Cylinders](Tutorials_KU_SAS#section22) [2.3
+Polydispersity](Tutorials_KU_SAS#section23) [2.4
+Resolution](Tutorials_KU_SAS#section24) [3. Fitting SANS
+data](Tutorials_KU_SAS#section3) [3.1 Background
+Information](Tutorials_KU_SAS#section31) [3.2 Calculating Scattering
+Length Density](Tutorials_KU_SAS#section32) [3.3 Loading and Plotting
+the data](Tutorials_KU_SAS#section33) [3.4 Fitting the
+data](Tutorials_KU_SAS#section34)
+[Resources](Tutorials_KU_SAS#resources)
 
 Introduction
 ------------
@@ -24,17 +26,17 @@ real SANS data and attempt to fit models to the data in SasView.
 
 This first exercise is divided into 2 sections:
 
-1.  [Familiarisation with SasView](Tutorials_KU_SAS.md)
-2.  [Exploring geometrical models](Tutorials_KU_SAS.md)
+1.  [Familiarisation with SasView](Tutorials_KU_SAS#section1)
+2.  [Exploring geometrical models](Tutorials_KU_SAS#section2)
 
 Before beginning the exercise, you must first ensure that SasView is
 installed. If you have not done so already, follow [these installation
-instructions](KEMM37_InstallSasView.md) .
+instructions](KEMM37_InstallSasView) .
 
 Tasks you should perform are shown thus:
 
 **TASK 0:** Install SasView. Installation instructions can be found
-here: [KEMM37/InstallSasView](KEMM37_InstallSasView.md)
+here: [KEMM37/InstallSasView](KEMM37_InstallSasView)
 
 1. Familiarisation with SasView
 -------------------------------

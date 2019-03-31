@@ -3,44 +3,43 @@ Trac and mod\_python
 
 Table of Contents
 
--   [Index](TracGuide.md)
--   [Installation](TracInstall.md)
--   [Customization](TracInterfaceCustomization.md)
--   [Plugins](TracPlugins.md)
--   [Upgrading](TracUpgrade.md)
--   [Configuration](TracIni.md)
--   [Administration](TracAdmin.md)
--   [Backup](TracBackup.md)
--   [Logging](TracLogging.md)
--   [Permissions](TracPermissions.md)
--   [The Wiki](TracWiki.md)
--   [Wiki Formatting](WikiFormatting.md)
--   [Timeline](TracTimeline.md)
--   [Repository Browser](TracBrowser.md)
--   [Revision Log](TracRevisionLog.md)
--   [Changesets](TracChangeset.md)
--   [Tickets](TracTickets.md)
--   [Workflow](TracWorkflow.md)
--   [Roadmap](TracRoadmap.md)
--   [Ticket Queries](TracQuery.md)
--   [Batch Modify](TracBatchModify.md)
--   [Reports](TracReports.md)
--   [RSS Support](TracRss.md)
--   [Notification](TracNotification.md)
+-   [Index](TracGuide)
+-   [Installation](TracInstall)
+-   [Customization](TracInterfaceCustomization)
+-   [Plugins](TracPlugins)
+-   [Upgrading](TracUpgrade)
+-   [Configuration](TracIni)
+-   [Administration](TracAdmin)
+-   [Backup](TracBackup)
+-   [Logging](TracLogging)
+-   [Permissions](TracPermissions)
+-   [The Wiki](TracWiki)
+-   [Wiki Formatting](WikiFormatting)
+-   [Timeline](TracTimeline)
+-   [Repository Browser](TracBrowser)
+-   [Revision Log](TracRevisionLog)
+-   [Changesets](TracChangeset)
+-   [Tickets](TracTickets)
+-   [Workflow](TracWorkflow)
+-   [Roadmap](TracRoadmap)
+-   [Ticket Queries](TracQuery)
+-   [Batch Modify](TracBatchModify)
+-   [Reports](TracReports)
+-   [RSS Support](TracRss)
+-   [Notification](TracNotification)
 
 Trac supports [​mod\_python](http://www.modpython.org/) , which speeds
 up Trac\'s response times considerably, especially compared to
-[CGI](TracCgi.md) , and permits use of many Apache features not possible
-with [tracd](TracStandalone.md) /mod\_proxy.
+[CGI](TracCgi) , and permits use of many Apache features not possible
+with [tracd](TracStandalone) /mod\_proxy.
 
 **A Word of Warning**
 
 As of 16 ^th^ June 2010, the mod\_python project is officially dead. If
 you are considering using mod\_python for a new installation, **please
 don\'t** ! There are known issues which will not be fixed and there are
-now better alternatives. Check out the main
-[TracInstall](TracInstall.md) pages for your target version for more
-information.
+now better alternatives. Check out the main [TracInstall](TracInstall)
+pages for your target version for more information.
 
 These instructions are for Apache 2; if you are still using Apache 1.3,
 you may have some luck with
@@ -146,7 +145,8 @@ it.
 
 ### Configuring Authentication
 
-See corresponding section in the [TracModWSGI](TracModWSGI.md) page.
+See corresponding section in the
+[TracModWSGI](TracModWSGI#ConfiguringAuthentication) page.
 
 Advanced Configuration
 ----------------------
@@ -388,17 +388,17 @@ adding to /usr/local/apache2/bin/ennvars the line
 export LD\_PRELOAD=/usr/lib/libc\_r.so Fedora 7 Issues
 
 Make sure you install the \'python-sqlite2\' package as it seems to be
-required for [TracModPython](TracModPython.md) but not for tracd
+required for [TracModPython](TracModPython) but not for tracd
 
 ### Subversion issues
 
 If you get the following Trac Error Unsupported version control system
 \"svn\" only under mod\_python, though it works well on the command-line
-and even with [TracStandalone](TracStandalone.md) , chances are that you
+and even with [TracStandalone](TracStandalone) , chances are that you
 forgot to add the path to the Python bindings with the
-[PythonPath](TracModPython.md) directive. (The better way is to add a
-link to the bindings in the Python site-packages directory, or create a
-.pth file in that directory.)
+[PythonPath](TracModPython#ConfiguringPythonPath) directive. (The better
+way is to add a link to the bindings in the Python site-packages
+directory, or create a .pth file in that directory.)
 
 If this is not the case, it\'s possible that you\'re using Subversion
 libraries that are binary incompatible with the apache ones (an
@@ -464,6 +464,6 @@ party libraries instead of system libraries. Check here
 
 ------------------------------------------------------------------------
 
-See also: [TracGuide](TracGuide.md) , [TracInstall](TracInstall.md) ,
-[ModWSGI](TracModWSGI.md) , [FastCGI](TracFastCgi.md) ,
+See also: [TracGuide](TracGuide) , [TracInstall](TracInstall) ,
+[ModWSGI](TracModWSGI) , [FastCGI](TracFastCgi) ,
 [​TracNginxRecipe](http://trac.edgewall.org/intertrac/TracNginxRecipe "TracNginxRecipe in Trac project trac")

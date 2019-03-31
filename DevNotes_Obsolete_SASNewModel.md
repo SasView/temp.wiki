@@ -2,8 +2,8 @@
 github](https://github.com/SasView/sasview) . Thus all instructions in
 the following help and links that apply to the repository are now
 obsolete. For more recent instructions please visit the [Easy Developer
-Setup on Windows Using Anaconda?](DevNotes_DevGuide_AnacondaSetup.md)
-wiki page.
+Setup on Windows Using Anaconda?](DevNotes_DevGuide_AnacondaSetup) wiki
+page.
 
 **NOTE 2:** These instructions are mostly correct. However, release 4.0
 will completely change the architecture for models (see [​ new
@@ -24,7 +24,7 @@ Some information on developing models is given below. Other more
 recently written resources can be found at:
 [​http://danse.chem.utk.edu/lecture\_html/model\_les1.html](http://danse.chem.utk.edu/lecture_html/model_les1.html)
 . The developer\'s corner page [Developing SasView with
-Eclipse](DevNotes_Obsolete_Development.md) may also be of interest.
+Eclipse](DevNotes_Obsolete_Development) may also be of interest.
 
 Architecture
 ------------

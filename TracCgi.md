@@ -2,8 +2,8 @@ Installing Trac as CGI
 ======================
 
 *Please note that using Trac via CGI is the slowest deployment method
-available. It is slower than [mod\_python](TracModPython.md) ,
-[FastCGI](TracFastCgi.md) and even
+available. It is slower than [mod\_python](TracModPython) ,
+[FastCGI](TracFastCgi) and even
 [​IIS/AJP](http://trac.edgewall.org/intertrac/TracOnWindowsIisAjp "TracOnWindowsIisAjp in Trac project trac")
 on Windows.*
 
@@ -82,15 +82,19 @@ or use the deployed trac.wsgi\'s application.
 Mapping Static Resources
 ------------------------
 
-See [TracInstall\#MappingStaticResources](TracInstall.md) .
+See
+[TracInstall\#MappingStaticResources](TracInstall#MappingStaticResources)
+.
 
 Adding Authentication
 ---------------------
 
-See [TracInstall\#ConfiguringAuthentication](TracInstall.md) .
+See
+[TracInstall\#ConfiguringAuthentication](TracInstall#ConfiguringAuthentication)
+.
 
 ------------------------------------------------------------------------
 
-See also: [TracGuide](TracGuide.md) , [TracInstall](TracInstall.md) ,
-[TracModWSGI](TracModWSGI.md) , [TracFastCgi](TracFastCgi.md) ,
-[TracModPython](TracModPython.md)
+See also: [TracGuide](TracGuide) , [TracInstall](TracInstall) ,
+[TracModWSGI](TracModWSGI) , [TracFastCgi](TracFastCgi) ,
+[TracModPython](TracModPython)

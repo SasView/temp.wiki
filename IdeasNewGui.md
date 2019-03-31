@@ -1,5 +1,5 @@
 -   [Link here to some ideas from Richard, now sent to
-    tickets](CodeCampV_Planning_WorkingGroups_Richard.md)
+    tickets](CodeCampV_Planning_WorkingGroups_Richard)
 -   Novice users should not \"need to know hidden features\", e.g. for
     saving their fits, changing fit methods etc
 -   \"fit pages\" have compute & fit buttons, could also have \"save

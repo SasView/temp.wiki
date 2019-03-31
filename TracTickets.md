@@ -3,30 +3,30 @@ The Trac Ticket System
 
 Table of Contents
 
--   [Index](TracGuide.md)
--   [Installation](TracInstall.md)
--   [Customization](TracInterfaceCustomization.md)
--   [Plugins](TracPlugins.md)
--   [Upgrading](TracUpgrade.md)
--   [Configuration](TracIni.md)
--   [Administration](TracAdmin.md)
--   [Backup](TracBackup.md)
--   [Logging](TracLogging.md)
--   [Permissions](TracPermissions.md)
--   [The Wiki](TracWiki.md)
--   [Wiki Formatting](WikiFormatting.md)
--   [Timeline](TracTimeline.md)
--   [Repository Browser](TracBrowser.md)
--   [Revision Log](TracRevisionLog.md)
--   [Changesets](TracChangeset.md)
--   [Tickets](TracTickets.md)
--   [Workflow](TracWorkflow.md)
--   [Roadmap](TracRoadmap.md)
--   [Ticket Queries](TracQuery.md)
--   [Batch Modify](TracBatchModify.md)
--   [Reports](TracReports.md)
--   [RSS Support](TracRss.md)
--   [Notification](TracNotification.md)
+-   [Index](TracGuide)
+-   [Installation](TracInstall)
+-   [Customization](TracInterfaceCustomization)
+-   [Plugins](TracPlugins)
+-   [Upgrading](TracUpgrade)
+-   [Configuration](TracIni)
+-   [Administration](TracAdmin)
+-   [Backup](TracBackup)
+-   [Logging](TracLogging)
+-   [Permissions](TracPermissions)
+-   [The Wiki](TracWiki)
+-   [Wiki Formatting](WikiFormatting)
+-   [Timeline](TracTimeline)
+-   [Repository Browser](TracBrowser)
+-   [Revision Log](TracRevisionLog)
+-   [Changesets](TracChangeset)
+-   [Tickets](TracTickets)
+-   [Workflow](TracWorkflow)
+-   [Roadmap](TracRoadmap)
+-   [Ticket Queries](TracQuery)
+-   [Batch Modify](TracBatchModify)
+-   [Reports](TracReports)
+-   [RSS Support](TracRss)
+-   [Notification](TracNotification)
 
 The Trac ticket database provides simple but effective tracking of
 issues and bugs within a project.
@@ -35,8 +35,8 @@ As the central project management element of Trac, tickets can be used
 for **project tasks** , **feature requests** , **bug reports** ,
 **software support issues** among others.
 
-As with the [TracWiki](TracWiki.md) , this subsystem has been designed
-with the goal of making user contribution and participation as simple as
+As with the [TracWiki](TracWiki) , this subsystem has been designed with
+the goal of making user contribution and participation as simple as
 possible. It should be as easy as possible to report bugs, ask
 questions, suggest improvements and discuss resolutions.
 
@@ -49,8 +49,7 @@ can change what. For example, the default installation doesn\'t permit
 to non-authenticated users (\"anonymous\" users) to change anything,
 even to comment on an issue, for obvious spam prevention reasons. Check
 the local contributing policy, which you can usually find on the front
-page [WikiStart](WikiStart.md) , or contact your local Trac
-administrator.
+page [WikiStart](WikiStart) , or contact your local Trac administrator.
 
 Ticket Fields
 -------------
@@ -59,7 +58,7 @@ A ticket contains the following information attributes:
 
 -   **Reporter** --- The author of the ticket.
 -   **Type** --- The nature of the ticket (for example, defect or
-    enhancement request). See [TicketTypes?](TicketTypes.md) for more
+    enhancement request). See [TicketTypes?](TicketTypes) for more
     details.
 -   **Component** --- The project module or subsystem this ticket
     concerns.
@@ -81,10 +80,10 @@ A ticket contains the following information attributes:
 -   **Status** --- What is the current status? One of new, assigned,
     closed, reopened.
 -   **Summary** --- A brief description summarizing the problem or
-    issue. Simple text without [WikiFormatting](WikiFormatting.md) .
+    issue. Simple text without [WikiFormatting](WikiFormatting) .
 -   **Description** --- The body of the ticket. A good description
     should be specific, descriptive and to the point. Accepts
-    [WikiFormatting](WikiFormatting.md) .
+    [WikiFormatting](WikiFormatting) .
 
 **Notes:**
 
@@ -95,13 +94,13 @@ A ticket contains the following information attributes:
     and *severity* . However, the old model is still available if you
     prefer it: just add/modify the default values of the *priority* and
     *severity* , and optionally hide the *type* field by removing all
-    the possible values through [trac-admin](TracAdmin.md) .
+    the possible values through [trac-admin](TracAdmin) .
 -   the
     [​type](http://trac.edgewall.org/intertrac/TicketTypes "TicketTypes in Trac project trac")
     ,
     [​component](http://trac.edgewall.org/intertrac/TicketComponent "TicketComponent in Trac project trac")
     , version, priority and severity fields can be managed with
-    [trac-admin](TracAdmin.md) or with the
+    [trac-admin](TracAdmin) or with the
     [​WebAdmin](http://trac.edgewall.org/intertrac/WebAdmin "WebAdmin in Trac project trac")
     plugin.
 -   Description of the builtin *priority* values is available at
@@ -120,7 +119,7 @@ changes will appear below the main ticket area.
 
 Comment editing (available since 0.12) is meant to be used to make small
 corrections to comments, like fixing formatting, forgotten
-[WikiFormatting](WikiFormatting.md) or spelling errors, not major edits.
+[WikiFormatting](WikiFormatting) or spelling errors, not major edits.
 For longer edits, you should be adding a new comment instead. Editing a
 comment will not produce a new entry on
 [timeline](http://trac.sasview.org/timeline) while entering a new
@@ -131,14 +130,14 @@ changed\" time of the ticket.
 
 **Notes:**
 
--   An important feature is being able to use [TracLinks](TracLinks.md)
-    and [WikiFormatting](WikiFormatting.md) in ticket descriptions and
-    comments. Use [TracLinks](TracLinks.md) to refer to other issues,
+-   An important feature is being able to use [TracLinks](TracLinks) and
+    [WikiFormatting](WikiFormatting) in ticket descriptions and
+    comments. Use [TracLinks](TracLinks) to refer to other issues,
     changesets or files to make your ticket more specific and easier to
     understand.
--   See [TracNotification](TracNotification.md) for how to configure
-    email notifications of ticket changes.
--   See [TracWorkflow](TracWorkflow.md) for information about the state
+-   See [TracNotification](TracNotification) for how to configure email
+    notifications of ticket changes.
+-   See [TracWorkflow](TracWorkflow) for information about the state
     transitions (ticket lifecycle), and how this workflow can be
     customized.
 
@@ -146,7 +145,7 @@ Default Values for Drop-Down Fields
 -----------------------------------
 
 The option selected by default for the various drop-down fields can be
-set in [trac.ini](TracIni.md) , in the \[ticket\] section:
+set in [trac.ini](TracIni) , in the \[ticket\] section:
 
 -   default\_component: Name of the component selected by default
 -   default\_milestone: Name of the default milestone
@@ -171,13 +170,12 @@ Hiding Fields and Adding Custom Fields
 
 Many of the default ticket fields can be hidden from the ticket web
 interface simply by removing all the possible values through
-[trac-admin](TracAdmin.md) . This of course only applies to drop-down
+[trac-admin](TracAdmin) . This of course only applies to drop-down
 fields, such as *type* , *priority* , *severity* , *component* ,
 *version* and *milestone* .
 
 Trac also lets you add your own custom ticket fields. See
-[TracTicketsCustomFields](TracTicketsCustomFields.md) for more
-information.
+[TracTicketsCustomFields](TracTicketsCustomFields) for more information.
 
 Assign-to as Drop-Down List
 ---------------------------
@@ -185,9 +183,8 @@ Assign-to as Drop-Down List
 If the list of possible ticket owners is finite, you can change the
 *assign-to* ticket field from a text input to a drop-down list. This is
 done by setting the restrict\_owner option of the \[ticket\] section in
-[trac.ini](TracIni.md) to "true". In that case, Trac will use the list
-of all users who have accessed the project to populate the drop-down
-field.
+[trac.ini](TracIni) to "true". In that case, Trac will use the list of
+all users who have accessed the project to populate the drop-down field.
 
 To appear in the dropdown list, a user needs be registered with the
 project, *i.e.* a user session should exist in the database. Such an
@@ -195,7 +192,7 @@ entry is automatically created in the database the first time the user
 submits a change in the project, for example when editing the user\'s
 details in the *Settings* page, or simply by authenticating if the user
 has a login. Also, the user must have TICKET\_MODIFY
-[permissions](TracPermissions.md) .
+[permissions](TracPermissions) .
 
 **Notes:**
 
@@ -237,7 +234,7 @@ Example:
 
 ------------------------------------------------------------------------
 
-See also: [TracGuide](TracGuide.md) , [TracWiki](TracWiki.md) ,
-[TracTicketsCustomFields](TracTicketsCustomFields.md) ,
-[TracNotification](TracNotification.md) , [TracReports](TracReports.md)
-, [TracQuery](TracQuery.md)
+See also: [TracGuide](TracGuide) , [TracWiki](TracWiki) ,
+[TracTicketsCustomFields](TracTicketsCustomFields) ,
+[TracNotification](TracNotification) , [TracReports](TracReports) ,
+[TracQuery](TracQuery)
