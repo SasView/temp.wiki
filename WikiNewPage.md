@@ -1,9 +1,7 @@
-\<html\>\<body\>
-
 Steps to Add a New Wiki Page
 ============================
 
-\<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
+Table of Contents
 
 -   [Index](TracGuide)
 -   [Installation](TracInstall)
@@ -29,8 +27,6 @@ Steps to Add a New Wiki Page
 -   [Reports](TracReports)
 -   [RSS Support](TracRss)
 -   [Notification](TracNotification)
-
-\</div\>
 
 Note: make sure you actually have the rights to edit wiki pages. If you
 don\'t see the **Edit this page** button, read the information relative
@@ -69,5 +65,3 @@ old location will not be left dangling.
 See also: [TracWiki](TracWiki) , [PageTemplates](PageTemplates) ,
 [WikiFormatting](WikiFormatting) , [TracLinks](TracLinks) ,
 [WikiDeletePage](WikiDeletePage)
-
-\</body\>\</html\>

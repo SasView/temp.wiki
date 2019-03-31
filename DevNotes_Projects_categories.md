@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 Categories in Sansview
 ======================
 
@@ -58,5 +56,3 @@ Contact
 -------
 
 kieranrcampbell {AT} gmail.com for details
-
-\</body\>\</html\>

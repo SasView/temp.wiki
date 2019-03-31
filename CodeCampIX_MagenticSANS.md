@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 Magnetic SANS
 =============
 
@@ -11,5 +9,3 @@ People for input to this group are:
 -   Dominique Dresen
 -   Brian Maranville (NIST) \[possible\]
 -   Lester Barnsley (FZJ) \[possible\]
-
-\</body\>\</html\>

@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 CURRENTLY
 =========
 
@@ -32,14 +30,13 @@ Dictionaries
 -   form\_factor\_dict
 -   struct\_factor\_dict
 
-\<span class=\"underline\"\>NOTE:\</span\> For models that support
-orientation or magnetic SLD calculations, the model is queried for the
-existence of a model.orientation.params and model.magnetic\_params()
-list that is have lengths greater than zero. As long as we don't change
-that we are ok. Otherwise there will be some work to find where all in
-the GUI it is called.. Also as discussed for the beta approximation OR
-for the ability to create complex models we would need access to Fq so
-should we provide an attribute for that?
+NOTE: For models that support orientation or magnetic SLD calculations,
+the model is queried for the existence of a model.orientation.params and
+model.magnetic\_params() list that is have lengths greater than zero. As
+long as we don't change that we are ok. Otherwise there will be some
+work to find where all in the GUI it is called.. Also as discussed for
+the beta approximation OR for the ability to create complex models we
+would need access to Fq so should we provide an attribute for that?
 
 Independently category manager reads serialized\_cat.json file from the
 user directory (or default\_category.json from distribution if former
@@ -50,12 +47,11 @@ models.\_getmodellist and compares to its own list. If a model exists
 for which there is no entry in the master\_category\_dict it is added
 and assigned the category "uncategorized."
 
-\<span class=\"underline\"\>PROBLEM:\</span\> while shape and shape
-independent have been de-entwined struct is still hard coded AND remains
-a category I think. Thus presumably removing structure as a category
-could cause issues. Basically there remains a fundamental coupling
-between the SasView specific GUI needs and the sasmodel computational
-code.
+PROBLEM: while shape and shape independent have been de-entwined struct
+is still hard coded AND remains a category I think. Thus presumably
+removing structure as a category could cause issues. Basically there
+remains a fundamental coupling between the SasView specific GUI needs
+and the sasmodel computational code.
 
 PROPOSAL
 ========
@@ -117,22 +113,18 @@ DISADVANTAGE
     items and the sasmodels computational code.
 -   More parts of the current code implementation need touching..
 
-\<span class=\"underline\"\>NOTE 1:\</span\> Do we want models to
-continue to provide a list attribute of orientation and magnetic
-parameters using the same names as currently (minimum work) or is there
-a more clever way to handle them. This last will require some GUI
-refactoring but should be doable I think with some search functions and
-testing but will definitely be work.
+NOTE 1: Do we want models to continue to provide a list attribute of
+orientation and magnetic parameters using the same names as currently
+(minimum work) or is there a more clever way to handle them. This last
+will require some GUI refactoring but should be doable I think with some
+search functions and testing but will definitely be work.
 
-\<span class=\"underline\"\>NOTE 2:\</span\> The existence of ER and VR
-methods is not currently required. However, computationally they are
-required in certain circumstances which should match certain
-flags/attributes. For example I believe that any model that can be
-multiplied by a structure factor will need the ER method. QUESTION: do
-we enforce all models to have the method? or do we use the existence of
-the method to determine if the model can be multiplied by a structure
-factor? or leave the redundancy as is and hope we never get someone
-putting in a model with a flag indicating it can be multiplied but
-forgetting to provide the ER method?
-
-\</body\>\</html\>
+NOTE 2: The existence of ER and VR methods is not currently required.
+However, computationally they are required in certain circumstances
+which should match certain flags/attributes. For example I believe that
+any model that can be multiplied by a structure factor will need the ER
+method. QUESTION: do we enforce all models to have the method? or do we
+use the existence of the method to determine if the model can be
+multiplied by a structure factor? or leave the redundancy as is and hope
+we never get someone putting in a model with a flag indicating it can be
+multiplied but forgetting to provide the ER method?

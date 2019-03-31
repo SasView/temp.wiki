@@ -1,7 +1,4 @@
-\<html\>\<body\>
-
-**NOTE 1:** as of February 2015 the SasView project has moved to [\<span
-class=\"icon\"\>​\</span\>
+**NOTE 1:** as of February 2015 the SasView project has moved to [​
 github](https://github.com/SasView/sasview%20) . Thus all instructions
 in the following help and links that apply to the repository are now
 obsolete. For more recent instructions please visit the [Easy Developer
@@ -9,8 +6,7 @@ Setup on Windows Using Anaconda?](DevNotes_DevGuide_AnacondaSetup) wiki
 page.
 
 **NOTE 2:** These instructions are mostly correct. However, release 4.0
-will completely change the architecture for models (see [\<span
-class=\"icon\"\>​\</span\> new
+will completely change the architecture for models (see [​ new
 models](https://github.com/SasView/sasmodels%20) github repo. These
 instructions will remain valid for anyone wishing to download and work
 on an older revision of the code.
@@ -20,13 +16,13 @@ Creating New Models in SasView
 
 This document provides an introduction for creating new scattering
 models in the software SasView (originallyl known as SansView). For the
-project homepage visit [\<span
-class=\"icon\"\>​\</span\>http://sourceforge.net/projects/sasview](http://sourceforge.net/projects/sasview)
+project homepage visit
+[​http://sourceforge.net/projects/sasview](http://sourceforge.net/projects/sasview)
 .
 
 Some information on developing models is given below. Other more
-recently written resources can be found at: [\<span
-class=\"icon\"\>​\</span\>http://danse.chem.utk.edu/lecture\_html/model\_les1.html](http://danse.chem.utk.edu/lecture_html/model_les1.html)
+recently written resources can be found at:
+[​http://danse.chem.utk.edu/lecture\_html/model\_les1.html](http://danse.chem.utk.edu/lecture_html/model_les1.html)
 . The developer\'s corner page [Developing SasView with
 Eclipse](DevNotes_Obsolete_Development) may also be of interest.
 
@@ -45,8 +41,7 @@ Writing your C++ Model
 
 Here we discuss only the basics of getting a model to work; for a more
 detailed tutorial on computation of form factors see the sans toolbox at
-[\<span
-class=\"icon\"\>​\</span\>http://www.ncnr.nist.gov/staff/hammouda/the\_SANS\_toolbox.pdf](http://www.ncnr.nist.gov/staff/hammouda/the_SANS_toolbox.pdf)
+[​http://www.ncnr.nist.gov/staff/hammouda/the\_SANS\_toolbox.pdf](http://www.ncnr.nist.gov/staff/hammouda/the_SANS_toolbox.pdf)
 or many other good online tutorials.
 
 To begin writing the model, check out the project trunk on subversion
@@ -54,12 +49,12 @@ using the link to sourceforge at the top of the page. Assuming you
 install it into your home directory \~/ (which in practice is a bad
 idea), check the project builds okay by running
 
-> \<tt\>\~/\$ sudo python setup.py install\</tt\>
+> \~/\$ sudo python setup.py install
 
 To check this has worked worked, or indeed at any time run your own
 version of sansview do
 
-> \<tt\>\~/\$ python sansview/sansview.py\</tt\>
+> \~/\$ python sansview/sansview.py
 
 Our C++ model takes the form of a class that naturally has a a header
 file and body. Here we call our model testModel that correspondingly has
@@ -71,7 +66,7 @@ We begin with the preprocessor directives for *testModel.h* . The usual
 \#ifndef....\#define....\#endif are of course required as usual for
 header files.
 
-\<tt\>\#include \"parameters.hh\"\</tt\>
+\#include \"parameters.hh\"
 
 Parameters.hh holds the class definition for the Parameter class, the
 basic representation of any parameter in your form factor. We then fill
@@ -175,5 +170,3 @@ where) add
 And that\'s it! A model called testModel should appear in the drop down
 menu in fittingview under \'Shapes\'. Change the middle line above
 suitably if you would prefer it to appear under a different category.
-
-\</body\>\</html\>

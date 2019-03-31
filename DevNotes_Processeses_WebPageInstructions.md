@@ -1,10 +1,8 @@
-\<html\>\<body\>
-
 How to update the webpages
 ==========================
 
-Check out web pages from from GitHub at [\<span
-class=\"icon\"\>​\</span\>https://github.com/SasView/sasview.github.io](https://github.com/SasView/sasview.github.io)
+Check out web pages from from GitHub at
+[​https://github.com/SasView/sasview.github.io](https://github.com/SasView/sasview.github.io)
 . This can be done with
 
 -   Eclipse (or some other IDE)
@@ -34,5 +32,3 @@ be live.
 
 NOTE: the above command line makes a few assumptions about your setup.
 If they do not work you should look into git documentation.
-
-\</body\>\</html\>

@@ -1,9 +1,7 @@
-\<html\>\<body\>
-
 The Trac Timeline
 =================
 
-\<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
+Table of Contents
 
 -   [Index](TracGuide)
 -   [Installation](TracInstall)
@@ -29,8 +27,6 @@ The Trac Timeline
 -   [Reports](TracReports)
 -   [RSS Support](TracRss)
 -   [Notification](TracNotification)
-
-\</div\>
 
 The timeline provides a historic view of the project in a single report.
 
@@ -89,5 +85,3 @@ in Trac.
 See also: [TracGuide](TracGuide) , [TracIni](TracIni) ,
 [TracWiki](TracWiki) , [WikiFormatting](WikiFormatting) ,
 [TracRss](TracRss) , [TracNotification](TracNotification)
-
-\</body\>\</html\>

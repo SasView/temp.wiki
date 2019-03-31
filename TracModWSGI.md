@@ -1,21 +1,17 @@
-\<html\>\<body\>
-
 Trac and mod\_wsgi
 ==================
 
-[\<span
-class=\"icon\"\>​\</span\>mod\_wsgi](http://code.google.com/p/modwsgi/)
-is an Apache module for running WSGI-compatible Python applications
-directly on top of the Apache webserver. The mod\_wsgi adapter is
-written completely in C and provides very good performances.
+[​mod\_wsgi](http://code.google.com/p/modwsgi/) is an Apache module for
+running WSGI-compatible Python applications directly on top of the
+Apache webserver. The mod\_wsgi adapter is written completely in C and
+provides very good performances.
 
-\<h4\>Overview\</h4\>
+Overview
 
-1.  [The \<tt\>trac.wsgi\</tt\> script](#Thetrac.wsgiscript)
+1.  [The trac.wsgi script](#Thetrac.wsgiscript)
     1.  [A very basic script](#Averybasicscript)
     2.  [A more elaborate script](#Amoreelaboratescript)
-    3.  [Recommended \<tt\>trac.wsgi\</tt\>
-        script](#Recommendedtrac.wsgiscript)
+    3.  [Recommended trac.wsgi script](#Recommendedtrac.wsgiscript)
 2.  [Mapping requests to the script](#Mappingrequeststothescript)
 3.  [Configuring Authentication](#ConfiguringAuthentication)
     1.  [Using Basic Authentication](#UsingBasicAuthentication)
@@ -35,82 +31,68 @@ written completely in C and provides very good performances.
     3.  [Trac with PostgreSQL](#TracwithPostgreSQL)
     4.  [Other resources](#Otherresources)
 
-The \<tt\>trac.wsgi\</tt\> script
----------------------------------
+The trac.wsgi script
+--------------------
 
 Trac can be run on top of mod\_wsgi with the help of the following
 application script, which is just a Python file, though usually saved
-with a \<tt\>.wsgi\</tt\> extension).
+with a .wsgi extension).
 
 ### A very basic script
 
 In its simplest form, the script could be:
 
-\<div class=\"code\"\>
+    import os
 
-    <span class="kn">import</span> <span class="nn">os</span>
+    os.environ['TRAC_ENV'] = '/usr/local/trac/mysite'
+    os.environ['PYTHON_EGG_CACHE'] = '/usr/local/trac/mysite/eggs'
 
-    os<span class="o">.</span>environ<span class="p">[</span><span class="s">'TRAC_ENV'</span><span class="p">]</span> <span class="o">=</span> <span class="s">'/usr/local/trac/mysite'</span>
-    os<span class="o">.</span>environ<span class="p">[</span><span class="s">'PYTHON_EGG_CACHE'</span><span class="p">]</span> <span class="o">=</span> <span class="s">'/usr/local/trac/mysite/eggs'</span>
+    import trac.web.main
+    application = trac.web.main.dispatch_request
 
-    <span class="kn">import</span> <span class="nn">trac.web.main</span>
-    application <span class="o">=</span> trac<span class="o">.</span>web<span class="o">.</span>main<span class="o">.</span>dispatch_request
-
-\</div\>
-
-The \<tt\>TRAC\_ENV\</tt\> variable should naturally be the directory
-for your Trac environment (if you have several Trac environments in a
-directory, you can also use \<tt\>TRAC\_ENV\_PARENT\_DIR\</tt\>
-instead), while the \<tt\>PYTHON\_EGG\_CACHE\</tt\> should be a
-directory where Python can temporarily extract Python eggs.
+The TRAC\_ENV variable should naturally be the directory for your Trac
+environment (if you have several Trac environments in a directory, you
+can also use TRAC\_ENV\_PARENT\_DIR instead), while the
+PYTHON\_EGG\_CACHE should be a directory where Python can temporarily
+extract Python eggs.
 
 ### A more elaborate script
 
-If you\'re using multiple \<tt\>.wsgi\</tt\> files (for example one per
-Trac environment) you must *not* use
-\<tt\>os.environ\[\'TRAC\_ENV\'\]\</tt\> to set the path to the Trac
-environment. Using this method may lead to Trac delivering the content
-of another Trac environment, as the variable may be filled with the path
-of a previously viewed Trac environment.
+If you\'re using multiple .wsgi files (for example one per Trac
+environment) you must *not* use os.environ\[\'TRAC\_ENV\'\] to set the
+path to the Trac environment. Using this method may lead to Trac
+delivering the content of another Trac environment, as the variable may
+be filled with the path of a previously viewed Trac environment.
 
-To solve this problem, use the following \<tt\>.wsgi\</tt\> file
-instead:
+To solve this problem, use the following .wsgi file instead:
 
-\<div class=\"code\"\>
+    import os
 
-    <span class="kn">import</span> <span class="nn">os</span>
+    os.environ['PYTHON_EGG_CACHE'] = '/usr/local/trac/mysite/eggs'
 
-    os<span class="o">.</span>environ<span class="p">[</span><span class="s">'PYTHON_EGG_CACHE'</span><span class="p">]</span> <span class="o">=</span> <span class="s">'/usr/local/trac/mysite/eggs'</span>
+    import trac.web.main
+    def application(environ, start_response):
+      environ['trac.env_path'] = '/usr/local/trac/mysite' 
+      return trac.web.main.dispatch_request(environ, start_response)
 
-    <span class="kn">import</span> <span class="nn">trac.web.main</span>
-    <span class="k">def</span> <span class="nf">application</span><span class="p">(</span>environ<span class="p">,</span> start_response<span class="p">):</span>
-      environ<span class="p">[</span><span class="s">'trac.env_path'</span><span class="p">]</span> <span class="o">=</span> <span class="s">'/usr/local/trac/mysite'</span> 
-      <span class="k">return</span> trac<span class="o">.</span>web<span class="o">.</span>main<span class="o">.</span>dispatch_request<span class="p">(</span>environ<span class="p">,</span> start_response<span class="p">)</span>
-
-\</div\>
-
-For clarity, you should give this file a \<tt\>.wsgi\</tt\> extension.
-You should probably put the file in its own directory, since you will
-expose it to Apache.
+For clarity, you should give this file a .wsgi extension. You should
+probably put the file in its own directory, since you will expose it to
+Apache.
 
 If you have installed Trac and eggs in a path different from the
 standard one you should add that path by adding the following code at
 the top of the wsgi script:
 
-\<div class=\"code\"\>
-
-    <span class="kn">import</span> <span class="nn">site</span>
-    site<span class="o">.</span>addsitedir<span class="p">(</span><span class="s">'/usr/local/trac/lib/python2.4/site-packages'</span><span class="p">)</span>
-
-\</div\>
+    import site
+    site.addsitedir('/usr/local/trac/lib/python2.4/site-packages')
 
 Change it according to the path you installed the Trac libs at.
 
-### Recommended \<tt\>trac.wsgi\</tt\> script
+### Recommended trac.wsgi script
 
 A somewhat robust and generic version of this file can be created using
-the \<tt\>trac-admin \<env\> deploy \<dir\>\</tt\> command which
-automatically substitutes the required paths (see
+the trac-admin \<env\> deploy \<dir\> command which automatically
+substitutes the required paths (see
 [TracInstall\#cgi-bin](http://trac.sasview.org/wiki/TracInstall#cgi-bin)
 ).
 
@@ -118,7 +100,7 @@ Mapping requests to the script
 ------------------------------
 
 After you\'ve done preparing your .wsgi script, add the following to
-your Apache configuration file (\<tt\>httpd.conf\</tt\> for example).
+your Apache configuration file (httpd.conf for example).
 
     WSGIScriptAlias /trac /usr/local/trac/mysite/apache/mysite.wsgi
 
@@ -130,8 +112,7 @@ your Apache configuration file (\<tt\>httpd.conf\</tt\> for example).
 
 Here, the script is in a subdirectory of the Trac environment.
 
-If you followed the directions [\<span
-class=\"icon\"\>​\</span\>Generating the Trac cgi-bin
+If you followed the directions [​Generating the Trac cgi-bin
 directory](http://trac.edgewall.org/wiki/TracInstall#cgi-bin) , your
 Apache configuration file should look like following:
 
@@ -145,31 +126,26 @@ Apache configuration file should look like following:
 
 In order to let Apache run the script, access to the directory in which
 the script resides is opened up to all of Apache. Additionally, the
-\<tt\>WSGIApplicationGroup\</tt\> directive ensures that Trac is always
-run in the first Python interpreter created by mod\_wsgi; this is
-necessary because the Subversion Python bindings, which are used by
-Trac, don\'t always work in other sub-interpreters and may cause
-requests to hang or cause Apache to crash as a result. After adding this
-configuration, restart Apache, and then it should work.
+WSGIApplicationGroup directive ensures that Trac is always run in the
+first Python interpreter created by mod\_wsgi; this is necessary because
+the Subversion Python bindings, which are used by Trac, don\'t always
+work in other sub-interpreters and may cause requests to hang or cause
+Apache to crash as a result. After adding this configuration, restart
+Apache, and then it should work.
 
 To test the setup of Apache, mod\_wsgi and Python itself (ie. without
 involving Trac and dependencies), this simple wsgi application can be
 used to make sure that requests gets served (use as only content in your
-\<tt\>.wsgi\</tt\> script):
+.wsgi script):
 
-\<div class=\"code\"\>
-
-    <span class="k">def</span> <span class="nf">application</span><span class="p">(</span>environ<span class="p">,</span> start_response<span class="p">):</span>
-            start_response<span class="p">(</span><span class="s">'200 OK'</span><span class="p">,[(</span><span class="s">'Content-type'</span><span class="p">,</span><span class="s">'text/html'</span><span class="p">)])</span>
-            <span class="k">return</span> <span class="p">[</span><span class="s">'<html><body>Hello World!</body></html>'</span><span class="p">]</span>
-
-\</div\>
+    def application(environ, start_response):
+            start_response('200 OK',[('Content-type','text/html')])
+            return ['<html><body>Hello World!</body></html>']
 
 For more information about using the mod\_wsgi specific directives, see
-the [\<span class=\"icon\"\>​\</span\>mod\_wsgi\'s
-wiki](http://code.google.com/p/modwsgi/wiki/) and more specifically the
-[\<span
-class=\"icon\"\>​\</span\>IntegrationWithTrac](http://code.google.com/p/modwsgi/wiki/IntegrationWithTrac)
+the [​mod\_wsgi\'s wiki](http://code.google.com/p/modwsgi/wiki/) and
+more specifically the
+[​IntegrationWithTrac](http://code.google.com/p/modwsgi/wiki/IntegrationWithTrac)
 page.
 
 Configuring Authentication
@@ -178,15 +154,14 @@ Configuring Authentication
 We describe in the the following sections different methods for setting
 up authentication.
 
-See also [\<span class=\"icon\"\>​\</span\>Authentication, Authorization
-and Access Control](http://httpd.apache.org/docs/2.2/howto/auth.html) in
-the Apache guide.
+See also [​Authentication, Authorization and Access
+Control](http://httpd.apache.org/docs/2.2/howto/auth.html) in the Apache
+guide.
 
 ### Using Basic Authentication
 
 The simplest way to enable authentication with Apache is to create a
-password file. Use the \<tt\>htpasswd\</tt\> program to create the
-password file:
+password file. Use the htpasswd program to create the password file:
 
     $ htpasswd -c /somewhere/trac.htpasswd admin
     New password: <type password>
@@ -200,7 +175,7 @@ After the first user, you dont need the \"-c\" option anymore:
     Re-type new password: <type password again>
     Adding password for user john
 
-> *See the man page for \<tt\>htpasswd\</tt\> for full documentation.*
+> *See the man page for htpasswd for full documentation.*
 
 After you\'ve created the users, you can set their permissions using
 [TracPermissions](TracPermissions) .
@@ -227,8 +202,8 @@ for all of them:
 
 Note that neither a file nor a directory named \'login\' needs to
 exist.\
-See also the [\<span
-class=\"icon\"\>​\</span\>mod\_auth\_basic](http://httpd.apache.org/docs/2.2/mod/mod_auth_basic.html)
+See also the
+[​mod\_auth\_basic](http://httpd.apache.org/docs/2.2/mod/mod_auth_basic.html)
 documentation.
 
 ### Using Digest Authentication
@@ -236,9 +211,8 @@ documentation.
 For better security, it is recommended that you either enable SSL or at
 least use the "digest" authentication scheme instead of "Basic".
 
-You\'ll have to create your \<tt\>.htpasswd\</tt\> file with the
-\<tt\>htdigest\</tt\> command instead of \<tt\>htpasswd\</tt\>, as
-follows:
+You\'ll have to create your .htpasswd file with the htdigest command
+instead of htpasswd, as follows:
 
     # htdigest -c /somewhere/trac.htpasswd trac admin
 
@@ -254,22 +228,22 @@ reused in the Apache configuration in the AuthName directive:
         Require valid-user
     </Location>
 
-For multiple environments, you can use the same
-\<tt\>LocationMatch\</tt\> as described with the previous method.
+For multiple environments, you can use the same LocationMatch as
+described with the previous method.
 
 Don\'t forget to activate the mod\_auth\_digest. For example, on a
 Debian 4.0r1 (etch) system:
 
         LoadModule auth_digest_module /usr/lib/apache2/modules/mod_auth_digest.so
 
-See also the [\<span
-class=\"icon\"\>​\</span\>mod\_auth\_digest](http://httpd.apache.org/docs/2.2/mod/mod_auth_digest.html)
+See also the
+[​mod\_auth\_digest](http://httpd.apache.org/docs/2.2/mod/mod_auth_digest.html)
 documentation.
 
 ### Using LDAP Authentication
 
-Configuration for [\<span
-class=\"icon\"\>​\</span\>mod\_ldap](http://httpd.apache.org/docs/2.2/mod/mod_ldap.html)
+Configuration for
+[​mod\_ldap](http://httpd.apache.org/docs/2.2/mod/mod_ldap.html)
 authentication in Apache is a bit tricky (httpd 2.2.x and OpenLDAP:
 slapd 2.3.19)
 
@@ -342,27 +316,23 @@ group, instead of just having a valid login:
 
 See also:
 
--   [\<span
-    class=\"icon\"\>​\</span\>mod\_authnz\_ldap](http://httpd.apache.org/docs/2.2/mod/mod_authnz_ldap.html)
+-   [​mod\_authnz\_ldap](http://httpd.apache.org/docs/2.2/mod/mod_authnz_ldap.html)
     , documentation for mod\_authnz\_ldap
 
 <!-- -->
 
--   [\<span
-    class=\"icon\"\>​\</span\>mod\_ldap](http://httpd.apache.org/docs/2.2/mod/mod_ldap.html)
-    , documentation for mod\_ldap, which provides connection pooling and
-    a shared cache.
--   [\<span
-    class=\"icon\"\>​\</span\>TracHacks:LdapPlugin](http://trac-hacks.org/wiki/LdapPlugin)
-    for storing [TracPermissions](TracPermissions) in LDAP.
+-   [​mod\_ldap](http://httpd.apache.org/docs/2.2/mod/mod_ldap.html) ,
+    documentation for mod\_ldap, which provides connection pooling and a
+    shared cache.
+-   [​TracHacks:LdapPlugin](http://trac-hacks.org/wiki/LdapPlugin) for
+    storing [TracPermissions](TracPermissions) in LDAP.
 
 ### Using SSPI Authentication
 
 If you are using Apache on Windows, you can use mod\_auth\_sspi to
-provide single-sign-on. Download the module from the SourceForge [\<span
-class=\"icon\"\>​\</span\>mod-auth-sspi
-project](http://sourceforge.net/projects/mod-auth-sspi/) and then add
-the following to your VirtualHost:
+provide single-sign-on. Download the module from the SourceForge
+[​mod-auth-sspi project](http://sourceforge.net/projects/mod-auth-sspi/)
+and then add the following to your VirtualHost:
 
         <Location /trac/login>
             AuthType SSPI
@@ -376,29 +346,28 @@ the following to your VirtualHost:
             Require valid-user
         </Location>
 
-Using the above, usernames in Trac will be of the form
-\<tt\>DOMAIN\\username\</tt\>, so you may have to re-add permissions and
-such. If you do not want the domain to be part of the username, set
-\<tt\>SSPIOmitDomain On\</tt\> instead.
+Using the above, usernames in Trac will be of the form DOMAIN\\username,
+so you may have to re-add permissions and such. If you do not want the
+domain to be part of the username, set SSPIOmitDomain On instead.
 
-Some common problems with SSPI authentication: [\<span
-class=\"icon\"\>​\</span\>\#1055](http://trac.edgewall.org/intertrac/%231055 "#1055 in Trac project trac")
-, [\<span
-class=\"icon\"\>​\</span\>\#1168](http://trac.edgewall.org/intertrac/%231168 "#1168 in Trac project trac")
-and [\<span
-class=\"icon\"\>​\</span\>\#3338](http://trac.edgewall.org/intertrac/%233338 "#3338 in Trac project trac")
+Some common problems with SSPI authentication:
+[​\#1055](http://trac.edgewall.org/intertrac/%231055 "#1055 in Trac project trac")
+,
+[​\#1168](http://trac.edgewall.org/intertrac/%231168 "#1168 in Trac project trac")
+and
+[​\#3338](http://trac.edgewall.org/intertrac/%233338 "#3338 in Trac project trac")
 .
 
-See also [\<span
-class=\"icon\"\>​\</span\>TracOnWindows/Advanced](http://trac.edgewall.org/intertrac/TracOnWindows/Advanced "TracOnWindows/Advanced in Trac project trac")
+See also
+[​TracOnWindows/Advanced](http://trac.edgewall.org/intertrac/TracOnWindows/Advanced "TracOnWindows/Advanced in Trac project trac")
 .
 
 ### Using Apache authentication with the Account Manager plugin\'s Login form
 
 To begin with, see the basic instructions for using the Account Manager
-plugin\'s [\<span class=\"icon\"\>​\</span\>Login
+plugin\'s [​Login
 module](http://trac-hacks.org/wiki/AccountManagerPlugin/Modules#LoginModule)
-and its [\<span class=\"icon\"\>​\</span\>HttpAuthStore authentication
+and its [​HttpAuthStore authentication
 module](http://trac-hacks.org/wiki/AccountManagerPlugin/AuthStores#HttpAuthStore)
 .
 
@@ -437,11 +406,9 @@ authentication.
 
 If you want your Trac to be served from e.g.
 http://trac.my-proj.my-site.org, then from the folder e.g.
-\<tt\>/home/trac-for-my-proj\</tt\>, if you used the command
-\<tt\>trac-admin the-env initenv\</tt\> to create a folder
-\<tt\>the-env\</tt\>, and you used \<tt\>trac-admin the-env deploy
-the-deploy\</tt\> to create a folder \<tt\>the-deploy\</tt\>, then
-first:
+/home/trac-for-my-proj, if you used the command trac-admin the-env
+initenv to create a folder the-env, and you used trac-admin the-env
+deploy the-deploy to create a folder the-deploy, then first:
 
 Create the htpasswd file:
 
@@ -453,8 +420,8 @@ Create the htpasswd file:
 (keep the file above your document root for security reasons)
 
 Create this file e.g. (ubuntu)
-\<tt\>/etc/apache2/sites-enabled/trac.my-proj.my-site.org.conf\</tt\>
-with the following contents:
+/etc/apache2/sites-enabled/trac.my-proj.my-site.org.conf with the
+following contents:
 
     <Directory /home/trac-for-my-proj/the-deploy/cgi-bin/trac.wsgi>
       WSGIApplicationGroup %{GLOBAL}
@@ -475,38 +442,34 @@ with the following contents:
     </VirtualHost>
 
 Note: for subdomains to work you would probably also need to alter
-\<tt\>/etc/hosts\</tt\> and add A-Records to your host\'s DNS.
+/etc/hosts and add A-Records to your host\'s DNS.
 
 Troubleshooting
 ---------------
 
 ### Use a recent version
 
-Please use either version 1.6, 2.4 or later of \<tt\>mod\_wsgi\</tt\>.
-Versions prior to 2.4 in the 2.X branch have problems with some Apache
-configurations that use WSGI file wrapper extension. This extension is
-used in Trac to serve up attachments and static media files such as
-style sheets. If you are affected by this problem attachments will
-appear to be empty and formatting of HTML pages will appear not to work
-due to style sheet files not loading properly. Another frequent symptom
-is that binary attachment downloads are truncated. See mod\_wsgi tickets
-[\<span
-class=\"icon\"\>​\</span\>\#100](http://code.google.com/p/modwsgi/issues/detail?id=100)
-and [\<span
-class=\"icon\"\>​\</span\>\#132](http://code.google.com/p/modwsgi/issues/detail?id=132)
-.
+Please use either version 1.6, 2.4 or later of mod\_wsgi. Versions prior
+to 2.4 in the 2.X branch have problems with some Apache configurations
+that use WSGI file wrapper extension. This extension is used in Trac to
+serve up attachments and static media files such as style sheets. If you
+are affected by this problem attachments will appear to be empty and
+formatting of HTML pages will appear not to work due to style sheet
+files not loading properly. Another frequent symptom is that binary
+attachment downloads are truncated. See mod\_wsgi tickets
+[​\#100](http://code.google.com/p/modwsgi/issues/detail?id=100) and
+[​\#132](http://code.google.com/p/modwsgi/issues/detail?id=132) .
 
 *Note: using mod\_wsgi 2.5 and Python 2.6.1 gave an Internal Server
 Error on my system (Apache 2.2.11 and Trac 0.11.2.1). Upgrading to
-Python 2.6.2 (as suggested [\<span
-class=\"icon\"\>​\</span\>here](http://www.mail-archive.com/modwsgi@googlegroups.com/msg01917.html)
+Python 2.6.2 (as suggested
+[​here](http://www.mail-archive.com/modwsgi@googlegroups.com/msg01917.html)
 ) solved this for me\
 --- Graham Shanks*
 
-If you plan to use \<tt\>mod\_wsgi\</tt\> in embedded mode on Windows or
-with the MPM worker on Linux, then you\'ll even need version 0.3.4 or
-greater (see [\<span
-class=\"icon\"\>​\</span\>\#10675](http://trac.edgewall.org/intertrac/%2310675 "#10675 in Trac project trac")
+If you plan to use mod\_wsgi in embedded mode on Windows or with the MPM
+worker on Linux, then you\'ll even need version 0.3.4 or greater (see
+[​\#10675](http://trac.edgewall.org/intertrac/%2310675 "#10675 in Trac project trac")
 for details).
 
 ### Getting Trac to work nicely with SSPI and \'Require Group\'
@@ -519,20 +482,16 @@ usernames in trac are probably looking like \'DOMAIN\\user\' rather than
 
 This WSGI script \'fixes\' things, hope it helps:
 
-\<div class=\"code\"\>
+    import os
+    import trac.web.main
 
-    <span class="kn">import</span> <span class="nn">os</span>
-    <span class="kn">import</span> <span class="nn">trac.web.main</span>
+    os.environ['TRAC_ENV'] = '/usr/local/trac/mysite'
+    os.environ['PYTHON_EGG_CACHE'] = '/usr/local/trac/mysite/eggs'
 
-    os<span class="o">.</span>environ<span class="p">[</span><span class="s">'TRAC_ENV'</span><span class="p">]</span> <span class="o">=</span> <span class="s">'/usr/local/trac/mysite'</span>
-    os<span class="o">.</span>environ<span class="p">[</span><span class="s">'PYTHON_EGG_CACHE'</span><span class="p">]</span> <span class="o">=</span> <span class="s">'/usr/local/trac/mysite/eggs'</span>
-
-    <span class="k">def</span> <span class="nf">application</span><span class="p">(</span>environ<span class="p">,</span> start_response<span class="p">):</span>
-        <span class="k">if</span> <span class="s">"</span><span class="se">\\</span><span class="s">"</span> <span class="ow">in</span> environ<span class="p">[</span><span class="s">'REMOTE_USER'</span><span class="p">]:</span>
-            environ<span class="p">[</span><span class="s">'REMOTE_USER'</span><span class="p">]</span> <span class="o">=</span> environ<span class="p">[</span><span class="s">'REMOTE_USER'</span><span class="p">]</span><span class="o">.</span>split<span class="p">(</span><span class="s">"</span><span class="se">\\</span><span class="s">"</span><span class="p">,</span> <span class="mi">1</span><span class="p">)[</span><span class="mi">1</span><span class="p">]</span>
-        <span class="k">return</span> trac<span class="o">.</span>web<span class="o">.</span>main<span class="o">.</span>dispatch_request<span class="p">(</span>environ<span class="p">,</span> start_response<span class="p">)</span>
-
-\</div\>
+    def application(environ, start_response):
+        if "\\" in environ['REMOTE_USER']:
+            environ['REMOTE_USER'] = environ['REMOTE_USER'].split("\\", 1)[1]
+        return trac.web.main.dispatch_request(environ, start_response)
 
 ### Trac with PostgreSQL
 
@@ -541,12 +500,11 @@ PostgreSQL (or MySQL?) as a database back-end, the server *may* create a
 lot of open database connections and thus PostgreSQL processes.
 
 A somewhat brutal workaround is to disabled connection pooling in Trac.
-This is done by setting \<tt\>poolable = False\</tt\> in
-\<tt\>trac.db.postgres\_backend\</tt\> on the
-\<tt\>PostgreSQLConnection\</tt\> class.
+This is done by setting poolable = False in trac.db.postgres\_backend on
+the PostgreSQLConnection class.
 
 But it\'s not necessary to edit the source of Trac, the following lines
-in \<tt\>trac.wsgi\</tt\> will also work:
+in trac.wsgi will also work:
 
     import trac.db.postgres_backend
     trac.db.postgres_backend.PostgreSQLConnection.poolable = False
@@ -560,7 +518,7 @@ Now Trac drops the connection after serving a page and the connection
 count on the database will be kept minimal.
 
 *This is not a recommended approach though. See also the notes at the
-bottom of the [\<span class=\"icon\"\>​\</span\>mod\_wsgi\'s
+bottom of the [​mod\_wsgi\'s
 IntegrationWithTrac](http://code.google.com/p/modwsgi/wiki/IntegrationWithTrac)
 wiki page.*
 
@@ -569,17 +527,14 @@ wiki page.*
 For more troubleshooting tips, see also the [mod\_python
 troubleshooting](TracModPython#Troubleshooting) section, as most
 Apache-related issues are quite similar, plus discussion of potential
-[\<span class=\"icon\"\>​\</span\>application
+[​application
 issues](http://code.google.com/p/modwsgi/wiki/ApplicationIssues) when
-using mod\_wsgi. The wsgi page also has a [\<span
-class=\"icon\"\>​\</span\>Integration With
+using mod\_wsgi. The wsgi page also has a [​Integration With
 Trac](http://code.google.com/p/modwsgi/wiki/IntegrationWithTrac)
 document.
 
 ------------------------------------------------------------------------
 
 See also: [TracGuide](TracGuide) , [TracInstall](TracInstall) ,
-[FastCGI](TracFastCgi) , [ModPython](TracModPython) , [\<span
-class=\"icon\"\>​\</span\>TracNginxRecipe](http://trac.edgewall.org/intertrac/TracNginxRecipe "TracNginxRecipe in Trac project trac")
-
-\</body\>\</html\>
+[FastCGI](TracFastCgi) , [ModPython](TracModPython) ,
+[​TracNginxRecipe](http://trac.edgewall.org/intertrac/TracNginxRecipe "TracNginxRecipe in Trac project trac")

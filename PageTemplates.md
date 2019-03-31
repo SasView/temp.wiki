@@ -1,11 +1,7 @@
-\<html\>\<body\>
-
 Wiki Page Templates
 ===================
 
-> *(since [\<span
-> class=\"icon\"\>​\</span\>0.11](http://trac.edgewall.org/milestone/0.11)
-> )*
+> *(since [​0.11](http://trac.edgewall.org/milestone/0.11) )*
 
 The default content for a new wiki page can be chosen from a list of
 page templates.
@@ -32,12 +28,6 @@ button. The default selection will be *blank page* , or *DefaultPage* if
 
 Available templates:
 
-\<div class=\"titleindex\"\>
-
-\</div\>
-
 ------------------------------------------------------------------------
 
 See also: [TracWiki](TracWiki)
-
-\</body\>\</html\>

@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 SasView Trac Site
 =================
 
@@ -10,18 +8,18 @@ Windows build machine:
 
 <!-- -->
 
--   wxPython 3.0.2 (win32 unicode) [\<span
-    class=\"icon\"\>​\</span\>https://sourceforge.net/projects/wxpython/files](https://sourceforge.net/projects/wxpython/files)
+-   wxPython 3.0.2 (win32 unicode)
+    [​https://sourceforge.net/projects/wxpython/files](https://sourceforge.net/projects/wxpython/files)
 
 <!-- -->
 
--   matplotlib 1.1.0 [\<span
-    class=\"icon\"\>​\</span\>https://sourceforge.net/projects/matplotlib/files](https://sourceforge.net/projects/matplotlib/files)
+-   matplotlib 1.1.0
+    [​https://sourceforge.net/projects/matplotlib/files](https://sourceforge.net/projects/matplotlib/files)
 
 <!-- -->
 
--   SciPy 0.10.1 [\<span
-    class=\"icon\"\>​\</span\>https://sourceforge.net/projects/scipy/files/](https://sourceforge.net/projects/scipy/files/)
+-   SciPy 0.10.1
+    [​https://sourceforge.net/projects/scipy/files/](https://sourceforge.net/projects/scipy/files/)
 
 <!-- -->
 
@@ -82,8 +80,7 @@ Windows build machine:
 
 The following site has all the dependencies nicely packaged:
 
-[\<span
-class=\"icon\"\>​\</span\>http://www.lfd.uci.edu/\~gohlke/pythonlibs/](http://www.lfd.uci.edu/~gohlke/pythonlibs/)
+[​http://www.lfd.uci.edu/\~gohlke/pythonlibs/](http://www.lfd.uci.edu/~gohlke/pythonlibs/)
 
 Windows Extra software required for developers.
 
@@ -100,5 +97,3 @@ Windows Extra software required for developers.
 <!-- -->
 
 -   MinGW (w/ gcc-4.6.1) or TinyCC
-
-\</body\>\</html\>

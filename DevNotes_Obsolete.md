@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 Historical Archive of Obsolete Wiki Pages
 =========================================
 
@@ -36,5 +34,3 @@ store rather than destroy such historical information
 -   [2012 Report from ILL summer student Kieran Campbell on
     Transitioning Models from Python to C++ and a unified
     library](DevNotes_Obsolete_Transitioning) **OBSOLETE**
-
-\</body\>\</html\>

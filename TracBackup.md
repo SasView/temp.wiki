@@ -1,9 +1,7 @@
-\<html\>\<body\>
-
 Trac Backup
 ===========
 
-\<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
+Table of Contents
 
 -   [Index](TracGuide)
 -   [Installation](TracInstall)
@@ -30,18 +28,14 @@ Trac Backup
 -   [RSS Support](TracRss)
 -   [Notification](TracNotification)
 
-\</div\>
-
 Since Trac uses a database backend, some extra care is required to
 safely create a backup of a [project environment](TracEnvironment) .
 Luckily, [trac-admin](TracAdmin) has a command to make backups easier:
-\<tt\>hotcopy\</tt\>.
+hotcopy.
 
-> *Note: Trac uses the \<tt\>hotcopy\</tt\> nomenclature to match that
-> of [\<span
-> class=\"icon\"\>​\</span\>Subversion](http://subversion.tigris.org/) ,
-> to make it easier to remember when managing both Trac and Subversion
-> servers.*
+> *Note: Trac uses the hotcopy nomenclature to match that of
+> [​Subversion](http://subversion.tigris.org/) , to make it easier to
+> remember when managing both Trac and Subversion servers.*
 
 Creating a Backup
 -----------------
@@ -54,13 +48,12 @@ run:
 [trac-admin](TracAdmin) will lock the database while copying.
 
 The resulting backup directory is safe to handle using standard
-file-based backup tools like \<tt\>tar\</tt\> or
-\<tt\>dump\</tt\>/\<tt\>restore\</tt\>.
+file-based backup tools like tar or dump/restore.
 
 Please, note, that hotcopy command does not overwrite target directory
-and when such exists, hotcopy ends with error: \<tt\>Command failed:
-\[Errno 17\] File exists:\</tt\> This is discussed in [\<span
-class=\"icon\"\>​\</span\>\#3198](http://trac.edgewall.org/intertrac/ticket%3A3198 "ticket:3198 in Trac project trac")
+and when such exists, hotcopy ends with error: Command failed: \[Errno
+17\] File exists: This is discussed in
+[​\#3198](http://trac.edgewall.org/intertrac/ticket%3A3198 "ticket:3198 in Trac project trac")
 .
 
 ### Restoring a Backup
@@ -76,7 +69,5 @@ environment](TracEnvironment) directory and restart the service.
 ------------------------------------------------------------------------
 
 See also: [TracAdmin](TracAdmin) , [TracEnvironment](TracEnvironment) ,
-[TracGuide](TracGuide) , [\<span
-class=\"icon\"\>​\</span\>TracMigrate](http://trac.edgewall.org/intertrac/TracMigrate "TracMigrate in Trac project trac")
-
-\</body\>\</html\>
+[TracGuide](TracGuide) ,
+[​TracMigrate](http://trac.edgewall.org/intertrac/TracMigrate "TracMigrate in Trac project trac")

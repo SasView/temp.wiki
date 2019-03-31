@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 KEMM 37 Lab 1 : Analysis of Small Angle Scattering Data using SasView
 =====================================================================
 
@@ -16,5 +14,3 @@ KEMM 37 Lab 1 : Analysis of Small Angle Scattering Data using SasView
 <!-- -->
 
 -   [Report](KEMM37_Report)
-
-\</body\>\</html\>

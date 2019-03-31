@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 Build Instructions for Windows
 ==============================
 
@@ -15,17 +13,16 @@ following options use MinGW32 to provide the GNU C compiler (gcc).
 
 <!-- -->
 
--   Setup instructions using Anaconda/MinGW32 and the new [\<span
-    class=\"icon\"\>​\</span\>github](https://github.com/SasView/sasview)
-    repository can be found at [AnacondaSetup?](AnacondaSetup)
+-   Setup instructions using Anaconda/MinGW32 and the new
+    [​github](https://github.com/SasView/sasview) repository can be
+    found at [AnacondaSetup?](AnacondaSetup)
 
 64-bit
 ------
 
 We have experienced problems generating a 64-bit build environment using
-MinGW. The following option uses the [\<span
-class=\"icon\"\>​\</span\>TinyCC](http://bellard.org/tcc/) C compiler
-instead.
+MinGW. The following option uses the [​TinyCC](http://bellard.org/tcc/)
+C compiler instead.
 
 -   Setup instructions using Anaconda/TinyCC can be found at
     [Win64Build](Win64Build)
@@ -37,8 +34,6 @@ Other Guides
 
 <!-- -->
 
--   [\<span class=\"icon\"\>​\</span\>How to add C models to the SasView
-    source code](http://danse.chem.utk.edu/lecture_html/model_les1.html)
-    (NB: Applies to SasView versions \<4.x)
-
-\</body\>\</html\>
+-   [​How to add C models to the SasView source
+    code](http://danse.chem.utk.edu/lecture_html/model_les1.html) (NB:
+    Applies to SasView versions \<4.x)

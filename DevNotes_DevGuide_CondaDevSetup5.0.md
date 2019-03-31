@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 Easy Developer Setup for SasView 5.0 Using Anaconda
 ===================================================
 
@@ -10,8 +8,8 @@ especially \"Step 6\".
 Step 1 - Install Anaconda
 -------------------------
 
-Download the latest **64-Bit** Python **3.6** Installer from [\<span
-class=\"icon\"\>​\</span\>https://repo.continuum.io/archive/](https://repo.continuum.io/archive/)
+Download the latest **64-Bit** Python **3.6** Installer from
+[​https://repo.continuum.io/archive/](https://repo.continuum.io/archive/)
 (e.g. Anaconda3-5.2.0-Windows-x86\_64.exe) and run it.
 
 -   The recommended destination folder is as good as any. If you deviate
@@ -47,8 +45,7 @@ Step 1.2 - Install Microsoft Visual C++ 14 Build Tools
 
 Some Python packages installed later require the Microsoft Visual C++ 14
 build tools. If not already installed, e.g. by the complete Visual
-Studio, use [\<span class=\"icon\"\>​\</span\>this link to download the
-Visual C++ 2015 Build
+Studio, use [​this link to download the Visual C++ 2015 Build
 Tools](http://go.microsoft.com/fwlink/?LinkId=691126&fixForIE=.exe.)
 directly. That will install Visual C++ 14 without installing Visual
 Studio. It requires Administrator permissions.
@@ -113,16 +110,15 @@ to be run from top-level not within a conda virtual environment)
 ### Other dependencies
 
 Note that in order to build the documentation, you will require a
-version of GNU Make (the \<tt\>make\</tt\> command). On Linux, you can
-obtain this with your package manager. On Windows 7, activate your new
-conda environment and run the following:
+version of GNU Make (the make command). On Linux, you can obtain this
+with your package manager. On Windows 7, activate your new conda
+environment and run the following:
 
     conda install -c conda-forge make
 
-On Windows 10, you may find that the \<tt\>make\</tt\> command does not
-work with the above method. You can find a Windows-compatible build of
-GNU Make here: [\<span
-class=\"icon\"\>​\</span\>http://gnuwin32.sourceforge.net/packages/make.htm](http://gnuwin32.sourceforge.net/packages/make.htm)
+On Windows 10, you may find that the make command does not work with the
+above method. You can find a Windows-compatible build of GNU Make here:
+[​http://gnuwin32.sourceforge.net/packages/make.htm](http://gnuwin32.sourceforge.net/packages/make.htm)
 Ensure that you add the install directory to your PATH.
 
 See further notes at \"Step 6\" of the SasView 4 developer notes.
@@ -157,8 +153,8 @@ You should be ready to run sasview. Go to sasview directory and run
 
     python setup.py docs 
 
-\<span class=\"wikianchor\" id=\"anchor1\"\>Step 7 - Install Git (Optional)\</span\>
-------------------------------------------------------------------------------------
+Step 7 - Install Git (Optional)
+-------------------------------
 
 Install Git for your platform by following instructions:
 
@@ -176,6 +172,4 @@ Set up your credentials:
 
 If you work behind proxy remmber to configure
 
-    e.g. git config --global http.proxy 192.168.1.1:XXXX 
-
-\</body\>\</html\>
+    e.g. git config --global http.proxy 192.168.1.1:XXXX

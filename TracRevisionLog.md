@@ -1,9 +1,7 @@
-\<html\>\<body\>
-
 Viewing Revision Logs
 =====================
 
-\<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
+Table of Contents
 
 -   [Index](TracGuide)
 -   [Installation](TracInstall)
@@ -29,8 +27,6 @@ Viewing Revision Logs
 -   [Reports](TracReports)
 -   [RSS Support](TracRss)
 -   [Notification](TracNotification)
-
-\</div\>
 
 When you browse the repository, it\'s always possible to query the
 *Revision Log* view corresponding to the path you\'re currently seeing.
@@ -87,13 +83,10 @@ For each revision log entry, there are 7 columns:
     [changesets](TracChangeset#ChangesetHeader) ) indicating kind of
     change. Clicking on this column refreshes the revision log so that
     it restarts with this change.
-3.  The **Revision** number, displayed as \<tt\>\@xyz\</tt\>. This is a
-    link to the [TracBrowser](TracBrowser) , using the displayed
-    revision as the base line. Next to it, you can see a little
-    \"wheel\" icon [\<img
-    src=\"http://trac.sasview.org/chrome/site/../common/changeset.png\"
-    alt=\"changeset.png\" title=\"changeset.png\"
-    /\>](http://trac.sasview.org/chrome/site/../common/changeset.png) ,
+3.  The **Revision** number, displayed as \@xyz. This is a link to the
+    [TracBrowser](TracBrowser) , using the displayed revision as the
+    base line. Next to it, you can see a little \"wheel\" icon
+    [](http://trac.sasview.org/chrome/site/../common/changeset.png) ,
     which is clickable and leads to the [TracChangeset](TracChangeset)
     view for that revision.
 4.  The **Date** at which the change was made. The date is displayed as
@@ -142,5 +135,3 @@ page. For more information on RSS support in Trac, see
 
 See also: [TracBrowser](TracBrowser) , [TracChangeset](TracChangeset) ,
 [TracGuide](TracGuide)
-
-\</body\>\</html\>

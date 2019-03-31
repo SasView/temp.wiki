@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 Using Search
 ============
 
@@ -29,7 +27,7 @@ For example:
 -   \[42\] --- Opens change set 42
 -   \#42 --- Opens ticket number 42
 -   {1} --- Opens report 1
--   /trunk --- Opens the browser for the \<tt\>trunk\</tt\> directory
+-   /trunk --- Opens the browser for the trunk directory
 
 Advanced
 --------
@@ -38,20 +36,18 @@ Advanced
 
 To disable the quickjump feature for a search keyword - for example when
 searching for occurences of the literal word TracGuide - begin the query
-with an exclamation mark (\<tt\>!\</tt\>).
+with an exclamation mark (!).
 
 ### Search Links
 
 From the Wiki, it is possible to link to a specific search, using
-\<tt\>search:\</tt\> links:
+search: links:
 
--   \<tt\>search:?q=crash\</tt\> will search for the string \"crash\"
--   \<tt\>search:?q=trac+link&wiki=on\</tt\> will search for \"trac\"
-    and \"link\" in wiki pages only
+-   search:?q=crash will search for the string \"crash\"
+-   search:?q=trac+link&wiki=on will search for \"trac\" and \"link\" in
+    wiki pages only
 
 ------------------------------------------------------------------------
 
 See also: [TracGuide](TracGuide) , [TracLinks](TracLinks) ,
 [TracQuery](TracQuery)
-
-\</body\>\</html\>

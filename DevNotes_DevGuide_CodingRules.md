@@ -1,11 +1,9 @@
-\<html\>\<body\>
-
 SasView Coding Rules and Practices
 ==================================
 
 The coding rules are based on few already existing rules of SasView and
-other programs available from SINE2020 project (primarily Mantid [\<span
-class=\"icon\"\>​\</span\>http://www.mantidproject.org/Coding\_Standards](http://www.mantidproject.org/Coding_Standards)
+other programs available from SINE2020 project (primarily Mantid
+[​http://www.mantidproject.org/Coding\_Standards](http://www.mantidproject.org/Coding_Standards)
 ). The idea is to implement the coding rules at ESS and then potentially
 suggest the guideline for future developers within SasView community.
 
@@ -30,23 +28,19 @@ to be written)
 -   [GUI guidelines (to be included in the
     future)](DevNotes_DevGuide_CodingRules#point13)
 
-\<span class=\"wikianchor\" id=\"point1\"\>\</span\>
-
 Golden Rule:
 ------------
 
 > **The committed code should NEVER break the build.** **If you do break
 > the build - the no. 1 priority is to fix it IMMEDIATELY.**
 
-\<span class=\"wikianchor\" id=\"point2\"\>\</span\>
-
 Coding Standards
 ----------------
 
-\<span class=\"wikianchor\" id=\"point3\"\>\</span\> Docstring
+Docstring
 
-> When in doubt, the best is to follow PEP 257 ( [\<span
-> class=\"icon\"\>​\</span\>https://www.python.org/dev/peps/pep-0257/](https://www.python.org/dev/peps/pep-0257/)
+> When in doubt, the best is to follow PEP 257 (
+> [​https://www.python.org/dev/peps/pep-0257/](https://www.python.org/dev/peps/pep-0257/)
 > ). A few rules that are particularly recommended to follow are
 > mentioned below:
 
@@ -66,8 +60,8 @@ Coding Standards
     by the module, with a one-line summary of each. (These summaries
     generally give less detail than the summary line in the object\'s
     docstring.) The docstring for a package (i.e., the docstring of the
-    package\'s \<tt\> \_\_init\_\_.py \</tt\> module) should also list
-    the modules and subpackages exported by the package.
+    package\'s \_\_init\_\_.py module) should also list the modules and
+    subpackages exported by the package.
 -   The docstring for a function or method should summarize its behavior
     and document its arguments, return value(s), side effects,
     exceptions raised, and restrictions on when it can be called (all if
@@ -77,9 +71,9 @@ Coding Standards
     public methods and instance variables. If the class is intended to
     be subclassed, and has an additional interface for subclasses, this
     interface should be listed separately (in the docstring). The class
-    constructor should be documented in the docstring for its \<tt\>
-    \_\_init\_\_ \</tt\> method. Individual methods should be documented
-    by their own docstring.
+    constructor should be documented in the docstring for its
+    \_\_init\_\_ method. Individual methods should be documented by
+    their own docstring.
 -   Docstrings are processed by sphinx, and should use ReStructuredText
     formatting conventions.
 
@@ -101,35 +95,29 @@ Coding Standards
     appropriately named, and that the relationship between equation
     variables and model parameters are obvious.
 
-\<span class=\"wikianchor\" id=\"point4\"\>\</span\> Naming
+Naming
 
 -   Use CamelCase for class names
 -   Use box\_car with underscores separating words for variable and
     method names.
 -   Use box\_car with underscores for namespaces & directories
--   Use \<tt\> \_box\_car \</tt\> with a leading underscore for
-    non-public methods and \_CamelCase with a leading underscore for
-    non-public classes.
--   Never use \<tt\> \_\_box\_car\_\_ \</tt\> with leading and trailing
-    double underscores
+-   Use \_box\_car with a leading underscore for non-public methods and
+    \_CamelCase with a leading underscore for non-public classes.
+-   Never use \_\_box\_car\_\_ with leading and trailing double
+    underscores
 -   Avoid one-letter variable names (unless is acceptable one letter
     variable name or it is justified by the math in the paper)
--   Don\'t make long variable names just to keep lint happy: \<div
-    style=\"font-size: 80%\" class=\"wikipage\"\>\<div class=\"code\"\>
+-   Don\'t make long variable names just to keep lint happy:
 
-        <span class="p">[(</span>value<span class="p">,</span> key<span class="p">)</span> <span class="k">for</span> key<span class="p">,</span> value <span class="ow">in</span> translation_dictionary<span class="o">.</span>items<span class="p">()]</span>
+        [(value, key) for key, value in translation_dictionary.items()]
 
-    \</div\>\</div\>is no better than: \<div style=\"font-size: 80%\"
-    class=\"wikipage\"\>\<div class=\"code\"\>
+    is no better than:
 
-        <span class="p">[(</span>v<span class="p">,</span> k<span class="p">)</span> <span class="k">for</span> k<span class="p">,</span> v <span class="ow">in</span> translation_dictionary<span class="o">.</span>items<span class="p">()]</span>
+        [(v, k) for k, v in translation_dictionary.items()]
 
-    \</div\>\</div\>but the following is: \<div style=\"font-size: 80%\"
-    class=\"wikipage\"\>\<div class=\"code\"\>
+    but the following is:
 
-        <span class="p">[(</span>latin<span class="p">,</span> english<span class="p">)</span> <span class="k">for</span> english<span class="p">,</span> latin <span class="ow">in</span> translation_dictionary<span class="o">.</span>keys<span class="p">()]</span>
-
-    \</div\>\</div\>
+        [(latin, english) for english, latin in translation_dictionary.keys()]
 
 -   Models: for adding a new model no capitalization and thus no
     CamelCase in model names. If necessary use underscore to separate
@@ -139,28 +127,21 @@ Coding Standards
 -   Models: When defining parameters use radius\_core, sld\_core names
     not core\_radius and core\_sld
 
-\<span class=\"wikianchor\" id=\"point5\"\>\</span\> Imports
+Imports
 
--   Import only one module per line: \<div style=\"font-size: 80%\"
-    class=\"wikipage\"\>\<div class=\"code\"\>
+-   Import only one module per line:
 
-        <span class="kn">import</span> <span class="nn">sascalc</span>
-        <span class="kn">import</span> <span class="nn">sasmodels</span>
+        import sascalc
+        import sasmodels
 
-    \</div\>\</div\>not \<div style=\"font-size: 80%\"
-    class=\"wikipage\"\>\<div class=\"code\"\>
+    not
 
-        <span class="kn">import</span> <span class="nn">sasmodels</span><span class="o">,</span> <span class="nn">sascalc</span>
-
-    \</div\>\</div\>
+        import sasmodels, sascalc
 
 -   It is OK to import multiple classes and/or methods from the same
-    module on the same line: \<div style=\"font-size: 80%\"
-    class=\"wikipage\"\>\<div class=\"code\"\>
+    module on the same line:
 
-        <span class="kn">from</span> <span class="nn">sasmodels</span> <span class="kn">import</span> barbell<span class="p">,</span> cylinder
-
-    \</div\>\</div\>
+        from sasmodels import barbell, cylinder
 
 -   Avoid importing \* from any module. This is a typically a waste of
     time and memory. This leads to bugs as well when for example you
@@ -168,9 +149,8 @@ Coding Standards
     same file and then decide to reorder them. It also makes for harder
     to understand code since you don\'t know where the symbols are
     coming from.
--   \<tt\> from module import \*\</tt\> is acceptable in \<tt\>
-    \_\_init\_\_.py \</tt\> if \<tt\> module.\_\_all\_\_ \</tt\> defines
-    the set of names being exported.
+-   from module import \* is acceptable in \_\_init\_\_.py if
+    module.\_\_all\_\_ defines the set of names being exported.
 
 <!-- -->
 
@@ -180,7 +160,7 @@ Coding Standards
     3.  local application/library specific imports
 -   Put a blank line between each group of imports.
 
-\<span class=\"wikianchor\" id=\"point6\"\>\</span\> Exception Handling
+Exception Handling
 
 -   Use if and try/except block to test for errors that could happen in
     normal program operation
@@ -192,10 +172,10 @@ Coding Standards
 -   Never use a blank except: statement since it interferes with
     KeyboardInterrupt. At a minimum, use except Exception:.
 
-\<span class=\"wikianchor\" id=\"point7\"\>\</span\> Coding Style
+Coding Style
 
-When in doubt - follow PEP 8 ( [\<span
-class=\"icon\"\>​\</span\>https://www.python.org/dev/peps/pep-0008/](https://www.python.org/dev/peps/pep-0008/)
+When in doubt - follow PEP 8 (
+[​https://www.python.org/dev/peps/pep-0008/](https://www.python.org/dev/peps/pep-0008/)
 )
 
 Indentation
@@ -209,24 +189,20 @@ Spaces in Expressions & Statements
 -   Do not put spaces before commas, colons, or semicolons.
 -   Put one space around operators.
 -   However one can use no spaces with operators of higher priority,
-    e.g., \<tt\> y = a\*x\*\*2 + b\*x + c\</tt\>.
+    e.g., y = a\*x\*\*2 + b\*x + c.
 
 Miscellaneous
 
 -   Limit lines to a maximum of 79 characters.
 -   Do not put semicolons at the end of lines.
--   Avoid using magic numbers Use: \<div style=\"font-size: 80%\"
-    class=\"wikipage\"\>\<div class=\"code\"\>
+-   Avoid using magic numbers Use:
 
-        MAX_BINS <span class="o">=</span> <span class="mi">7</span>
-        <span class="k">if</span> i <span class="o"><</span> MAX_BINS<span class="p">:</span>
+        MAX_BINS = 7
+        if i < MAX_BINS:
 
-    \</div\>\</div\>Not: \<div style=\"font-size: 80%\"
-    class=\"wikipage\"\>\<div class=\"code\"\>
+    Not:
 
-        <span class="k">if</span> i <span class="o"><</span> <span class="mi">7</span>
-
-    \</div\>\</div\>
+        if i < 7
 
 Comments in the code
 
@@ -234,8 +210,6 @@ Comments in the code
 -   Use block comments to talk about the code immediately following the
     comments.
 -   Use inline comments (sparingly) to clarify confusing lines.
-
-\<span class=\"wikianchor\" id=\"point8\"\>\</span\>
 
 Testing
 -------
@@ -268,8 +242,6 @@ Testing
     the paper or another program).
 -   Models: Remember to test a model for critical values (e.g. q=0)
 
-\<span class=\"wikianchor\" id=\"point9\"\>\</span\>
-
 GIT
 ---
 
@@ -289,8 +261,6 @@ GIT
     .
 -   When merging a branch with multiple commits use ---squash or
     interactively rebase before pushing to master.
-
-\<span class=\"wikianchor\" id=\"point10\"\>\</span\>
 
 Code Reviews
 ------------
@@ -321,8 +291,6 @@ Code Reviews
         the code.
     7.  Verify that the defects are actually fixed
 
-\<span class=\"wikianchor\" id=\"point11\"\>\</span\>
-
 Code Editors
 ------------
 
@@ -339,65 +307,45 @@ Code Editors
     self-spawned processes and by attaching to an already running
     process.
 
-\<span class=\"wikianchor\" id=\"point12\"\>\</span\>
-
 API
 ---
 
 The proposed access to the core functionality should be consistent for
 all perspectives and straightforward to use.
 
--   All known input arguments should be set in
-    \<tt\>\_\_init\_\_\</tt\>, during instantiation, with proper checks
+-   All known input arguments should be set in \_\_init\_\_, during
+    instantiation, with proper checks
 -   Additional input data can be set directly through the \@property
     decorator
 
-\<div style=\"font-size: 80%\" class=\"wikipage\"\>
-
 Getters:
 
-\<div class=\"code\"\>
-
-    <span class="nd">@property</span>
-    <span class="k">def</span> <span class="nf">intensity</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span>wave<span class="o">.</span>intensity
-
-\</div\>\</div\>
-
-\<div style=\"font-size: 80%\" class=\"wikipage\"\>
+    @property
+    def intensity(self):
+        return self.wave.intensity
 
 Setters:
 
-\<div class=\"code\"\>
-
-    <span class="nd">@intensity.setter</span>
-    <span class="k">def</span> <span class="nf">intensity</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> value<span class="p">):</span>
-        <span class="bp">self</span><span class="o">.</span>wave<span class="o">.</span>set_intensity<span class="p">(</span>intensity<span class="p">)</span>
-
-\</div\>\</div\>
+    @intensity.setter
+    def intensity(self, value):
+        self.wave.set_intensity(intensity)
 
 -   All user accessible input/output data should be available through
-    getters \<tt\> \_\_getattr\_\_\</tt\> and
-    \<tt\>\_\_setattr\_\_\</tt\> should be avoided.
+    getters \_\_getattr\_\_ and \_\_setattr\_\_ should be avoided.
 -   Main functionality should be exposed as a method with easy to
     understand name, e.g. calculate() and should return the results
     object/structure
 -   When defining the interface, type hints are an important part of the
-    definition. Type hints are described in PEP-484 [\<span
-    class=\"icon\"\>​\</span\>https://www.python.org/dev/peps/pep-0484](https://www.python.org/dev/peps/pep-0484)
+    definition. Type hints are described in PEP-484
+    [​https://www.python.org/dev/peps/pep-0484](https://www.python.org/dev/peps/pep-0484)
     and should be added for all API methods.
 
-\<div style=\"font-size: 80%\" class=\"wikipage\"\>\<div
-class=\"code\"\>
+<!-- -->
 
-    <span class="k">def</span> <span class="nf">fit</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> msg_q<span class="o">=</span><span class="bp">None</span><span class="p">,</span> q<span class="o">=</span><span class="bp">None</span><span class="p">,</span> handler<span class="o">=</span><span class="bp">None</span><span class="p">,</span> curr_thread<span class="o">=</span><span class="bp">None</span><span class="p">,</span> ftol<span class="o">=</span><span class="mf">1.49012e-8</span><span class="p">,</span> reset_flag<span class="o">=</span><span class="bp">False</span><span class="p">):</span>
-           <span class="c"># type: (CalcThread.queue, CalcThread.queue, FitHandler, CalcThread, float, bool) -> Union[CalcThread.queue, FResult]</span>
-
-\</div\>\</div\>
+    def fit(self, msg_q=None, q=None, handler=None, curr_thread=None, ftol=1.49012e-8, reset_flag=False):
+           # type: (CalcThread.queue, CalcThread.queue, FitHandler, CalcThread, float, bool) -> Union[CalcThread.queue, FResult]
 
 -   In cases where several pieces of information are calculated at the
     same time, a list of outputs, a dictionary, or an output object that
     contains the computed data should be returned
 -   Error codes from a method should never be returned - use exceptions
-
-\</body\>\</html\>

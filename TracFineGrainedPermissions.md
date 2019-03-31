@@ -1,6 +1,4 @@
-\<html\>\<body\>
-
-\<div class=\"wiki-toc\"\>\<h4\>Contents\</h4\>
+Contents
 
 1.  [Permission Policies](#PermissionPolicies)
     1.  [AuthzPolicy](#AuthzPolicy)
@@ -13,8 +11,6 @@
         2.  [Subversion Configuration](#SubversionConfiguration)
 2.  [Debugging permissions](#Debuggingpermissions)
 
-\</div\>
-
 Fine grained permissions
 ========================
 
@@ -26,10 +22,10 @@ Since 0.11, there\'s a general mechanism in place that allows custom
 Trac resources, even at the level of specific versions of such
 resources.
 
-Note that for Trac 0.12, \<tt\>authz\_policy\</tt\> has been integrated
-as an optional module (in \<tt\>tracopt.perm.authz\_policy.\*\</tt\>),
-so it\'s installed by default and can simply be activated via the
-*Plugins* panel in the Trac administration module.
+Note that for Trac 0.12, authz\_policy has been integrated as an
+optional module (in tracopt.perm.authz\_policy.\*), so it\'s installed
+by default and can simply be activated via the *Plugins* panel in the
+Trac administration module.
 
 Permission Policies
 -------------------
@@ -53,8 +49,8 @@ permissions for checking the permissions available on attachments.
 
 Among the possible optional choices, there is
 [\#AuthzPolicy](TracFineGrainedPermissions#AuthzPolicy) , a very generic
-permission policy, based on an Authz-style system. See [\<span
-class=\"icon\"\>​\</span\>authz\_policy.py](http://trac.edgewall.org/intertrac/source%3Abranches/0.12-stable/tracopt/perm/authz_policy.py "source:branches/0.12-stable/tracopt/perm/authz_policy.py in Trac project trac")
+permission policy, based on an Authz-style system. See
+[​authz\_policy.py](http://trac.edgewall.org/intertrac/source%3Abranches/0.12-stable/tracopt/perm/authz_policy.py "source:branches/0.12-stable/tracopt/perm/authz_policy.py in Trac project trac")
 for details.
 
 Another popular permission policy
@@ -62,41 +58,40 @@ Another popular permission policy
 re-implements the pre-0.12 support for checking fine-grained permissions
 limited to Subversion repositories in terms of the new system.
 
-See also [\<span
-class=\"icon\"\>​\</span\>sample-plugins/permissions](http://trac.edgewall.org/intertrac/source%3Abranches/0.12-stable/sample-plugins/permissions "source:branches/0.12-stable/sample-plugins/permissions in Trac project trac")
+See also
+[​sample-plugins/permissions](http://trac.edgewall.org/intertrac/source%3Abranches/0.12-stable/sample-plugins/permissions "source:branches/0.12-stable/sample-plugins/permissions in Trac project trac")
 for more examples.
 
 ### AuthzPolicy
 
-\<h4 id=\"Configuration\"\>Configuration\</h4\>
+Configuration
 
--   Install [\<span
-    class=\"icon\"\>​\</span\>ConfigObj](http://www.voidspace.org.uk/python/configobj.html)
+-   Install
+    [​ConfigObj](http://www.voidspace.org.uk/python/configobj.html)
     (still needed for 0.12).
 -   Copy authz\_policy.py into your plugins directory (only for Trac
     0.11).
--   Put a [\<span
-    class=\"icon\"\>​\</span\>authzpolicy.conf](http://swapoff.org/files/authzpolicy.conf)
+-   Put a [​authzpolicy.conf](http://swapoff.org/files/authzpolicy.conf)
     file somewhere, preferably on a secured location on the server, not
     readable for others than the webuser. If the file contains non-ASCII
     characters, the UTF-8 encoding should be used.
--   Update your \<tt\>trac.ini\</tt\>:
+-   Update your trac.ini:
     1.  modify the
         [permission\_policies](http://trac.sasview.org/wiki/TracIni#trac-section)
-        entry in the \<tt\>\[trac\]\</tt\> section
+        entry in the \[trac\] section
 
             [trac]
             ...
             permission_policies = AuthzPolicy, DefaultPermissionPolicy, LegacyAttachmentPolicy
 
-    2.  add a new \<tt\>\[authz\_policy\]\</tt\> section
+    2.  add a new \[authz\_policy\] section
 
             [authz_policy]
             authz_file = /some/trac/env/conf/authzpolicy.conf
 
     3.  enable the plugin through
         [WebAdmin](http://trac.sasview.org/admin/general/plugin) or by
-        editing the \<tt\>\[components\]\</tt\> section
+        editing the \[components\] section
 
             [components]
             ...
@@ -105,25 +100,22 @@ for more examples.
             # for Trac 0.11 use this
             #authz_policy.* = enabled 
 
-\<h4 id=\"UsageNotes\"\>Usage Notes\</h4\>
+Usage Notes
 
 Note that the order in which permission policies are specified is quite
 critical, as policies will be examined in the sequence provided.
 
-A policy will return either \<tt\>True\</tt\>, \<tt\>False\</tt\> or
-\<tt\>None\</tt\> for a given permission check. \<tt\>True\</tt\> is
-returned if the policy explicitly grants the permission.
-\<tt\>False\</tt\> is returned if the policy explicitly denies the
-permission. \<tt\>None\</tt\> is returned if the policy is unable to
-either grant or deny the permission.
+A policy will return either True, False or None for a given permission
+check. True is returned if the policy explicitly grants the permission.
+False is returned if the policy explicitly denies the permission. None
+is returned if the policy is unable to either grant or deny the
+permission.
 
-NOTE: Only if the return value is \<tt\>None\</tt\> will the *next*
-permission policy be consulted. If none of the policies explicitly
-grants the permission, the final result will be \<tt\>False\</tt\> (i.e.
-permission denied).
+NOTE: Only if the return value is None will the *next* permission policy
+be consulted. If none of the policies explicitly grants the permission,
+the final result will be False (i.e. permission denied).
 
-The \<tt\>authzpolicy.conf\</tt\> file is a \<tt\>.ini\</tt\> style
-configuration file:
+The authzpolicy.conf file is a .ini style configuration file:
 
     [wiki:PrivatePage@*]
     john = WIKI_VIEW, !WIKI_MODIFY
@@ -136,9 +128,8 @@ configuration file:
         <realm>:<id>@<version>[/<realm>:<id>@<version> ...]
 
     Resources are ordered left to right, from parent to child. If any
-    component is inapplicable, \<tt\>\*\</tt\> is substituted. If the
-    version pattern is not specified explicitely, all versions
-    (\<tt\>@\*\</tt\>) is added implicitly
+    component is inapplicable, \* is substituted. If the version pattern
+    is not specified explicitely, all versions (@\*) is added implicitly
 
 > Example: Match the [WikiStart](WikiStart) page
 >
@@ -148,8 +139,7 @@ configuration file:
 >     [wiki:WikiStart]
 
 > Example: Match the attachment
-> \<tt\>wiki:WikiStart\@117/attachment/FOO.JPG@\*\</tt\> on
-> [WikiStart](WikiStart)
+> wiki:WikiStart\@117/attachment/FOO.JPG@\* on [WikiStart](WikiStart)
 >
 >     [wiki:*]
 >     [wiki:WikiStart*]
@@ -165,25 +155,24 @@ configuration file:
 
 -   Once a section matches, the current username is matched against the
     keys (usernames) of the section, **IN ORDER** .
-    -   If a key (username) is prefixed with a \<tt\>@\</tt\>, it is
-        treated as a group.
-    -   If a value (permission) is prefixed with a \<tt\>!\</tt\>, the
-        permission is denied rather than granted.
+    -   If a key (username) is prefixed with a @, it is treated as a
+        group.
+    -   If a value (permission) is prefixed with a !, the permission is
+        denied rather than granted.
 
 > The username will match any of \'anonymous\', \'authenticated\',
 > \<username\> or \'\*\', using normal Trac permission rules.
 >
-> \<tbody\>
+> +-----------------------------------------------------------------------+
+> | **Note:** Other groups which are created by user (e.g. by \'adding    |
+> | subjects to groups\' on web interface page *Admin / Permissions* )    |
+> | cannot be used. See                                                   |
+> | [​\#5648](http://trac.edgewall.org/intertrac/ticket%3A5648 "ticket:56 |
+> | 48 in Trac project trac")                                             |
+> | for details about this missing feature                                |
+> +-----------------------------------------------------------------------+
 >
-> **Note:** Other groups which are created by user (e.g. by \'adding
-> subjects to groups\' on web interface page *Admin / Permissions* )
-> cannot be used. See [\<span
-> class=\"icon\"\>​\</span\>\#5648](http://trac.edgewall.org/intertrac/ticket%3A5648 "ticket:5648 in Trac project trac")
-> for details about this missing feature
-
-\</tbody\>
-
-For example, if the \<tt\>authz\_file\</tt\> contains:
+For example, if the authz\_file contains:
 
     [wiki:WikiStart@*]
     * = WIKI_VIEW
@@ -262,17 +251,16 @@ Very fine grain repository access:
 Note: In order for Timeline to work/visible for John, we must add
 CHANGESET\_VIEW to the above permission list.
 
-\<h4 id=\"MissingFeatures\"\>Missing Features\</h4\>
+Missing Features
 
 Although possible with the DefaultPermissionPolicy handling (see Admin
 panel), fine-grained permissions still miss those grouping features (see
-[\<span
-class=\"icon\"\>​\</span\>\#9573](http://trac.edgewall.org/intertrac/ticket%3A9573 "ticket:9573 in Trac project trac")
-, [\<span
-class=\"icon\"\>​\</span\>\#5648](http://trac.edgewall.org/intertrac/ticket%3A5648 "ticket:5648 in Trac project trac")
+[​\#9573](http://trac.edgewall.org/intertrac/ticket%3A9573 "ticket:9573 in Trac project trac")
+,
+[​\#5648](http://trac.edgewall.org/intertrac/ticket%3A5648 "ticket:5648 in Trac project trac")
 ). Patches are partially available, see forgotten authz\_policy.2.patch
-part of [\<span
-class=\"icon\"\>​\</span\>\#6680](http://trac.edgewall.org/intertrac/ticket%3A6680 "ticket:6680 in Trac project trac")
+part of
+[​\#6680](http://trac.edgewall.org/intertrac/ticket%3A6680 "ticket:6680 in Trac project trac")
 ).
 
 You cannot do the following:
@@ -303,7 +291,7 @@ point of view, this makes little if no difference.
 That kind of fine-grained permission control needs a definition file,
 which is the one used by Subversion\'s mod\_authz\_svn. More information
 about this file format and about its usage in Subversion is available in
-the [\<span class=\"icon\"\>​\</span\>Path-Based
+the [​Path-Based
 Authorization](http://svnbook.red-bean.com/en/1.5/svn.serverconfig.pathbasedauthz.html)
 section in the Server Configuration chapter of the svn book.
 
@@ -325,27 +313,24 @@ Example:
 -   **/branches/calc/bug-142/secret** = *harry has no access, sally has
     read access (inherited as a sub folder permission)*
 
-\<h4 id=\"TracConfiguration\"\>Trac Configuration\</h4\>
+Trac Configuration
 
-To activate fine grained permissions you \<span
-class=\"underline\"\>must\</span\> specify the \<tt\>authz\_file\</tt\>
-option in the \<tt\>\[trac\]\</tt\> section of trac.ini. If this option
-is set to null or not specified the permissions will not be used.
+To activate fine grained permissions you must specify the authz\_file
+option in the \[trac\] section of trac.ini. If this option is set to
+null or not specified the permissions will not be used.
 
     [trac]
     authz_file = /path/to/svnaccessfile
 
-If you want to support the use of the \<tt\>\[\</tt\> *modulename*
-\<tt\>:/\</tt\> *some* \<tt\>/\</tt\> *path* \<tt\>\]\</tt\> syntax
-within the \<tt\>authz\_file\</tt\>, add
+If you want to support the use of the \[ *modulename* :/ *some* / *path*
+\] syntax within the authz\_file, add
 
     authz_module_name = modulename
 
 where *modulename* refers to the same repository indicated by the
-\<tt\>repository\_dir\</tt\> entry in the \<tt\>\[trac\]\</tt\> section.
-As an example, if the \<tt\>repository\_dir\</tt\> entry in the
-\<tt\>\[trac\]\</tt\> section is \<tt\>/srv/active/svn/blahblah\</tt\>,
-that would yield the following:
+repository\_dir entry in the \[trac\] section. As an example, if the
+repository\_dir entry in the \[trac\] section is
+/srv/active/svn/blahblah, that would yield the following:
 
     [trac]
     authz_file = /path/to/svnaccessfile
@@ -353,12 +338,11 @@ that would yield the following:
     ...
     repository_dir = /srv/active/svn/blahblah 
 
-where the svn access file, \<tt\>/path/to/svnaccessfile\</tt\>, contains
-entries such as \<tt\>\[blahblah:/some/path\]\</tt\>.
+where the svn access file, /path/to/svnaccessfile, contains entries such
+as \[blahblah:/some/path\].
 
-**Note:** Usernames inside the Authz file \<span
-class=\"underline\"\>must\</span\> be the same as those used inside
-trac.
+**Note:** Usernames inside the Authz file must be the same as those used
+inside trac.
 
 As of version 0.12, make sure you have *AuthzSourcePolicy* included in
 the permission\_policies list in trac.ini, otherwise the authz
@@ -367,7 +351,7 @@ permissions file will be ignored.
     [trac]
     permission_policies = AuthzSourcePolicy, DefaultPermissionPolicy, LegacyAttachmentPolicy
 
-\<h4 id=\"SubversionConfiguration\"\>Subversion Configuration\</h4\>
+Subversion Configuration
 
 The same access file is typically applied to the corresponding
 Subversion repository using an Apache directive like this:
@@ -381,8 +365,8 @@ Subversion repository using an Apache directive like this:
     </Location>
 
 For information about how to restrict access to entire projects in a
-multiple project environment see [\<span
-class=\"icon\"\>​\</span\>wiki:TracMultipleProjectsSVNAccess](http://trac.edgewall.org/intertrac/wiki%3ATracMultipleProjectsSVNAccess "wiki:TracMultipleProjectsSVNAccess in Trac project trac")
+multiple project environment see
+[​wiki:TracMultipleProjectsSVNAccess](http://trac.edgewall.org/intertrac/wiki%3ATracMultipleProjectsSVNAccess "wiki:TracMultipleProjectsSVNAccess in Trac project trac")
 
 Debugging permissions
 ---------------------
@@ -403,8 +387,6 @@ documentation of the plugin for more info.
 
 ------------------------------------------------------------------------
 
-See also: [TracPermissions](TracPermissions) , [\<span
-class=\"icon\"\>​\</span\>TracHacks:FineGrainedPageAuthzEditorPlugin](http://trac-hacks.org/wiki/FineGrainedPageAuthzEditorPlugin)
+See also: [TracPermissions](TracPermissions) ,
+[​TracHacks:FineGrainedPageAuthzEditorPlugin](http://trac-hacks.org/wiki/FineGrainedPageAuthzEditorPlugin)
 for a simple editor plugin.
-
-\</body\>\</html\>

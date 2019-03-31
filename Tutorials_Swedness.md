@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 Analysis of Small Angle Scattering Data using SasView
 =====================================================
 
@@ -18,5 +16,3 @@ Analysis of Small Angle Scattering Data using SasView
 
 -   [Data Analysis III & IV: SLD Calculation & Data
     Fitting](Tutorials_Swedness_Lab1C)
-
-\</body\>\</html\>

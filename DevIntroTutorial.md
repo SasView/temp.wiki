@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 ### GOALS:
 
 Become aware of and familiar with all aspects of contributing and
@@ -108,20 +106,16 @@ FEEDBACK FROM AUDIENCE
     calculation **- NOT CURRENTLY CONSIDERED, but would be a very good
     idea if we put effort on G. scatterring.**
 -   Chain fitting does not all sorting the order of the files making it
-    not very useful **- \<span class=\"wikiextras phrase
-    fixme\"\>BUG\</span\>**
+    not very useful **- BUG**
 -   Generate PDF file from sasmodels docs **- WIP**
 -   For some applications one needs to use the complex contrast **- NOT
     CURRENTLY SUPPORTED - in discussion**
 -   q vector out of detector plane (out of Ewald sphere): is this
     treated correctly? **- NOT CURRENTLY SUPPORTED**
 -   Perform all operations where the value is independent of the q
-    values before going into the loop computing Iqs - **A LOT IS \<span
-    class=\"wikiextras phrase done\"\>DONE\</span\> --- more could be**
--   Simulation code to be removed **- TO BE \<span class=\"wikiextras
-    phrase done\"\>DONE\</span\> .. not top priority**
+    values before going into the loop computing Iqs - **A LOT IS DONE
+    --- more could be**
+-   Simulation code to be removed **- TO BE DONE .. not top priority**
 -   Supply ascii file of test date used in the sasmodel documentation
     png file as part of model documentation. **- SHOULD BE LOW HANGING
     FRUIT?**
-
-\</body\>\</html\>

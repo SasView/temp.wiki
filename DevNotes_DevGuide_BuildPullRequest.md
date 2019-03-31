@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 Create Installer from SasView Pull Request
 ------------------------------------------
 
@@ -20,5 +18,3 @@ local build system.
 -   For Windows 32
 
         ready for testing on Win32
-
-\</body\>\</html\>

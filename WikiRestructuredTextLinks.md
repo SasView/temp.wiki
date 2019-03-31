@@ -1,9 +1,7 @@
-\<html\>\<body\>
-
 [TracLinks](TracLinks) in reStructuredText
 ==========================================
 
-This document illustrates how to use the \<tt\>:trac:\</tt\> role in
+This document illustrates how to use the :trac: role in
 reStructuredText. The page is written like:
 
     {{{
@@ -31,8 +29,6 @@ reStructuredText. The page is written like:
 Provided you have docutils installed, the above block will render as:
 
 ------------------------------------------------------------------------
-
-\<div class=\"document\"\>
 
 Examples:
 
@@ -66,12 +62,10 @@ An explicit label can be specified, separated from the link by a space:
 > -   See [ticket 1](http://trac.sasview.org/ticket/1) and the
 >     [license]() .
 
-\</div\>
-
 ------------------------------------------------------------------------
 
 Note also that any of the above could have been written using
-substitution references and the \<tt\>trac::\</tt\> directive:
+substitution references and the trac:: directive:
 
     {{{
     #!rst
@@ -84,15 +78,9 @@ This renders as:
 
 ------------------------------------------------------------------------
 
-\<div class=\"document\"\>
-
 See [this ticket]() .
-
-\</div\>
 
 ------------------------------------------------------------------------
 
 See also: [WikiRestructuredText](WikiRestructuredText) ,
 [TracLinks](TracLinks)
-
-\</body\>\</html\>

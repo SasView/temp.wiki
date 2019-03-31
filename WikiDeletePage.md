@@ -1,12 +1,9 @@
-\<html\>\<body\>
-
 Deleting a Wiki Page
 ====================
 
 Existing wiki pages can be completely deleted using the *Delete Page* or
 the *Delete this Version* buttons at the bottom of the wiki page. These
-buttons are only visible for users with \<tt\>WIKI\_DELETE\</tt\>
-permissions.
+buttons are only visible for users with WIKI\_DELETE permissions.
 
 **Note:** Deleting a wiki page is an irreversible operation.
 
@@ -28,5 +25,3 @@ sense to remove spam or other abusive submissions.
 ------------------------------------------------------------------------
 
 See also: [TracWiki](TracWiki) , [TracPermissions](TracPermissions)
-
-\</body\>\</html\>

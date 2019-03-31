@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 Code Refactoring
 ================
 
@@ -59,5 +57,3 @@ level of effort involved and the resources available.
     of which are THE active fit perspective in the gui.
 -   one would like to be able to run fits, p(r) and possibly invariant
     in a pipeline mode (no GUI interaction)
-
-\</body\>\</html\>

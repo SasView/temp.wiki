@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 How to link commits with Trac ticket actions
 ============================================
 
@@ -28,7 +26,5 @@ To reference a ticket in a commit message:
 A bare reference to a ticket (e.g. \#48) will not trigger a ticket
 update on trac.
 
-More info on how to use is in the docs: ​ [\<span
-class=\"icon\"\>​\</span\>https://trac.edgewall.org/wiki/CommitTicketUpdater\#Usage](https://trac.edgewall.org/wiki/CommitTicketUpdater#Usage)
-
-\</body\>\</html\>
+More info on how to use is in the docs: ​
+[​https://trac.edgewall.org/wiki/CommitTicketUpdater\#Usage](https://trac.edgewall.org/wiki/CommitTicketUpdater#Usage)

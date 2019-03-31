@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 Excerpt from end of project report, kieranrcampbell \[at\] gmail.com.
 
 One of the original tasks I was given was to look into the viability of
@@ -40,5 +38,3 @@ greatly exceeded by the time taken to write this mechanism, especially
 when there are at most 20 or 30 models yet to be added. It is therefore
 recommended to leave the current situation in place and make do with
 writing two plugins for each model added.
-
-\</body\>\</html\>

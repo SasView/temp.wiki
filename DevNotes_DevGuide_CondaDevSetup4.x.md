@@ -1,13 +1,11 @@
-\<html\>\<body\>
-
 Easy Developer Setup Using Anaconda
 ===================================
 
 Step 1 - Install Anaconda
 -------------------------
 
-Download the latest **64-Bit** Python **2.7** Installer from [\<span
-class=\"icon\"\>​\</span\>https://repo.continuum.io/archive/](https://repo.continuum.io/archive/)
+Download the latest **64-Bit** Python **2.7** Installer from
+[​https://repo.continuum.io/archive/](https://repo.continuum.io/archive/)
 and run it.
 
 -   The recommended destination folder is as good as any. If you deviate
@@ -70,17 +68,16 @@ to be run from top-level not within a conda virtual environment)
 ### Other dependencies
 
 Note that in order to build the documentation, you will require a
-version of GNU Make (the \<tt\>make\</tt\> command). On Linux, you can
-obtain this with your package manager. On Windows 7, activate your new
-conda environment and run the following:
+version of GNU Make (the make command). On Linux, you can obtain this
+with your package manager. On Windows 7, activate your new conda
+environment and run the following:
 
     conda install -c conda-forge make
 
-On Windows 10, you may find that the \<tt\>make\</tt\> command does not
-work with the above method, type *make* to see if it is a recognised
-command. You can find a Windows-compatible build of GNU Make here:
-[\<span
-class=\"icon\"\>​\</span\>http://gnuwin32.sourceforge.net/packages/make.htm](http://gnuwin32.sourceforge.net/packages/make.htm)
+On Windows 10, you may find that the make command does not work with the
+above method, type *make* to see if it is a recognised command. You can
+find a Windows-compatible build of GNU Make here:
+[​http://gnuwin32.sourceforge.net/packages/make.htm](http://gnuwin32.sourceforge.net/packages/make.htm)
 Ensure that you add the install directory to your PATH.
 
 Likewise on WIndows 10, *python setup.py docs* for some reason still
@@ -95,8 +92,7 @@ c:\\users\\yourusername\\.sasmodels\\compiled\_models\] if there is some
 
 Also see Step 5 below.
 
-***\<span class=\"wikiextras phrase todo\"\>TODO\</span\> Mac
-instructions?***
+***TODO Mac instructions?***
 
 Step 4 - activate conda enviroment
 ----------------------------------
@@ -140,15 +136,15 @@ If, when the docs build, you get an error like this:
 
 Also install the dependencies *mock* and *nose* .
 
-\<span class=\"wikianchor\" id=\"anchor1\"\>Step 6 - try the new sasview 5 with qt gui\</span\>
------------------------------------------------------------------------------------------------
+Step 6 - try the new sasview 5 with qt gui
+------------------------------------------
 
 Sasview is being reworked, in the ESS\_GUI git branch, to use PyQT 5.0
 for the GUI. Please note that this branch uses **exclusively Python 3**
 . There is no need to install Anaconda again, because the environment
 YAML file (see below) will ensure that Python 3 is installed.
 
-Using Git Bash, \<tt\>cd\</tt\> to your sasview directory and run:
+Using Git Bash, cd to your sasview directory and run:
 
     git checkout ESS_GUI
 
@@ -173,16 +169,14 @@ or else do \[is there any difference?\]:
 
 On Windows, as of July 2018, you will need to install Build Tools for
 Visual Studio 2015. This is found under the 2017 label, confusingly:
-[\<span
-class=\"icon\"\>​\</span\>https://visualstudio.microsoft.com/downloads/\#build-tools-for-visual-studio-2017](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2017)
+[​https://visualstudio.microsoft.com/downloads/\#build-tools-for-visual-studio-2017](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2017)
 Download the installer and run it. Find \"Visual Studio Build Tools
 2017\" and click Install. In the window that appears, navigate to
 \"Individual components\" and ensure that \"VC++ 2015.3 v14.00 (v140)
 toolset for desktop\" and a relevant Windows SDK (e.g. Windows 10 SDK,
 if you are using Windows 10) are selected. Finally, click Install.
 
-You can now run \<tt\>python run.py\</tt\> as usual to start the
-application.
+You can now run python run.py as usual to start the application.
 
 *If you then get a* fatal error LNK1158: cannot run rc.exe *, then
 following some advice found on web, try copying files* rc.exe *and*
@@ -199,22 +193,20 @@ in Windows) and then run the latest \*release\* version of sasview. This
 will automatically generate the correct categories.json file.*
 
 *If qt5 sasview does not run the first time through, try going back to
-the normal sasview master (\<tt\>git checkout master\</tt\>), then
-repeat the steps above once more (trust me it may then work!). Else,
-perhaps even better, force a complete rebuild by deleting the*
-sasview\\build *directory*
+the normal sasview master (git checkout master), then repeat the steps
+above once more (trust me it may then work!). Else, perhaps even better,
+force a complete rebuild by deleting the* sasview\\build *directory*
 
 ### Other useful conda commands
 
-\<tt\>conda info \--envs\</tt\> This will show that you now have both
-sasview and qt5 environments.
+conda info \--envs This will show that you now have both sasview and qt5
+environments.
 
 ------------------------------------------------------------------------
 
-\<tt\>conda env remove \--name qt5\</tt\> This will remove the qt5
-environment, though the files involved seem to stay on your hard drive
-so a new \<tt\>conda env create\</tt\> is much faster than the first
-time.
+conda env remove \--name qt5 This will remove the qt5 environment,
+though the files involved seem to stay on your hard drive so a new conda
+env create is much faster than the first time.
 
 ------------------------------------------------------------------------
 
@@ -223,13 +215,12 @@ removing the pip install for sasview & sasmodels, then \"update\" will
 be faster (though is not generally recommended, stick to \"create\")
 e.g.
 
-\<tt\>conda env update -f=/path to file/conda\_py3\_qt5\_env.yml \--name
-qt5\</tt\>
+conda env update -f=/path to file/conda\_py3\_qt5\_env.yml \--name qt5
 
 ------------------------------------------------------------------------
 
-\<span class=\"wikianchor\" id=\"anchor1\"\>Step 7 - Install Git (Optional)\</span\>
-------------------------------------------------------------------------------------
+Step 7 - Install Git (Optional)
+-------------------------------
 
 Install Git for your platform by following instructions:
 
@@ -247,6 +238,4 @@ Set up your credentials:
 
 If you work behind proxy remmber to configure
 
-    e.g. git config --global http.proxy 192.168.1.1:XXXX 
-
-\</body\>\</html\>
+    e.g. git config --global http.proxy 192.168.1.1:XXXX

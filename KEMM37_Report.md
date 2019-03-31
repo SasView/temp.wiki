@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 Lab 1 Report
 ============
 
@@ -50,5 +48,3 @@ In writing up this section, you should describe your approach to fitting
 - which parameters you allowed to be free and which were fixed, which
 models you chose and why - and include a table of results and also plots
 of the fits.
-
-\</body\>\</html\>

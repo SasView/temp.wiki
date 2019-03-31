@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 SasView Code Camp-II
 ====================
 
@@ -9,11 +7,9 @@ SasView Code Camp-II
 
 **Introduction**
 
-Code Camp-II was held at the [\<span
-class=\"icon\"\>​\</span\>Rutherford Appleton
-Laboratory](http://www.stfc.ac.uk/2489.aspx) (RAL), UK, home to [\<span
-class=\"icon\"\>​\</span\>ISIS](http://www.isis.stfc.ac.uk/) & the
-[\<span class=\"icon\"\>​\</span\>Diamond Light
+Code Camp-II was held at the [​Rutherford Appleton
+Laboratory](http://www.stfc.ac.uk/2489.aspx) (RAL), UK, home to
+[​ISIS](http://www.isis.stfc.ac.uk/) & the [​Diamond Light
 Source](http://www.diamond.ac.uk/) . The Camp ran from the morning of
 Monday 31 March until lunchtime on Sunday 6 April 2014 with a
 \'meet-and-greet\' over dinner on the evening of Sunday 30 March.
@@ -64,8 +60,8 @@ In addition, on the first day, a series of specific objectives were set:
 
 **Photos**
 
-Photos from the code camp can be found at: [\<span
-class=\"icon\"\>​\</span\>https://flic.kr/s/aHsjWgHg7G](https://flic.kr/s/aHsjWgHg7G)
+Photos from the code camp can be found at:
+[​https://flic.kr/s/aHsjWgHg7G](https://flic.kr/s/aHsjWgHg7G)
 
 \
 
@@ -125,509 +121,611 @@ plan to meet next spring.
 
 **Tickets Created and Addressed During the Code Camp**
 
-\<div xmlns=\"http://www.w3.org/1999/xhtml\"\>
-
-Milestone: SasView 3.0.0 \<span class=\"numrows\"\>(13 matches)\</span\>
-------------------------------------------------------------------------
-
-\<thead\> \</thead\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
-\</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
-\</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
-\</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
-\</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
-\</tbody\>
-
-\<tbody\>
-
-[Ticket](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
-
-[Resolution](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=resolution "Sort by Resolution (ascending)")
-
-[Summary](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=summary "Sort by Summary (ascending)")
-
-[Owner](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=owner "Sort by Owner (ascending)")
-
-[Reporter](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
-
-[\#244](/ticket/244 "View ticket")
-
-fixed
-
-[Add new core shell ellipsoid model](/ticket/244 "View ticket")
-
-Heenan
-
-butler
-
-[\#242](/ticket/242 "View ticket")
-
-fixed
-
-[Add rectangular pizm models](/ticket/242 "View ticket")
-
-Gonzalez
-
-Gonzales
-
-[\#235](/ticket/235 "View ticket")
-
-fixed
-
-[Remove the dataset drop down on single fit
-pages](/ticket/235 "View ticket")
-
-ajj
-
-smk78
-
-[\#233](/ticket/233 "View ticket")
-
-fixed
-
-[Fits saved in Cansas format do not fit the cansas format so they cannot
-be reloaded](/ticket/233 "View ticket")
-
-krzywon
-
-krzywon
-
-[\#232](/ticket/232 "View ticket")
-
-fixed
-
-[Should be able to copy parameters in a way that is pasteable to excel
-etc](/ticket/232 "View ticket")
-
-ajj
-
-[\#229](/ticket/229 "View ticket")
-
-fixed
-
-[change title of simultaneous fit](/ticket/229 "View ticket")
-
-butler
-
-butler
-
-[\#228](/ticket/228 "View ticket")
-
-fixed
-
-[Get build working on Mavericks (OS X 10.9)](/ticket/228 "View ticket")
-
-ajj
-
-[\#225](/ticket/225 "View ticket")
-
-fixed
-
-[Provide FAQ on website](/ticket/225 "View ticket")
-
-smk78
-
-smk78
-
-[\#213](/ticket/213 "View ticket")
-
-fixed
-
-[Determine which versions of packages are being used vs nominal
-requirements](/ticket/213 "View ticket")
-
-ajj
-
-ajj
-
-[\#212](/ticket/212 "View ticket")
-
-fixed
-
-[Clicking close button on main window raises
-exception](/ticket/212 "View ticket")
-
-mathieu
-
-mathieu
-
-[\#210](/ticket/210 "View ticket")
-
-fixed
-
-[Problem with Box Averaging in Qx](/ticket/210 "View ticket")
-
-krzywon
-
-butler
-
-[\#204](/ticket/204 "View ticket")
-
-fixed
-
-[SasView no longer writing CanSAS XML files compliant with the
-schema](/ticket/204 "View ticket")
-
-King
-
-smk78
-
-[\#199](/ticket/199 "View ticket")
-
-fixed
-
-[Documentation for Pringles model](/ticket/199 "View ticket")
-
-ajj
-
-ajj
-
-Milestone: SasView 3.1.0 \<span class=\"numrows\"\>(9 matches)\</span\>
------------------------------------------------------------------------
-
-[Ticket](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
-
-[Resolution](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=resolution "Sort by Resolution (ascending)")
-
-[Summary](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=summary "Sort by Summary (ascending)")
-
-[Owner](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=owner "Sort by Owner (ascending)")
-
-[Reporter](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
-
-[\#241](/ticket/241 "View ticket")
-
-wontfix
-
-[Simultaneous Fit panel \"easy setup\" visually broken with wx
-3.0](/ticket/241 "View ticket")
-
-ajj
-
-ajj
-
-[\#234](/ticket/234 "View ticket")
-
-fixed
-
-[Add warning about using the dataset drop down on Batch
-page](/ticket/234 "View ticket")
-
-smk78
-
-[\#226](/ticket/226 "View ticket")
-
-fixed
-
-[Provide description of NIST 2D formats read by
-SasView](/ticket/226 "View ticket")
-
-butler
-
-smk78
-
-[\#221](/ticket/221 "View ticket")
-
-fixed
-
-[Restructure documentation infrastructure -
-implement](/ticket/221 "View ticket")
-
-King/Parker
-
-butler
-
-[\#220](/ticket/220 "View ticket")
-
-fixed
-
-[Restructure documentation infrastructure - agree
-technology/plan](/ticket/220 "View ticket")
-
-Parker/Jackson/King/Butler
-
-butler
-
-[\#218](/ticket/218 "View ticket")
-
-fixed
-
-[Finish code reorg including removal of all mention of
-sans](/ticket/218 "View ticket")
-
-krzywon
-
-butler
-
-[\#216](/ticket/216 "View ticket")
-
-fixed
-
-[Update trunk to wx 3.0](/ticket/216 "View ticket")
-
-mathieu
-
-butler
-
-[\#215](/ticket/215 "View ticket")
-
-fixed
-
-[winFuncs problem](/ticket/215 "View ticket")
-
-butler
-
-[\#214](/ticket/214 "View ticket")
-
-fixed
-
-[Integrate BUMPS as new optimization engine](/ticket/214 "View ticket")
-
-kienzle
-
-butler
-
-Milestone: SasView 4.0.0 \<span class=\"numrows\"\>(1 match)\</span\>
----------------------------------------------------------------------
-
-[Ticket](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
-
-[Resolution](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=resolution "Sort by Resolution (ascending)")
-
-[Summary](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=summary "Sort by Summary (ascending)")
-
-[Owner](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=owner "Sort by Owner (ascending)")
-
-[Reporter](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
-
-[\#237](/ticket/237 "View ticket")
-
-fixed
-
-[provide reader for canSAS 2d (hdf5) format](/ticket/237 "View ticket")
-
-krzywon
-
-Tobias Richter
-
-Milestone: SasView 4.1.0 \<span class=\"numrows\"\>(1 match)\</span\>
----------------------------------------------------------------------
-
-[Ticket](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
-
-[Resolution](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=resolution "Sort by Resolution (ascending)")
-
-[Summary](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=summary "Sort by Summary (ascending)")
-
-[Owner](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=owner "Sort by Owner (ascending)")
-
-[Reporter](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
-
-[\#240](/ticket/240 "View ticket")
-
-fixed
-
-[Fix License.txt](/ticket/240 "View ticket")
-
-ajj
-
-butler
-
-Milestone: SasView 5.0.0 \<span class=\"numrows\"\>(1 match)\</span\>
----------------------------------------------------------------------
-
-[Ticket](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
-
-[Resolution](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=resolution "Sort by Resolution (ascending)")
-
-[Summary](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=summary "Sort by Summary (ascending)")
-
-[Owner](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=owner "Sort by Owner (ascending)")
-
-[Reporter](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
-
-[\#238](/ticket/238 "View ticket")
-
-[Data objects should be independent of gui](/ticket/238 "View ticket")
-
-pkienzle
-
-Milestone: Admin Tasks \<span class=\"numrows\"\>(10 matches)\</span\>
-----------------------------------------------------------------------
-
-[Ticket](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
-
-[Resolution](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=resolution "Sort by Resolution (ascending)")
-
-[Summary](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=summary "Sort by Summary (ascending)")
-
-[Owner](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=owner "Sort by Owner (ascending)")
-
-[Reporter](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
-
-[\#239](/ticket/239 "View ticket")
-
-[Need to verify UTK vs. Caltech License
-ownership](/ticket/239 "View ticket")
-
-butler
-
-butler
-
-[\#227](/ticket/227 "View ticket")
-
-fixed
-
-[Need onboarding list](/ticket/227 "View ticket")
-
-butler
-
-butler
-
-[\#224](/ticket/224 "View ticket")
-
-fixed
-
-[Build System consistency and robustness - scripts in
-repo](/ticket/224 "View ticket")
-
-Tobias Richter
-
-butler
-
-[\#223](/ticket/223 "View ticket")
-
-obsolete
-
-[Build System consistency and robustness -
-packages](/ticket/223 "View ticket")
-
-Jackson/Krzywon/Doucet/Torben
-
-butler
-
-[\#222](/ticket/222 "View ticket")
-
-fixed
-
-[Build System consistency and robustness- wiki
-pages](/ticket/222 "View ticket")
-
-Jackson
-
-butler
-
-[\#219](/ticket/219 "View ticket")
-
-obsolete
-
-[easy developer setup](/ticket/219 "View ticket")
-
-Parker
-
-butler
-
-[\#217](/ticket/217 "View ticket")
-
-invalid
-
-[Verify Correctness of Shulz Zimm
-Distribution](/ticket/217 "View ticket")
-
-gonzales/butler/ajj/heenan
-
-butler
-
-[\#211](/ticket/211 "View ticket")
-
-[Reorganize users on danse.chem.utk.edu](/ticket/211 "View ticket")
-
-butler
-
-butler
-
-[\#201](/ticket/201 "View ticket")
-
-fixed
-
-[Mac build failures](/ticket/201 "View ticket")
-
-Peter Parker
-
-ajj
-
-[\#200](/ticket/200 "View ticket")
-
-fixed
-
-[License Survey](/ticket/200 "View ticket")
-
-butler
-
-ajj
-
-Milestone: SasView 5.1.0 \<span class=\"numrows\"\>(1 match)\</span\>
----------------------------------------------------------------------
-
-[Ticket](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
-
-[Resolution](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=resolution "Sort by Resolution (ascending)")
-
-[Summary](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=summary "Sort by Summary (ascending)")
-
-[Owner](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=owner "Sort by Owner (ascending)")
-
-[Reporter](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
-
-[\#231](/ticket/231 "View ticket")
-
-[Option to send data to fit panel cloned from existing
-one](/ticket/231 "View ticket")
-
-ajj
-
-Milestone: SasView Next Release +1 \<span class=\"numrows\"\>(3 matches)\</span\>
----------------------------------------------------------------------------------
-
-[Ticket](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
-
-[Resolution](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=resolution "Sort by Resolution (ascending)")
-
-[Summary](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=summary "Sort by Summary (ascending)")
-
-[Owner](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=owner "Sort by Owner (ascending)")
-
-[Reporter](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
-
-[\#243](/ticket/243 "View ticket")
-
-[Add Pegylated Vesicle Model](/ticket/243 "View ticket")
-
-Gonzalez
-
-butler
-
-[\#236](/ticket/236 "View ticket")
-
-invalid
-
-[Add Method to Save and Load Fitting Parameters When Saving/Loading
-Fits](/ticket/236 "View ticket")
-
-krzywon
-
-krzywon
-
-[\#230](/ticket/230 "View ticket")
-
-fixed
-
-[Default \"load data\" directory to the last one
-used](/ticket/230 "View ticket")
-
-ajj
-
-\</tbody\>
-
-\</div\>
-
-\</body\>\</html\>
+Milestone: SasView 3.0.0 (13 matches)
+-------------------------------------
+
++-------------+-------------+-------------+-------------+-------------+
+| [Ticket](ht | [Resolution | [Summary](h | [Owner](htt | [Reporter]( |
+| tp://trac.s | ](http://tr | ttp://trac. | p://trac.sa | http://trac |
+| asview.org/ | ac.sasview. | sasview.org | sview.org/q | .sasview.or |
+| query?time= | org/query?t | /query?time | uery?time=2 | g/query?tim |
+| 2014-03-30. | ime=2014-03 | =2014-03-30 | 014-03-30.. | e=2014-03-3 |
+| .2014-04-07 | -30..2014-0 | ..2014-04-0 | 2014-04-07& | 0..2014-04- |
+| &or&changet | 4-07&or&cha | 7&or&change | or&changeti | 07&or&chang |
+| ime=2014-03 | ngetime=201 | time=2014-0 | me=2014-03- | etime=2014- |
+| -30..2014-0 | 4-03-30..20 | 3-30..2014- | 30..2014-04 | 03-30..2014 |
+| 4-07&group= | 14-04-07&gr | 04-07&group | -07&group=m | -04-07&grou |
+| milestone&m | oup=milesto | =milestone& | ilestone&ma | p=milestone |
+| ax=0&col=id | ne&max=0&co | max=0&col=i | x=0&col=id& | &max=0&col= |
+| &col=resolu | l=id&col=re | d&col=resol | col=resolut | id&col=reso |
+| tion&col=su | solution&co | ution&col=s | ion&col=sum | lution&col= |
+| mmary&col=o | l=summary&c | ummary&col= | mary&col=ow | summary&col |
+| wner&col=re | ol=owner&co | owner&col=r | ner&col=rep | =owner&col= |
+| porter&orde | l=reporter& | eporter&ord | orter&order | reporter&or |
+| r=id "Sort  | order=resol | er=summary  | =owner "Sor | der=reporte |
+| by Ticket ( | ution "Sort | "Sort by Su | t by Owner  | r "Sort by  |
+| ascending)" |  by Resolut | mmary (asce | (ascending) | Reporter (a |
+| )           | ion (ascend | nding)")    | ")          | scending)") |
+|             | ing)")      |             |             |             |
++=============+=============+=============+=============+=============+
+| [\#244](/ti | fixed       | [Add new    | Heenan      | butler      |
+| cket/244 "V |             | core shell  |             |             |
+| iew ticket" |             | ellipsoid   |             |             |
+| )           |             | model](/tic |             |             |
+|             |             | ket/244 "Vi |             |             |
+|             |             | ew ticket") |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#242](/ti | fixed       | [Add        | Gonzalez    | Gonzales    |
+| cket/242 "V |             | rectangular |             |             |
+| iew ticket" |             | pizm        |             |             |
+| )           |             | models](/ti |             |             |
+|             |             | cket/242 "V |             |             |
+|             |             | iew ticket" |             |             |
+|             |             | )           |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#235](/ti | fixed       | [Remove the | ajj         | smk78       |
+| cket/235 "V |             | dataset     |             |             |
+| iew ticket" |             | drop down   |             |             |
+| )           |             | on single   |             |             |
+|             |             | fit         |             |             |
+|             |             | pages](/tic |             |             |
+|             |             | ket/235 "Vi |             |             |
+|             |             | ew ticket") |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#233](/ti | fixed       | [Fits saved | krzywon     | krzywon     |
+| cket/233 "V |             | in Cansas   |             |             |
+| iew ticket" |             | format do   |             |             |
+| )           |             | not fit the |             |             |
+|             |             | cansas      |             |             |
+|             |             | format so   |             |             |
+|             |             | they cannot |             |             |
+|             |             | be          |             |             |
+|             |             | reloaded](/ |             |             |
+|             |             | ticket/233  |             |             |
+|             |             | "View ticke |             |             |
+|             |             | t")         |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#232](/ti | fixed       | [Should be  |             | ajj         |
+| cket/232 "V |             | able to     |             |             |
+| iew ticket" |             | copy        |             |             |
+| )           |             | parameters  |             |             |
+|             |             | in a way    |             |             |
+|             |             | that is     |             |             |
+|             |             | pasteable   |             |             |
+|             |             | to excel    |             |             |
+|             |             | etc](/ticke |             |             |
+|             |             | t/232 "View |             |             |
+|             |             |  ticket")   |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#229](/ti | fixed       | [change     | butler      | butler      |
+| cket/229 "V |             | title of    |             |             |
+| iew ticket" |             | simultaneou |             |             |
+| )           |             | s           |             |             |
+|             |             | fit](/ticke |             |             |
+|             |             | t/229 "View |             |             |
+|             |             |  ticket")   |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#228](/ti | fixed       | [Get build  |             | ajj         |
+| cket/228 "V |             | working on  |             |             |
+| iew ticket" |             | Mavericks   |             |             |
+| )           |             | (OS X       |             |             |
+|             |             | 10.9)](/tic |             |             |
+|             |             | ket/228 "Vi |             |             |
+|             |             | ew ticket") |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#225](/ti | fixed       | [Provide    | smk78       | smk78       |
+| cket/225 "V |             | FAQ on      |             |             |
+| iew ticket" |             | website](/t |             |             |
+| )           |             | icket/225 " |             |             |
+|             |             | View ticket |             |             |
+|             |             | ")          |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#213](/ti | fixed       | [Determine  | ajj         | ajj         |
+| cket/213 "V |             | which       |             |             |
+| iew ticket" |             | versions of |             |             |
+| )           |             | packages    |             |             |
+|             |             | are being   |             |             |
+|             |             | used vs     |             |             |
+|             |             | nominal     |             |             |
+|             |             | requirement |             |             |
+|             |             | s](/ticket/ |             |             |
+|             |             | 213 "View t |             |             |
+|             |             | icket")     |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#212](/ti | fixed       | [Clicking   | mathieu     | mathieu     |
+| cket/212 "V |             | close       |             |             |
+| iew ticket" |             | button on   |             |             |
+| )           |             | main window |             |             |
+|             |             | raises      |             |             |
+|             |             | exception]( |             |             |
+|             |             | /ticket/212 |             |             |
+|             |             |  "View tick |             |             |
+|             |             | et")        |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#210](/ti | fixed       | [Problem    | krzywon     | butler      |
+| cket/210 "V |             | with Box    |             |             |
+| iew ticket" |             | Averaging   |             |             |
+| )           |             | in          |             |             |
+|             |             | Qx](/ticket |             |             |
+|             |             | /210 "View  |             |             |
+|             |             | ticket")    |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#204](/ti | fixed       | [SasView no | King        | smk78       |
+| cket/204 "V |             | longer      |             |             |
+| iew ticket" |             | writing     |             |             |
+| )           |             | CanSAS XML  |             |             |
+|             |             | files       |             |             |
+|             |             | compliant   |             |             |
+|             |             | with the    |             |             |
+|             |             | schema](/ti |             |             |
+|             |             | cket/204 "V |             |             |
+|             |             | iew ticket" |             |             |
+|             |             | )           |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#199](/ti | fixed       | [Documentat | ajj         | ajj         |
+| cket/199 "V |             | ion         |             |             |
+| iew ticket" |             | for         |             |             |
+| )           |             | Pringles    |             |             |
+|             |             | model](/tic |             |             |
+|             |             | ket/199 "Vi |             |             |
+|             |             | ew ticket") |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| Milestone:  |             |             |             |             |
+| SasView 3.1 |             |             |             |             |
+| .0 (9 match |             |             |             |             |
+| es)         |             |             |             |             |
+| ----------- |             |             |             |             |
+| ----------- |             |             |             |             |
+| ----------- |             |             |             |             |
+| ---         |             |             |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [Ticket](ht | [Resolution | [Summary](h | [Owner](htt | [Reporter]( |
+| tp://trac.s | ](http://tr | ttp://trac. | p://trac.sa | http://trac |
+| asview.org/ | ac.sasview. | sasview.org | sview.org/q | .sasview.or |
+| query?time= | org/query?t | /query?time | uery?time=2 | g/query?tim |
+| 2014-03-30. | ime=2014-03 | =2014-03-30 | 014-03-30.. | e=2014-03-3 |
+| .2014-04-07 | -30..2014-0 | ..2014-04-0 | 2014-04-07& | 0..2014-04- |
+| &or&changet | 4-07&or&cha | 7&or&change | or&changeti | 07&or&chang |
+| ime=2014-03 | ngetime=201 | time=2014-0 | me=2014-03- | etime=2014- |
+| -30..2014-0 | 4-03-30..20 | 3-30..2014- | 30..2014-04 | 03-30..2014 |
+| 4-07&group= | 14-04-07&gr | 04-07&group | -07&group=m | -04-07&grou |
+| milestone&m | oup=milesto | =milestone& | ilestone&ma | p=milestone |
+| ax=0&col=id | ne&max=0&co | max=0&col=i | x=0&col=id& | &max=0&col= |
+| &col=resolu | l=id&col=re | d&col=resol | col=resolut | id&col=reso |
+| tion&col=su | solution&co | ution&col=s | ion&col=sum | lution&col= |
+| mmary&col=o | l=summary&c | ummary&col= | mary&col=ow | summary&col |
+| wner&col=re | ol=owner&co | owner&col=r | ner&col=rep | =owner&col= |
+| porter&orde | l=reporter& | eporter&ord | orter&order | reporter&or |
+| r=id "Sort  | order=resol | er=summary  | =owner "Sor | der=reporte |
+| by Ticket ( | ution "Sort | "Sort by Su | t by Owner  | r "Sort by  |
+| ascending)" |  by Resolut | mmary (asce | (ascending) | Reporter (a |
+| )           | ion (ascend | nding)")    | ")          | scending)") |
+|             | ing)")      |             |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#241](/ti | wontfix     | [Simultaneo | ajj         | ajj         |
+| cket/241 "V |             | us          |             |             |
+| iew ticket" |             | Fit panel   |             |             |
+| )           |             | \"easy      |             |             |
+|             |             | setup\"     |             |             |
+|             |             | visually    |             |             |
+|             |             | broken with |             |             |
+|             |             | wx          |             |             |
+|             |             | 3.0](/ticke |             |             |
+|             |             | t/241 "View |             |             |
+|             |             |  ticket")   |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#234](/ti | fixed       | [Add        |             | smk78       |
+| cket/234 "V |             | warning     |             |             |
+| iew ticket" |             | about using |             |             |
+| )           |             | the dataset |             |             |
+|             |             | drop down   |             |             |
+|             |             | on Batch    |             |             |
+|             |             | page](/tick |             |             |
+|             |             | et/234 "Vie |             |             |
+|             |             | w ticket")  |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#226](/ti | fixed       | [Provide    | butler      | smk78       |
+| cket/226 "V |             | description |             |             |
+| iew ticket" |             | of NIST 2D  |             |             |
+| )           |             | formats     |             |             |
+|             |             | read by     |             |             |
+|             |             | SasView](/t |             |             |
+|             |             | icket/226 " |             |             |
+|             |             | View ticket |             |             |
+|             |             | ")          |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#221](/ti | fixed       | [Restructur | King/Parker | butler      |
+| cket/221 "V |             | e           |             |             |
+| iew ticket" |             | documentati |             |             |
+| )           |             | on          |             |             |
+|             |             | infrastruct |             |             |
+|             |             | ure         |             |             |
+|             |             | -           |             |             |
+|             |             | implement]( |             |             |
+|             |             | /ticket/221 |             |             |
+|             |             |  "View tick |             |             |
+|             |             | et")        |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#220](/ti | fixed       | [Restructur | Parker/Jack | butler      |
+| cket/220 "V |             | e           | son/King/Bu |             |
+| iew ticket" |             | documentati | tler        |             |
+| )           |             | on          |             |             |
+|             |             | infrastruct |             |             |
+|             |             | ure         |             |             |
+|             |             | - agree     |             |             |
+|             |             | technology/ |             |             |
+|             |             | plan](/tick |             |             |
+|             |             | et/220 "Vie |             |             |
+|             |             | w ticket")  |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#218](/ti | fixed       | [Finish     | krzywon     | butler      |
+| cket/218 "V |             | code reorg  |             |             |
+| iew ticket" |             | including   |             |             |
+| )           |             | removal of  |             |             |
+|             |             | all mention |             |             |
+|             |             | of          |             |             |
+|             |             | sans](/tick |             |             |
+|             |             | et/218 "Vie |             |             |
+|             |             | w ticket")  |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#216](/ti | fixed       | [Update     | mathieu     | butler      |
+| cket/216 "V |             | trunk to wx |             |             |
+| iew ticket" |             | 3.0](/ticke |             |             |
+| )           |             | t/216 "View |             |             |
+|             |             |  ticket")   |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#215](/ti | fixed       | [winFuncs   |             | butler      |
+| cket/215 "V |             | problem](/t |             |             |
+| iew ticket" |             | icket/215 " |             |             |
+| )           |             | View ticket |             |             |
+|             |             | ")          |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#214](/ti | fixed       | [Integrate  | kienzle     | butler      |
+| cket/214 "V |             | BUMPS as    |             |             |
+| iew ticket" |             | new         |             |             |
+| )           |             | optimizatio |             |             |
+|             |             | n           |             |             |
+|             |             | engine](/ti |             |             |
+|             |             | cket/214 "V |             |             |
+|             |             | iew ticket" |             |             |
+|             |             | )           |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| Milestone:  |             |             |             |             |
+| SasView 4.0 |             |             |             |             |
+| .0 (1 match |             |             |             |             |
+| )           |             |             |             |             |
+| ----------- |             |             |             |             |
+| ----------- |             |             |             |             |
+| ----------- |             |             |             |             |
+| -           |             |             |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [Ticket](ht | [Resolution | [Summary](h | [Owner](htt | [Reporter]( |
+| tp://trac.s | ](http://tr | ttp://trac. | p://trac.sa | http://trac |
+| asview.org/ | ac.sasview. | sasview.org | sview.org/q | .sasview.or |
+| query?time= | org/query?t | /query?time | uery?time=2 | g/query?tim |
+| 2014-03-30. | ime=2014-03 | =2014-03-30 | 014-03-30.. | e=2014-03-3 |
+| .2014-04-07 | -30..2014-0 | ..2014-04-0 | 2014-04-07& | 0..2014-04- |
+| &or&changet | 4-07&or&cha | 7&or&change | or&changeti | 07&or&chang |
+| ime=2014-03 | ngetime=201 | time=2014-0 | me=2014-03- | etime=2014- |
+| -30..2014-0 | 4-03-30..20 | 3-30..2014- | 30..2014-04 | 03-30..2014 |
+| 4-07&group= | 14-04-07&gr | 04-07&group | -07&group=m | -04-07&grou |
+| milestone&m | oup=milesto | =milestone& | ilestone&ma | p=milestone |
+| ax=0&col=id | ne&max=0&co | max=0&col=i | x=0&col=id& | &max=0&col= |
+| &col=resolu | l=id&col=re | d&col=resol | col=resolut | id&col=reso |
+| tion&col=su | solution&co | ution&col=s | ion&col=sum | lution&col= |
+| mmary&col=o | l=summary&c | ummary&col= | mary&col=ow | summary&col |
+| wner&col=re | ol=owner&co | owner&col=r | ner&col=rep | =owner&col= |
+| porter&orde | l=reporter& | eporter&ord | orter&order | reporter&or |
+| r=id "Sort  | order=resol | er=summary  | =owner "Sor | der=reporte |
+| by Ticket ( | ution "Sort | "Sort by Su | t by Owner  | r "Sort by  |
+| ascending)" |  by Resolut | mmary (asce | (ascending) | Reporter (a |
+| )           | ion (ascend | nding)")    | ")          | scending)") |
+|             | ing)")      |             |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#237](/ti | fixed       | [provide    | krzywon     | Tobias      |
+| cket/237 "V |             | reader for  |             | Richter     |
+| iew ticket" |             | canSAS 2d   |             |             |
+| )           |             | (hdf5)      |             |             |
+|             |             | format](/ti |             |             |
+|             |             | cket/237 "V |             |             |
+|             |             | iew ticket" |             |             |
+|             |             | )           |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| Milestone:  |             |             |             |             |
+| SasView 4.1 |             |             |             |             |
+| .0 (1 match |             |             |             |             |
+| )           |             |             |             |             |
+| ----------- |             |             |             |             |
+| ----------- |             |             |             |             |
+| ----------- |             |             |             |             |
+| -           |             |             |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [Ticket](ht | [Resolution | [Summary](h | [Owner](htt | [Reporter]( |
+| tp://trac.s | ](http://tr | ttp://trac. | p://trac.sa | http://trac |
+| asview.org/ | ac.sasview. | sasview.org | sview.org/q | .sasview.or |
+| query?time= | org/query?t | /query?time | uery?time=2 | g/query?tim |
+| 2014-03-30. | ime=2014-03 | =2014-03-30 | 014-03-30.. | e=2014-03-3 |
+| .2014-04-07 | -30..2014-0 | ..2014-04-0 | 2014-04-07& | 0..2014-04- |
+| &or&changet | 4-07&or&cha | 7&or&change | or&changeti | 07&or&chang |
+| ime=2014-03 | ngetime=201 | time=2014-0 | me=2014-03- | etime=2014- |
+| -30..2014-0 | 4-03-30..20 | 3-30..2014- | 30..2014-04 | 03-30..2014 |
+| 4-07&group= | 14-04-07&gr | 04-07&group | -07&group=m | -04-07&grou |
+| milestone&m | oup=milesto | =milestone& | ilestone&ma | p=milestone |
+| ax=0&col=id | ne&max=0&co | max=0&col=i | x=0&col=id& | &max=0&col= |
+| &col=resolu | l=id&col=re | d&col=resol | col=resolut | id&col=reso |
+| tion&col=su | solution&co | ution&col=s | ion&col=sum | lution&col= |
+| mmary&col=o | l=summary&c | ummary&col= | mary&col=ow | summary&col |
+| wner&col=re | ol=owner&co | owner&col=r | ner&col=rep | =owner&col= |
+| porter&orde | l=reporter& | eporter&ord | orter&order | reporter&or |
+| r=id "Sort  | order=resol | er=summary  | =owner "Sor | der=reporte |
+| by Ticket ( | ution "Sort | "Sort by Su | t by Owner  | r "Sort by  |
+| ascending)" |  by Resolut | mmary (asce | (ascending) | Reporter (a |
+| )           | ion (ascend | nding)")    | ")          | scending)") |
+|             | ing)")      |             |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#240](/ti | fixed       | [Fix        | ajj         | butler      |
+| cket/240 "V |             | License.txt |             |             |
+| iew ticket" |             | ](/ticket/2 |             |             |
+| )           |             | 40 "View ti |             |             |
+|             |             | cket")      |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| Milestone:  |             |             |             |             |
+| SasView 5.0 |             |             |             |             |
+| .0 (1 match |             |             |             |             |
+| )           |             |             |             |             |
+| ----------- |             |             |             |             |
+| ----------- |             |             |             |             |
+| ----------- |             |             |             |             |
+| -           |             |             |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [Ticket](ht | [Resolution | [Summary](h | [Owner](htt | [Reporter]( |
+| tp://trac.s | ](http://tr | ttp://trac. | p://trac.sa | http://trac |
+| asview.org/ | ac.sasview. | sasview.org | sview.org/q | .sasview.or |
+| query?time= | org/query?t | /query?time | uery?time=2 | g/query?tim |
+| 2014-03-30. | ime=2014-03 | =2014-03-30 | 014-03-30.. | e=2014-03-3 |
+| .2014-04-07 | -30..2014-0 | ..2014-04-0 | 2014-04-07& | 0..2014-04- |
+| &or&changet | 4-07&or&cha | 7&or&change | or&changeti | 07&or&chang |
+| ime=2014-03 | ngetime=201 | time=2014-0 | me=2014-03- | etime=2014- |
+| -30..2014-0 | 4-03-30..20 | 3-30..2014- | 30..2014-04 | 03-30..2014 |
+| 4-07&group= | 14-04-07&gr | 04-07&group | -07&group=m | -04-07&grou |
+| milestone&m | oup=milesto | =milestone& | ilestone&ma | p=milestone |
+| ax=0&col=id | ne&max=0&co | max=0&col=i | x=0&col=id& | &max=0&col= |
+| &col=resolu | l=id&col=re | d&col=resol | col=resolut | id&col=reso |
+| tion&col=su | solution&co | ution&col=s | ion&col=sum | lution&col= |
+| mmary&col=o | l=summary&c | ummary&col= | mary&col=ow | summary&col |
+| wner&col=re | ol=owner&co | owner&col=r | ner&col=rep | =owner&col= |
+| porter&orde | l=reporter& | eporter&ord | orter&order | reporter&or |
+| r=id "Sort  | order=resol | er=summary  | =owner "Sor | der=reporte |
+| by Ticket ( | ution "Sort | "Sort by Su | t by Owner  | r "Sort by  |
+| ascending)" |  by Resolut | mmary (asce | (ascending) | Reporter (a |
+| )           | ion (ascend | nding)")    | ")          | scending)") |
+|             | ing)")      |             |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#238](/ti |             | [Data       |             | pkienzle    |
+| cket/238 "V |             | objects     |             |             |
+| iew ticket" |             | should be   |             |             |
+| )           |             | independent |             |             |
+|             |             | of          |             |             |
+|             |             | gui](/ticke |             |             |
+|             |             | t/238 "View |             |             |
+|             |             |  ticket")   |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| Milestone:  |             |             |             |             |
+| Admin Tasks |             |             |             |             |
+|  (10 matche |             |             |             |             |
+| s)          |             |             |             |             |
+| ----------- |             |             |             |             |
+| ----------- |             |             |             |             |
+| ----------- |             |             |             |             |
+| --          |             |             |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [Ticket](ht | [Resolution | [Summary](h | [Owner](htt | [Reporter]( |
+| tp://trac.s | ](http://tr | ttp://trac. | p://trac.sa | http://trac |
+| asview.org/ | ac.sasview. | sasview.org | sview.org/q | .sasview.or |
+| query?time= | org/query?t | /query?time | uery?time=2 | g/query?tim |
+| 2014-03-30. | ime=2014-03 | =2014-03-30 | 014-03-30.. | e=2014-03-3 |
+| .2014-04-07 | -30..2014-0 | ..2014-04-0 | 2014-04-07& | 0..2014-04- |
+| &or&changet | 4-07&or&cha | 7&or&change | or&changeti | 07&or&chang |
+| ime=2014-03 | ngetime=201 | time=2014-0 | me=2014-03- | etime=2014- |
+| -30..2014-0 | 4-03-30..20 | 3-30..2014- | 30..2014-04 | 03-30..2014 |
+| 4-07&group= | 14-04-07&gr | 04-07&group | -07&group=m | -04-07&grou |
+| milestone&m | oup=milesto | =milestone& | ilestone&ma | p=milestone |
+| ax=0&col=id | ne&max=0&co | max=0&col=i | x=0&col=id& | &max=0&col= |
+| &col=resolu | l=id&col=re | d&col=resol | col=resolut | id&col=reso |
+| tion&col=su | solution&co | ution&col=s | ion&col=sum | lution&col= |
+| mmary&col=o | l=summary&c | ummary&col= | mary&col=ow | summary&col |
+| wner&col=re | ol=owner&co | owner&col=r | ner&col=rep | =owner&col= |
+| porter&orde | l=reporter& | eporter&ord | orter&order | reporter&or |
+| r=id "Sort  | order=resol | er=summary  | =owner "Sor | der=reporte |
+| by Ticket ( | ution "Sort | "Sort by Su | t by Owner  | r "Sort by  |
+| ascending)" |  by Resolut | mmary (asce | (ascending) | Reporter (a |
+| )           | ion (ascend | nding)")    | ")          | scending)") |
+|             | ing)")      |             |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#239](/ti |             | [Need to    | butler      | butler      |
+| cket/239 "V |             | verify UTK  |             |             |
+| iew ticket" |             | vs. Caltech |             |             |
+| )           |             | License     |             |             |
+|             |             | ownership]( |             |             |
+|             |             | /ticket/239 |             |             |
+|             |             |  "View tick |             |             |
+|             |             | et")        |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#227](/ti | fixed       | [Need       | butler      | butler      |
+| cket/227 "V |             | onboarding  |             |             |
+| iew ticket" |             | list](/tick |             |             |
+| )           |             | et/227 "Vie |             |             |
+|             |             | w ticket")  |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#224](/ti | fixed       | [Build      | Tobias      | butler      |
+| cket/224 "V |             | System      | Richter     |             |
+| iew ticket" |             | consistency |             |             |
+| )           |             | and         |             |             |
+|             |             | robustness  |             |             |
+|             |             | - scripts   |             |             |
+|             |             | in          |             |             |
+|             |             | repo](/tick |             |             |
+|             |             | et/224 "Vie |             |             |
+|             |             | w ticket")  |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#223](/ti | obsolete    | [Build      | Jackson/Krz | butler      |
+| cket/223 "V |             | System      | ywon/Doucet |             |
+| iew ticket" |             | consistency | /Torben     |             |
+| )           |             | and         |             |             |
+|             |             | robustness  |             |             |
+|             |             | -           |             |             |
+|             |             | packages](/ |             |             |
+|             |             | ticket/223  |             |             |
+|             |             | "View ticke |             |             |
+|             |             | t")         |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#222](/ti | fixed       | [Build      | Jackson     | butler      |
+| cket/222 "V |             | System      |             |             |
+| iew ticket" |             | consistency |             |             |
+| )           |             | and         |             |             |
+|             |             | robustness- |             |             |
+|             |             | wiki        |             |             |
+|             |             | pages](/tic |             |             |
+|             |             | ket/222 "Vi |             |             |
+|             |             | ew ticket") |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#219](/ti | obsolete    | [easy       | Parker      | butler      |
+| cket/219 "V |             | developer   |             |             |
+| iew ticket" |             | setup](/tic |             |             |
+| )           |             | ket/219 "Vi |             |             |
+|             |             | ew ticket") |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#217](/ti | invalid     | [Verify     | gonzales/bu | butler      |
+| cket/217 "V |             | Correctness | tler/ajj/he |             |
+| iew ticket" |             | of Shulz    | enan        |             |
+| )           |             | Zimm        |             |             |
+|             |             | Distributio |             |             |
+|             |             | n](/ticket/ |             |             |
+|             |             | 217 "View t |             |             |
+|             |             | icket")     |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#211](/ti |             | [Reorganize | butler      | butler      |
+| cket/211 "V |             | users on    |             |             |
+| iew ticket" |             | danse.chem. |             |             |
+| )           |             | utk.edu](/t |             |             |
+|             |             | icket/211 " |             |             |
+|             |             | View ticket |             |             |
+|             |             | ")          |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#201](/ti | fixed       | [Mac build  | Peter       | ajj         |
+| cket/201 "V |             | failures](/ | Parker      |             |
+| iew ticket" |             | ticket/201  |             |             |
+| )           |             | "View ticke |             |             |
+|             |             | t")         |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#200](/ti | fixed       | [License    | butler      | ajj         |
+| cket/200 "V |             | Survey](/ti |             |             |
+| iew ticket" |             | cket/200 "V |             |             |
+| )           |             | iew ticket" |             |             |
+|             |             | )           |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| Milestone:  |             |             |             |             |
+| SasView 5.1 |             |             |             |             |
+| .0 (1 match |             |             |             |             |
+| )           |             |             |             |             |
+| ----------- |             |             |             |             |
+| ----------- |             |             |             |             |
+| ----------- |             |             |             |             |
+| -           |             |             |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [Ticket](ht | [Resolution | [Summary](h | [Owner](htt | [Reporter]( |
+| tp://trac.s | ](http://tr | ttp://trac. | p://trac.sa | http://trac |
+| asview.org/ | ac.sasview. | sasview.org | sview.org/q | .sasview.or |
+| query?time= | org/query?t | /query?time | uery?time=2 | g/query?tim |
+| 2014-03-30. | ime=2014-03 | =2014-03-30 | 014-03-30.. | e=2014-03-3 |
+| .2014-04-07 | -30..2014-0 | ..2014-04-0 | 2014-04-07& | 0..2014-04- |
+| &or&changet | 4-07&or&cha | 7&or&change | or&changeti | 07&or&chang |
+| ime=2014-03 | ngetime=201 | time=2014-0 | me=2014-03- | etime=2014- |
+| -30..2014-0 | 4-03-30..20 | 3-30..2014- | 30..2014-04 | 03-30..2014 |
+| 4-07&group= | 14-04-07&gr | 04-07&group | -07&group=m | -04-07&grou |
+| milestone&m | oup=milesto | =milestone& | ilestone&ma | p=milestone |
+| ax=0&col=id | ne&max=0&co | max=0&col=i | x=0&col=id& | &max=0&col= |
+| &col=resolu | l=id&col=re | d&col=resol | col=resolut | id&col=reso |
+| tion&col=su | solution&co | ution&col=s | ion&col=sum | lution&col= |
+| mmary&col=o | l=summary&c | ummary&col= | mary&col=ow | summary&col |
+| wner&col=re | ol=owner&co | owner&col=r | ner&col=rep | =owner&col= |
+| porter&orde | l=reporter& | eporter&ord | orter&order | reporter&or |
+| r=id "Sort  | order=resol | er=summary  | =owner "Sor | der=reporte |
+| by Ticket ( | ution "Sort | "Sort by Su | t by Owner  | r "Sort by  |
+| ascending)" |  by Resolut | mmary (asce | (ascending) | Reporter (a |
+| )           | ion (ascend | nding)")    | ")          | scending)") |
+|             | ing)")      |             |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#231](/ti |             | [Option to  |             | ajj         |
+| cket/231 "V |             | send data   |             |             |
+| iew ticket" |             | to fit      |             |             |
+| )           |             | panel       |             |             |
+|             |             | cloned from |             |             |
+|             |             | existing    |             |             |
+|             |             | one](/ticke |             |             |
+|             |             | t/231 "View |             |             |
+|             |             |  ticket")   |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| Milestone:  |             |             |             |             |
+| SasView Nex |             |             |             |             |
+| t Release + |             |             |             |             |
+| 1 (3 matche |             |             |             |             |
+| s)          |             |             |             |             |
+| ----------- |             |             |             |             |
+| ----------- |             |             |             |             |
+| ----------- |             |             |             |             |
+| ----------- |             |             |             |             |
+| --          |             |             |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [Ticket](ht | [Resolution | [Summary](h | [Owner](htt | [Reporter]( |
+| tp://trac.s | ](http://tr | ttp://trac. | p://trac.sa | http://trac |
+| asview.org/ | ac.sasview. | sasview.org | sview.org/q | .sasview.or |
+| query?time= | org/query?t | /query?time | uery?time=2 | g/query?tim |
+| 2014-03-30. | ime=2014-03 | =2014-03-30 | 014-03-30.. | e=2014-03-3 |
+| .2014-04-07 | -30..2014-0 | ..2014-04-0 | 2014-04-07& | 0..2014-04- |
+| &or&changet | 4-07&or&cha | 7&or&change | or&changeti | 07&or&chang |
+| ime=2014-03 | ngetime=201 | time=2014-0 | me=2014-03- | etime=2014- |
+| -30..2014-0 | 4-03-30..20 | 3-30..2014- | 30..2014-04 | 03-30..2014 |
+| 4-07&group= | 14-04-07&gr | 04-07&group | -07&group=m | -04-07&grou |
+| milestone&m | oup=milesto | =milestone& | ilestone&ma | p=milestone |
+| ax=0&col=id | ne&max=0&co | max=0&col=i | x=0&col=id& | &max=0&col= |
+| &col=resolu | l=id&col=re | d&col=resol | col=resolut | id&col=reso |
+| tion&col=su | solution&co | ution&col=s | ion&col=sum | lution&col= |
+| mmary&col=o | l=summary&c | ummary&col= | mary&col=ow | summary&col |
+| wner&col=re | ol=owner&co | owner&col=r | ner&col=rep | =owner&col= |
+| porter&orde | l=reporter& | eporter&ord | orter&order | reporter&or |
+| r=id "Sort  | order=resol | er=summary  | =owner "Sor | der=reporte |
+| by Ticket ( | ution "Sort | "Sort by Su | t by Owner  | r "Sort by  |
+| ascending)" |  by Resolut | mmary (asce | (ascending) | Reporter (a |
+| )           | ion (ascend | nding)")    | ")          | scending)") |
+|             | ing)")      |             |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#243](/ti |             | [Add        | Gonzalez    | butler      |
+| cket/243 "V |             | Pegylated   |             |             |
+| iew ticket" |             | Vesicle     |             |             |
+| )           |             | Model](/tic |             |             |
+|             |             | ket/243 "Vi |             |             |
+|             |             | ew ticket") |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#236](/ti | invalid     | [Add Method | krzywon     | krzywon     |
+| cket/236 "V |             | to Save and |             |             |
+| iew ticket" |             | Load        |             |             |
+| )           |             | Fitting     |             |             |
+|             |             | Parameters  |             |             |
+|             |             | When        |             |             |
+|             |             | Saving/Load |             |             |
+|             |             | ing         |             |             |
+|             |             | Fits](/tick |             |             |
+|             |             | et/236 "Vie |             |             |
+|             |             | w ticket")  |             |             |
++-------------+-------------+-------------+-------------+-------------+
+| [\#230](/ti | fixed       | [Default    |             | ajj         |
+| cket/230 "V |             | \"load      |             |             |
+| iew ticket" |             | data\"      |             |             |
+| )           |             | directory   |             |             |
+|             |             | to the last |             |             |
+|             |             | one         |             |             |
+|             |             | used](/tick |             |             |
+|             |             | et/230 "Vie |             |             |
+|             |             | w ticket")  |             |             |
++-------------+-------------+-------------+-------------+-------------+

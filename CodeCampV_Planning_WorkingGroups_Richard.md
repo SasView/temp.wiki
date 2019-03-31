@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 **Richard\'s page**
 
 -   It is very tedious at present to use the same model on a different
@@ -28,5 +26,3 @@ save having to write variant models, BUT constraints may need to be
 called inside polydispersity integrations for say Rcore , which may not
 be possible here. \[FISH does this\] - **Now
 [\#746](http://trac.sasview.org/ticket/746 "enhancement: Consider enhanced fitting constraints (closed: wontfix)")**
-
-\</body\>\</html\>

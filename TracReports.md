@@ -1,9 +1,7 @@
-\<html\>\<body\>
-
 Trac Reports
 ============
 
-\<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
+Table of Contents
 
 -   [Index](TracGuide)
 -   [Installation](TracInstall)
@@ -30,14 +28,12 @@ Trac Reports
 -   [RSS Support](TracRss)
 -   [Notification](TracNotification)
 
-\</div\>
-
 The Trac reports module provides a simple, yet powerful reporting
 facility to present information about tickets in the Trac database.
 
 Rather than have its own report definition format,
-[TracReports](TracReports) relies on standard SQL \<tt\>SELECT\</tt\>
-statements for custom report definition.
+[TracReports](TracReports) relies on standard SQL SELECT statements for
+custom report definition.
 
 > **Note:** *The report module is being phased out in its current form
 > because it seriously limits the ability of the Trac team to make
@@ -274,43 +270,30 @@ affect the layout and style of the final report.
 Those columns can also be defined but marked as hidden, see
 [below](http://trac.sasview.org/wiki/TracReports#column-syntax) .
 
-See [\<span
-class=\"icon\"\>​\</span\>trac:wiki/CookBook/Configuration/Reports](http://trac.edgewall.org/intertrac/wiki/CookBook/Configuration/Reports "wiki/CookBook/Configuration/Reports in Trac project trac")
+See
+[​trac:wiki/CookBook/Configuration/Reports](http://trac.edgewall.org/intertrac/wiki/CookBook/Configuration/Reports "wiki/CookBook/Configuration/Reports in Trac project trac")
 for some example of creating reports for realms other than *ticket* .
 
 ### Custom formatting columns
 
 Columns whose names begin and end with 2 underscores (Example:
-**\<tt\>\_\_color\_\_\</tt\>** ) are assumed to be *formatting hints* ,
-affecting the appearance of the row.
+**\_\_color\_\_** ) are assumed to be *formatting hints* , affecting the
+appearance of the row.
 
--   **\<tt\>\_\_group\_\_\</tt\>** --- Group results based on values in
-    this column. Each group will have its own header and table.
--   **\<tt\>\_\_grouplink\_\_\</tt\>** --- Make the header of each group
-    a link to the specified URL. The URL is taken from the first row of
-    each group.
--   **\<tt\>\_\_color\_\_\</tt\>** --- Should be a numeric value ranging
-    from 1 to 5 to select a pre-defined row color. Typically used to
-    color rows by issue priority. \<div
-    style=\"margin-left:7.5em\"\>Defaults: \<span style=\"border: none;
-    color: \#333; background: transparent; font-size: 85%; background:
-    \#fdc; border-color: \#e88; color: \#a22\"\>Color 1\</span\> \<span
-    style=\"border: none; color: \#333; background: transparent;
-    font-size: 85%; background: \#ffb; border-color: \#eea; color:
-    \#880\"\>Color 2\</span\> \<span style=\"border: none; color: \#333;
-    background: transparent; font-size: 85%; background: \#fbfbfb;
-    border-color: \#ddd; color: \#444\"\>Color 3\</span\> \<span
-    style=\"border: none; color: \#333; background: transparent;
-    font-size: 85%; background: \#e7ffff; border-color: \#cee; color:
-    \#099\"\>Color 4\</span\> \<span style=\"border: none; color: \#333;
-    background: transparent; font-size: 85%; background: \#e7eeff;
-    border-color: \#cde; color: \#469\"\>Color 5\</span\> \</div\>
--   **\<tt\>\_\_style\_\_\</tt\>** --- A custom CSS style expression to
-    use on the \<tt\>\<tr\>\</tt\> element of the current row.
--   **\<tt\>\_\_class\_\_\</tt\>** --- Zero or more space-separated CSS
-    class names to be set on the \<tt\>\<tr\>\</tt\> element of the
-    current row. These classes are added to the class name derived from
-    \<tt\>\_\_color\_\_\</tt\> and the odd / even indicator.
+-   **\_\_group\_\_** --- Group results based on values in this column.
+    Each group will have its own header and table.
+-   **\_\_grouplink\_\_** --- Make the header of each group a link to
+    the specified URL. The URL is taken from the first row of each
+    group.
+-   **\_\_color\_\_** --- Should be a numeric value ranging from 1 to 5
+    to select a pre-defined row color. Typically used to color rows by
+    issue priority. Defaults: Color 1 Color 2 Color 3 Color 4 Color 5
+-   **\_\_style\_\_** --- A custom CSS style expression to use on the
+    \<tr\> element of the current row.
+-   **\_\_class\_\_** --- Zero or more space-separated CSS class names
+    to be set on the \<tr\> element of the current row. These classes
+    are added to the class name derived from \_\_color\_\_ and the odd /
+    even indicator.
 
 **Example:** *List active tickets, grouped by milestone, group header
 linked to milestone page, colored by priority*
@@ -334,25 +317,25 @@ By default, all columns on each row are display on a single row in the
 HTML report, possibly formatted according to the descriptions above.
 However, it\'s also possible to create multi-line report entries.
 
--   **\<tt\>column\_\</tt\>** --- *Break row after this* . By appending
-    an underscore (\'\_\') to the column name, the remaining columns
-    will be continued on a second line.
+-   **column\_** --- *Break row after this* . By appending an underscore
+    (\'\_\') to the column name, the remaining columns will be continued
+    on a second line.
 
 <!-- -->
 
--   **\<tt\>\_column\_\</tt\>** --- *Full row* . By adding an underscore
-    (\'\_\') both at the beginning and the end of a column name, the
-    data will be shown on a separate row.
+-   **\_column\_** --- *Full row* . By adding an underscore (\'\_\')
+    both at the beginning and the end of a column name, the data will be
+    shown on a separate row.
 
 <!-- -->
 
--   **\<tt\>\_column\</tt\>** --- *Hide data* . Prepending an underscore
-    (\'\_\') to a column name instructs Trac to hide the contents from
-    the HTML output. This is useful for information to be visible only
-    if downloaded in other formats (like CSV or RSS/XML). This can be
-    used to hide any kind of column, even important ones required for
-    identifying the resource, e.g. \<tt\>id as \_id\</tt\> will hide the
-    **Id** column but the link to the ticket will be present.
+-   **\_column** --- *Hide data* . Prepending an underscore (\'\_\') to
+    a column name instructs Trac to hide the contents from the HTML
+    output. This is useful for information to be visible only if
+    downloaded in other formats (like CSV or RSS/XML). This can be used
+    to hide any kind of column, even important ones required for
+    identifying the resource, e.g. id as \_id will hide the **Id**
+    column but the link to the ticket will be present.
 
 **Example:** *List active tickets, grouped by milestone, colored by
 priority, with description and multi-line layout*
@@ -382,8 +365,8 @@ ticket\_custom table, but this isn\'t especially easy.
 If you have tickets in the database *before* you declare the extra
 fields in trac.ini, there will be no associated data in the
 ticket\_custom table. To get around this, use SQL\'s \"LEFT OUTER JOIN\"
-clauses. See [\<span
-class=\"icon\"\>​\</span\>TracIniReportCustomFieldSample](http://trac.edgewall.org/intertrac/TracIniReportCustomFieldSample "TracIniReportCustomFieldSample in Trac project trac")
+clauses. See
+[​TracIniReportCustomFieldSample](http://trac.edgewall.org/intertrac/TracIniReportCustomFieldSample "TracIniReportCustomFieldSample in Trac project trac")
 for some examples.
 
 ### A note about SQL rewriting
@@ -397,22 +380,21 @@ query is also altered in order to support two features of the reports:
     displayed on each page)
 
 In order to support the first feature, the sort column is inserted in
-the \<tt\>ORDER BY\</tt\> clause in the first position or in the second
-position if a \<tt\>\_\_group\_\_\</tt\> column is specified (an
-\<tt\>ORDER BY\</tt\> clause is created if needed). In order to support
-pagination, a \<tt\>LIMIT \... OFFSET \...\</tt\> clause is appended.
-The query might be too complex for the automatic rewrite to work
-correctly, resulting in an erroneous query. In this case you still have
-the possibility to control exactly how the rewrite is done by manually
-inserting the following tokens:
+the ORDER BY clause in the first position or in the second position if a
+\_\_group\_\_ column is specified (an ORDER BY clause is created if
+needed). In order to support pagination, a LIMIT \... OFFSET \... clause
+is appended. The query might be too complex for the automatic rewrite to
+work correctly, resulting in an erroneous query. In this case you still
+have the possibility to control exactly how the rewrite is done by
+manually inserting the following tokens:
 
--   \<tt\>\@SORT\_COLUMN@\</tt\>, the place where the name of the
-    selected sort column will be inserted,
--   \<tt\>\@LIMIT\_OFFSET@\</tt\>, the place where the pagination
-    support clause will be added
+-   \@SORT\_COLUMN@, the place where the name of the selected sort
+    column will be inserted,
+-   \@LIMIT\_OFFSET@, the place where the pagination support clause will
+    be added
 
-Note that if you write them after an SQL comment, \<tt\>\--\</tt\>,
-you\'ll effectively disable rewriting if this is what you want!
+Note that if you write them after an SQL comment, \--, you\'ll
+effectively disable rewriting if this is what you want!
 
 Let\'s take an example, consider the following SQL query:
 
@@ -433,7 +415,7 @@ Let\'s take an example, consider the following SQL query:
       ORDER BY __group__, p.value, severity, time
 
 The automatic rewrite will be the following (4 rows per page, page 2,
-sorted by \<tt\>component\</tt\>):
+sorted by component):
 
     SELECT p.value AS __color__,
        owner AS __group__,
@@ -460,15 +442,12 @@ The equivalent SQL query with the rewrite tokens would have been:
     @LIMIT_OFFSET@
 
 If you want to always sort first by priority and only then by the user
-selected sort column, simply use the following \<tt\>ORDER BY\</tt\>
-clause:
+selected sort column, simply use the following ORDER BY clause:
 
       ORDER BY __group__, p.value, @SORT_COLUMN@, severity, time
 
 ------------------------------------------------------------------------
 
 See also: [TracTickets](TracTickets) , [TracQuery](TracQuery) ,
-[TracGuide](TracGuide) , [\<span class=\"icon\"\>​\</span\>Query
-Language Understood by SQLite](http://www.sqlite.org/lang_expr.html)
-
-\</body\>\</html\>
+[TracGuide](TracGuide) , [​Query Language Understood by
+SQLite](http://www.sqlite.org/lang_expr.html)

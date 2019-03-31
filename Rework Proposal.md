@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 There are two types of Help currently: Documentation and Tutorial.
 
 ==General Thoughts==
@@ -78,5 +76,3 @@ ISSUES:
                 -   Can us name such as \"DANSE\" if old models with no
                     name of who added, or source if imported from other
                     package, etc.
-
-\</body\>\</html\>

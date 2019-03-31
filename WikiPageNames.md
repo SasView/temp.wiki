@@ -1,9 +1,7 @@
-\<html\>\<body\>
-
 Wiki Page Names
 ===============
 
-\<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
+Table of Contents
 
 -   [Index](TracGuide)
 -   [Installation](TracInstall)
@@ -29,8 +27,6 @@ Wiki Page Names
 -   [Reports](TracReports)
 -   [RSS Support](TracRss)
 -   [Notification](TracNotification)
-
-\</div\>
 
 Wiki page names commonly use the [CamelCase](CamelCase) convention.
 Within wiki text, any word in [CamelCase](CamelCase) automatically
@@ -96,5 +92,3 @@ explicitly: see
 
 See also: [WikiNewPage](WikiNewPage) , [WikiFormatting](WikiFormatting)
 , [TracWiki](TracWiki) , [TracLinks](TracLinks)
-
-\</body\>\</html\>

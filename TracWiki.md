@@ -1,9 +1,7 @@
-\<html\>\<body\>
-
 The Trac Wiki System
 ====================
 
-\<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
+Table of Contents
 
 -   [Index](TracGuide)
 -   [Installation](TracInstall)
@@ -30,8 +28,6 @@ The Trac Wiki System
 -   [RSS Support](TracRss)
 -   [Notification](TracNotification)
 
-\</div\>
-
 Trac has a built-in wiki system which you can use for organizing
 knowledge and information in a very flexible way by [creating
 pages](WikiNewPage) containing an intuitive and easy to learn textual
@@ -48,15 +44,15 @@ languages like HTML. The reasoning behind its design is that HTML, with
 its large collection of nestable tags, is too complicated to allow
 fast-paced editing, and distracts from the actual content of the pages.
 Note though that Trac also supports [HTML](WikiHtml) ,
-[reStructuredText](WikiRestructuredText) and [\<span
-class=\"icon\"\>​\</span\>Textile](http://www.textism.com/tools/textile/)
-as alternative markup formats, which can eventually be used in parts of
-a page (so called wiki "blocks").
+[reStructuredText](WikiRestructuredText) and
+[​Textile](http://www.textism.com/tools/textile/) as alternative markup
+formats, which can eventually be used in parts of a page (so called wiki
+"blocks").
 
 The main goal of the wiki is to make editing text easier and *encourage*
 people to contribute and annotate text content for a project. Trac also
 provides a simple toolbar to make formatting text even easier, and
-supports the [\<span class=\"icon\"\>​\</span\>universal edit
+supports the [​universal edit
 button](http://universaleditbutton.org/Universal_Edit_Button) of your
 browser.
 
@@ -64,12 +60,11 @@ The wiki itself does not enforce any structure, but rather resembles a
 stack of empty sheets of paper, where you can organize information and
 documentation as you see fit, and later reorganize if necessary. As
 contributing to a wiki is essentially building hypertext, general advice
-regarding HTML authoring apply here as well. For example, the *[\<span
-class=\"icon\"\>​\</span\>Style Guide for online
-hypertext](http://www.w3.org/Provider/Style)* explains how to think
-about the [\<span class=\"icon\"\>​\</span\>overall structure of a
+regarding HTML authoring apply here as well. For example, the *[​Style
+Guide for online hypertext](http://www.w3.org/Provider/Style)* explains
+how to think about the [​overall structure of a
 work](http://www.w3.org/Provider/Style/Structure.html) and how to
-organize information [\<span class=\"icon\"\>​\</span\>within each
+organize information [​within each
 document](http://www.w3.org/Provider/Style/WithinDocument.html) . One of
 the most important tip is "make your HTML page such that you can read it
 even if you don\'t follow any links."
@@ -96,17 +91,13 @@ you make your edit and when the automatic preview will update.*
 
 Some more information about wikis on the web:
 
--   A definition of [\<span
-    class=\"icon\"\>​\</span\>Wiki](http://wikipedia.org/wiki/Wiki) , in
-    a famous wiki encyclopedia
--   The [\<span
-    class=\"icon\"\>​\</span\>History](http://c2.com/cgi/wiki?WikiHistory)
-    of the original wiki
--   A wiki page explaining [\<span class=\"icon\"\>​\</span\>why wiki
+-   A definition of [​Wiki](http://wikipedia.org/wiki/Wiki) , in a
+    famous wiki encyclopedia
+-   The [​History](http://c2.com/cgi/wiki?WikiHistory) of the original
+    wiki
+-   A wiki page explaining [​why wiki
     works](http://www.usemod.com/cgi-bin/mb.pl?WhyWikiWorks)
 
 ------------------------------------------------------------------------
 
 See also: [TracGuide](TracGuide)
-
-\</body\>\</html\>

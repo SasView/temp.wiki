@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 DEVELOPING SASVIEW \< 3.1 WITH ECLIPSE and SVN
 ==============================================
 
@@ -19,9 +17,7 @@ Installation & Setup
 Download & install the Eclipse SDK (eg, eclipse-SDK-4.3.2-win32) to a
 folder of your choice Eclipse name their versions:
 
-\<dl class=\"wiki\"\>\<dt\>4.3.1\</dt\>\<dd\>Ganymede
-\</dd\>\<dt\>4.3.2\</dt\>\<dd\>Kepler \</dd\>\<dt\>4.4\</dt\>\<dd\>Luna
-\</dd\>\</dl\>
+4.3.1Ganymede 4.3.2Kepler 4.4Luna
 
 Do not install a version of Eclipse earlier than 4.3.1 Note that there
 are some subtle variations in the menu trees between versions! Most of
@@ -61,13 +57,13 @@ Check the box next to PyDev and click Next. The plug-in will install.
 
 If this doesn't work:
 
-Download the PyDev certificate from [\<span
-class=\"icon\"\>​\</span\>http://pydev.org/pydev\_certificate.cer](http://pydev.org/pydev_certificate.cer)
+Download the PyDev certificate from
+[​http://pydev.org/pydev\_certificate.cer](http://pydev.org/pydev_certificate.cer)
 and install it (in Windows, just right-click and select Install
 certificate)
 
-Now get PyDev from [\<span
-class=\"icon\"\>​\</span\>http://sourceforge.net/projects/pydev/files/](http://sourceforge.net/projects/pydev/files/)
+Now get PyDev from
+[​http://sourceforge.net/projects/pydev/files/](http://sourceforge.net/projects/pydev/files/)
 
 If you have Java 7 installed, you must install PyDev 3.4.1 or later.
 Extract the zip file to the Eclipse dropins folder and re-start Eclipse
@@ -107,10 +103,10 @@ To install the Subversive Connector:
 <!-- -->
 
 -   Alongside the Work With drop-down, click Add and enter a URL in the
-    Location box, e.g: [\<span
-    class=\"icon\"\>​\</span\>http://community.polarion.com/projects/subversive/download/eclipse/3.0/kepler-site/](http://community.polarion.com/projects/subversive/download/eclipse/3.0/kepler-site/)
-    (or visit [\<span
-    class=\"icon\"\>​\</span\>http://www.polarion.com/products/svn/subversive/download.php](http://www.polarion.com/products/svn/subversive/download.php)
+    Location box, e.g:
+    [​http://community.polarion.com/projects/subversive/download/eclipse/3.0/kepler-site/](http://community.polarion.com/projects/subversive/download/eclipse/3.0/kepler-site/)
+    (or visit
+    [​http://www.polarion.com/products/svn/subversive/download.php](http://www.polarion.com/products/svn/subversive/download.php)
     for links to earlier versions of Subversive for Eclipse)
 
 <!-- -->
@@ -140,8 +136,8 @@ but this time using an existing repository (see below).
 ELSE: Check 'Use existing repository location' → Select a SVN repository
 from the list shown → Next
 
-The SasView SVN repository is hosted by SourceForge at: [\<span
-class=\"icon\"\>​\</span\>https://svn.code.sf.net/p/sasview/code](https://svn.code.sf.net/p/sasview/code)
+The SasView SVN repository is hosted by SourceForge at:
+[​https://svn.code.sf.net/p/sasview/code](https://svn.code.sf.net/p/sasview/code)
 
 For commit access aspiring developers need (read-only checkout is
 public):
@@ -319,7 +315,7 @@ Right-click on file.py → Team → Commit
 
 Add a comment to describe your changes
 
-\<h4 id=\"ToSeeCompareCodeChanges\"\>To See/Compare Code Changes\</h4\>
+To See/Compare Code Changes
 
 Either:
 
@@ -341,8 +337,8 @@ of the trunk and do Team → Update
 The Build Server automatically runs the unit tests as part of the build
 process, and reports the success/failure
 
-See, for example: [\<span
-class=\"icon\"\>​\</span\>http://build.sasview.org/job/SasView\_Ubuntu12.04\_Py2.7/](http://build.sasview.org/job/SasView_Ubuntu12.04_Py2.7/)
+See, for example:
+[​http://build.sasview.org/job/SasView\_Ubuntu12.04\_Py2.7/](http://build.sasview.org/job/SasView_Ubuntu12.04_Py2.7/)
 
 If a build has failed unit tests the 'ball' will be red
 
@@ -358,14 +354,10 @@ significant risk of breaking the code, should not be committed to the
 trunk, but conducted in a branch of the trunk instead Note that a branch
 is not simply a sub-folder of trunk
 
-The top-level of the SasView code repository contains: \<dl
-class=\"wiki\"\>\<dt\>Web\</dt\>\<dd\>the sasview.org web pages
-\</dd\>\<dt\>Trunk\</dt\>\<dd\>the code in the current development build
-\</dd\>\<dt\>Releases\</dt\>\<dd\>the code in the current official
-release build \</dd\>\<dt\>Branches\</dt\>\<dd\>copies of trunk being
-used for special development projects
-
-\</dd\>\</dl\>
+The top-level of the SasView code repository contains: Webthe
+sasview.org web pages Trunkthe code in the current development build
+Releasesthe code in the current official release build Branchescopies of
+trunk being used for special development projects
 
 Only when branches are debugged, working and tested should they be
 merged back into the trunk.
@@ -393,5 +385,3 @@ To work with a different branch:
 -   Branch/Tag/Revision...
 -   Modify the URL shown to point to the appropriate branch
 -   Click OK
-
-\</body\>\</html\>

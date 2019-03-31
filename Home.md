@@ -1,32 +1,20 @@
-\<html\>\<body\>
-
 SasView Developer Site
 ======================
-
-\<div class=\"wikiextras box shadow left\" style=\"width:178px\"\>
 
 Latest Release
 ==============
 
-[\<span
-class=\"icon\"\>​\</span\>GitHub](https://github.com/SasView/sasview/releases/latest)
-
-\</div\>\<div class=\"wikiextras box shadow\" style=\"width:178px\"\>
+[​GitHub](https://github.com/SasView/sasview/releases/latest)
 
 Nightly Builds
 ==============
 
-[\<span
-class=\"icon\"\>​\</span\>Jenkins](https://jenkins.esss.dk/sasview/view/Master-Builds/)
-
-\</div\>\<div class=\"wikiextras box shadow\"\>
+[​Jenkins](https://jenkins.esss.dk/sasview/view/Master-Builds/)
 
 Source Code
 ===========
 
     git clone https://github.com/SasView/sasview; git clone https://github.com/Sasview/sasmodels
-
-\</div\>\<div class=\"wikiextras box shadow\"\>
 
 The Developers\' Corner
 =======================
@@ -34,11 +22,9 @@ The Developers\' Corner
 Memos, tools, \'How to\' guides, and other resources for developers can
 be found on these [Developer Notes](DevNotes) pages
 
-Please comment on [\<span class=\"icon\"\>​\</span\>SasView 5.0 feedback
+Please comment on [​SasView 5.0 feedback
 form](https://docs.google.com/forms/d/1vq0kv8UxmQ0G3WHP7vAttU3ghDvT5ALFhF9N9_sihDM/edit)
 to go to sas2018 SasView user meeting attendees.
-
-\</div\>\<div class=\"wikiextras box shadow\"\>
 
 For Tutorial Authors
 ====================
@@ -49,8 +35,6 @@ here: [TutorialsTNG](TutorialsTNG)
 The current list of Next-Generation Tutorials, and instructions on how
 to write and contribute them are here:
 [TutorialsTNGForAuthors](TutorialsTNGForAuthors)
-
-\</div\>\<div class=\"wikiextras box shadow\"\>
 
 Code Camps
 ==========
@@ -73,5 +57,3 @@ Code Camps
     20 February 2015
 -   [Code Camp-II](CodeCampII) was held at ISIS, 30 March - 6 April 2014
 -   Code Camp-I was held at NIST, 3 April - 7 April 2013
-
-\</div\>\</body\>\</html\>

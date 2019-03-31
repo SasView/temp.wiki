@@ -1,9 +1,7 @@
-\<html\>\<body\>
-
 Trac Changeset Module
 =====================
 
-\<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
+Table of Contents
 
 -   [Index](TracGuide)
 -   [Installation](TracInstall)
@@ -29,8 +27,6 @@ Trac Changeset Module
 -   [Reports](TracReports)
 -   [RSS Support](TracRss)
 -   [Notification](TracNotification)
-
-\</div\>
 
 Trac has a built-in functionality for visualizing "diffs" - changes to
 files.
@@ -63,16 +59,11 @@ shown.
 In front of each listed file, you\'ll find a colored rectangle. The
 color indicates how the file is affected by the changeset.
 
-> \<span style=\"background:\#bfb; border:1px solid \#999;
-> font-size:80%; margin-right:.5em\"\> \</span\> Green: Added\
-> \<span style=\"background:\#f88; border:1px solid \#999;
-> font-size:80%; margin-right:.5em\"\> \</span\> Red: Removed\
-> \<span style=\"background:\#fd8; border:1px solid \#999;
-> font-size:80%; margin-right:.5em\"\> \</span\> Yellow: Modified\
-> \<span style=\"background:\#88f; border:1px solid \#999;
-> font-size:80%; margin-right:.5em\"\> \</span\> Blue: Copied\
-> \<span style=\"background:\#ccc; border:1px solid \#999;
-> font-size:80%; margin-right:.5em\"\> \</span\> Gray: Moved\
+>  Green: Added\
+>  Red: Removed\
+>  Yellow: Modified\
+>  Blue: Copied\
+>  Gray: Moved\
 
 The color legend is located below the header as a reminder.
 
@@ -155,5 +146,3 @@ traverse the change history of the file or directory.
 ------------------------------------------------------------------------
 
 See also: [TracGuide](TracGuide) , [TracBrowser](TracBrowser)
-
-\</body\>\</html\>

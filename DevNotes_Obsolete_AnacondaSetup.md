@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 Easy Developer Setup on Windows Using Anaconda
 ==============================================
 
@@ -20,9 +18,8 @@ Step 1 - Install Anaconda
 -------------------------
 
 Download the latest Windows **32-Bit** Python **2.7** Installer from
-[\<span
-class=\"icon\"\>​\</span\>http://continuum.io/downloads](http://continuum.io/downloads)
-and run it.
+[​http://continuum.io/downloads](http://continuum.io/downloads) and run
+it.
 
 -   The recommended destination folder is as good as any. If you deviate
     from this then it\'s probably worthwhile to make sure the path is
@@ -44,7 +41,7 @@ Add the channel containing extra dependencies needed by SasView:
 
 If you are behind a proxy, you need to tell Conda about it. Add the
 following to your .condarc file which is at
-\<tt\>C:/Users/YourUserName/.condarc\</tt\>:
+C:/Users/YourUserName/.condarc:
 
     # This example should work for the proxy at RAL:
     proxy_servers:
@@ -88,8 +85,8 @@ Step 3 - Install Git (or optionally stay with SVN)
 
 ### Git
 
-Download: [\<span
-class=\"icon\"\>​\</span\>http://git-scm.com/download/win](http://git-scm.com/download/win)
+Download:
+[​http://git-scm.com/download/win](http://git-scm.com/download/win)
 
 When installing, it may be worthwhile to make sure \"Use Git from the
 Windows Command Prompt\" is selected, rather than \"Use Git from Bash
@@ -103,8 +100,8 @@ Set up your credentials:
 
 ### SVN
 
-Download: [\<span
-class=\"icon\"\>​\</span\>http://sourceforge.net/projects/win32svn/files/latest/download](http://sourceforge.net/projects/win32svn/files/latest/download)
+Download:
+[​http://sourceforge.net/projects/win32svn/files/latest/download](http://sourceforge.net/projects/win32svn/files/latest/download)
 
 Step 4 - Download the SasView and SasModels Source Code
 -------------------------------------------------------
@@ -158,9 +155,8 @@ recently-installed Anaconda version. If not, you have two options:
     variables can be modified by pressing the windows key, typing \"edit
     the system environment variables\" and hitting Enter. The built-in
     Windows way of doing this is not very nice. An easier way to edit
-    environment variables is by installing [\<span
-    class=\"icon\"\>​\</span\>RapidEE](http://www.rapidee.com/en/download)
-    .
+    environment variables is by installing
+    [​RapidEE](http://www.rapidee.com/en/download) .
 
 Some things to consider:
 
@@ -203,18 +199,17 @@ Compile the code:
 
     python setup.py disable_openmp build -cmingw32
 
-This may end up failing with a large, obscure-looking \"\<tt\>\...failed
-with exit status 1\</tt\>\" error, which when you scroll up actually
-ends up being \"\<tt\>The command line is too long.\</tt\>\"
+This may end up failing with a large, obscure-looking \"\...failed with
+exit status 1\" error, which when you scroll up actually ends up being
+\"The command line is too long.\"
 
 If so, there are a couple of things you can try. First, make sure the
-\<tt\>C:/AnacondaInstallDir/MinGW/bin\</tt\> folder is at the beginning
-of your Path environment variable. If that doesn\'t cure the problem you
-will need to shorten folder path names (by actually renaming your
-working folders, or even by moving MinGW out of the Anaconda tree
-altogether - in which case remember to change your Path environment
-variable accordingly). Alternatively try adding the command switch -t t
-after the -cmingw32.
+C:/AnacondaInstallDir/MinGW/bin folder is at the beginning of your Path
+environment variable. If that doesn\'t cure the problem you will need to
+shorten folder path names (by actually renaming your working folders, or
+even by moving MinGW out of the Anaconda tree altogether - in which case
+remember to change your Path environment variable accordingly).
+Alternatively try adding the command switch -t t after the -cmingw32.
 
 Step 9 - Run SasView from the Code
 ----------------------------------
@@ -228,5 +223,3 @@ Step 10 - Building the Help Docs
 
 The process for building the help docs has been steadily evolving. The
 latest instructions might be found [here](DevNotes_DevGuide_BuildDocs)
-
-\</body\>\</html\>

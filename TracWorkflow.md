@@ -1,9 +1,7 @@
-\<html\>\<body\>
-
 The Trac Ticket Workflow System
 ===============================
 
-\<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
+Table of Contents
 
 -   [Index](TracGuide)
 -   [Installation](TracInstall)
@@ -30,8 +28,6 @@ The Trac Ticket Workflow System
 -   [RSS Support](TracRss)
 -   [Notification](TracNotification)
 
-\</div\>
-
 The Trac issue database provides a configurable workflow.
 
 The Default Ticket Workflow
@@ -39,53 +35,47 @@ The Default Ticket Workflow
 
 ### Environments upgraded from 0.10
 
-When you run \<tt\>trac-admin \<env\> upgrade\</tt\>, your
-\<tt\>trac.ini\</tt\> will be modified to include a
-\<tt\>\[ticket-workflow\]\</tt\> section. The workflow configured in
+When you run trac-admin \<env\> upgrade, your trac.ini will be modified
+to include a \[ticket-workflow\] section. The workflow configured in
 this case is the original workflow, so that ticket actions will behave
 like they did in 0.10.
 
 Graphically, that looks like this:
 
-\<div class=\"trac-workflow-graph system-message\"
-id=\"trac-workflow-graph-7fc40c7dae88\"\>Enable JavaScript to display
-the workflow graph.\</div\>
+Enable JavaScript to display the workflow graph.
 
 There are some significant \"warts\" in this; such as accepting a ticket
 sets it to \'assigned\' state, and assigning a ticket sets it to \'new\'
 state. Perfectly obvious, right? So you will probably want to migrate to
-\"basic\" workflow; [\<span
-class=\"icon\"\>​\</span\>contrib/workflow/migrate\_original\_to\_basic.py](http://trac.edgewall.org/intertrac/source%3Atrunk/contrib/workflow/migrate_original_to_basic.py "source:trunk/contrib/workflow/migrate_original_to_basic.py in Trac project trac")
+\"basic\" workflow;
+[​contrib/workflow/migrate\_original\_to\_basic.py](http://trac.edgewall.org/intertrac/source%3Atrunk/contrib/workflow/migrate_original_to_basic.py "source:trunk/contrib/workflow/migrate_original_to_basic.py in Trac project trac")
 may be helpful.
 
 ### Environments created with 0.11
 
 When a new environment is created, a default workflow is configured in
 your trac.ini. This workflow is the basic workflow (described in
-\<tt\>basic-workflow.ini\</tt\>), which is somewhat different from the
-workflow of the 0.10 releases.
+basic-workflow.ini), which is somewhat different from the workflow of
+the 0.10 releases.
 
 Graphically, it looks like this:
 
-\<div class=\"trac-workflow-graph system-message\"
-id=\"trac-workflow-graph-7fc40c7daa28\"\>Enable JavaScript to display
-the workflow graph.\</div\>
+Enable JavaScript to display the workflow graph.
 
 Additional Ticket Workflows
 ---------------------------
 
 There are several example workflows provided in the Trac source tree;
-look in [\<span
-class=\"icon\"\>​\</span\>contrib/workflow](http://trac.edgewall.org/intertrac/source%3Atrunk/contrib/workflow "source:trunk/contrib/workflow in Trac project trac")
-for \<tt\>.ini\</tt\> config sections. One of those may be a good match
-for what you want. They can be pasted into the
-\<tt\>\[ticket-workflow\]\</tt\> section of your \<tt\>trac.ini\</tt\>
-file. However if you have existing tickets then there may be issues if
-those tickets have states that are not in the new workflow.
+look in
+[​contrib/workflow](http://trac.edgewall.org/intertrac/source%3Atrunk/contrib/workflow "source:trunk/contrib/workflow in Trac project trac")
+for .ini config sections. One of those may be a good match for what you
+want. They can be pasted into the \[ticket-workflow\] section of your
+trac.ini file. However if you have existing tickets then there may be
+issues if those tickets have states that are not in the new workflow.
 
-Here are some [\<span
-class=\"icon\"\>​\</span\>diagrams](http://trac.edgewall.org/wiki/WorkFlow/Examples)
-of the above examples.
+Here are some
+[​diagrams](http://trac.edgewall.org/wiki/WorkFlow/Examples) of the
+above examples.
 
 Basic Ticket Workflow Customization
 -----------------------------------
@@ -96,37 +86,35 @@ defined in a workflow. Therefore, creating a new ticket state simply
 requires defining a state transition in the workflow that starts or ends
 with that state.
 
-Create a \<tt\>\[ticket-workflow\]\</tt\> section in
-\<tt\>trac.ini\</tt\>. Within this section, each entry is an action that
-may be taken on a ticket. For example, consider the \<tt\>accept\</tt\>
-action from \<tt\>simple-workflow.ini\</tt\>:
+Create a \[ticket-workflow\] section in trac.ini. Within this section,
+each entry is an action that may be taken on a ticket. For example,
+consider the accept action from simple-workflow.ini:
 
     accept = new,accepted -> accepted
     accept.permissions = TICKET_MODIFY
     accept.operations = set_owner_to_self
 
-The first line in this example defines the \<tt\>accept\</tt\> action,
-along with the states the action is valid in (\<tt\>new\</tt\> and
-\<tt\>accepted\</tt\>), and the new state of the ticket when the action
-is taken (\<tt\>accepted\</tt\>). The \<tt\>accept.permissions\</tt\>
+The first line in this example defines the accept action, along with the
+states the action is valid in (new and accepted), and the new state of
+the ticket when the action is taken (accepted). The accept.permissions
 line specifies what permissions the user must have to use this action.
-The \<tt\>accept.operations\</tt\> line specifies changes that will be
-made to the ticket in addition to the status change when this action is
-taken. In this case, when a user clicks on \<tt\>accept\</tt\>, the
-ticket owner field is updated to the logged in user. Multiple operations
-may be specified in a comma separated list.
+The accept.operations line specifies changes that will be made to the
+ticket in addition to the status change when this action is taken. In
+this case, when a user clicks on accept, the ticket owner field is
+updated to the logged in user. Multiple operations may be specified in a
+comma separated list.
 
 The available operations are:
 
 -   del\_owner --- Clear the owner field.
 -   set\_owner --- Sets the owner to the selected or entered owner.
-    -   *actionname* \<tt\>.set\_owner\</tt\> may optionally be set to a
-        comma delimited list or a single value.
+    -   *actionname* .set\_owner may optionally be set to a comma
+        delimited list or a single value.
 -   set\_owner\_to\_self --- Sets the owner to the logged in user.
 -   del\_resolution --- Clears the resolution field
 -   set\_resolution --- Sets the resolution to the selected value.
-    -   *actionname* \<tt\>.set\_resolution\</tt\> may optionally be set
-        to a comma delimited list or a single value. Example:
+    -   *actionname* .set\_resolution may optionally be set to a comma
+        delimited list or a single value. Example:
 
             resolve_new = new -> closed
             resolve_new.name = resolve
@@ -137,58 +125,51 @@ The available operations are:
 -   leave\_status --- Displays \"leave as \<current status\>\" and makes
     no change to the ticket.
 
-**Note:** Specifying conflicting operations (such as
-\<tt\>set\_owner\</tt\> and \<tt\>del\_owner\</tt\>) has unspecified
-results.
+**Note:** Specifying conflicting operations (such as set\_owner and
+del\_owner) has unspecified results.
 
     resolve_accepted = accepted -> closed
     resolve_accepted.name = resolve
     resolve_accepted.permissions = TICKET_MODIFY
     resolve_accepted.operations = set_resolution
 
-In this example, we see the \<tt\>.name\</tt\> attribute used. The
-action here is \<tt\>resolve\_accepted\</tt\>, but it will be presented
-to the user as \<tt\>resolve\</tt\>.
+In this example, we see the .name attribute used. The action here is
+resolve\_accepted, but it will be presented to the user as resolve.
 
-For actions that should be available in all states, \<tt\>\*\</tt\> may
-be used in place of the state. The obvious example is the
-\<tt\>leave\</tt\> action:
+For actions that should be available in all states, \* may be used in
+place of the state. The obvious example is the leave action:
 
     leave = * -> *
     leave.operations = leave_status
     leave.default = 1
 
-This also shows the use of the \<tt\>.default\</tt\> attribute. This
-value is expected to be an integer, and the order in which the actions
-are displayed is determined by this value. The action with the highest
-\<tt\>.default\</tt\> value is listed first, and is selected by default.
-The rest of the actions are listed in order of decreasing
-\<tt\>.default\</tt\> values. If not specified for an action,
-\<tt\>.default\</tt\> is 0. The value may be negative.
+This also shows the use of the .default attribute. This value is
+expected to be an integer, and the order in which the actions are
+displayed is determined by this value. The action with the highest
+.default value is listed first, and is selected by default. The rest of
+the actions are listed in order of decreasing .default values. If not
+specified for an action, .default is 0. The value may be negative.
 
 There are a couple of hard-coded constraints to the workflow. In
-particular, tickets are created with status \<tt\>new\</tt\>, and
-tickets are expected to have a \<tt\>closed\</tt\> state. Further, the
-default reports/queries treat any state other than \<tt\>closed\</tt\>
-as an open state.
+particular, tickets are created with status new, and tickets are
+expected to have a closed state. Further, the default reports/queries
+treat any state other than closed as an open state.
 
 While creating or modifying a ticket workflow,
-\<tt\>contrib/workflow/workflow\_parser.py\</tt\> may be useful. It can
-create \<tt\>.dot\</tt\> files that [\<span
-class=\"icon\"\>​\</span\>GraphViz](http://www.graphviz.org) understands
-to provide a visual description of the workflow.
+contrib/workflow/workflow\_parser.py may be useful. It can create .dot
+files that [​GraphViz](http://www.graphviz.org) understands to provide a
+visual description of the workflow.
 
 This can be done as follows (your install path may be different).
 
     cd /var/local/trac_devel/contrib/workflow/
     sudo ./showworkflow /srv/trac/PlannerSuite/conf/trac.ini
 
-And then open up the resulting \<tt\>trac.pdf\</tt\> file created by the
-script (it will be in the same directory as the \<tt\>trac.ini\</tt\>
-file).
+And then open up the resulting trac.pdf file created by the script (it
+will be in the same directory as the trac.ini file).
 
-An online copy of the workflow parser is available at [\<span
-class=\"icon\"\>​\</span\>http://foss.wush.net/cgi-bin/visual-workflow.pl](http://foss.wush.net/cgi-bin/visual-workflow.pl)
+An online copy of the workflow parser is available at
+[​http://foss.wush.net/cgi-bin/visual-workflow.pl](http://foss.wush.net/cgi-bin/visual-workflow.pl)
 
 After you have changed a workflow, you need to restart apache for the
 changes to take effect. This is important, because the changes will
@@ -219,10 +200,10 @@ ticket can skip this entire section.
     pass.operations = set_resolution
     pass.set_resolution = fixed
 
-### How to combine the \<tt\>tracopt.ticket.commit\_updater\</tt\> with the testing workflow
+### How to combine the tracopt.ticket.commit\_updater with the testing workflow
 
-The [\<span
-class=\"icon\"\>​\</span\>tracopt.ticket.commit\_updater](http://trac.edgewall.org/intertrac/source%3Atrunk/tracopt/ticket/commit_updater.py "source:trunk/tracopt/ticket/commit_updater.py in Trac project trac")
+The
+[​tracopt.ticket.commit\_updater](http://trac.edgewall.org/intertrac/source%3Atrunk/tracopt/ticket/commit_updater.py "source:trunk/tracopt/ticket/commit_updater.py in Trac project trac")
 is the optional component that [replaces the old
 trac-post-commit-hook](http://trac.sasview.org/wiki/TracRepositoryAdmin#trac-post-commit-hook)
 , in Trac 0.12.
@@ -236,52 +217,50 @@ above and you want the *closes* keyword to move the ticket to the
 *testing* status instead of the *closed* status, you need to adapt the
 code a bit.
 
-Have a look at the [\<span class=\"icon\"\>​\</span\>Trac 0.11
+Have a look at the [​Trac 0.11
 recipe](http://trac.edgewall.org/intertrac/wiki%3A0.11/TracWorkflow%23How-ToCombineSVNtrac-post-commit-hookWithTestWorkflow "wiki:0.11/TracWorkflow#How-ToCombineSVNtrac-post-commit-hookWithTestWorkflow in Trac project trac")
-for the \<tt\>trac-post-commit-hook\</tt\>, this will give you some
-ideas about how to modify the component.
+for the trac-post-commit-hook, this will give you some ideas about how
+to modify the component.
 
 Example: Add simple optional generic review state
 -------------------------------------------------
 
 Sometimes Trac is used in situations where \"testing\" can mean
 different things to different people so you may want to create an
-optional workflow state that is between the default workflow\'s
-\<tt\>assigned\</tt\> and \<tt\>closed\</tt\> states, but does not
-impose implementation-specific details. The only new state you need to
-add for this is a \<tt\>reviewing\</tt\> state. A ticket may then be
-\"submitted for review\" from any state that it can be reassigned. If a
-review passes, you can re-use the \<tt\>resolve\</tt\> action to close
-the ticket, and if it fails you can re-use the \<tt\>reassign\</tt\>
-action to push it back into the normal workflow.
+optional workflow state that is between the default workflow\'s assigned
+and closed states, but does not impose implementation-specific details.
+The only new state you need to add for this is a reviewing state. A
+ticket may then be \"submitted for review\" from any state that it can
+be reassigned. If a review passes, you can re-use the resolve action to
+close the ticket, and if it fails you can re-use the reassign action to
+push it back into the normal workflow.
 
-The new \<tt\>reviewing\</tt\> state along with its associated
-\<tt\>review\</tt\> action looks like this:
+The new reviewing state along with its associated review action looks
+like this:
 
     review = new,assigned,reopened -> reviewing
     review.operations = set_owner
     review.permissions = TICKET_MODIFY
 
 Then, to integrate this with the default Trac 0.11 workflow, you also
-need to add the \<tt\>reviewing\</tt\> state to the \<tt\>accept\</tt\>
-and \<tt\>resolve\</tt\> actions, like so:
+need to add the reviewing state to the accept and resolve actions, like
+so:
 
     accept = new,reviewing -> assigned
     […]
     resolve = new,assigned,reopened,reviewing -> closed
 
 Optionally, you can also add a new action that allows you to change the
-ticket\'s owner without moving the ticket out of the
-\<tt\>reviewing\</tt\> state. This enables you to reassign review work
-without pushing the ticket back to the \<tt\>new\</tt\> status.
+ticket\'s owner without moving the ticket out of the reviewing state.
+This enables you to reassign review work without pushing the ticket back
+to the new status.
 
     reassign_reviewing = reviewing -> *
     reassign_reviewing.name = reassign review
     reassign_reviewing.operations = set_owner
     reassign_reviewing.permissions = TICKET_MODIFY
 
-The full \<tt\>\[ticket-workflow\]\</tt\> configuration will thus look
-like this:
+The full \[ticket-workflow\] configuration will thus look like this:
 
     [ticket-workflow]
     accept = new,reviewing -> assigned
@@ -312,9 +291,9 @@ Example: Limit the resolution options for a new ticket
 
 The above resolve\_new operation allows you to set the possible
 resolutions for a new ticket. By modifying the existing resolve action
-and removing the new status from before the \<tt\>-\>\</tt\> we then get
-two resolve actions. One with limited resolutions for new tickets, and
-then the regular one once a ticket is accepted.
+and removing the new status from before the -\> we then get two resolve
+actions. One with limited resolutions for new tickets, and then the
+regular one once a ticket is accepted.
 
     resolve_new = new -> closed
     resolve_new.name = resolve
@@ -333,8 +312,8 @@ If the customization above is not extensive enough for your needs, you
 can extend the workflow using plugins. These plugins can provide
 additional operations for the workflow (like code\_review), or implement
 side-effects for an action (such as triggering a build) that may not be
-merely simple state changes. Look at [\<span
-class=\"icon\"\>​\</span\>sample-plugins/workflow](http://trac.edgewall.org/intertrac/source%3Atrunk/sample-plugins/workflow "source:trunk/sample-plugins/workflow in Trac project trac")
+merely simple state changes. Look at
+[​sample-plugins/workflow](http://trac.edgewall.org/intertrac/source%3Atrunk/sample-plugins/workflow "source:trunk/sample-plugins/workflow in Trac project trac")
 for a few simple examples to get started.
 
 But if even that is not enough, you can disable the
@@ -353,10 +332,9 @@ some ideas for next steps
 -------------------------
 
 New enhancement ideas for the workflow system should be filed as
-enhancement tickets against the \<tt\>ticket system\</tt\> component. If
-desired, add a single-line link to that ticket here. Also look at the
-[\<span
-class=\"icon\"\>​\</span\>AdvancedTicketWorkflowPlugin](http://trac-hacks.org/wiki/AdvancedTicketWorkflowPlugin)
+enhancement tickets against the ticket system component. If desired, add
+a single-line link to that ticket here. Also look at the
+[​AdvancedTicketWorkflowPlugin](http://trac-hacks.org/wiki/AdvancedTicketWorkflowPlugin)
 as it provides experimental operations.
 
 If you have a response to the comments below, create an enhancement
@@ -385,15 +363,15 @@ already possible.*
     -   entered fix at define time, or at run time, e.g. out of a field,
         or select.
 
-*This is either duplicating the existing \<tt\>set\_owner\</tt\>
-operation, or needs to be clarified.*
+*This is either duplicating the existing set\_owner operation, or needs
+to be clarified.*
 
 -   Actions should be selectable based on the ticket type (different
     Workflows for different tickets)
 
-*Look into the [\<span
-class=\"icon\"\>​\</span\>AdvancedTicketWorkflowPlugin](http://trac-hacks.org/wiki/AdvancedTicketWorkflowPlugin)
-\'s \<tt\>triage\</tt\> operation.*
+*Look into the
+[​AdvancedTicketWorkflowPlugin](http://trac-hacks.org/wiki/AdvancedTicketWorkflowPlugin)
+\'s triage operation.*
 
 -   I\'d wish to have an option to perform automatic status changes. In
     my case, I do not want to start with \"new\", but with \"assigned\".
@@ -401,15 +379,15 @@ class=\"icon\"\>​\</span\>AdvancedTicketWorkflowPlugin](http://trac-hacks.org/
     \"assigned\". Or is there already a way to do this and I just missed
     it?
 
-*Have a look at [\<span
-class=\"icon\"\>​\</span\>TicketCreationStatusPlugin](http://trac-hacks.org/wiki/TicketCreationStatusPlugin)
-and [\<span
-class=\"icon\"\>​\</span\>TicketConditionalCreationStatusPlugin](http://trac-hacks.org/wiki/TicketConditionalCreationStatusPlugin)*
+*Have a look at
+[​TicketCreationStatusPlugin](http://trac-hacks.org/wiki/TicketCreationStatusPlugin)
+and
+[​TicketConditionalCreationStatusPlugin](http://trac-hacks.org/wiki/TicketConditionalCreationStatusPlugin)*
 
 -   I added a \'testing\' state. A tester can close the ticket or reject
     it. I\'d like the transition from testing to rejected to set the
-    owner to the person that put the ticket in \'testing\'. The [\<span
-    class=\"icon\"\>​\</span\>AdvancedTicketWorkflowPlugin](http://trac-hacks.org/wiki/AdvancedTicketWorkflowPlugin)
+    owner to the person that put the ticket in \'testing\'. The
+    [​AdvancedTicketWorkflowPlugin](http://trac-hacks.org/wiki/AdvancedTicketWorkflowPlugin)
     is close with set\_owner\_to\_field, but we need something like
     set\_field\_to\_owner.
 
@@ -417,5 +395,3 @@ class=\"icon\"\>​\</span\>TicketConditionalCreationStatusPlugin](http://trac-h
 
 -   I\'d like to track the time a ticket is in each state, adding up
     \'disjoints\' intervals in the same state.
-
-\</body\>\</html\>

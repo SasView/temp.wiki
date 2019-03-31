@@ -1,8 +1,4 @@
-\<html\>\<body\>
-
 **Index by Title** | **[Index by Date](RecentChanges)**
-
-\<div class=\"titleindex\"\>
 
 -   [BootCamp](BootCamp)
 -   [BoothCamp](BoothCamp)
@@ -200,7 +196,3 @@
     -   [Win64Build](Win64Build)
     -   [WinBuild](WinBuild)
     -   [WinBuildDependencies](WinBuildDependencies)
-
-\</div\>
-
-\</body\>\</html\>

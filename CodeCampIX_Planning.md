@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 Code Camp IX Planning
 =====================
 
@@ -30,15 +28,14 @@ once again stay in a hotel in the center of town. In keeping with the
 spirit of the *code camp* we encourage everyone to make reservations as
 soon as they can at the code camp hotel:
 
-[\<span class=\"icon\"\>​\</span\>
-Europole](https://www.hoteleuropole.com/%20)
+[​ Europole](https://www.hoteleuropole.com/%20)
 
--   \<span class=\"underline\"\>special rate\</span\>: 114 euro/night
-    with breakfast - 24h (prior to arrival) cancellation policy.
--   \<span class=\"underline\"\>Deadline\</span\>: March 11, 2019
--   \<span class=\"underline\"\>reservation code\</span\>: SASVIEW
--   \<span class=\"underline\"\>website\</span\>: [\<span
-    class=\"icon\"\>​\</span\>https://www.hoteleuropole.com/](https://www.hoteleuropole.com/)
+-   special rate: 114 euro/night with breakfast - 24h (prior to arrival)
+    cancellation policy.
+-   Deadline: March 11, 2019
+-   reservation code: SASVIEW
+-   website:
+    [​https://www.hoteleuropole.com/](https://www.hoteleuropole.com/)
 -   you can register individually by email to resa at hoteleuropole.com.
     You will need a credit card (but you can cancel your reservation
     freely up to 24 h before arriving). Don\'t forget to use the
@@ -46,39 +43,38 @@ Europole](https://www.hoteleuropole.com/%20)
 
 If you need a really cheap accomodations, the Marie Curie residence is a
 good option with a rate of 41.50 euro/night, breakfast included. Link:
-[\<span
-class=\"icon\"\>​\</span\>https://www.sejours-affaires.com/residence-hoteliere-aparthotel-grenoble-7.html](https://www.sejours-affaires.com/residence-hoteliere-aparthotel-grenoble-7.html)
+[​https://www.sejours-affaires.com/residence-hoteliere-aparthotel-grenoble-7.html](https://www.sejours-affaires.com/residence-hoteliere-aparthotel-grenoble-7.html)
 
 If you miss the deadline and cannot get a room at the Europole, other
 possibilities include:
 
 -   Le Grand-Hotel: Very centric (close to place Grenette) and seems to
-    be one of the nicest hotels in town. 120 euro/night. Link: [\<span
-    class=\"icon\"\>​\</span\>http://www.grand-hotel-grenoble.fr/](http://www.grand-hotel-grenoble.fr/)
+    be one of the nicest hotels in town. 120 euro/night. Link:
+    [​http://www.grand-hotel-grenoble.fr/](http://www.grand-hotel-grenoble.fr/)
 -   The next three hotels are situated in the same area, close to the
     World Trade Center, behind the train station and therefore quite
     close to the Marie Curie residence and not far from the campus.
     -   Hipark Adagio: 75 euro/night. Studios and apartments only, I
         think. There is a meeting room and gym, but I think that there
-        is no bar. Link: [\<span
-        class=\"icon\"\>​\</span\>https://wwwbeta.adagio-city.com/fr/hotel-B2R8-hipark-by-adagio-grenoble/index.shtml?utm\_source=google%20Maps&utm\_medium=seo%20maps&utm\_campaign=seo%20maps](https://wwwbeta.adagio-city.com/fr/hotel-B2R8-hipark-by-adagio-grenoble/index.shtml?utm_source=google%20Maps&utm_medium=seo%20maps&utm_campaign=seo%20maps)
-    -   Novotel: 100 euro/night. Link: [\<span
-        class=\"icon\"\>​\</span\>https://www.accorhotels.com/gb/hotel-1624-novotel-grenoble-centre/index.shtml](https://www.accorhotels.com/gb/hotel-1624-novotel-grenoble-centre/index.shtml)
+        is no bar. Link:
+        [​https://wwwbeta.adagio-city.com/fr/hotel-B2R8-hipark-by-adagio-grenoble/index.shtml?utm\_source=google%20Maps&utm\_medium=seo%20maps&utm\_campaign=seo%20maps](https://wwwbeta.adagio-city.com/fr/hotel-B2R8-hipark-by-adagio-grenoble/index.shtml?utm_source=google%20Maps&utm_medium=seo%20maps&utm_campaign=seo%20maps)
+    -   Novotel: 100 euro/night. Link:
+        [​https://www.accorhotels.com/gb/hotel-1624-novotel-grenoble-centre/index.shtml](https://www.accorhotels.com/gb/hotel-1624-novotel-grenoble-centre/index.shtml)
     -   Also not far from the train station, but on the other side: Ibis
-        Styles Gare: 90 euro/night. Link: [\<span
-        class=\"icon\"\>​\</span\>https://www.accorhotels.com/gb/hotel-7953-ibis-styles-grenoble-centre-gare/index.shtml](https://www.accorhotels.com/gb/hotel-7953-ibis-styles-grenoble-centre-gare/index.shtml)
+        Styles Gare: 90 euro/night. Link:
+        [​https://www.accorhotels.com/gb/hotel-7953-ibis-styles-grenoble-centre-gare/index.shtml](https://www.accorhotels.com/gb/hotel-7953-ibis-styles-grenoble-centre-gare/index.shtml)
 
 A few other options recommended by the ILL at our last user meeting can
-be found here: [\<span
-class=\"icon\"\>​\</span\>http://www.neutrons4europe.com/index.php?langue=en&onglet=5&acces=&idUser=&emailUser=&messageConfirmation=](http://www.neutrons4europe.com/index.php?langue=en&onglet=5&acces=&idUser=&emailUser=&messageConfirmation=)
+be found here:
+[​http://www.neutrons4europe.com/index.php?langue=en&onglet=5&acces=&idUser=&emailUser=&messageConfirmation=](http://www.neutrons4europe.com/index.php?langue=en&onglet=5&acces=&idUser=&emailUser=&messageConfirmation=)
 
 ### Getting to the Presqu\'île
 
-See [\<span
-class=\"icon\"\>​\</span\>https://www.ill.eu/about-ill/travelling-to-the-ill/](https://www.ill.eu/about-ill/travelling-to-the-ill/)
+See
+[​https://www.ill.eu/about-ill/travelling-to-the-ill/](https://www.ill.eu/about-ill/travelling-to-the-ill/)
 
-And to arrive to the main meeting room, see [\<span
-class=\"icon\"\>​\</span\>http://www.esrf.eu/files/live/sites/www/files/events/conferences/2013/holographicImaging/accessMD1-21.pdf](http://www.esrf.eu/files/live/sites/www/files/events/conferences/2013/holographicImaging/accessMD1-21.pdf)
+And to arrive to the main meeting room, see
+[​http://www.esrf.eu/files/live/sites/www/files/events/conferences/2013/holographicImaging/accessMD1-21.pdf](http://www.esrf.eu/files/live/sites/www/files/events/conferences/2013/holographicImaging/accessMD1-21.pdf)
 
 Contact Information
 -------------------
@@ -88,195 +84,102 @@ Contact Information
 Participants (current list)
 ---------------------------
 
-\<tbody\>
-
-Participant
-
-Affiliation
-
-Arrival
-
-Departure
-
-Hotel
-
-Notes
-
-Paul Butler
-
-NIST
-
-2019-03-23
-
-2019-04-01
-
-Europole booked
-
-Arrive Geneva (GVA) Sat morning return from GVA Monday noon. Will return
-for simSAS but NOT staying for Mantid
-
-Andrew Jackson
-
-ESS
-
-2019-03-23
-
-AirBnB booked
-
-Staying for Mantid and simSAS
-
-Wojtek Potrzebowski
-
-ESS
-
-2019-03-24
-
-2019-03-31
-
-Europole booked
-
-coming late on 24th
-
-Piotr Rozyczko
-
-ESS
-
-2019-03-24
-
-2019-03-31
-
-Europole booked
-
-Ricardo Ferraz Leal
-
-ORNL
-
-2019-03-24
-
-2019-04-08
-
-Airbnb
-
-Staying for Mantid. Traveling to Paris then TGV to Grenoble.
-
-Steve King
-
-ISIS
-
-2019-03-24
-
-2019-04-05
-
-Europole to Apr 1, then Le Grand
-
-Arrive BA358 16:00 LYS. Depart 17:35 Fri 5; staying for Mantid but *not*
-simSAS
-
-Richard Heenan
-
-ISIS
-
-2019-03-24
-
-2019-03-31
-
-Europole
-
-Arrive BA358 16:00 LYS. Depart 17:35 Sun 31
-
-Adam Washington
-
-ISIS
-
-2019-03-24
-
-2019-04-05
-
-Europole
-
-Arrive BA358 16:00 LYS. Depart 17:35 Sun 31
-
-Tianfu Li
-
-CARR
-
-2019-03-24
-
-2019-04-06
-
-Europole booked
-
-awaiting VISA
-
-Dongfeng Chen
-
-CARR
-
-2019-03-24
-
-2019-04-06
-
-Europole booked
-
-awaiting VISA
-
-Yun Liu
-
-NIST
-
-2019-03-24
-
-2019-03-28
-
-Europole booked
-
-Miguel A. Gonzalez
-
-ILL
-
-2019-03-25
-
-2019-03-31
-
-Local
-
-Ingo Breßler
-
-BAM
-
-2019-03-24
-
-2019-03-30
-
-Europole
-
-all booked
-
-Dirk Honecker
-
-ILL
-
-2019-03-25
-
-2019-03-31
-
-Local
-
-Dominique Dresen
-
-U. Cologne
-
-2019-03-27
-
-2019-03-31
-
-Rachel Ford
-
-Caltech
-
-Europole
-
-\</tbody\>
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Participa | Affiliati | Arrival   | Departure | Hotel     | Notes     |
+| nt        | on        |           |           |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Paul      | NIST      | 2019-03-2 | 2019-04-0 | Europole  | Arrive    |
+| Butler    |           | 3         | 1         | booked    | Geneva    |
+|           |           |           |           |           | (GVA) Sat |
+|           |           |           |           |           | morning   |
+|           |           |           |           |           | return    |
+|           |           |           |           |           | from GVA  |
+|           |           |           |           |           | Monday    |
+|           |           |           |           |           | noon.     |
+|           |           |           |           |           | Will      |
+|           |           |           |           |           | return    |
+|           |           |           |           |           | for       |
+|           |           |           |           |           | simSAS    |
+|           |           |           |           |           | but NOT   |
+|           |           |           |           |           | staying   |
+|           |           |           |           |           | for       |
+|           |           |           |           |           | Mantid    |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Andrew    | ESS       | 2019-03-2 |           | AirBnB    | Staying   |
+| Jackson   |           | 3         |           | booked    | for       |
+|           |           |           |           |           | Mantid    |
+|           |           |           |           |           | and       |
+|           |           |           |           |           | simSAS    |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Wojtek    | ESS       | 2019-03-2 | 2019-03-3 | Europole  | coming    |
+| Potrzebow |           | 4         | 1         | booked    | late on   |
+| ski       |           |           |           |           | 24th      |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Piotr     | ESS       | 2019-03-2 | 2019-03-3 | Europole  |           |
+| Rozyczko  |           | 4         | 1         | booked    |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Ricardo   | ORNL      | 2019-03-2 | 2019-04-0 | Airbnb    | Staying   |
+| Ferraz    |           | 4         | 8         |           | for       |
+| Leal      |           |           |           |           | Mantid.   |
+|           |           |           |           |           | Traveling |
+|           |           |           |           |           | to Paris  |
+|           |           |           |           |           | then TGV  |
+|           |           |           |           |           | to        |
+|           |           |           |           |           | Grenoble. |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Steve     | ISIS      | 2019-03-2 | 2019-04-0 | Europole  | Arrive    |
+| King      |           | 4         | 5         | to Apr 1, | BA358     |
+|           |           |           |           | then Le   | 16:00     |
+|           |           |           |           | Grand     | LYS.      |
+|           |           |           |           |           | Depart    |
+|           |           |           |           |           | 17:35 Fri |
+|           |           |           |           |           | 5;        |
+|           |           |           |           |           | staying   |
+|           |           |           |           |           | for       |
+|           |           |           |           |           | Mantid    |
+|           |           |           |           |           | but *not* |
+|           |           |           |           |           | simSAS    |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Richard   | ISIS      | 2019-03-2 | 2019-03-3 | Europole  | Arrive    |
+| Heenan    |           | 4         | 1         |           | BA358     |
+|           |           |           |           |           | 16:00     |
+|           |           |           |           |           | LYS.      |
+|           |           |           |           |           | Depart    |
+|           |           |           |           |           | 17:35 Sun |
+|           |           |           |           |           | 31        |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Adam      | ISIS      | 2019-03-2 | 2019-04-0 | Europole  | Arrive    |
+| Washingto |           | 4         | 5         |           | BA358     |
+| n         |           |           |           |           | 16:00     |
+|           |           |           |           |           | LYS.      |
+|           |           |           |           |           | Depart    |
+|           |           |           |           |           | 17:35 Sun |
+|           |           |           |           |           | 31        |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Tianfu Li | CARR      | 2019-03-2 | 2019-04-0 | Europole  | awaiting  |
+|           |           | 4         | 6         | booked    | VISA      |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Dongfeng  | CARR      | 2019-03-2 | 2019-04-0 | Europole  | awaiting  |
+| Chen      |           | 4         | 6         | booked    | VISA      |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Yun Liu   | NIST      | 2019-03-2 | 2019-03-2 | Europole  |           |
+|           |           | 4         | 8         | booked    |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Miguel A. | ILL       | 2019-03-2 | 2019-03-3 | Local     |           |
+| Gonzalez  |           | 5         | 1         |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Ingo      | BAM       | 2019-03-2 | 2019-03-3 | Europole  | all       |
+| Breßler   |           | 4         | 0         |           | booked    |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Dirk      | ILL       | 2019-03-2 | 2019-03-3 | Local     |           |
+| Honecker  |           | 5         | 1         |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Dominique | U.        | 2019-03-2 | 2019-03-3 |           |           |
+| Dresen    | Cologne   | 7         | 1         |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
+| Rachel    | Caltech   |           |           | Europole  |           |
+| Ford      |           |           |           |           |           |
++-----------+-----------+-----------+-----------+-----------+-----------+
 
 Meals
 -----
@@ -301,5 +204,3 @@ due time.
     good but definitely not the same.
 -   La Ferme a Dede ---nice option for Raclette for example
 -   La Table Ronde - very nice traditional place
-
-\</body\>\</html\>

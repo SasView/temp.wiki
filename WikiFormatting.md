@@ -1,9 +1,7 @@
-\<html\>\<body\>
-
 [WikiFormatting](WikiFormatting)
 ================================
 
-\<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
+Table of Contents
 
 -   [Index](TracGuide)
 -   [Installation](TracInstall)
@@ -30,16 +28,13 @@
 -   [RSS Support](TracRss)
 -   [Notification](TracNotification)
 
-\</div\>
-
 Wiki markup is a core feature in Trac, tightly integrating all the other
 parts of Trac into a flexible and powerful whole.
 
 Trac has a built in small and powerful wiki rendering engine. This wiki
 engine implements an ever growing subset of the commands from other
-popular Wikis, especially [\<span
-class=\"icon\"\>​\</span\>MoinMoin](http://moinmo.in/) and [\<span
-class=\"icon\"\>​\</span\>WikiCreole](http://trac.edgewall.org/intertrac/WikiCreole "WikiCreole in Trac project trac")
+popular Wikis, especially [​MoinMoin](http://moinmo.in/) and
+[​WikiCreole](http://trac.edgewall.org/intertrac/WikiCreole "WikiCreole in Trac project trac")
 .
 
 This page will give you an in-depth explanation of the wiki markup
@@ -64,295 +59,244 @@ markup in more depth:
 Cheat sheet
 -----------
 
-\<tbody\>
-
-**Category**
-
-**Wiki Markup**
-
-**Display**
-
-[Font Styles](WikiFormatting#FontStyles)
-
-\<tt\>\'\'\'bold\'\'\'\</tt\>, \<tt\>\'\'italic\'\'\</tt\>,
-\<tt\>\'\'\'\'\'Wikipedia style\'\'\'\'\'\</tt\>
-
-**bold** , *italic* , ***Wikipedia style***
-
-\<tt\>\`monospaced (\'\'other markup ignored\'\')\`\</tt\>
-
-\<tt\>monospaced (\'\'other markup ignored\'\')\</tt\>
-
-\<tt\>\*\*bold\*\*\</tt\>, \<tt\>//italic//\</tt\>,
-\<tt\>\*\*//!WikiCreole style//\*\*\</tt\>
-
-**bold** , *italic* , ***WikiCreole style***
-
-[Headings](WikiFormatting#Headings)
-
-    == Level 2 ==
-    === Level 3 ^([#hn note])^
-
-Level 2
--------
-
-### Level 3 ^(\ [note](WikiFormatting#hn)\ )^
-
-[Paragraphs](WikiFormatting#Paragraphs)
-
-    First paragraph
-    on multiple lines.
-
-    Second paragraph.
-
-First paragraph on multiple lines.
-
-Second paragraph.
-
-[Lists](WikiFormatting#Lists)
-
-    * bullets list
-      on multiple lines
-      1. nested list
-        a. different numbering 
-           styles
-
--   bullets list on multiple lines
-    1.  nested list
-        1.  different numbering styles
-
-[Definition Lists](WikiFormatting#DefinitionLists)
-
-     term:: definition on
-            multiple lines
-
-\<dl class=\"wiki\"\>\<dt\>term\</dt\>\<dd\>definition on multiple lines
-\</dd\>\</dl\>
-
-[Preformatted Text](WikiFormatting#PreformattedText)
-
-    {{{
-    multiple lines, ''no wiki''
-          white space respected
-    }}}
-
-    multiple lines, ''no wiki''
-          white space respected
-
-[Blockquotes](WikiFormatting#Blockquotes)
-
-      if there's some leading
-      space the text is quoted
-
-> if there\'s some leading space the text is quoted
-
-[Discussion Citations](WikiFormatting#DiscussionCitations)
-
-    >> ... (I said)
-    > (he replied)
-
-> > ... (I said)
->
-> (he replied)
-
-[Tables](WikiFormatting#Tables)
-
-    ||= Table Header =|| Cell ||
-    ||||  (details below)  ||
-
-\<tbody\>
-
-Table Header
-
-Cell
-
-(details below)
-
-\</tbody\>
-
-[Links](WikiFormatting#Links)
-
-\<tt\>http://trac.edgewall.org\</tt\>
-
-[\<span
-class=\"icon\"\>​\</span\>http://trac.edgewall.org](http://trac.edgewall.org)
-
-\<tt\>WikiFormatting (CamelCase)\</tt\>
-
-[WikiFormatting](WikiFormatting) ( [CamelCase](CamelCase) )
-
-[TracLinks](WikiFormatting#TracLinks)
-
-\<tt\>wiki:WikiFormatting\</tt\>, \<tt\>wiki:\"WikiFormatting\"\</tt\>
-
-[wiki:WikiFormatting](WikiFormatting) ,
-[wiki:\"WikiFormatting\"](WikiFormatting)
-
-\<tt\>\#1 (ticket)\</tt\>, \<tt\>\[1\] (changeset)\</tt\>, \<tt\>{1}
-(report)\</tt\>
-
-[\#1](http://trac.sasview.org/ticket/1 "defect: fittingview: pdf should be disabled on linux (closed: fixed)")
-(ticket), \[1\] (changeset), [{1}](http://trac.sasview.org/report/1)
-(report)
-
-\<tt\>ticket:1, ticket:1\#comment:1\</tt\>
-
-[ticket:1](http://trac.sasview.org/ticket/1 "defect: fittingview: pdf should be disabled on linux (closed: fixed)")
-,
-[ticket:1\#comment:1](http://trac.sasview.org/ticket/1#comment:1 "defect: fittingview: pdf should be disabled on linux (closed: fixed)")
-
-\<tt\>Ticket \[ticket:1\]\</tt\>, \<tt\>\[ticket:1 ticket one\]\</tt\>
-
-Ticket
-[1](http://trac.sasview.org/ticket/1 "defect: fittingview: pdf should be disabled on linux (closed: fixed)")
-,
-[ticket one](http://trac.sasview.org/ticket/1 "defect: fittingview: pdf should be disabled on linux (closed: fixed)")
-
-\<tt\>Ticket \[\[ticket:1\]\]\</tt\>,
-\<tt\>\[\[ticket:1|ticket one\]\]\</tt\>
-
-Ticket
-[1](http://trac.sasview.org/ticket/1 "defect: fittingview: pdf should be disabled on linux (closed: fixed)")
-,
-[ticket one](http://trac.sasview.org/ticket/1 "defect: fittingview: pdf should be disabled on linux (closed: fixed)")
-
-[Setting Anchors](WikiFormatting#SettingAnchors)
-
-\<tt\>\[=\#point1 (1)\] First\...\</tt\>
-
-\<span class=\"wikianchor\" id=\"point1\"\>(1)\</span\> First...
-
-\<tt\>see \[\#point1 (1)\]\</tt\>
-
-see [(1)](WikiFormatting#point1)
-
-[Escaping Markup](WikiFormatting#Escaping)
-
-\<tt\>!\'\' doubled quotes\</tt\>
-
-\'\' doubled quotes
-
-\<tt\>!wiki:WikiFormatting\</tt\>, \<tt\>!WikiFormatting\</tt\>
-
-wiki:WikiFormatting, WikiFormatting
-
-\<tt\>\`\</tt\>\<tt\>{{{-}}}\</tt\>\<tt\>\`\</tt\>\<tt\> triple curly
-brackets\</tt\>
-
-\<tt\>{{{-}}}\</tt\> triple curly brackets
-
-[Images](WikiFormatting#Images)
-
-\<tt\>\[\[Image(\</tt\> *link* \<tt\>)\]\]\</tt\>
-
-[\<img
-src=\"http://trac.sasview.org/chrome/site/../common/trac\_logo\_mini.png\"
-alt=\"trac\_logo\_mini.png\" title=\"trac\_logo\_mini.png\"
-/\>](http://trac.sasview.org/chrome/site/../common/trac_logo_mini.png)
-
-[Macros](WikiFormatting#Macros)
-
-\<tt\>\[\[MacroList(\*)\]\]\</tt\>
-
-*(short list of all available macros)*
-
-\<tt\>\[\[Image?\]\]\</tt\>
-
-*(help for the Image macro)*
-
-[Processors](WikiFormatting#Processors)
-
-    {{{
-    #!div style="font-size: 80%"
-    Code highlighting:
-      {{{#!python
-      hello = lambda: "world"
-      }}}
-    }}}
-
-\<div style=\"font-size: 80%\" class=\"wikipage\"\>
-
-Code highlighting:
-
-\<div class=\"code\"\>
-
-    hello <span class="o">=</span> <span class="k">lambda</span><span class="p">:</span> <span class="s">"world"</span>
-
-\</div\>\</div\>
-
-[Comments](WikiFormatting#Comments)
-
-    {{{#!comment
-    Note to Editors: ...
-    }}}
-
-[Miscellaneous](WikiFormatting#Miscellaneous)
-
-    Line [[br]] break 
-    Line \\ break
-    ----
-
-Line\
-break Line\
-break
-
-------------------------------------------------------------------------
-
-\</tbody\>
++-----------------------+-----------------------+-----------------------+
+| **Category**          | **Wiki Markup**       | **Display**           |
++=======================+=======================+=======================+
+| [Font                 | \'\'\'bold\'\'\',     | **bold** , *italic* , |
+| Styles](WikiFormattin | \'\'italic\'\',       | ***Wikipedia style*** |
+| g#FontStyles)         | \'\'\'\'\'Wikipedia   |                       |
+|                       | style\'\'\'\'\'       |                       |
++-----------------------+-----------------------+-----------------------+
+| \`monospaced          | monospaced (\'\'other |                       |
+| (\'\'other markup     | markup ignored\'\')   |                       |
+| ignored\'\')\`        |                       |                       |
++-----------------------+-----------------------+-----------------------+
+| \*\*bold\*\*,         | **bold** , *italic* , |                       |
+| //italic//,           | ***WikiCreole         |                       |
+| \*\*//!WikiCreole     | style***              |                       |
+| style//\*\*           |                       |                       |
++-----------------------+-----------------------+-----------------------+
+| [Headings](WikiFormat |     == Level 2 ==     | Level 2               |
+| ting#Headings)        |     === Level 3 ^([#h | -------               |
+|                       | n note])^             |                       |
+|                       |                       | ### Level 3 ^(\ [note |
+|                       |                       | ](WikiFormatting#hn)\ |
+|                       |                       |  )^                   |
++-----------------------+-----------------------+-----------------------+
+| [Paragraphs](WikiForm |     First paragraph   | First paragraph on    |
+| atting#Paragraphs)    |     on multiple lines | multiple lines.       |
+|                       | .                     |                       |
+|                       |                       | Second paragraph.     |
+|                       |     Second paragraph. |                       |
++-----------------------+-----------------------+-----------------------+
+| [Lists](WikiFormattin |     * bullets list    | -   bullets list on   |
+| g#Lists)              |       on multiple lin |     multiple lines    |
+|                       | es                    |     1.  nested list   |
+|                       |       1. nested list  |         1.  different |
+|                       |         a. different  |             numbering |
+|                       | numbering             |             styles    |
+|                       |            styles     |                       |
++-----------------------+-----------------------+-----------------------+
+| [Definition           |      term:: definitio | termdefinition on     |
+| Lists](WikiFormatting | n on                  | multiple lines        |
+| #DefinitionLists)     |             multiple  |                       |
+|                       | lines                 |                       |
++-----------------------+-----------------------+-----------------------+
+| [Preformatted         |     {{{               |     multiple lines, ' |
+| Text](WikiFormatting# |     multiple lines, ' | 'no wiki''            |
+| PreformattedText)     | 'no wiki''            |           white space |
+|                       |           white space |  respected            |
+|                       |  respected            |                       |
+|                       |     }}}               |                       |
++-----------------------+-----------------------+-----------------------+
+| [Blockquotes](WikiFor |       if there's some | > if there\'s some    |
+| matting#Blockquotes)  |  leading              | > leading space the   |
+|                       |       space the text  | > text is quoted      |
+|                       | is quoted             |                       |
++-----------------------+-----------------------+-----------------------+
+| [Discussion           |     >> ... (I said)   | > > ... (I said)      |
+| Citations](WikiFormat |     > (he replied)    | >                     |
+| ting#DiscussionCitati |                       | > (he replied)        |
+| ons)                  |                       |                       |
++-----------------------+-----------------------+-----------------------+
+| [Tables](WikiFormatti |     ||= Table Header  | +-----------------+-- |
+| ng#Tables)            | =|| Cell ||           | ----+                 |
+|                       |     ||||  (details be | | Table Header    | C |
+|                       | low)  ||              | ell |                 |
+|                       |                       | +-----------------+-- |
+|                       |                       | ----+                 |
+|                       |                       | | (details below) |   |
+|                       |                       |     |                 |
+|                       |                       | +-----------------+-- |
+|                       |                       | ----+                 |
++-----------------------+-----------------------+-----------------------+
+| [Links](WikiFormattin | http://trac.edgewall. | [​http://trac.edgewal |
+| g#Links)              | org                   | l.org](http://trac.ed |
+|                       |                       | gewall.org)           |
++-----------------------+-----------------------+-----------------------+
+| WikiFormatting        | [WikiFormatting](Wiki |                       |
+| (CamelCase)           | Formatting)           |                       |
+|                       | (                     |                       |
+|                       | [CamelCase](CamelCase |                       |
+|                       | )                     |                       |
+|                       | )                     |                       |
++-----------------------+-----------------------+-----------------------+
+| [TracLinks](WikiForma | wiki:WikiFormatting,  | [wiki:WikiFormatting] |
+| tting#TracLinks)      | wiki:\"WikiFormatting | (WikiFormatting)      |
+|                       | \"                    | ,                     |
+|                       |                       | [wiki:\"WikiFormattin |
+|                       |                       | g\"](WikiFormatting)  |
++-----------------------+-----------------------+-----------------------+
+| \#1 (ticket), \[1\]   | [\#1](http://trac.sas |                       |
+| (changeset), {1}      | view.org/ticket/1 "de |                       |
+| (report)              | fect: fittingview: pd |                       |
+|                       | f should be disabled  |                       |
+|                       | on linux (closed: fix |                       |
+|                       | ed)")                 |                       |
+|                       | (ticket), \[1\]       |                       |
+|                       | (changeset),          |                       |
+|                       | [{1}](http://trac.sas |                       |
+|                       | view.org/report/1)    |                       |
+|                       | (report)              |                       |
++-----------------------+-----------------------+-----------------------+
+| ticket:1,             | [ticket:1](http://tra |                       |
+| ticket:1\#comment:1   | c.sasview.org/ticket/ |                       |
+|                       | 1 "defect: fittingvie |                       |
+|                       | w: pdf should be disa |                       |
+|                       | bled on linux (closed |                       |
+|                       | : fixed)")            |                       |
+|                       | ,                     |                       |
+|                       | [ticket:1\#comment:1] |                       |
+|                       | (http://trac.sasview. |                       |
+|                       | org/ticket/1#comment: |                       |
+|                       | 1 "defect: fittingvie |                       |
+|                       | w: pdf should be disa |                       |
+|                       | bled on linux (closed |                       |
+|                       | : fixed)")            |                       |
++-----------------------+-----------------------+-----------------------+
+| Ticket \[ticket:1\],  | Ticket                |                       |
+| \[ticket:1 ticket one | [1](http://trac.sasvi |                       |
+| \]                    | ew.org/ticket/1 "defe |                       |
+|                       | ct: fittingview: pdf  |                       |
+|                       | should be disabled on |                       |
+|                       |  linux (closed: fixed |                       |
+|                       | )")                   |                       |
+|                       | ,                     |                       |
+|                       | [ticket one](http://t |                       |
+|                       | rac.sasview.org/ticke |                       |
+|                       | t/1 "defect: fittingv |                       |
+|                       | iew: pdf should be di |                       |
+|                       | sabled on linux (clos |                       |
+|                       | ed: fixed)")          |                       |
++-----------------------+-----------------------+-----------------------+
+| Ticket                | Ticket                |                       |
+| \[\[ticket:1\]\],     | [1](http://trac.sasvi |                       |
+| \[\[ticket:1|ticket o | ew.org/ticket/1 "defe |                       |
+| ne\]\]                | ct: fittingview: pdf  |                       |
+|                       | should be disabled on |                       |
+|                       |  linux (closed: fixed |                       |
+|                       | )")                   |                       |
+|                       | ,                     |                       |
+|                       | [ticket one](http://t |                       |
+|                       | rac.sasview.org/ticke |                       |
+|                       | t/1 "defect: fittingv |                       |
+|                       | iew: pdf should be di |                       |
+|                       | sabled on linux (clos |                       |
+|                       | ed: fixed)")          |                       |
++-----------------------+-----------------------+-----------------------+
+| [Setting              | \[=\#point1 (1)\]     | \(1) First...         |
+| Anchors](WikiFormatti | First\...             |                       |
+| ng#SettingAnchors)    |                       |                       |
++-----------------------+-----------------------+-----------------------+
+| see \[\#point1 (1)\]  | see                   |                       |
+|                       | [(1)](WikiFormatting# |                       |
+|                       | point1)               |                       |
++-----------------------+-----------------------+-----------------------+
+| [Escaping             | !\'\' doubled quotes  | \'\' doubled quotes   |
+| Markup](WikiFormattin |                       |                       |
+| g#Escaping)           |                       |                       |
++-----------------------+-----------------------+-----------------------+
+| !wiki:WikiFormatting, | wiki:WikiFormatting,  |                       |
+| !WikiFormatting       | WikiFormatting        |                       |
++-----------------------+-----------------------+-----------------------+
+| \`{{{-}}}\` triple    | {{{-}}} triple curly  |                       |
+| curly brackets        | brackets              |                       |
++-----------------------+-----------------------+-----------------------+
+| [Images](WikiFormatti | \[\[Image( *link*     | [](http://trac.sasvie |
+| ng#Images)            | )\]\]                 | w.org/chrome/site/../ |
+|                       |                       | common/trac_logo_mini |
+|                       |                       | .png)                 |
++-----------------------+-----------------------+-----------------------+
+| [Macros](WikiFormatti | \[\[MacroList(\*)\]\] | *(short list of all   |
+| ng#Macros)            |                       | available macros)*    |
++-----------------------+-----------------------+-----------------------+
+| \[\[Image?\]\]        | *(help for the Image  |                       |
+|                       | macro)*               |                       |
++-----------------------+-----------------------+-----------------------+
+| [Processors](WikiForm |     {{{               | Code highlighting:    |
+| atting#Processors)    |     #!div style="font |                       |
+|                       | -size: 80%"           |     hello = lambda: " |
+|                       |     Code highlighting | world"                |
+|                       | :                     |                       |
+|                       |       {{{#!python     |                       |
+|                       |       hello = lambda: |                       |
+|                       |  "world"              |                       |
+|                       |       }}}             |                       |
+|                       |     }}}               |                       |
++-----------------------+-----------------------+-----------------------+
+| [Comments](WikiFormat |     {{{#!comment      |                       |
+| ting#Comments)        |     Note to Editors:  |                       |
+|                       | ...                   |                       |
+|                       |     }}}               |                       |
++-----------------------+-----------------------+-----------------------+
+| [Miscellaneous](WikiF |     Line [[br]] break | Line\                 |
+| ormatting#Miscellaneo |                       | break Line\           |
+| us)                   |     Line \\ break     | break                 |
+|                       |     ----              |                       |
+|                       |                       | -------------------   |
++-----------------------+-----------------------+-----------------------+
 
 Font Styles
 -----------
 
 The Trac wiki supports the following font styles:
 
-\<tbody\>
-
-Wiki Markup
-
-Display
-
-     * '''bold''', 
-       ''' triple quotes !''' 
-       can be bold too if prefixed by ! ''', 
-     * ''italic''
-     * '''''bold italic''''' or ''italic and
-       ''' italic bold ''' ''
-     * __underline__
-     * {{{monospace}}} or `monospace`
-       (hence `{{{` or {{{`}}} quoting)
-     * ~~strike-through~~
-     * ^superscript^ 
-     * ,,subscript,,
-     * **also bold**, //italic as well//, 
-       and **'' bold italic **'' //(since 0.12)//
-
--   **bold** , **triple quotes \'\'\' can be bold too if prefixed by !**
-    ,
--   *italic*
--   ***bold italic*** or *italic and **italic bold***
--   \<span class=\"underline\"\>underline\</span\>
--   \<tt\>monospace\</tt\> or \<tt\>monospace\</tt\> (hence
-    \<tt\>{{{\</tt\> or \<tt\>\`\</tt\> quoting)
--   \<del\>strike-through\</del\>
--   ^superscript^
--   ~subscript~
--   **also bold** , *italic as well* , and ***bold italic*** *(since
-    0.12)*
-
-\</tbody\>
++-----------------------------------+-----------------------------------+
+| Wiki Markup                       | Display                           |
++===================================+===================================+
+|      * '''bold''',                | -   **bold** , **triple quotes    |
+|        ''' triple quotes !'''     |     \'\'\' can be bold too if     |
+|        can be bold too if prefixe |     prefixed by !** ,             |
+| d by ! ''',                       | -   *italic*                      |
+|      * ''italic''                 | -   ***bold italic*** or *italic  |
+|      * '''''bold italic''''' or ' |     and **italic bold***          |
+| 'italic and                       | -   underline                     |
+|        ''' italic bold ''' ''     | -   monospace or monospace (hence |
+|      * __underline__              |     {{{ or \` quoting)            |
+|      * {{{monospace}}} or `monosp | -   strike-through                |
+| ace`                              | -   ^superscript^                 |
+|        (hence `{{{` or {{{`}}} qu | -   ~subscript~                   |
+| oting)                            | -   **also bold** , *italic as    |
+|      * ~~strike-through~~         |     well* , and ***bold italic*** |
+|      * ^superscript^              |     *(since 0.12)*                |
+|      * ,,subscript,,              |                                   |
+|      * **also bold**, //italic as |                                   |
+|  well//,                          |                                   |
+|        and **'' bold italic **''  |                                   |
+| //(since 0.12)//                  |                                   |
++-----------------------------------+-----------------------------------+
 
 Notes:
 
--   \<tt\>{{{\...}}}\</tt\> and \<tt\>\`\...\`\</tt\> commands not only
-    select a monospace font, but also treat their content as verbatim
-    text, meaning that no further wiki processing is done on this text.
--   \<tt\> ! \</tt\> tells wiki parser to not take the following
-    characters as wiki format, so pay attention to put a space after !,
-    e.g. when ending bold.
+-   {{{\...}}} and \`\...\` commands not only select a monospace font,
+    but also treat their content as verbatim text, meaning that no
+    further wiki processing is done on this text.
+-   ! tells wiki parser to not take the following characters as wiki
+    format, so pay attention to put a space after !, e.g. when ending
+    bold.
 -   all the font styles marks have to be used in opening/closing pairs,
-    and they must nest properly (in particular, an \<tt\>\'\'\</tt\>
-    italic can\'t be paired with a \<tt\>//\</tt\> one, and
-    \<tt\>\'\'\'\</tt\> can\'t be paired with \<tt\>\*\*\</tt\>)
+    and they must nest properly (in particular, an \'\' italic can\'t be
+    paired with a // one, and \'\'\' can\'t be paired with \*\*)
 
 Headings
 --------
@@ -360,43 +304,28 @@ Headings
 You can create heading by starting a line with one up to six *equal*
 characters (\"=\") followed by a single space and the headline text.
 
-\<span class=\"wikianchor\" id=\"hn\"\>\</span\> The headline text can
-be followed by the same number of \"=\" characters, but this is no
-longer mandatory.
+The headline text can be followed by the same number of \"=\"
+characters, but this is no longer mandatory.
 
 Finally, the heading might optionally be followed by an explicit id. If
 not, an implicit but nevertheless readable id will be generated.
 
-\<tbody\>
-
-Wiki Markup
-
-Display
-
-    = Heading =
-    == Subheading
-    === About ''this'' ===
-    === Explicit id === #using-explicit-id-in-heading
-    == Subheading #sub2
-
-\<div class=\"wikipage\"\>
-
-Heading
-=======
-
-Subheading
-----------
-
-### About *this*
-
-### Explicit id
-
-Subheading
-----------
-
-\</div\>
-
-\</tbody\>
++-----------------------------------+-----------------------------------+
+| Wiki Markup                       | Display                           |
++===================================+===================================+
+|     = Heading =                   | Heading                           |
+|     == Subheading                 | =======                           |
+|     === About ''this'' ===        |                                   |
+|     === Explicit id === #using-ex | Subheading                        |
+| plicit-id-in-heading              | ----------                        |
+|     == Subheading #sub2           |                                   |
+|                                   | ### About *this*                  |
+|                                   |                                   |
+|                                   | ### Explicit id                   |
+|                                   |                                   |
+|                                   | Subheading                        |
+|                                   | ----------                        |
++-----------------------------------+-----------------------------------+
 
 Paragraphs
 ----------
@@ -406,28 +335,17 @@ separated by one or more empty lines.
 
 A forced line break can also be inserted, using:
 
-\<tbody\>
-
-Wiki Markup
-
-Display
-
-    Line 1[[BR]]Line 2
-
-    Paragraph
-    one
-
-    Paragraph 
-    two
-
-> Line 1\
-> Line 2
-
-> Paragraph one
-
-> Paragraph two
-
-\</tbody\>
++-----------------------------------+-----------------------------------+
+| Wiki Markup                       | Display                           |
++===================================+===================================+
+|     Line 1[[BR]]Line 2            | > Line 1\                         |
+|                                   | > Line 2                          |
+|     Paragraph                     |                                   |
+|     one                           | > Paragraph one                   |
+|                                   |                                   |
+|     Paragraph                     | > Paragraph two                   |
+|     two                           |                                   |
++-----------------------------------+-----------------------------------+
 
 Lists
 -----
@@ -436,87 +354,60 @@ The wiki supports both ordered/numbered and unordered lists.
 
 Example:
 
-\<tbody\>
-
-Wiki Markup
-
-Display
-
-     * Item 1
-       * Item 1.1
-          * Item 1.1.1   
-          * Item 1.1.2
-          * Item 1.1.3
-       * Item 1.2
-     * Item 2
-    - items can start at the beginning of a line
-      and they can span multiple lines
-      - be careful though to continue the line 
-      with the appropriate indentation, otherwise
-    that will start a new paragraph...
-
-     1. Item 1
-       a. Item 1.a
-       a. Item 1.b
-          i. Item 1.b.i
-          i. Item 1.b.ii
-     1. Item 2
-    And numbered lists can also be restarted
-    with an explicit number:
-     3. Item 3
-
--   Item 1
-    -   Item 1.1
-        -   Item 1.1.1
-        -   Item 1.1.2
-        -   Item 1.1.3
-    -   Item 1.2
--   Item 2
-
-<!-- -->
-
--   items can start at the beginning of a line and they can span
-    multiple lines
-    -   be careful though to continue the line with the appropriate
-        indentation, otherwise
-
-that will start a new paragraph...
-
-1.  Item 1
-    1.  Item 1.a
-    2.  Item 1.b
-        1.  Item 1.b.i
-        2.  Item 1.b.ii
-2.  Item 2
-
-And numbered lists can also be restarted with an explicit number:
-
-1.  Item 3
-
-\</tbody\>
++-----------------------------------+-----------------------------------+
+| Wiki Markup                       | Display                           |
++===================================+===================================+
+|      * Item 1                     | -   Item 1                        |
+|        * Item 1.1                 |     -   Item 1.1                  |
+|           * Item 1.1.1            |         -   Item 1.1.1            |
+|           * Item 1.1.2            |         -   Item 1.1.2            |
+|           * Item 1.1.3            |         -   Item 1.1.3            |
+|        * Item 1.2                 |     -   Item 1.2                  |
+|      * Item 2                     | -   Item 2                        |
+|     - items can start at the begi |                                   |
+| nning of a line                   | <!-- -->                          |
+|       and they can span multiple  |                                   |
+| lines                             | -   items can start at the        |
+|       - be careful though to cont |     beginning of a line and they  |
+| inue the line                     |     can span multiple lines       |
+|       with the appropriate indent |     -   be careful though to      |
+| ation, otherwise                  |         continue the line with    |
+|     that will start a new paragra |         the appropriate           |
+| ph...                             |         indentation, otherwise    |
+|                                   |                                   |
+|      1. Item 1                    | that will start a new             |
+|        a. Item 1.a                | paragraph...                      |
+|        a. Item 1.b                |                                   |
+|           i. Item 1.b.i           | 1.  Item 1                        |
+|           i. Item 1.b.ii          |     1.  Item 1.a                  |
+|      1. Item 2                    |     2.  Item 1.b                  |
+|     And numbered lists can also b |         1.  Item 1.b.i            |
+| e restarted                       |         2.  Item 1.b.ii           |
+|     with an explicit number:      | 2.  Item 2                        |
+|      3. Item 3                    |                                   |
+|                                   | And numbered lists can also be    |
+|                                   | restarted with an explicit        |
+|                                   | number:                           |
+|                                   |                                   |
+|                                   | 1.  Item 3                        |
++-----------------------------------+-----------------------------------+
 
 Definition Lists
 ----------------
 
 The wiki also supports definition lists.
 
-\<tbody\>
-
-Wiki Markup
-
-Display
-
-     llama::
-       some kind of mammal, with hair
-     ppython::
-       some kind of reptile, without hair
-       (can you spot the typo?)
-
-\<dl class=\"wiki\"\>\<dt\>llama\</dt\>\<dd\> some kind of mammal, with
-hair \</dd\>\<dt\>ppython\</dt\>\<dd\> some kind of reptile, without
-hair (can you spot the typo?) \</dd\>\</dl\>
-
-\</tbody\>
++-----------------------------------+-----------------------------------+
+| Wiki Markup                       | Display                           |
++===================================+===================================+
+|      llama::                      | llama some kind of mammal, with   |
+|        some kind of mammal, with  | hair ppython some kind of         |
+| hair                              | reptile, without hair (can you    |
+|      ppython::                    | spot the typo?)                   |
+|        some kind of reptile, with |                                   |
+| out hair                          |                                   |
+|        (can you spot the typo?)   |                                   |
++-----------------------------------+-----------------------------------+
 
 Note that you need a space in front of the defined term.
 
@@ -528,21 +419,14 @@ snippets, notes and examples. Use three *curly braces* wrapped around
 the text to define a block quote. The curly braces need to be on a
 separate line.
 
-\<tbody\>
-
-Wiki Markup
-
-Display
-
-    {{{
-    def HelloWorld():
-        print '''Hello World'''
-    }}}
-
-    def HelloWorld():
-        print '''Hello World'''
-
-\</tbody\>
++-----------------------------------+-----------------------------------+
+| Wiki Markup                       | Display                           |
++===================================+===================================+
+|     {{{                           |     def HelloWorld():             |
+|     def HelloWorld():             |         print '''Hello World'''   |
+|         print '''Hello World'''   |                                   |
+|     }}}                           |                                   |
++-----------------------------------+-----------------------------------+
 
 Note that this kind of block is also used for selecting lines that
 should be processed through [WikiProcessors](WikiProcessors) .
@@ -553,20 +437,14 @@ Blockquotes
 In order to mark a paragraph as blockquote, indent that paragraph with
 two spaces.
 
-\<tbody\>
-
-Wiki Markup
-
-Display
-
-    Paragraph
-      This text is a quote from someone else.
-
-Paragraph
-
-> This text is a quote from someone else.
-
-\</tbody\>
++-----------------------------------+-----------------------------------+
+| Wiki Markup                       | Display                           |
++===================================+===================================+
+|     Paragraph                     | Paragraph                         |
+|       This text is a quote from s |                                   |
+| omeone else.                      | > This text is a quote from       |
+|                                   | > someone else.                   |
++-----------------------------------+-----------------------------------+
 
 Discussion Citations
 --------------------
@@ -575,26 +453,18 @@ To delineate a citation in an ongoing discussion thread, such as the
 ticket comment area, e-mail-like citation marks (\"\>\", \"\>\>\", etc.)
 may be used.
 
-\<tbody\>
-
-Wiki Markup
-
-Display
-
-    >> Someone's original text
-    > Someone else's reply text
-    >  - which can be any kind of Wiki markup
-    My reply text
-
-> > Someone\'s original text
->
-> Someone else\'s reply text
->
-> -   which can be any kind of Wiki markup
-
-My reply text
-
-\</tbody\>
++-----------------------------------+-----------------------------------+
+| Wiki Markup                       | Display                           |
++===================================+===================================+
+|     >> Someone's original text    | > > Someone\'s original text      |
+|     > Someone else's reply text   | >                                 |
+|     >  - which can be any kind of | > Someone else\'s reply text      |
+|  Wiki markup                      | >                                 |
+|     My reply text                 | > -   which can be any kind of    |
+|                                   | >     Wiki markup                 |
+|                                   |                                   |
+|                                   | My reply text                     |
++-----------------------------------+-----------------------------------+
 
 Tables
 ------
@@ -603,190 +473,99 @@ Tables
 
 Simple tables can be created like this:
 
-\<tbody\>
-
-Wiki Markup
-
-Display
-
-    ||Cell 1||Cell 2||Cell 3||
-    ||Cell 4||Cell 5||Cell 6||
-
-\<tbody\>
-
-Cell 1
-
-Cell 2
-
-Cell 3
-
-Cell 4
-
-Cell 5
-
-Cell 6
-
-\</tbody\>
-
-\</tbody\>
++-----------------------------------+-----------------------------------+
+| Wiki Markup                       | Display                           |
++===================================+===================================+
+|     ||Cell 1||Cell 2||Cell 3||    | +--------+--------+--------+      |
+|     ||Cell 4||Cell 5||Cell 6||    | | Cell 1 | Cell 2 | Cell 3 |      |
+|                                   | +--------+--------+--------+      |
+|                                   | | Cell 4 | Cell 5 | Cell 6 |      |
+|                                   | +--------+--------+--------+      |
++-----------------------------------+-----------------------------------+
 
 Cell headings can be specified by wrapping the content in a pair of
 \'=\' characters. Note that the \'=\' characters have to stick to the
 cell separators, like this:
 
-\<tbody\>
-
-Wiki Markup
-
-Display
-
-    ||        ||= stable =||= latest =||
-    ||= 0.10 =||  0.10.5  || 0.10.6dev||
-    ||= 0.11 =||  0.11.6  || 0.11.7dev||
-
-\<tbody\>
-
-stable
-
-latest
-
-0.10
-
-0.10.5
-
-0.10.6dev
-
-0.11
-
-0.11.6
-
-0.11.7dev
-
-\</tbody\>
-
-\</tbody\>
++-----------------------------------+-----------------------------------+
+| Wiki Markup                       | Display                           |
++===================================+===================================+
+|     ||        ||= stable =||= lat | +------+--------+-----------+     |
+| est =||                           | |      | stable | latest    |     |
+|     ||= 0.10 =||  0.10.5  || 0.10 | +------+--------+-----------+     |
+| .6dev||                           | | 0.10 | 0.10.5 | 0.10.6dev |     |
+|     ||= 0.11 =||  0.11.6  || 0.11 | +------+--------+-----------+     |
+| .7dev||                           | | 0.11 | 0.11.6 | 0.11.7dev |     |
+|                                   | +------+--------+-----------+     |
++-----------------------------------+-----------------------------------+
 
 Finally, specifying an empty cell means that the next non empty cell
 will span the empty cells. For example:
 
-\<tbody\>
-
-Wiki Markup
-
-Display
-
-    || 1 || 2 || 3 ||
-    |||| 1-2 || 3 ||
-    || 1 |||| 2-3 ||
-    |||||| 1-2-3 ||
-
-\<tbody\>
-
-1
-
-2
-
-3
-
-1-2
-
-3
-
-1
-
-2-3
-
-1-2-3
-
-\</tbody\>
-
-\</tbody\>
++-----------------------------------+-----------------------------------+
+| Wiki Markup                       | Display                           |
++===================================+===================================+
+|     || 1 || 2 || 3 ||             | +-------+-----+---+               |
+|     |||| 1-2 || 3 ||              | | 1     | 2   | 3 |               |
+|     || 1 |||| 2-3 ||              | +-------+-----+---+               |
+|     |||||| 1-2-3 ||               | | 1-2   | 3   |   |               |
+|                                   | +-------+-----+---+               |
+|                                   | | 1     | 2-3 |   |               |
+|                                   | +-------+-----+---+               |
+|                                   | | 1-2-3 |     |   |               |
+|                                   | +-------+-----+---+               |
++-----------------------------------+-----------------------------------+
 
 Note that if the content of a cell \"sticks\" to one side of the cell
 and only one, then the text will be aligned on that side. Example:
 
-\<tbody\>
-
-Wiki Markup
-
-Display
-
-    ||=Text =||= Numbers =||
-    ||left align    ||        1.0||
-    ||  center      ||        4.5||
-    ||      right align||     4.5||
-    || default alignment ||   2.5||
-    ||default||         2.5||
-    ||  default ||      2.5||
-    || default ||       2.5||
-
-\<tbody\>
-
-Text
-
-Numbers
-
-left align
-
-1.0
-
-center
-
-4.5
-
-right align
-
-4.5
-
-default alignment
-
-2.5
-
-default
-
-2.5
-
-default
-
-2.5
-
-default
-
-2.5
-
-\</tbody\>
-
-\</tbody\>
++-----------------------------------+-----------------------------------+
+| Wiki Markup                       | Display                           |
++===================================+===================================+
+|     ||=Text =||= Numbers =||      | +-------------------+---------+   |
+|     ||left align    ||        1.0 | | Text              | Numbers |   |
+| ||                                | +===================+=========+   |
+|     ||  center      ||        4.5 | | left align        | 1.0     |   |
+| ||                                | +-------------------+---------+   |
+|     ||      right align||     4.5 | | center            | 4.5     |   |
+| ||                                | +-------------------+---------+   |
+|     || default alignment ||   2.5 | | right align       | 4.5     |   |
+| ||                                | +-------------------+---------+   |
+|     ||default||         2.5||     | | default alignment | 2.5     |   |
+|     ||  default ||      2.5||     | +-------------------+---------+   |
+|     || default ||       2.5||     | | default           | 2.5     |   |
+|                                   | +-------------------+---------+   |
+|                                   | | default           | 2.5     |   |
+|                                   | +-------------------+---------+   |
+|                                   | | default           | 2.5     |   |
+|                                   | +-------------------+---------+   |
++-----------------------------------+-----------------------------------+
 
 If contrary to the example above, the cells in your table contain more
 text, it might be convenient to spread a table row over multiple lines
-of markup. The \<tt\>\\\</tt\> character placed at the end of a line
-after a cell separator tells Trac to not start a new row for the cells
-on the next line.
+of markup. The \\ character placed at the end of a line after a cell
+separator tells Trac to not start a new row for the cells on the next
+line.
 
-\<tbody\>
-
-Wiki Markup
-
-    || this is column 1 [http://trac.edgewall.org/newticket new ticket] || \
-    || this is column 2 [http://trac.edgewall.org/roadmap the road ahead] || \
-    || that's column 3 and last one ||
-
-Display
-
-\<tbody\>
-
-this is column 1 [\<span class=\"icon\"\>​\</span\>new
-ticket](http://trac.edgewall.org/newticket)
-
-this is column 2 [\<span class=\"icon\"\>​\</span\>the road
-ahead](http://trac.edgewall.org/roadmap)
-
-that\'s column 3 and last one
-
-\</tbody\>
-
-\</tbody\>
++-----------------------------------------------------------------------+
+| Wiki Markup                                                           |
++=======================================================================+
+|     || this is column 1 [http://trac.edgewall.org/newticket new ticke |
+| t] || \                                                               |
+|     || this is column 2 [http://trac.edgewall.org/roadmap the road ah |
+| ead] || \                                                             |
+|     || that's column 3 and last one ||                                |
++-----------------------------------------------------------------------+
+| Display                                                               |
++-----------------------------------------------------------------------+
+| +---------------------+---------------------+---------------------+   |
+| | this is column 1    | this is column 2    | that\'s column 3    |   |
+| | [​new               | [​the road          | and last one        |   |
+| | ticket](http://trac | ahead](http://trac. |                     |   |
+| | .edgewall.org/newti | edgewall.org/roadma |                     |   |
+| | cket)               | p)                  |                     |   |
+| +---------------------+---------------------+---------------------+   |
++-----------------------------------------------------------------------+
 
 ### Complex Tables
 
@@ -801,21 +580,16 @@ Links
 
 Hyperlinks are automatically created for [WikiPageNames](WikiPageNames)
 and URLs. WikiPageLinks can be disabled by prepending an exclamation
-mark \"!\" character, such as \<tt\>!WikiPageLink\</tt\>.
+mark \"!\" character, such as !WikiPageLink.
 
-\<tbody\>
-
-Wiki Markup
-
-Display
-
-    TitleIndex, http://www.edgewall.com/, !NotAlink
-
-[TitleIndex](TitleIndex) , [\<span
-class=\"icon\"\>​\</span\>http://www.edgewall.com/](http://www.edgewall.com/)
-, NotAlink
-
-\</tbody\>
++-----------------------------------+-----------------------------------+
+| Wiki Markup                       | Display                           |
++===================================+===================================+
+|     TitleIndex, http://www.edgewa | [TitleIndex](TitleIndex) ,        |
+| ll.com/, !NotAlink                | [​http://www.edgewall.com/](http: |
+|                                   | //www.edgewall.com/)              |
+|                                   | , NotAlink                        |
++-----------------------------------+-----------------------------------+
 
 Links can be given a more descriptive title by writing the link followed
 by a space and a title and all this inside square brackets. If the
@@ -823,58 +597,46 @@ descriptive title is omitted, then the explicit prefix is discarded,
 unless the link is an external link. This can be useful for wiki pages
 not adhering to the [WikiPageNames](WikiPageNames) convention.
 
-\<tbody\>
++-----------------------------------+-----------------------------------+
+| Wiki Markup                       | Display                           |
++===================================+===================================+
+|      * [http://www.edgewall.com E | -   [​Edgewall                    |
+| dgewall Software]                 |     Software](http://www.edgewall |
+|      * [wiki:TitleIndex Title Ind | .com)                             |
+| ex]                               | -   [Title Index](TitleIndex)     |
+|      * [wiki:TitleIndex]          | -   [TitleIndex](TitleIndex)      |
+|      * [wiki:ISO9000]             | -   [ISO9000?](ISO9000)           |
++-----------------------------------+-----------------------------------+
 
-Wiki Markup
-
-Display
-
-     * [http://www.edgewall.com Edgewall Software]
-     * [wiki:TitleIndex Title Index] 
-     * [wiki:TitleIndex] 
-     * [wiki:ISO9000]
-
--   [\<span class=\"icon\"\>​\</span\>Edgewall
-    Software](http://www.edgewall.com)
--   [Title Index](TitleIndex)
--   [TitleIndex](TitleIndex)
--   [ISO9000?](ISO9000)
-
-\</tbody\>
-
-Following the [\<span
-class=\"icon\"\>​\</span\>WikiCreole](http://trac.edgewall.org/intertrac/WikiCreole "WikiCreole in Trac project trac")
+Following the
+[​WikiCreole](http://trac.edgewall.org/intertrac/WikiCreole "WikiCreole in Trac project trac")
 trend, the descriptive title can also be specified by writing the link
 followed by a pipe (\'|\') and a title and all this inside *double*
 square brackets.
 
-\<tbody\>
++-----------------------------------+-----------------------------------+
+|      * [[http://www.edgewall.com| | -   [​Edgewall                    |
+| Edgewall Software]]               |     Software](http://www.edgewall |
+|      * [[wiki:TitleIndex|Title In | .com)                             |
+| dex]]                             | -   [Title Index](TitleIndex) or  |
+|        or even [[TitleIndex|Title |     even [Title                   |
+|  Index]]                          |     Index](TitleIndex)            |
+|      * [[wiki:TitleIndex]]        | -   [TitleIndex](TitleIndex)      |
+|        ''' but not ![[TitleIndex] |     **but not                     |
+| ]! '''                            |     \[\[TitleIndex\]\]!**         |
+|      * [[ISO9000]]                | -   [ISO9000?](ISO9000)           |
++-----------------------------------+-----------------------------------+
 
-     * [[http://www.edgewall.com|Edgewall Software]]
-     * [[wiki:TitleIndex|Title Index]]
-       or even [[TitleIndex|Title Index]]
-     * [[wiki:TitleIndex]]
-       ''' but not ![[TitleIndex]]! '''
-     * [[ISO9000]]
-
--   [\<span class=\"icon\"\>​\</span\>Edgewall
-    Software](http://www.edgewall.com)
--   [Title Index](TitleIndex) or even [Title Index](TitleIndex)
--   [TitleIndex](TitleIndex) **but not \[\[TitleIndex\]\]!**
--   [ISO9000?](ISO9000)
-
-\</tbody\>
-
-**Note** : the [\<span
-class=\"icon\"\>​\</span\>WikiCreole](http://trac.edgewall.org/intertrac/WikiCreole "WikiCreole in Trac project trac")
+**Note** : the
+[​WikiCreole](http://trac.edgewall.org/intertrac/WikiCreole "WikiCreole in Trac project trac")
 style for links is quick to type and certainly looks familiar as it\'s
 the one used on Wikipedia and in many other wikis. Unfortunately it
 conflicts with the syntax for [macros](WikiFormatting#Macros) . So in
 the rare case when you need to refer to a page which is named after a
 macro (typical examples being [TitleIndex](TitleIndex) ,
 [InterTrac](InterTrac) and [InterWiki](InterWiki) ), by writing
-\<tt\>\[\[TitleIndex\]\]\</tt\> you will actually call the macro instead
-of linking to the page.
+\[\[TitleIndex\]\] you will actually call the macro instead of linking
+to the page.
 
 Trac Links
 ----------
@@ -883,35 +645,36 @@ Wiki pages can link directly to other parts of the Trac system. Pages
 can refer to tickets, reports, changesets, milestones, source files and
 other Wiki pages using the following notations:
 
-\<tbody\>
-
-Wiki Markup
-
-Display
-
-     * Tickets: #1 or ticket:1
-     * Reports: {1} or report:1
-     * Changesets: r1, [1] or changeset:1
-     * ...
-     * targeting other Trac instances, 
-       so called InterTrac links:
-       - Tickets: #Trac1 or Trac:ticket:1
-       - Changesets: [Trac1] or Trac:changeset:1
-
--   Tickets:
-    [\#1](http://trac.sasview.org/ticket/1 "defect: fittingview: pdf should be disabled on linux (closed: fixed)")
-    or
-    [ticket:1](http://trac.sasview.org/ticket/1 "defect: fittingview: pdf should be disabled on linux (closed: fixed)")
--   Reports: [{1}](http://trac.sasview.org/report/1) or
-    [report:1](http://trac.sasview.org/report/1)
--   Changesets: r1 , \[1\] or changeset:1
--   ...
--   targeting other Trac instances, so called [InterTrac](InterTrac)
-    links:
-    -   Tickets: \#Trac1 or Trac:ticket:1
-    -   Changesets: \[Trac1\] or Trac:changeset:1
-
-\</tbody\>
++-----------------------------------+-----------------------------------+
+| Wiki Markup                       | Display                           |
++===================================+===================================+
+|      * Tickets: #1 or ticket:1    | -   Tickets:                      |
+|      * Reports: {1} or report:1   |     [\#1](http://trac.sasview.org |
+|      * Changesets: r1, [1] or cha | /ticket/1 "defect: fittingview: p |
+| ngeset:1                          | df should be disabled on linux (c |
+|      * ...                        | losed: fixed)")                   |
+|      * targeting other Trac insta |     or                            |
+| nces,                             |     [ticket:1](http://trac.sasvie |
+|        so called InterTrac links: | w.org/ticket/1 "defect: fittingvi |
+|        - Tickets: #Trac1 or Trac: | ew: pdf should be disabled on lin |
+| ticket:1                          | ux (closed: fixed)")              |
+|        - Changesets: [Trac1] or T | -   Reports:                      |
+| rac:changeset:1                   |     [{1}](http://trac.sasview.org |
+|                                   | /report/1)                        |
+|                                   |     or                            |
+|                                   |     [report:1](http://trac.sasvie |
+|                                   | w.org/report/1)                   |
+|                                   | -   Changesets: r1 , \[1\] or     |
+|                                   |     changeset:1                   |
+|                                   | -   ...                           |
+|                                   | -   targeting other Trac          |
+|                                   |     instances, so called          |
+|                                   |     [InterTrac](InterTrac) links: |
+|                                   |     -   Tickets: \#Trac1 or       |
+|                                   |         Trac:ticket:1             |
+|                                   |     -   Changesets: \[Trac1\] or  |
+|                                   |         Trac:changeset:1          |
++-----------------------------------+-----------------------------------+
 
 There are many more flavors of Trac links, see [TracLinks](TracLinks)
 for more in-depth information and a reference for all the default link
@@ -920,8 +683,7 @@ resolvers.
 Setting Anchors
 ---------------
 
-An anchor, or more correctly speaking, an [\<span
-class=\"icon\"\>​\</span\>anchor
+An anchor, or more correctly speaking, an [​anchor
 name](http://www.w3.org/TR/REC-html40/struct/links.html#h-12.2.1) can be
 added explicitly at any place in the Wiki page, in order to uniquely
 identify a position in the document:
@@ -942,29 +704,20 @@ Optionally, a label can be given to the anchor:
 
     [[=#point1 '''Point 1''']]
 
-\<tbody\>
-
-Wiki Markup
-
-Display
-
-    [#point2 jump to the second point]
-
-    ...
-
-    Point2:  [=#point2] Jump here
-
-> [jump to the second point](WikiFormatting#point2)
-
-> ...
-
-> Point2: \<span class=\"wikianchor\" id=\"point2\"\>\</span\> Jump here
-
-\</tbody\>
++-----------------------------------+-----------------------------------+
+| Wiki Markup                       | Display                           |
++===================================+===================================+
+|     [#point2 jump to the second p | > [jump to the second             |
+| oint]                             | > point](WikiFormatting#point2)   |
+|                                   |                                   |
+|     ...                           | > ...                             |
+|                                   |                                   |
+|     Point2:  [=#point2] Jump here | > Point2: Jump here               |
++-----------------------------------+-----------------------------------+
 
 For more complex anchors (e.g. when a custom title is wanted), one can
-use the Span macro, e.g. \<tt\>\[\[span(id=point2, class=wikianchor,
-title=Point 2, \^(2)\^)\]\]\</tt\>.
+use the Span macro, e.g. \[\[span(id=point2, class=wikianchor,
+title=Point 2, \^(2)\^)\]\].
 
 Escaping Links, [WikiPageNames](WikiPageNames) and other Markup
 ---------------------------------------------------------------
@@ -972,103 +725,83 @@ Escaping Links, [WikiPageNames](WikiPageNames) and other Markup
 You may avoid making hyperlinks out of [TracLinks](TracLinks) by
 preceding an expression with a single \"!\" (exclamation mark).
 
-\<tbody\>
-
-Wiki Markup
-
-Display
-
-     !NoHyperLink
-     !#42 is not a link
-
-    Various forms of escaping for list markup:
-     `-` escaped minus sign \\
-     ``1. escaped number  \\
-     {{{*}}} escaped asterisk sign
-
-> NoHyperLink \#42 is not a link
-
-Various forms of escaping for list markup:
-
-> \<tt\>-\</tt\> escaped minus sign\
-> \<tt\>\</tt\>1. escaped number\
-> \<tt\>\*\</tt\> escaped asterisk sign
-
-\</tbody\>
++-----------------------------------+-----------------------------------+
+| Wiki Markup                       | Display                           |
++===================================+===================================+
+|      !NoHyperLink                 | > NoHyperLink \#42 is not a link  |
+|      !#42 is not a link           |                                   |
+|                                   | Various forms of escaping for     |
+|     Various forms of escaping for | list markup:                      |
+|  list markup:                     |                                   |
+|      `-` escaped minus sign \\    | > \- escaped minus sign\          |
+|      ``1. escaped number  \\      | > 1. escaped number\              |
+|      {{{*}}} escaped asterisk sig | > \* escaped asterisk sign        |
+| n                                 |                                   |
++-----------------------------------+-----------------------------------+
 
 Images
 ------
 
-Urls ending with \<tt\>.png\</tt\>, \<tt\>.gif\</tt\> or
-\<tt\>.jpg\</tt\> are no longer automatically interpreted as image
-links, and converted to \<tt\>\<img\>\</tt\> tags.
+Urls ending with .png, .gif or .jpg are no longer automatically
+interpreted as image links, and converted to \<img\> tags.
 
 You now have to use the \[\[Image\]\] macro. The simplest way to include
 an image is to upload it as attachment to the current page, and put the
-filename in a macro call like \<tt\>\[\[Image(picture.gif)\]\]\</tt\>.
+filename in a macro call like \[\[Image(picture.gif)\]\].
 
 In addition to the current page, it is possible to refer to other
 resources:
 
--   \<tt\>\[\[Image(wiki:WikiFormatting:picture.gif)\]\]\</tt\>
-    (referring to attachment on another page)
--   \<tt\>\[\[Image(ticket:1:picture.gif)\]\]\</tt\> (file attached to a
-    ticket)
--   \<tt\>\[\[Image(htdocs:picture.gif)\]\]\</tt\> (referring to a file
-    inside the [environment](TracEnvironment) \<tt\>htdocs\</tt\>
-    directory)
--   \<tt\>\[\[Image(source:/trunk/trac/htdocs/trac\_logo\_mini.png)\]\]\</tt\>
-    (a file in repository)
+-   \[\[Image(wiki:WikiFormatting:picture.gif)\]\] (referring to
+    attachment on another page)
+-   \[\[Image(ticket:1:picture.gif)\]\] (file attached to a ticket)
+-   \[\[Image(htdocs:picture.gif)\]\] (referring to a file inside the
+    [environment](TracEnvironment) htdocs directory)
+-   \[\[Image(source:/trunk/trac/htdocs/trac\_logo\_mini.png)\]\] (a
+    file in repository)
 
-\<tbody\>
-
-Wiki Markup
-
-Display
-
-    [[Image(htdocs:../common/trac_logo_mini.png)]]
-
-[\<img
-src=\"http://trac.sasview.org/chrome/site/../common/trac\_logo\_mini.png\"
-alt=\"trac\_logo\_mini.png\" title=\"trac\_logo\_mini.png\"
-/\>](http://trac.sasview.org/chrome/site/../common/trac_logo_mini.png)
-
-\</tbody\>
++-----------------------------------+-----------------------------------+
+| Wiki Markup                       | Display                           |
++===================================+===================================+
+|     [[Image(htdocs:../common/trac | [](http://trac.sasview.org/chrome |
+| _logo_mini.png)]]                 | /site/../common/trac_logo_mini.pn |
+|                                   | g)                                |
++-----------------------------------+-----------------------------------+
 
 See [WikiMacros](WikiMacros) for further documentation on the
-\<tt\>\[\[Image()\]\]\</tt\> macro, which has several useful options
-(\<tt\>title=\</tt\>, \<tt\>link=\</tt\>, etc.)
+\[\[Image()\]\] macro, which has several useful options (title=, link=,
+etc.)
 
 Macros
 ------
 
 Macros are *custom functions* to insert dynamic content in a page.
 
-\<tbody\>
-
-Wiki Markup
-
-Display
-
-    [[RecentChanges(Trac,3)]]
-
-\<div\>
-
-### Oct 5, 2016
-
--   [TracNavigation](TracNavigation) \<small\> (
-    [diff](http://trac.sasview.org/wiki/TracNavigation?action=diff&version=4)
-    )\</small\>
--   [TracIni](TracIni) \<small\> (
-    [diff](http://trac.sasview.org/wiki/TracIni?action=diff&version=4)
-    )\</small\>
--   [TracModPython](TracModPython) \<small\> (
-    [diff](http://trac.sasview.org/wiki/TracModPython?action=diff&version=3)
-    )\</small\>
-
-\</div\>
-
-\</tbody\>
++-----------------------------------+-----------------------------------+
+| Wiki Markup                       | Display                           |
++===================================+===================================+
+|     [[RecentChanges(Trac,3)]]     | ### Oct 5, 2016                   |
+|                                   |                                   |
+|                                   | -   [TracNavigation](TracNavigati |
+|                                   | on)                               |
+|                                   |     (                             |
+|                                   |     [diff](http://trac.sasview.or |
+|                                   | g/wiki/TracNavigation?action=diff |
+|                                   | &version=4)                       |
+|                                   |     )                             |
+|                                   | -   [TracIni](TracIni) (          |
+|                                   |     [diff](http://trac.sasview.or |
+|                                   | g/wiki/TracIni?action=diff&versio |
+|                                   | n=4)                              |
+|                                   |     )                             |
+|                                   | -   [TracModPython](TracModPython |
+|                                   | )                                 |
+|                                   |     (                             |
+|                                   |     [diff](http://trac.sasview.or |
+|                                   | g/wiki/TracModPython?action=diff& |
+|                                   | version=3)                        |
+|                                   |     )                             |
++-----------------------------------+-----------------------------------+
 
 See [WikiMacros](WikiMacros) for more information, and a list of
 installed macros.
@@ -1076,31 +809,28 @@ installed macros.
 The detailed help for a specific macro can also be obtained more
 directly by appending a \"?\" to the macro name.
 
-\<tbody\>
-
-Wiki Markup
-
-Display
-
-    [[MacroList?]]
-
-\<div class=\"trac-macrolist\"\>
-
-### `        [[MacroList]]       `
-
-Display a list of all installed Wiki macros, including documentation if
-available.
-
-Optionally, the name of a specific macro can be provided as an argument.
-In that case, only the documentation for that macro will be rendered.
-
-Note that this macro will not be able to display the documentation of
-macros if the \<tt\>PythonOptimize\</tt\> option is enabled for
-mod\_python!
-
-\</div\>
-
-\</tbody\>
++-----------------------------------+-----------------------------------+
+| Wiki Markup                       | Display                           |
++===================================+===================================+
+|     [[MacroList?]]                | ### `        [[MacroList]]        |
+|                                   | `                                 |
+|                                   |                                   |
+|                                   | Display a list of all installed   |
+|                                   | Wiki macros, including            |
+|                                   | documentation if available.       |
+|                                   |                                   |
+|                                   | Optionally, the name of a         |
+|                                   | specific macro can be provided as |
+|                                   | an argument. In that case, only   |
+|                                   | the documentation for that macro  |
+|                                   | will be rendered.                 |
+|                                   |                                   |
+|                                   | Note that this macro will not be  |
+|                                   | able to display the documentation |
+|                                   | of macros if the PythonOptimize   |
+|                                   | option is enabled for             |
+|                                   | mod\_python!                      |
++-----------------------------------+-----------------------------------+
 
 Processors
 ----------
@@ -1110,109 +840,70 @@ Trac supports alternative markup formats using
 write pages in [reStructuredText](WikiRestructuredText) or
 [HTML](WikiHtml) .
 
-\<tbody\>
-
-Wiki Markup
-
-Display
-
-> \<span class=\"wikianchor\" id=\"Processors-example-html\"\>Example
-> 1:\</span\> HTML
-
-    {{{
-    #!html
-    <h1 style="text-align: right; color: blue">
-     HTML Test
-    </h1>
-    }}}
-
-HTML Test
-=========
-
-> \<span class=\"wikianchor\"
-> id=\"Processors-example-highlight\"\>Example 2:\</span\> Code
-> Highlighting
-
-    {{{
-    #!python
-    class Test:
-
-        def __init__(self):
-            print "Hello World"
-    if __name__ == '__main__':
-       Test()
-    }}}
-
-\<div class=\"code\"\>
-
-    <span class="k">class</span> <span class="nc">Test</span><span class="p">:</span>
-        <span class="k">def</span> <span class="nf">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-            <span class="k">print</span> <span class="s">"Hello World"</span>
-    <span class="k">if</span> __name__ <span class="o">==</span> <span class="s">'__main__'</span><span class="p">:</span>
-       Test<span class="p">()</span>
-
-\</div\>
-
-> \<span class=\"wikianchor\" id=\"Processors-example-tables\"\>Example
-> 3:\</span\> Complex Tables
-
-    {{{#!th rowspan=4 align=justify
-    With the `#td` and `#th` processors,
-    table cells can contain any content:
-    }}}
-    |----------------
-    {{{#!td
-      - lists
-      - embedded tables
-      - simple multiline content
-    }}}
-    |----------------
-    {{{#!td
-    As processors can be easily nested, 
-    so can be tables:
-      {{{#!th
-      Example:
-      }}}
-      {{{#!td style="background: #eef"
-      || must be at the third level now... ||
-      }}}
-    }}}
-    |----------------
-    {{{#!td
-    Even when you don't have complex markup,
-    this form of table cells can be convenient
-    to write content on multiple lines.
-    }}}
-
-\<tbody\>
-
-With the \<tt\>\#td\</tt\> and \<tt\>\#th\</tt\> processors, table cells
-can contain any content:
-
--   lists
--   embedded tables
--   simple multiline content
-
-As processors can be easily nested, so can be tables:
-
-\<tbody\>
-
-Example:
-
-\<tbody\>
-
-must be at the third level now...
-
-\</tbody\>
-
-\</tbody\>
-
-Even when you don\'t have complex markup, this form of table cells can
-be convenient to write content on multiple lines.
-
-\</tbody\>
-
-\</tbody\>
++-----------------------------------+-----------------------------------+
+| Wiki Markup                       | Display                           |
++===================================+===================================+
+| > Example 1: HTML                 |                                   |
++-----------------------------------+-----------------------------------+
+|     {{{                           | HTML Test                         |
+|     #!html                        | =========                         |
+|     <h1 style="text-align: right; |                                   |
+|  color: blue">                    |                                   |
+|      HTML Test                    |                                   |
+|     </h1>                         |                                   |
+|     }}}                           |                                   |
++-----------------------------------+-----------------------------------+
+| > Example 2: Code Highlighting    |                                   |
++-----------------------------------+-----------------------------------+
+|     {{{                           |     class Test:                   |
+|     #!python                      |         def __init__(self):       |
+|     class Test:                   |             print "Hello World"   |
+|                                   |     if __name__ == '__main__':    |
+|         def __init__(self):       |        Test()                     |
+|             print "Hello World"   |                                   |
+|     if __name__ == '__main__':    |                                   |
+|        Test()                     |                                   |
+|     }}}                           |                                   |
++-----------------------------------+-----------------------------------+
+| > Example 3: Complex Tables       |                                   |
++-----------------------------------+-----------------------------------+
+|     {{{#!th rowspan=4 align=justi | +------------------------------+  |
+| fy                                | | With the \#td and \#th       |  |
+|     With the `#td` and `#th` proc | | processors, table cells can  |  |
+| essors,                           | | contain any content:         |  |
+|     table cells can contain any c | +==============================+  |
+| ontent:                           | | -   lists                    |  |
+|     }}}                           | | -   embedded tables          |  |
+|     |----------------             | | -   simple multiline content |  |
+|     {{{#!td                       | +------------------------------+  |
+|       - lists                     | | As processors can be easily  |  |
+|       - embedded tables           | | nested, so can be tables:    |  |
+|       - simple multiline content  | |                              |  |
+|     }}}                           | | +------------+------------+  |  |
+|     |----------------             | | | Example:   | +-------+  |  |  |
+|     {{{#!td                       | | |            | | must  |  |  |  |
+|     As processors can be easily n | | |            | | be at |  |  |  |
+| ested,                            | | |            | | the   |  |  |  |
+|     so can be tables:             | | |            | | third |  |  |  |
+|       {{{#!th                     | | |            | | level |  |  |  |
+|       Example:                    | | |            | | now.. |  |  |  |
+|       }}}                         | | |            | | .     |  |  |  |
+|       {{{#!td style="background:  | | |            | +-------+  |  |  |
+| #eef"                             | | +------------+------------+  |  |
+|       || must be at the third lev | +------------------------------+  |
+| el now... ||                      | | Even when you don\'t have    |  |
+|       }}}                         | | complex markup, this form of |  |
+|     }}}                           | | table cells can be           |  |
+|     |----------------             | | convenient to write content  |  |
+|     {{{#!td                       | | on multiple lines.           |  |
+|     Even when you don't have comp | +------------------------------+  |
+| lex markup,                       |                                   |
+|     this form of table cells can  |                                   |
+| be convenient                     |                                   |
+|     to write content on multiple  |                                   |
+| lines.                            |                                   |
+|     }}}                           |                                   |
++-----------------------------------+-----------------------------------+
 
 See [WikiProcessors](WikiProcessors) for more information.
 
@@ -1222,26 +913,16 @@ Comments
 Comments can be added to the plain text. These will not be rendered and
 will not display in any other format than plain text.
 
-\<tbody\>
-
-Wiki Markup
-
-Display
-
-    Nothing to
-    {{{
-    #!comment
-    Your comment for editors here
-    }}}
-    see ;-)
-
-> Nothing to
->
-> see \<img
-> src=\"http://trac.sasview.org/chrome/wikiextras-icons-16/smiley-wink.png\"
-> style=\"vertical-align: text-bottom\" alt=\";-)\" /\>
-
-\</tbody\>
++-----------------------------------+-----------------------------------+
+| Wiki Markup                       | Display                           |
++===================================+===================================+
+|     Nothing to                    | > Nothing to                      |
+|     {{{                           | >                                 |
+|     #!comment                     | > see                             |
+|     Your comment for editors here |                                   |
+|     }}}                           |                                   |
+|     see ;-)                       |                                   |
++-----------------------------------+-----------------------------------+
 
 Miscellaneous
 -------------
@@ -1249,34 +930,21 @@ Miscellaneous
 An horizontal line can be used to separated different parts of your
 page:
 
-\<tbody\>
-
-Wiki Markup
-
-Display
-
-    Four or more dashes will be replaced 
-    by an horizontal line (<HR>)
-    ----
-    See?
-
-Four or more dashes will be replaced by an horizontal line (\<HR\>)
-
-------------------------------------------------------------------------
-
-See?
-
-    "macro" style [[br]] line break
-
-\"macro\" style\
-line break
-
-    !WikiCreole style \\ line\\break
-
-WikiCreole style\
-line\
-break
-
-\</tbody\>
-
-\</body\>\</html\>
++-----------------------------------+-----------------------------------+
+| Wiki Markup                       | Display                           |
++===================================+===================================+
+|     Four or more dashes will be r | Four or more dashes will be       |
+| eplaced                           | replaced by an horizontal line    |
+|     by an horizontal line (<HR>)  | (\<HR\>)                          |
+|     ----                          |                                   |
+|     See?                          | -------------------------------   |
+|                                   |                                   |
+|                                   | See?                              |
++-----------------------------------+-----------------------------------+
+|     "macro" style [[br]] line bre | \"macro\" style\                  |
+| ak                                | line break                        |
++-----------------------------------+-----------------------------------+
+|     !WikiCreole style \\ line\\br | WikiCreole style\                 |
+| eak                               | line\                             |
+|                                   | break                             |
++-----------------------------------+-----------------------------------+

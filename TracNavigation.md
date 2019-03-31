@@ -1,27 +1,23 @@
-\<html\>\<body\>
-
 Trac Navigation
 ===============
 
 Starting with Trac 0.11, it is now possible to customize the main and
 meta navigation entries in some basic ways.
 
-The new \<tt\>\[mainnav\]\</tt\> and \<tt\>\[metanav\]\</tt\>
-configuration sections can now be used to customize the text and link
-used for the navigation items, or even to disable them. The
-\<tt\>mainnav\</tt\> and \<tt\>metanav\</tt\> options in the
-\<tt\>\[trac\]\</tt\> configuration section can also be used to change
-the order.
+The new \[mainnav\] and \[metanav\] configuration sections can now be
+used to customize the text and link used for the navigation items, or
+even to disable them. The mainnav and metanav options in the \[trac\]
+configuration section can also be used to change the order.
 
-### \<tt\>\[mainnav\]\</tt\>
+### \[mainnav\]
 
-\<tt\>\[mainnav\]\</tt\> corresponds to the **main navigation bar** ,
-the one containing entries such as *Wiki* , *Timeline* , *Roadmap* ,
-*Browse Source* and so on. This navigation bar is meant to access the
-default page of the main modules enabled in Trac that are accessible for
-the current user.
+\[mainnav\] corresponds to the **main navigation bar** , the one
+containing entries such as *Wiki* , *Timeline* , *Roadmap* , *Browse
+Source* and so on. This navigation bar is meant to access the default
+page of the main modules enabled in Trac that are accessible for the
+current user.
 
-**\<span class=\"wikianchor\" id=\"Example\"\>Example\</span\>**
+**Example**
 
 In the following example, we rename the link to the Wiki start \"Home\",
 and make the \"View Tickets\" entry link to a specific report. The
@@ -33,17 +29,16 @@ Relevant excerpt from the [TracIni](TracIni) :
     wiki.label = Home
     tickets.href = /report/24
 
-### \<tt\>\[metanav\]\</tt\>
+### \[metanav\]
 
-\<tt\>\[metanav\]\</tt\> corresponds to the **meta navigation bar** , by
-default positioned above the main navigation bar and below the *Search*
-box. It contains the *Log in* , *Logout* , *Help/Guide* etc. entries.
-This navigation bar is meant to access some global information about the
-Trac project and the current user.
+\[metanav\] corresponds to the **meta navigation bar** , by default
+positioned above the main navigation bar and below the *Search* box. It
+contains the *Log in* , *Logout* , *Help/Guide* etc. entries. This
+navigation bar is meant to access some global information about the Trac
+project and the current user.
 
-There is one special entry in the \<tt\>\[metanav\]\</tt\> section:
-\<tt\>logout.redirect\</tt\> is the page the user sees after hitting the
-logout button.
+There is one special entry in the \[metanav\] section: logout.redirect
+is the page the user sees after hitting the logout button.
 
 **Example**
 
@@ -53,34 +48,23 @@ logout button.
 
 ### Notes
 
-Possible URL formats (for \<tt\>.href\</tt\> or \<tt\>.redirect\</tt\>):
+Possible URL formats (for .href or .redirect):
 
-\<tbody\>
++------------------+---------------------------+
+| **config**       | **redirect to**           |
++------------------+---------------------------+
+| wiki/Logout      | /projects/env/wiki/Logout |
++------------------+---------------------------+
+| http://hostname/ | http://hostname/          |
++------------------+---------------------------+
+| /projects        | /projects                 |
++------------------+---------------------------+
 
-**config**
+### \[trac\]
 
-**redirect to**
-
-\<tt\>wiki/Logout\</tt\>
-
-\<tt\>/projects/env/wiki/Logout\</tt\>
-
-\<tt\>http://hostname/\</tt\>
-
-\<tt\>http://hostname/\</tt\>
-
-\<tt\>/projects\</tt\>
-
-\<tt\>/projects\</tt\>
-
-\</tbody\>
-
-### \<tt\>\[trac\]\</tt\>
-
-The \<tt\>mainnav\</tt\> and \<tt\>metanav\</tt\> options in the
-\<tt\>\[trac\]\</tt\> configuration section control the order in which
-the navigation items are displayed (left to right). This can be useful
-with plugins that add navigation items.
+The mainnav and metanav options in the \[trac\] configuration section
+control the order in which the navigation items are displayed (left to
+right). This can be useful with plugins that add navigation items.
 
 **Example**
 
@@ -104,10 +88,6 @@ bar.
 ------------------------------------------------------------------------
 
 See also: [TracInterfaceCustomization](TracInterfaceCustomization) , and
-the [\<span
-class=\"icon\"\>​\</span\>TracHacks:NavAddPlugin](http://trac-hacks.org/wiki/NavAddPlugin)
-or [\<span
-class=\"icon\"\>​\</span\>TracHacks:MenusPlugin](http://trac-hacks.org/wiki/MenusPlugin)
+the [​TracHacks:NavAddPlugin](http://trac-hacks.org/wiki/NavAddPlugin)
+or [​TracHacks:MenusPlugin](http://trac-hacks.org/wiki/MenusPlugin)
 (still needed for adding entries)
-
-\</body\>\</html\>

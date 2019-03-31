@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 Code Camp IX Future and Roadmap Discussion
 ==========================================
 
@@ -26,5 +24,3 @@ Code Camp IX Future and Roadmap Discussion
         -   Different integration methods
 -   Presentation of Current Priorities as set out on Roadmap - *King*
 -   DISCUSS
-
-\</body\>\</html\>

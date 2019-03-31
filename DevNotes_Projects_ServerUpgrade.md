@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 ### DANSE Sever Upgrade Plan
 
 The DANSE servers have served the community well for over a decade and
@@ -13,7 +11,7 @@ needed to provide for long term reliabilty.
 Phase I
 -------
 
-\<span class=\"wikiextras phrase done\"\>DONE\</span\>
+DONE
 
 -   Copy all of danse2 backup disk to danse1 4T disk
 -   Image danse1 4T disk onto second 4T disk
@@ -32,7 +30,7 @@ Phase I
     -   Installed ufw firewall and enabled only ssh. Not sure we want to
         keep that?
 
-\<span class=\"wikiextras phrase todo\"\>TODO\</span\>
+TODO
 
 -   Verify contents of 3 ^rd^ disk on danse2 (sdc)
 -   Once copied what is needed from sdc of danse2 remove that drive
@@ -60,5 +58,3 @@ Phase IV - tentative
     -   Potential locations/funding - estimate \<\$3000 each
         -   UMD or UD (NIST)
         -   Bristol/Diamond?
-
-\</body\>\</html\>

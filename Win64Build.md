@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 Developer Setup for Windows (64-bit)
 ====================================
 
@@ -8,20 +6,20 @@ Make sure to download 64 bit packages!
 Install MS Visual C Redistributable
 -----------------------------------
 
-Install MSVC++ for Python from [\<span
-class=\"icon\"\>​\</span\>https://www.microsoft.com/en-us/download/details.aspx?id=44266](https://www.microsoft.com/en-us/download/details.aspx?id=44266)
+Install MSVC++ for Python from
+[​https://www.microsoft.com/en-us/download/details.aspx?id=44266](https://www.microsoft.com/en-us/download/details.aspx?id=44266)
 
 Install Anaconda
 ----------------
 
-Install Anaconda 64-bit Python 2.7 from [\<span
-class=\"icon\"\>​\</span\>https://www.continuum.io/downloads](https://www.continuum.io/downloads)
+Install Anaconda 64-bit Python 2.7 from
+[​https://www.continuum.io/downloads](https://www.continuum.io/downloads)
 
 Get SasView
 -----------
 
-Install Git from [\<span
-class=\"icon\"\>​\</span\>https://git-scm.com/download/win](https://git-scm.com/download/win)
+Install Git from
+[​https://git-scm.com/download/win](https://git-scm.com/download/win)
 
      git clone https://github.com/SasView/sasview.git
      git clone https://github.com/SasView/sasmodels.git
@@ -71,5 +69,3 @@ Building the Help Docs
 
 The process for building the help docs has been steadily evolving. The
 latest instructions might be found [here](BuildDocs)
-
-\</body\>\</html\>

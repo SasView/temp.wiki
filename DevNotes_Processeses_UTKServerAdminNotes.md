@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 UTK Server Admin Notes and History
 ==================================
 
@@ -48,8 +46,7 @@ Admin Activity
         -   Since 10.04 well outside EOL, had to fiddle with repository
             settings in /etc/apt/source.list
         -   Problem with \"unauthenticated packages\" - fix as per
-            [\<span
-            class=\"icon\"\>​\</span\>https://bugs.launchpad.net/ubuntu/+source/update-manager/+bug/1513232](https://bugs.launchpad.net/ubuntu/+source/update-manager/+bug/1513232)
+            [​https://bugs.launchpad.net/ubuntu/+source/update-manager/+bug/1513232](https://bugs.launchpad.net/ubuntu/+source/update-manager/+bug/1513232)
 
 ### 2016-07-03
 
@@ -140,5 +137,3 @@ Admin Activity
 
 -   updated danse2.chem (apt-get update/upgrade)
 -   updated danse.chem (apt-get update/upgrade)
-
-\</body\>\</html\>

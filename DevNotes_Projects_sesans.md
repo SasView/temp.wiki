@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 SESANS Analysis Work Package
 ============================
 
@@ -29,8 +27,8 @@ range of an experiment into the micron size range.
 ### Code Camp IV Tasks
 
 Expanding on the work completed during Code Camp III, the goals and
-tasks for [\<span class=\"icon\"\>​\</span\>Code Camp
-IV](http://sasview.org/wiki/CodeCampIVPlanning) are:
+tasks for [​Code Camp IV](http://sasview.org/wiki/CodeCampIVPlanning)
+are:
 
 1.  Confirm Code Camp III work still functions as expected - COMPLETE
     1.  Scripting confirmed to work on Windows and Linux
@@ -84,8 +82,8 @@ Work completed during [Code Camp III](CodeCampIII) :
 3.  Henkel transform method created
 4.  SESANS fitting using the SphereModel with BUMPS in fitting scripts
 5.  A report of the work done including a short tutorial on using the
-    SphereModel script [\<span
-    class=\"icon\"\>​\</span\>PDF](http://sasview.org/attachment/wiki/CodeCampIII/SESANSinSASVIEW5.pdf)
+    SphereModel script
+    [​PDF](http://sasview.org/attachment/wiki/CodeCampIII/SESANSinSASVIEW5.pdf)
     [HTML](DevNotes_Projects_sesans_SESANSCodeCampIIIStatusReport)
 
 ### Developers
@@ -95,5 +93,3 @@ Work completed during [Code Camp III](CodeCampIII) :
 -   Andrew Jackson (ESS)
 -   Adam Washington (ISIS)
 -   Steve Parnell
-
-\</body\>\</html\>

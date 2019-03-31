@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 Code Camp V Initial Working Groups
 ==================================
 
@@ -48,8 +46,8 @@ SasView
 Sasmodels integration / build
 -----------------------------
 
--   \<del\>Get release 4.0 actually released\</del\>
--   \<del\>merge remaining pull requests (corefunc?)\</del\>
+-   Get release 4.0 actually released
+-   merge remaining pull requests (corefunc?)
 -   Marketplace functioning properly (server issues)
 -   bundle mathjax with build
 -   Deployment of sasview/models on e.g. AWS
@@ -91,5 +89,3 @@ SESANS
 -   Jurrian Bakker
 
 [SESANSAnalysis](SESANSAnalysis)
-
-\</body\>\</html\>

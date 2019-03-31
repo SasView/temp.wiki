@@ -1,9 +1,7 @@
-\<html\>\<body\>
-
 The Trac Roadmap
 ================
 
-\<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
+Table of Contents
 
 -   [Index](TracGuide)
 -   [Installation](TracInstall)
@@ -30,8 +28,6 @@ The Trac Roadmap
 -   [RSS Support](TracRss)
 -   [Notification](TracNotification)
 
-\</div\>
-
 The roadmap provides a view on the [ticket system](TracTickets) that
 helps planning and managing the future development of a project.
 
@@ -43,16 +39,14 @@ a description to milestones (using [WikiFormatting](WikiFormatting) )
 describing main objectives, for example. In addition, tickets targeted
 for a milestone are aggregated, and the ratio between active and
 resolved tickets is displayed as a milestone progress bar. It is
-possible to further [\<span class=\"icon\"\>​\</span\>customise the
-ticket
+possible to further [​customise the ticket
 grouping](http://trac.edgewall.org/intertrac/TracRoadmapCustomGroups "TracRoadmapCustomGroups in Trac project trac")
 and have multiple ticket statuses shown on the progress bar.
 
 The roadmap can be filtered to show or hide *completed milestones* and
 *milestones with no due date* . In the case that both *show completed
 milestones* and *hide milestones with no due date* are selected,
-*completed* milestones with no due date \<span
-class=\"underline\"\>will\</span\> be shown.
+*completed* milestones with no due date will be shown.
 
 The Milestone View
 ------------------
@@ -61,8 +55,7 @@ You can add a description for each milestone (using
 [WikiFormatting](WikiFormatting) ) describing main objectives, for
 example. In addition, tickets targeted for a milestone are aggregated,
 and the ratio between active and resolved tickets is displayed as a
-milestone progress bar. It is possible to further [\<span
-class=\"icon\"\>​\</span\>customise the ticket
+milestone progress bar. It is possible to further [​customise the ticket
 grouping](http://trac.edgewall.org/intertrac/TracRoadmapCustomGroups "TracRoadmapCustomGroups in Trac project trac")
 and have multiple ticket statuses shown on the progress bar.
 
@@ -77,7 +70,7 @@ Roadmap Administration
 
 With appropriate permissions it is possible to add, modify and remove
 milestones using either the web interface (roadmap and milestone pages),
-web administration interface or by using \<tt\>trac-admin\</tt\>.
+web administration interface or by using trac-admin.
 
 **Note:** Milestone descriptions can not currently be edited using
 \'trac-admin\'.
@@ -85,30 +78,24 @@ web administration interface or by using \<tt\>trac-admin\</tt\>.
 iCalendar Support
 -----------------
 
-The Roadmap supports the [\<span
-class=\"icon\"\>​\</span\>iCalendar](http://www.ietf.org/rfc/rfc2445.txt)
-format to keep track of planned milestones and related tickets from your
-favorite calendar software. Many calendar applications support the
-iCalendar specification including
+The Roadmap supports the
+[​iCalendar](http://www.ietf.org/rfc/rfc2445.txt) format to keep track
+of planned milestones and related tickets from your favorite calendar
+software. Many calendar applications support the iCalendar specification
+including
 
--   [\<span class=\"icon\"\>​\</span\>Apple
-    iCal](http://www.apple.com/ical/) for Mac OS X
--   the cross-platform [\<span class=\"icon\"\>​\</span\>Mozilla
+-   [​Apple iCal](http://www.apple.com/ical/) for Mac OS X
+-   the cross-platform [​Mozilla
     Calendar](http://www.mozilla.org/projects/calendar/)
--   [\<span
-    class=\"icon\"\>​\</span\>Chandler](http://chandlerproject.org)
--   [\<span
-    class=\"icon\"\>​\</span\>Korganizer](http://kontact.kde.org/korganizer/)
-    (the calendar application of the [\<span
-    class=\"icon\"\>​\</span\>KDE](http://www.kde.org/) project)
--   [\<span
-    class=\"icon\"\>​\</span\>Evolution](http://www.novell.com/de-de/products/desktop/features/evolution.html)
+-   [​Chandler](http://chandlerproject.org)
+-   [​Korganizer](http://kontact.kde.org/korganizer/) (the calendar
+    application of the [​KDE](http://www.kde.org/) project)
+-   [​Evolution](http://www.novell.com/de-de/products/desktop/features/evolution.html)
     also support iCalendar
--   [\<span class=\"icon\"\>​\</span\>Microsoft
-    Outlook](http://office.microsoft.com/en-us/outlook/) can also read
-    iCalendar files (it appears as a new static calendar in Outlook)
--   [\<span class=\"icon\"\>​\</span\>Google
-    Calendar](https://www.google.com/calendar/)
+-   [​Microsoft Outlook](http://office.microsoft.com/en-us/outlook/) can
+    also read iCalendar files (it appears as a new static calendar in
+    Outlook)
+-   [​Google Calendar](https://www.google.com/calendar/)
 
 To subscribe to the roadmap, copy the iCalendar link from the roadmap
 (found at the bottom of the page) and choose the \"Subscribe to remote
@@ -125,14 +112,11 @@ rewrite the URL.
     RewriteEngine on
     RewriteRule ([^/.]+)/roadmap/([^/.]+)/ics /$1/roadmap?user=$2&format=ics
 
-More information about iCalendar can be found at [\<span
-class=\"icon\"\>​\</span\>Wikipedia](http://en.wikipedia.org/wiki/ICalendar)
-.
+More information about iCalendar can be found at
+[​Wikipedia](http://en.wikipedia.org/wiki/ICalendar) .
 
 ------------------------------------------------------------------------
 
 See also: [TracTickets](TracTickets) , [TracReports](TracReports) ,
-[TracQuery](TracQuery) , [\<span
-class=\"icon\"\>​\</span\>TracRoadmapCustomGroups](http://trac.edgewall.org/intertrac/TracRoadmapCustomGroups "TracRoadmapCustomGroups in Trac project trac")
-
-\</body\>\</html\>
+[TracQuery](TracQuery) ,
+[​TracRoadmapCustomGroups](http://trac.edgewall.org/intertrac/TracRoadmapCustomGroups "TracRoadmapCustomGroups in Trac project trac")

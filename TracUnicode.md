@@ -1,9 +1,7 @@
-\<html\>\<body\>
-
 Unicode Support in Trac
 =======================
 
-\<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
+Table of Contents
 
 -   [Index](TracGuide)
 -   [Installation](TracInstall)
@@ -30,8 +28,6 @@ Unicode Support in Trac
 -   [RSS Support](TracRss)
 -   [Notification](TracNotification)
 
-\</div\>
-
 Trac stores all text using UTF-8 encoding, including text in tickets and
 wiki pages. Internal processing of text uses true Unicode
 representations.
@@ -45,16 +41,15 @@ example:
 
     default_charset = gbk
 
-You also must make sure that your [\<span
-class=\"icon\"\>​\</span\>database
+You also must make sure that your [​database
 backend](http://trac.edgewall.org/intertrac/DatabaseBackend "DatabaseBackend in Trac project trac")
 stores its data in UTF-8; otherwise strange things will happen.
 
 To convert your database to UTF-8, the easiest way is to dump the
 database, convert the dump into UTF-8 and then import the converted dump
 back into the database.\
-You can use [\<span
-class=\"icon\"\>​\</span\>iconv](http://www.gnu.org/software/libiconv/documentation/libiconv/iconv.1.html)
+You can use
+[​iconv](http://www.gnu.org/software/libiconv/documentation/libiconv/iconv.1.html)
 to convert the dump.
 
 Examples
@@ -129,16 +124,12 @@ Latviešu valoda arī strādā!
 ### Lithuanian
 
 Sudalyvaukime ir mes. Ar veikia lietuviškos raidės? ąčęėįšųūž ĄČĘĖĮŠŲŪŽ
-Žinoma, kad veikia \<img
-src=\"http://trac.sasview.org/chrome/wikiextras-icons-16/smiley.png\"
-style=\"vertical-align: text-bottom\" alt=\":)\" /\> Kas tie mes?
+Žinoma, kad veikia Kas tie mes?
 
 ### Persian (Farsi)
 
 این یک متن فارسی است ولی امکان نوشتن مستقیم فارسی نیست چون حالت متن از
 راست به چپ و جود ندارد برای فارسی نوشتن باید از HTML استفاده کنید.
-
-\<div dir=\"rtl\"\> \</div\>
 
 این نمونه یک متن از راست به چپ فارسی است که در HTML نوشته شده تا اعداد
 12345 و حروف لاتین ABCDEF در محل خودشان نمایش داده شوند.
@@ -192,5 +183,3 @@ Trac แสดงภาษาไทยได้อย่างถูกต้อ
 ### Vietnamese
 
 Viết tiếng Việt cũng được.
-
-\</body\>\</html\>

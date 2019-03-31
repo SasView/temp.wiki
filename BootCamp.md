@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 ### GOAL
 
 Lower entry barrier for new developers. Teach python basics, introduce
@@ -34,5 +32,3 @@ will skip Day 1. Target group: students, graduate students, postdocs.
     -   SasView marketplace 15min
     -   Lunch
     -   Write your own model 4h
-
-\</body\>\</html\>

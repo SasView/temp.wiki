@@ -1,13 +1,9 @@
-\<html\>\<body\>
-
 Status report on inclusion of SESANS data analysis in SASVIEW during Sasview Code Camp III (February 2015)
 ==========================================================================================================
 
-> Jurrian Bakker ( [\<span
-> class=\"icon\"\>​\</span\>j.h.bakker\@tudelft.nl](mailto:j.h.bakker@tudelft.nl)
-> ), Wim Bouwman ( [\<span
-> class=\"icon\"\>​\</span\>w.g.bouwman\@tudelft.nl](mailto:w.g.bouwman@tudelft.nl)
-> )
+> Jurrian Bakker (
+> [​j.h.bakker\@tudelft.nl](mailto:j.h.bakker@tudelft.nl) ), Wim Bouwman
+> ( [​w.g.bouwman\@tudelft.nl](mailto:w.g.bouwman@tudelft.nl) )
 
 > April 10, 2015
 
@@ -141,29 +137,25 @@ impact on the code of the dataloader.
 
 One new file was created in the Sasview source code to load in data:
 
--   [\<span
-    class=\"icon\"\>​\</span\>sesans\_reader.py](https://github.com/SasView/sasview/blob/master/src/sas/sascalc/dataloader/readers/sesans_reader.py)
+-   [​sesans\_reader.py](https://github.com/SasView/sasview/blob/master/src/sas/sascalc/dataloader/readers/sesans_reader.py)
     :: The code for this file has been added to this document in
     Appendix 7
 
 Three existing files of the source code were modified:
 
--   [\<span
-    class=\"icon\"\>​\</span\>data\_info.py](https://github.com/SasView/sasview/blob/master/src/sas/sascalc/dataloader/data_info.py)
+-   [​data\_info.py](https://github.com/SasView/sasview/blob/master/src/sas/sascalc/dataloader/data_info.py)
     :: added the SESANSData1D class to handle SESANS data as opposed to
     Data1D or Data2D for SANS/SAXS data. Added the plottable sesans1D
     class to handle SESANS plots.
 
 <!-- -->
 
--   [\<span
-    class=\"icon\"\>​\</span\>associations.py](https://github.com/SasView/sasview/blob/master/src/sas/sascalc/dataloader/readers/associations.py)
+-   [​associations.py](https://github.com/SasView/sasview/blob/master/src/sas/sascalc/dataloader/readers/associations.py)
     :: added sesans reader to the registry to allow use in Sasview.
 
 <!-- -->
 
--   [\<span
-    class=\"icon\"\>​\</span\>defaults.json](https://github.com/SasView/sasview/blob/master/src/sas/sascalc/dataloader/readers/defaults.json)
+-   [​defaults.json](https://github.com/SasView/sasview/blob/master/src/sas/sascalc/dataloader/readers/defaults.json)
     :: added default file extension .ses to allow automatic detection of
     SESANS data files; this is not yet working as intended.
 
@@ -198,15 +190,13 @@ fixed.
 
 Two new files were created for fitting the SESANS data:
 
-[\<span
-class=\"icon\"\>​\</span\>sesansfit.py](https://github.com/SasView/sasmodels/blob/master/example/sesansfit.py)
+[​sesansfit.py](https://github.com/SasView/sasmodels/blob/master/example/sesansfit.py)
 ::
 
 > The file containing the fit model and parameter boundaries to be used
 > in the fitting
 
-[\<span
-class=\"icon\"\>​\</span\>sesans.py](https://github.com/SasView/sasmodels/blob/master/sasmodels/sesans.py)
+[​sesans.py](https://github.com/SasView/sasmodels/blob/master/sasmodels/sesans.py)
 ::
 
 > The file containing the Hankel transform
@@ -253,12 +243,12 @@ the command-line:
 
 > git clone https://github.com/Sasview/sasmodels.git sasmodels
 
-Download Intel Opencl drivers from: [\<span
-class=\"icon\"\>​\</span\>https://software.intel.com/en-us/articles/opencldrivers\#win64](https://software.intel.com/en-us/articles/opencldrivers#win64)
+Download Intel Opencl drivers from:
+[​https://software.intel.com/en-us/articles/opencldrivers\#win64](https://software.intel.com/en-us/articles/opencldrivers#win64)
 and install it (this is to make the BUMPS package work).
 
-From [\<span
-class=\"icon\"\>​\</span\>http://www.lfd.uci.edu/\~gohlke/pythonlibs/\#pyopencl](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyopencl)
+From
+[​http://www.lfd.uci.edu/\~gohlke/pythonlibs/\#pyopencl](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyopencl)
 , Download pyopencl- 2015.1-cp27-none-win32.whl Enter the following into
 the command-line:
 
@@ -300,5 +290,3 @@ We would like to thank everybody of the SASVIEW team for their patient
 help with introducing us to this great project. This report is the
 product of a very intensive collaboration during the code camp 2015 in
 Copenhagen.
-
-\</body\>\</html\>

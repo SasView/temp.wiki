@@ -1,30 +1,26 @@
-\<html\>\<body\>
-
 Exercise 9 - SANS Data Analysis using SasView
 =============================================
 
-\<tbody\>
++----------------------------------------------------------+
+| **Table of Contents**                                    |
++==========================================================+
+| [Introduction](KEMM37_Lab1A#intro)                       |
++----------------------------------------------------------+
+| [1. Familiarisation with SasView](KEMM37_Lab1A#section1) |
++----------------------------------------------------------+
+| [2. Exploring geometrical models](KEMM37_Lab1A#section2) |
++----------------------------------------------------------+
+| [2.1 Spheres](KEMM37_Lab1A#section21)                    |
++----------------------------------------------------------+
+| [2.2 Cylinders](KEMM37_Lab1A#section22)                  |
++----------------------------------------------------------+
+| [2.3 Polydispersity](KEMM37_Lab1A#section23)             |
++----------------------------------------------------------+
+| [2.4 Resolution](KEMM37_Lab1A#section24)                 |
++----------------------------------------------------------+
 
-**Table of Contents**
-
-[Introduction](KEMM37_Lab1A#intro)
-
-[1. Familiarisation with SasView](KEMM37_Lab1A#section1)
-
-[2. Exploring geometrical models](KEMM37_Lab1A#section2)
-
-[2.1 Spheres](KEMM37_Lab1A#section21)
-
-[2.2 Cylinders](KEMM37_Lab1A#section22)
-
-[2.3 Polydispersity](KEMM37_Lab1A#section23)
-
-[2.4 Resolution](KEMM37_Lab1A#section24)
-
-\</tbody\>
-
-\<span class=\"wikianchor\" id=\"intro\"\>Introduction\</span\>
----------------------------------------------------------------
+Introduction
+------------
 
 This exercise will introduce you to analysing SANS data using
 geometrical models in SasView. In the first lab session you will look at
@@ -44,39 +40,22 @@ instructions](KEMM37_InstallSasView) .
 
 Tasks you should perform are shown thus:
 
-\<div style=\"background: lightblue\" class=\"wikipage\"\>
-
 **TASK 0:** Install SasView. Installation instructions can be found
 here: [KEMM37/InstallSasView](KEMM37_InstallSasView)
 
-\</div\>
+1. Familiarisation with SasView
+-------------------------------
 
-\<span class=\"wikianchor\" id=\"section1\"\>1.\</span\> Familiarisation with SasView
--------------------------------------------------------------------------------------
+**TASK 1:** Start SasView. The application should open and look
+something like the images below.
 
-\<div style=\"background: lightblue\" class=\"wikipage\"\>
-
-\<span class=\"wikianchor\" id=\"task1\"\> **TASK 1:** \</span\> Start
-SasView. The application should open and look something like the images
-below.
-
-\</div\>
-
-\<tbody\>
-
-[\<img width=\"500px\"
-src=\"http://trac.sasview.org/raw-attachment/wiki/KEMM37/Lab1A/kemm37\_sasviewmac.png\"
-/\>](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1A/kemm37_sasviewmac.png)
-
-[\<img width=\"500px\"
-src=\"http://trac.sasview.org/raw-attachment/wiki/KEMM37/Lab1A/kemm37\_sasviewwin.png\"
-/\>](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1A/kemm37_sasviewwin.png)
-
-SasView 4.1.2 on Mac OS
-
-SasView 4.1.2 on Windows 10
-
-\</tbody\>
++-----------------------------------+-----------------------------------+
+| [](http://trac.sasview.org/attach | [](http://trac.sasview.org/attach |
+| ment/wiki/KEMM37/Lab1A/kemm37_sas | ment/wiki/KEMM37/Lab1A/kemm37_sas |
+| viewmac.png)                      | viewwin.png)                      |
++-----------------------------------+-----------------------------------+
+| SasView 4.1.2 on Mac OS           | SasView 4.1.2 on Windows 10       |
++-----------------------------------+-----------------------------------+
 
 The SasView user interface contains 4 main areas:
 
@@ -99,63 +78,41 @@ The SasView user interface contains 4 main areas:
 -   The plot windows (which appear when something is plotted)
 -   The menus, toolbar, and status area.
 
-The capabilities of SasView are described in more detail in the [\<span
-class=\"icon\"\>​\</span\>application
-documentation](http://www.sasview.org/docs/user/user.html) with links to
-the relevant parts of the documentation available as \"Help\" buttons in
-each part of the GUI.
+The capabilities of SasView are described in more detail in the
+[​application documentation](http://www.sasview.org/docs/user/user.html)
+with links to the relevant parts of the documentation available as
+\"Help\" buttons in each part of the GUI.
 
-\<div style=\"background: lightblue\" class=\"wikipage\"\>
+**TASK 2:** Briefly familiarise yourself with SasView panels, menus and
+documentation. Try changing to different analysis tools.
 
-\<span class=\"wikianchor\" id=\"task2\"\> **TASK 2:** \</span\> Briefly
-familiarise yourself with SasView panels, menus and documentation. Try
-changing to different analysis tools.
-
-\</div\>
-
-\<span class=\"wikianchor\" id=\"section2\"\>2. Exploring geometrical models\</span\>
--------------------------------------------------------------------------------------
+2. Exploring geometrical models
+-------------------------------
 
 In this part of the exercise, you will plot the scattering patterns
 calculated using different geometrical models and explore the effect
 that the model parameters have on the scattering.
 
-\<div style=\"background: lightblue\" class=\"wikipage\"\>
-
-\<span class=\"wikianchor\" id=\"task3\"\> **TASK 3:** \</span\> Restart
-SasView
+**TASK 3:** Restart SasView
 
 Before starting this part of the exercise, you should have a clean
 SasView instance. Quit SasView and restart it.
 
-\</div\>
+### 2.1 Spheres
 
-### \<span class=\"wikianchor\" id=\"section21\"\>2.1 Spheres\</span\>
-
-\<div style=\"background: lightblue\" class=\"wikipage\"\>
-
-\<span class=\"wikianchor\" id=\"task4\"\> **TASK 4:** \</span\> Plot
-the scattering from a collection of spherical particles
+**TASK 4:** Plot the scattering from a collection of spherical particles
 
 In the Fit Panel, there should be a single tab labelled \"Fitpage1\". In
 that tab, choose the model category \"Sphere\" and the model \"sphere\".
 
-\</div\>
-
 The fit panel and a plot panel that appears should look like the
 following:
 
-[\<img width=\"500px\"
-src=\"http://trac.sasview.org/raw-attachment/wiki/KEMM37/Lab1A/kemm37\_fitpage1\_1.png\"
-/\>](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1A/kemm37_fitpage1_1.png)
-[\<img width=\"500px\"
-src=\"http://trac.sasview.org/raw-attachment/wiki/KEMM37/Lab1A/kemm37\_sphere.png\"
-/\>](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1A/kemm37_sphere.png)
+[](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1A/kemm37_fitpage1_1.png)
+[](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1A/kemm37_sphere.png)
 
-\<div style=\"background: lightblue\" class=\"wikipage\"\>
-
-\<span class=\"wikianchor\" id=\"task5\"\> **TASK 5:** \</span\> Change
-the parameters and note the changes in the scattering pattern.
+**TASK 5:** Change the parameters and note the changes in the scattering
+pattern.
 
 In the \"Fitpage1\" tab, scroll down to the bottom and:
 
@@ -177,36 +134,24 @@ What effect do the each of the parameters have on the scattering curve?
 -   sld and sld\_solvent
 -   radius
 
-\</div\>
+### 2.2 Cylinders
 
-### \<span class=\"wikianchor\" id=\"section22\"\>2.2 Cylinders\</span\>
-
-\<div style=\"background: lightblue\" class=\"wikipage\"\>
-
-\<span class=\"wikianchor\" id=\"task6\"\> **TASK 6:** \</span\> Plot
-the scattering from a collection of cylindrical particles
+**TASK 6:** Plot the scattering from a collection of cylindrical
+particles
 
 From the \"Fitting\" menu, select \"New Fit Page\".
 
 In the Fit panel, a new tab labelled \"Fitpage2\" should appear. In that
 tab, choose the model category \"Cylinder\" and the model \"cylinder\".
 
-\</div\>
-
 The fit panel and a plot panel that appears should look like the
 following:
 
-[\<img width=\"500px\"
-src=\"http://trac.sasview.org/raw-attachment/wiki/KEMM37/Lab1A/kemm37\_fitpage2\_1.png\"
-/\>](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1A/kemm37_fitpage2_1.png)
-[\<img width=\"500px\"
-src=\"http://trac.sasview.org/raw-attachment/wiki/KEMM37/Lab1A/kemm37\_cylinder.png\"
-/\>](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1A/kemm37_cylinder.png)
+[](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1A/kemm37_fitpage2_1.png)
+[](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1A/kemm37_cylinder.png)
 
-\<div style=\"background: lightblue\" class=\"wikipage\"\>
-
-\<span class=\"wikianchor\" id=\"task7\"\> **TASK 7:** \</span\> Change
-the parameters and note the changes in the scattering pattern.
+**TASK 7:** Change the parameters and note the changes in the scattering
+pattern.
 
 In the \"Fitpage2\" tab, scroll down to the bottom and:
 
@@ -229,14 +174,9 @@ What effect do the each of the parameters have on the scattering curve?
 -   radius
 -   length
 
-\</div\>
+### 2.3 Polydispersity
 
-### \<span class=\"wikianchor\" id=\"section23\"\>2.3 Polydispersity\</span\>
-
-\<div style=\"background: lightblue\" class=\"wikipage\"\>
-
-\<span class=\"wikianchor\" id=\"task8\"\> **TASK 8:** \</span\> Apply
-polydispersity to model parameters
+**TASK 8:** Apply polydispersity to model parameters
 
 Select the \"Fitpage1\" tab that contains the sphere model.
 
@@ -256,14 +196,9 @@ curve?
 
 Repeat the exercise for the cylinder model in \"Fitpage2\"
 
-\</div\>
+### 2.4 Resolution
 
-### \<span class=\"wikianchor\" id=\"section24\"\>2.4 Resolution\</span\>
-
-\<div style=\"background: lightblue\" class=\"wikipage\"\>
-
-\<span class=\"wikianchor\" id=\"task9\"\> **TASK 9:** \</span\> Apply
-resolution functions to your model
+**TASK 9:** Apply resolution functions to your model
 
 Select the \"Fitpage1\" tab that contains the sphere model.
 
@@ -289,12 +224,8 @@ Find the section labelled \"Set Instrumental Smearing\"
 
 What effect does this have on the scattering curve?
 
-\</div\>
-
 What\'s Next?
 -------------
 
 You can now move on to the second lab session looking at fitting of data
 : [Lab 1B Data Fitting](KEMM37_Lab1B)
-
-\</body\>\</html\>

@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 SansView Trac Site
 ==================
 
@@ -76,5 +74,3 @@ on installation [LinuxBuild](LinuxBuild) :
 <!-- -->
 
 -   html5lib 0.9999999
-
-\</body\>\</html\>

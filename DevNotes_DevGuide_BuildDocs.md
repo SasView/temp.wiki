@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 Building the Help Docs
 ----------------------
 
@@ -38,5 +36,3 @@ To check, open the file
 
 **Note: At the present time (June 2016) the *bumps* optimiser help docs
 are not being integrated.**
-
-\</body\>\</html\>

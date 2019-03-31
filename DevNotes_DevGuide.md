@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 Developer Guides and SasView API
 ================================
 
@@ -14,5 +12,3 @@ Developer Guides and SasView API
     Request](DevNotes_DevGuide_BuildPullRequest)
 -   [How to write Commit messages to integrate with
     Trac](DevNotes_DevGuide_CommitMessage)
-
-\</body\>\</html\>

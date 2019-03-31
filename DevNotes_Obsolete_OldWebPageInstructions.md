@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 Check out web pages from from svn.code.sf.net/p/sasview/code/web. This
 can be done with
 
@@ -27,5 +25,3 @@ copy using
 
     cd /var/www/sasview
     svn update
-
-\</body\>\</html\>

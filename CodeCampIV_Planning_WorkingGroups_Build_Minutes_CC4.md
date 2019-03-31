@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 **Minutes related to new build setup and workflow.**
 
 Suggestions for new workflow:
@@ -23,5 +21,3 @@ New Issues:
 
 -   Setup build server for pdf, html doc
 -   Add MathJax to repo
-
-\</body\>\</html\>

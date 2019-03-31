@@ -1,9 +1,7 @@
-\<html\>\<body\>
-
 [TracAdmin](TracAdmin)
 ======================
 
-\<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
+Table of Contents
 
 -   [Index](TracGuide)
 -   [Installation](TracInstall)
@@ -30,31 +28,28 @@
 -   [RSS Support](TracRss)
 -   [Notification](TracNotification)
 
-\</div\>
-
 Trac is distributed with a powerful command-line configuration tool.
 This tool can be used to configure and customize your Trac-installation
 to better fit your needs.
 
 Some of those operations can also be performed via the *Admin* web
-interface, an updated version of the [\<span
-class=\"icon\"\>​\</span\>WebAdmin](http://trac.edgewall.org/intertrac/WebAdmin "WebAdmin in Trac project trac")
+interface, an updated version of the
+[​WebAdmin](http://trac.edgewall.org/intertrac/WebAdmin "WebAdmin in Trac project trac")
 plugin now integrated within Trac (since version 0.11).
 
 Usage
 -----
 
-For nearly every \<tt\>trac-admin\</tt\> command, you\'ll need to
-specify the path to the [TracEnvironment](TracEnvironment) that you want
-to administer as the first argument, for example:
+For nearly every trac-admin command, you\'ll need to specify the path to
+the [TracEnvironment](TracEnvironment) that you want to administer as
+the first argument, for example:
 
     trac-admin /path/to/projenv wiki list
 
-The only exception is for the \<tt\>help\</tt\> command, but even in
-this case if you omit the environment, you\'ll only get a very succinct
-list of commands (\<tt\>help\</tt\> and \<tt\>initenv\</tt\>), the same
-list you\'d get when invoking \<tt\>trac-admin\</tt\> alone. Also,
-\<tt\>trac-admin \--version\</tt\> will tell you about the Trac version
+The only exception is for the help command, but even in this case if you
+omit the environment, you\'ll only get a very succinct list of commands
+(help and initenv), the same list you\'d get when invoking trac-admin
+alone. Also, trac-admin \--version will tell you about the Trac version
 (e.g. 0.12) corresponding to the program.
 
 If you want to get a comprehensive list of the available commands and
@@ -63,16 +58,15 @@ sub-commands, you need to specify an existing environment:
     trac-admin /path/to/projenv help
 
 Some commands have a more detailed help, which you can access by
-specifying the command\'s name as a subcommand for \<tt\>help\</tt\>:
+specifying the command\'s name as a subcommand for help:
 
     trac-admin /path/to/projenv help <command>
 
-### \<tt\>trac-admin \<targetdir\> initenv\</tt\>
+### trac-admin \<targetdir\> initenv
 
 This subcommand is very important as it\'s the one used to create a
-[TracEnvironment](TracEnvironment) in the specified
-\<tt\>\<targetdir\>\</tt\>. That directory must not exist prior to the
-call.
+[TracEnvironment](TracEnvironment) in the specified \<targetdir\>. That
+directory must not exist prior to the call.
 
     initenv [<projectname> <db> [<repostype> <repospath>]]
 
@@ -88,41 +82,37 @@ call.
         Relative paths are resolved relative to the "conf" directory of the new
         environment.
 
-It supports an extra \<tt\>\--inherit\</tt\> option, which can be used
-to specify a global configuration file which can be used share settings
-between several environments. You can also inherit from a shared
-configuration afterwards, by setting the \<tt\>\[inherit\] file\</tt\>
-option in the \<tt\>conf/trac.ini\</tt\> file in your newly created
-environment, but the advantage of specifying the inherited configuration
-file at environment creation time is that only the options *not* already
-specified in the global configuration file will be written in the
-created environment\'s \<tt\>conf/trac.ini\</tt\> file. See
-[TracIni\#GlobalConfiguration](TracIni#GlobalConfiguration) .
+It supports an extra \--inherit option, which can be used to specify a
+global configuration file which can be used share settings between
+several environments. You can also inherit from a shared configuration
+afterwards, by setting the \[inherit\] file option in the conf/trac.ini
+file in your newly created environment, but the advantage of specifying
+the inherited configuration file at environment creation time is that
+only the options *not* already specified in the global configuration
+file will be written in the created environment\'s conf/trac.ini file.
+See [TracIni\#GlobalConfiguration](TracIni#GlobalConfiguration) .
 
-Note that in version 0.11 of Trac, \<tt\>initenv\</tt\> lost an extra
-last argument \<tt\>\<templatepath\>\</tt\>, which was used in previous
-versions to point to the \<tt\>templates\</tt\> folder. If you are using
-the one-liner \'\<tt\>trac-admin /path/to/trac/ initenv \<projectname\>
-\<db\> \<repostype\> \<repospath\>\</tt\>\' in the above and getting an
-error that reads **\'\<tt\>Wrong number of arguments to initenv:
-4\</tt\>** \', then this is because you\'re using a
-\<tt\>trac-admin\</tt\> script from an **older** version of Trac.
+Note that in version 0.11 of Trac, initenv lost an extra last argument
+\<templatepath\>, which was used in previous versions to point to the
+templates folder. If you are using the one-liner \'trac-admin
+/path/to/trac/ initenv \<projectname\> \<db\> \<repostype\>
+\<repospath\>\' in the above and getting an error that reads **\'Wrong
+number of arguments to initenv: 4** \', then this is because you\'re
+using a trac-admin script from an **older** version of Trac.
 
 Interactive Mode
 ----------------
 
-When passing the environment path as the only argument,
-\<tt\>trac-admin\</tt\> starts in interactive mode. Commands can then be
-executed on the selected environment using the prompt, which offers
-tab-completion (on non-Windows environments, and when the Python
-\<tt\>readline\</tt\> module is available) and automatic repetition of
-the last command issued.
+When passing the environment path as the only argument, trac-admin
+starts in interactive mode. Commands can then be executed on the
+selected environment using the prompt, which offers tab-completion (on
+non-Windows environments, and when the Python readline module is
+available) and automatic repetition of the last command issued.
 
 Once you\'re in interactive mode, you can also get help on specific
 commands or subsets of commands:
 
-For example, to get an explanation of the \<tt\>resync\</tt\> command,
-run:
+For example, to get an explanation of the resync command, run:
 
     > help resync
 
@@ -134,11 +124,10 @@ Full Command Reference
 ----------------------
 
 You\'ll find below the detailed help for all the commands available by
-default in \<tt\>trac-admin\</tt\>. Note that this may not match the
-list given by \<tt\>trac-admin \<yourenv\> help\</tt\>, as the commands
-pertaining to components disabled in that environment won\'t be
-available and conversely some plugins activated in the environment can
-add their own commands.
+default in trac-admin. Note that this may not match the list given by
+trac-admin \<yourenv\> help, as the commands pertaining to components
+disabled in that environment won\'t be available and conversely some
+plugins activated in the environment can add their own commands.
 
     help 
 
@@ -552,7 +541,5 @@ add their own commands.
 
 See also: [TracGuide](TracGuide) , [TracBackup](TracBackup) ,
 [TracPermissions](TracPermissions) , [TracEnvironment](TracEnvironment)
-, [TracIni](TracIni) , [\<span
-class=\"icon\"\>​\</span\>TracMigrate](http://trac.edgewall.org/intertrac/TracMigrate "TracMigrate in Trac project trac")
-
-\</body\>\</html\>
+, [TracIni](TracIni) ,
+[​TracMigrate](http://trac.edgewall.org/intertrac/TracMigrate "TracMigrate in Trac project trac")

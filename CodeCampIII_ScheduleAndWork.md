@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 Schedule & Work Plan
 --------------------
 
@@ -75,7 +73,7 @@ is meant to be flexible and responsive changing needs
     -   13:30 - 14:00 Report progress & problems for individual work
         packages
     -   14:00 - 17:30 Work on individual work packages
-    -   18:00 - 20:15 [\<span class=\"icon\"\>​\</span\>Workshop
+    -   18:00 - 20:15 [​Workshop
         Dinner](http://cofoco.dk/en/restaurants/hoest/) in copenhagen
 -   February 20 ---- Wrap up / Departure
     -   09:00 - 12:00 Final status reports from work packages
@@ -95,5 +93,3 @@ during the Code Camp.
     Package](CodeCampIII_ScheduleAndWork_AdministrationWP)
 -   [Documentation Work
     Package](CodeCampIII_ScheduleAndWork_DocumentationWP)
-
-\</body\>\</html\>

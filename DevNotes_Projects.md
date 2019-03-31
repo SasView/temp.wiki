@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 Currently Active Project Pages
 ==============================
 
@@ -15,5 +13,3 @@ Currently Active Project Pages
 -   [Categories in SasView](DevNotes_Projects_categories)
 -   build dependencies Project
     [Table](http://trac.sasview.org/raw-attachment/ticket/213/sasview-dependencies-survey.pdf "Attachment 'sasview-dependencies-survey.pdf' in Ticket #213")
-
-\</body\>\</html\>

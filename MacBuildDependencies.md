@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 SansView Trac Site
 ==================
 
@@ -10,20 +8,20 @@ Mac OS X 10.6 build machine:
 
 <!-- -->
 
--   wxPython 3.0.2 [\<span
-    class=\"icon\"\>​\</span\>https://sourceforge.net/projects/wxpython/files](https://sourceforge.net/projects/wxpython/files)
+-   wxPython 3.0.2
+    [​https://sourceforge.net/projects/wxpython/files](https://sourceforge.net/projects/wxpython/files)
 
 <!-- -->
 
--   matplotlib 1.1.0 [\<span
-    class=\"icon\"\>​\</span\>https://sourceforge.net/projects/matplotlib/files](https://sourceforge.net/projects/matplotlib/files)
+-   matplotlib 1.1.0
+    [​https://sourceforge.net/projects/matplotlib/files](https://sourceforge.net/projects/matplotlib/files)
 
-(Read the following for [\<span class=\"icon\"\>​\</span\>OSX
+(Read the following for [​OSX
 installation](http://matplotlib.sourceforge.net/faq/installing_faq.html#install-osx-binaries)
 )
 
--   SciPy 0.10.0 [\<span
-    class=\"icon\"\>​\</span\>https://sourceforge.net/projects/scipy/files/](https://sourceforge.net/projects/scipy/files/)
+-   SciPy 0.10.0
+    [​https://sourceforge.net/projects/scipy/files/](https://sourceforge.net/projects/scipy/files/)
 
 <!-- -->
 
@@ -53,5 +51,3 @@ installation](http://matplotlib.sourceforge.net/faq/installing_faq.html#install-
 <!-- -->
 
 -   setuptools 0.6c11
-
-\</body\>\</html\>

@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 Discussion on Implementing TOF Resolution
 =========================================
 
@@ -14,5 +12,3 @@ ACTIONS:
 -   RFL to present discussion at Mantid meeting lightning talks next
     week
 -   ALL to look at GRASP code to see implementation from Charles
-
-\</body\>\</html\>

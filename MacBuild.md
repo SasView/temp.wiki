@@ -1,18 +1,16 @@
-\<html\>\<body\>
-
 Build Instructions for OSX
 ==========================
 
--   Install python 2.6 from [\<span
-    class=\"icon\"\>​\</span\>http://www.python.org/download/releases/](http://www.python.org/download/releases/)\
+-   Install python 2.6 from
+    [​http://www.python.org/download/releases/](http://www.python.org/download/releases/)\
 
 *Building the SasView application on Mac requires you to install python
 from python.org. The version of python bundled with OSX will cause
 py2app to produce an application property list that will not point to
 the python executable bundled in the application.*
 
--   Run the [\<span
-    class=\"icon\"\>​\</span\>deps.py](http://sansviewproject.svn.sourceforge.net/viewvc/sansviewproject/trunk/deps.py?view=log)
+-   Run the
+    [​deps.py](http://sansviewproject.svn.sourceforge.net/viewvc/sansviewproject/trunk/deps.py?view=log)
     script found at the top of the trunk branch in 32-bit mode:\
 
         arch -i386 python2.6 deps.py
@@ -20,14 +18,14 @@ the python executable bundled in the application.*
 Install wxPython 2.8
 --------------------
 
--   Get wxPython 2.8 (not 2.9) from [\<span
-    class=\"icon\"\>​\</span\>http://sourceforge.net/projects/wxpython/files/wxPython/2.8.12.1/wxPython2.8-osx-unicode-2.8.12.1-universal-py2.6.dmg/download](http://sourceforge.net/projects/wxpython/files/wxPython/2.8.12.1/wxPython2.8-osx-unicode-2.8.12.1-universal-py2.6.dmg/download)
+-   Get wxPython 2.8 (not 2.9) from
+    [​http://sourceforge.net/projects/wxpython/files/wxPython/2.8.12.1/wxPython2.8-osx-unicode-2.8.12.1-universal-py2.6.dmg/download](http://sourceforge.net/projects/wxpython/files/wxPython/2.8.12.1/wxPython2.8-osx-unicode-2.8.12.1-universal-py2.6.dmg/download)
 
 Install Matplotlib 1.0.1
 ------------------------
 
--   Get the matplotlib code from here: [\<span
-    class=\"icon\"\>​\</span\>https://sourceforge.net/projects/matplotlib/files/matplotlib/matplotlib-1.1.0/](https://sourceforge.net/projects/matplotlib/files/matplotlib/matplotlib-1.1.0/)\
+-   Get the matplotlib code from here:
+    [​https://sourceforge.net/projects/matplotlib/files/matplotlib/matplotlib-1.1.0/](https://sourceforge.net/projects/matplotlib/files/matplotlib/matplotlib-1.1.0/)\
 
 <!-- -->
 
@@ -46,8 +44,8 @@ Install Matplotlib 1.0.1
 Install Scipy 0.10.0
 --------------------
 
--   Get the scipy code from here: [\<span
-    class=\"icon\"\>​\</span\>http://sourceforge.net/projects/scipy/files/scipy/0.10.0/scipy-0.10.0.tar.gz/download/](http://sourceforge.net/projects/scipy/files/scipy/0.10.0/scipy-0.10.0.tar.gz/download/)
+-   Get the scipy code from here:
+    [​http://sourceforge.net/projects/scipy/files/scipy/0.10.0/scipy-0.10.0.tar.gz/download/](http://sourceforge.net/projects/scipy/files/scipy/0.10.0/scipy-0.10.0.tar.gz/download/)
 
 <!-- -->
 
@@ -64,8 +62,8 @@ Install Scipy 0.10.0
 Compile SasView
 ---------------
 
--   Build and install SansView using the [\<span
-    class=\"icon\"\>​\</span\>setup.py](https://svn.code.sf.net/p/sasview/code/trunk/setup.py?view=log)
+-   Build and install SansView using the
+    [​setup.py](https://svn.code.sf.net/p/sasview/code/trunk/setup.py?view=log)
     script at the top of the trunk branch.
 
         python2.6 setup.py install --user
@@ -73,11 +71,9 @@ Compile SasView
 <!-- -->
 
 -   The installation process will automatically use easy-install to
-    install [\<span
-    class=\"icon\"\>​\</span\>lxml](http://pypi.python.org/pypi/lxml)
-    and [\<span
-    class=\"icon\"\>​\</span\>periodictable](http://pypi.python.org/pypi/periodictable)
-    . You can also install those by hand using
+    install [​lxml](http://pypi.python.org/pypi/lxml) and
+    [​periodictable](http://pypi.python.org/pypi/periodictable) . You
+    can also install those by hand using
 
         easy_install-2.6 lxml
         easy_install-2.6 periodictable==1.3.0
@@ -127,5 +123,3 @@ Building the Help Docs
 
 The process for building the help docs has been steadily evolving. The
 latest instructions might be found [here](BuildDocs)
-
-\</body\>\</html\>

@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 Code Camp IV Planning
 =====================
 
@@ -14,8 +12,7 @@ Travel and Accommodation
 
 ### Hotel Suggestion
 
--   We recommend the Hotel [\<span
-    class=\"icon\"\>​\</span\>Leeuwenbrug](http://www.leeuwenbrug.nl) .
+-   We recommend the Hotel [​Leeuwenbrug](http://www.leeuwenbrug.nl) .
     It is a very pleasant hotel in the centre of Delft with good
     connections and wifi. The best way to make a reservation is to send
     an e-mail to : \[sales(at)leeuwenbrug.nl\] and mention that you are
@@ -34,12 +31,10 @@ minutes after the hour a direct train is going, usually from platform 5
 or 6, but please check this. Alternatively you can take the train every
 27 and 57 minutes after the hour with a change over at Leiden Centraal,
 where you have to go to the diagonally other side of the platform. For
-more information check [\<span
-class=\"icon\"\>​\</span\>http://www.ns.nl/en](http://www.ns.nl/en) .\
+more information check [​http://www.ns.nl/en](http://www.ns.nl/en) .\
 
 In Delft, take the main exit on the east side and walk to the hotel in 7
-minutes. [\<span
-class=\"icon\"\>​\</span\>https://goo.gl/c3Q0XZ](https://goo.gl/c3Q0XZ)
+minutes. [​https://goo.gl/c3Q0XZ](https://goo.gl/c3Q0XZ)
 
 ### Getting from the Hotel to the Reactor Institute
 
@@ -48,38 +43,27 @@ can not enter the building. You can rent a bicycle at the hotel or walk
 to the reactor. (Wojtek\'s comment: The bikes can be rented out in the
 store nearby called Halfords. It costs 7.50euro/day or 40euro/week. The
 store is open from 9:30 to 6pm). Fast walking will be some 35 minutes
-[\<span
-class=\"icon\"\>​\</span\>https://goo.gl/5ZXSna](https://goo.gl/5ZXSna)
+[​https://goo.gl/5ZXSna](https://goo.gl/5ZXSna)
 
 You could also take bus 40, 69 or 174 from Zuidpoort (the big square
 some 500 m south from the hotel) to the reactor (TU Kluyverpark) in 8
 minutes (5 stops). It is the most convenient and least expensive if you
 buy an electronic public transport card at the trainstation. You will
 have some money left on it in the end, but it is less expensive than
-buying single tickets. [\<span
-class=\"icon\"\>​\</span\>https://www.ov-chipkaart.nl/apply-1/anonymous-ovchipkaart.htm](https://www.ov-chipkaart.nl/apply-1/anonymous-ovchipkaart.htm)
+buying single tickets.
+[​https://www.ov-chipkaart.nl/apply-1/anonymous-ovchipkaart.htm](https://www.ov-chipkaart.nl/apply-1/anonymous-ovchipkaart.htm)
 
 Contact Information
 -------------------
 
-\<tbody\>
-
--   Reactor Instituut Delft
--   Mekelweg 15
--   2629 JB Delft
-
-<!-- -->
-
--   Wim Bouwman
--   Phone +31-15-27 85687
--   Jurrian Bakker
-
-<!-- -->
-
--   Secretaries: Ilse van der Kraaij, Trudy Beentjes and Nicole Banga
--   Phone: +31-15-27 86814
-
-\</tbody\>
++-----------------------+-----------------------+-----------------------+
+| -   Reactor Instituut | -   Wim Bouwman       | -   Secretaries: Ilse |
+|     Delft             | -   Phone +31-15-27   |     van der Kraaij,   |
+| -   Mekelweg 15       |     85687             |     Trudy Beentjes    |
+| -   2629 JB Delft     | -   Jurrian Bakker    |     and Nicole Banga  |
+|                       |                       | -   Phone: +31-15-27  |
+|                       |                       |     86814             |
++-----------------------+-----------------------+-----------------------+
 
 Confirmed participants
 ----------------------
@@ -123,7 +107,7 @@ Tuesday 15
 
 -   9.00 arrive set up computers & safety training
 -   10:15 Welcome and introductions (Wim & Steve K)
--   10:30 \<span class=\"underline\"\>short\</span\> coffee break
+-   10:30 short coffee break
 -   10:45 Brief update from partners (Paul B) :
     -   [ESS -
         SINE2020](http://trac.sasview.org/attachment/wiki/CodeCampIVPlanning/CodeCamp4.pdf)
@@ -175,52 +159,41 @@ Tuesday 22 - Post code camp wrap up as appropriate (optional)
 Restaurants
 -----------
 
-Moodz: [\<span
-class=\"icon\"\>​\</span\>http://www.moodzdelft.nl/](http://www.moodzdelft.nl/)\
-Sevenhills: [\<span
-class=\"icon\"\>​\</span\>http://www.sevenhillsdelft.nl/](http://www.sevenhillsdelft.nl/)\
-La Cubanita: [\<span
-class=\"icon\"\>​\</span\>http://www.lacubanita.nl/](http://www.lacubanita.nl/)\
-Mekhong: [\<span
-class=\"icon\"\>​\</span\>http://mekhongdelft.nl/](http://mekhongdelft.nl/)\
-La Fontanella: [\<span
-class=\"icon\"\>​\</span\>http://www.fontanella.nl/](http://www.fontanella.nl/)\
-Toros Santiago: [\<span
-class=\"icon\"\>​\</span\>http://www.torossantiago.nl/](http://www.torossantiago.nl/)\
-Matties: [\<span
-class=\"icon\"\>​\</span\>http://www.restaurantmatties.nl/](http://www.restaurantmatties.nl/)\
-De Kromme: [\<span
-class=\"icon\"\>​\</span\>http://www.restaurantdekromme.nl/](http://www.restaurantdekromme.nl/)\
-De Kurk: [\<span
-class=\"icon\"\>​\</span\>http://www.dekurk.nl/](http://www.dekurk.nl/)\
-De Waag: [\<span
-class=\"icon\"\>​\</span\>http://www.de-waag.nl/](http://www.de-waag.nl/)\
-Het Postkantoor: [\<span
-class=\"icon\"\>​\</span\>http://www.postkantoordelft.nl/](http://www.postkantoordelft.nl/)\
-Redjeki: [\<span
-class=\"icon\"\>​\</span\>http://www.redjeki.com/](http://www.redjeki.com/)\
-Het gulden ABC: [\<span
-class=\"icon\"\>​\</span\>http://www.hetguldenabc.nl/](http://www.hetguldenabc.nl/)\
-Stadskoffyhuis: [\<span
-class=\"icon\"\>​\</span\>http://stads-koffyhuis.nl/](http://stads-koffyhuis.nl/)\
-University canteen: [\<span
-class=\"icon\"\>​\</span\>http://www.tudelft.nl/en/about-tu-delft/contact-and-accessibility/housing-tu-delft/accessibility/building-20/](http://www.tudelft.nl/en/about-tu-delft/contact-and-accessibility/housing-tu-delft/accessibility/building-20/)
+Moodz: [​http://www.moodzdelft.nl/](http://www.moodzdelft.nl/)\
+Sevenhills:
+[​http://www.sevenhillsdelft.nl/](http://www.sevenhillsdelft.nl/)\
+La Cubanita: [​http://www.lacubanita.nl/](http://www.lacubanita.nl/)\
+Mekhong: [​http://mekhongdelft.nl/](http://mekhongdelft.nl/)\
+La Fontanella: [​http://www.fontanella.nl/](http://www.fontanella.nl/)\
+Toros Santiago:
+[​http://www.torossantiago.nl/](http://www.torossantiago.nl/)\
+Matties:
+[​http://www.restaurantmatties.nl/](http://www.restaurantmatties.nl/)\
+De Kromme:
+[​http://www.restaurantdekromme.nl/](http://www.restaurantdekromme.nl/)\
+De Kurk: [​http://www.dekurk.nl/](http://www.dekurk.nl/)\
+De Waag: [​http://www.de-waag.nl/](http://www.de-waag.nl/)\
+Het Postkantoor:
+[​http://www.postkantoordelft.nl/](http://www.postkantoordelft.nl/)\
+Redjeki: [​http://www.redjeki.com/](http://www.redjeki.com/)\
+Het gulden ABC:
+[​http://www.hetguldenabc.nl/](http://www.hetguldenabc.nl/)\
+Stadskoffyhuis:
+[​http://stads-koffyhuis.nl/](http://stads-koffyhuis.nl/)\
+University canteen:
+[​http://www.tudelft.nl/en/about-tu-delft/contact-and-accessibility/housing-tu-delft/accessibility/building-20/](http://www.tudelft.nl/en/about-tu-delft/contact-and-accessibility/housing-tu-delft/accessibility/building-20/)
 
 Useful links
 ------------
 
-Way to Reactor Institute Delft: [\<span
-class=\"icon\"\>​\</span\>http://www.tnw.tudelft.nl/en/cooperation/facilities/reactor-instituut-delft/accessibility/](http://www.tnw.tudelft.nl/en/cooperation/facilities/reactor-instituut-delft/accessibility/)\
-Trains: [\<span
-class=\"icon\"\>​\</span\>http://www.ns.nl/en](http://www.ns.nl/en)\
-Public transport: [\<span
-class=\"icon\"\>​\</span\>http://9292.nl/en\#](http://9292.nl/en#)\
-Delft tourism: [\<span
-class=\"icon\"\>​\</span\>http://delft.nl/delften/Tourists](http://delft.nl/delften/Tourists)\
-Precipitation forecast: [\<span
-class=\"icon\"\>​\</span\>http://www.buienradar.nl/](http://www.buienradar.nl/)
+Way to Reactor Institute Delft:
+[​http://www.tnw.tudelft.nl/en/cooperation/facilities/reactor-instituut-delft/accessibility/](http://www.tnw.tudelft.nl/en/cooperation/facilities/reactor-instituut-delft/accessibility/)\
+Trains: [​http://www.ns.nl/en](http://www.ns.nl/en)\
+Public transport: [​http://9292.nl/en\#](http://9292.nl/en#)\
+Delft tourism:
+[​http://delft.nl/delften/Tourists](http://delft.nl/delften/Tourists)\
+Precipitation forecast:
+[​http://www.buienradar.nl/](http://www.buienradar.nl/)
 
 FAQ
 ---
-
-\</body\>\</html\>

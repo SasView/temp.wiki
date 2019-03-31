@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 Tracd
 =====
 
@@ -26,19 +24,16 @@ Cons
 
 -   Fewer features: Tracd implements a very simple web-server and is not
     as configurable or as scalable as Apache httpd.
--   No native HTTPS support: [\<span
-    class=\"icon\"\>​\</span\>sslwrap](http://www.rickk.com/sslwrap/)
-    can be used instead, or [\<span class=\"icon\"\>​\</span\>stunnel
-    \-- a tutorial on how to use stunnel with
-    tracd](http://trac.edgewall.org/wiki/STunnelTracd) or Apache with
-    mod\_proxy.
+-   No native HTTPS support: [​sslwrap](http://www.rickk.com/sslwrap/)
+    can be used instead, or [​stunnel \-- a tutorial on how to use
+    stunnel with tracd](http://trac.edgewall.org/wiki/STunnelTracd) or
+    Apache with mod\_proxy.
 
 Usage examples
 --------------
 
-A single project on port 8080. ( [\<span
-class=\"icon\"\>​\</span\>http://localhost:8080/](http://localhost:8080/)
-)
+A single project on port 8080. (
+[​http://localhost:8080/](http://localhost:8080/) )
 
      $ tracd -p 8080 /path/to/project
 
@@ -48,47 +43,42 @@ your network rather than *localhost only* . To truly limit it use
 
      $ tracd --hostname=localhost -p 8080 /path/to/project
 
-With more than one project. ( [\<span
-class=\"icon\"\>​\</span\>http://localhost:8080/project1/](http://localhost:8080/project1/)
-and [\<span
-class=\"icon\"\>​\</span\>http://localhost:8080/project2/](http://localhost:8080/project2/)
-)
+With more than one project. (
+[​http://localhost:8080/project1/](http://localhost:8080/project1/) and
+[​http://localhost:8080/project2/](http://localhost:8080/project2/) )
 
      $ tracd -p 8080 /path/to/project1 /path/to/project2
 
 You can\'t have the last portion of the path identical between the
 projects since Trac uses that name to keep the URLs of the different
-projects unique. So if you use \<tt\>/project1/path/to\</tt\> and
-\<tt\>/project2/path/to\</tt\>, you will only see the second project.
+projects unique. So if you use /project1/path/to and /project2/path/to,
+you will only see the second project.
 
 An alternative way to serve multiple projects is to specify a parent
-directory in which each subdirectory is a Trac project, using the
-\<tt\>-e\</tt\> option. The example above could be rewritten:
+directory in which each subdirectory is a Trac project, using the -e
+option. The example above could be rewritten:
 
      $ tracd -p 8080 -e /path/to
 
-To exit the server on Windows, be sure to use \<tt\>CTRL-BREAK\</tt\>
---- using \<tt\>CTRL-C\</tt\> will leave a Python process running in the
-background.
+To exit the server on Windows, be sure to use CTRL-BREAK --- using
+CTRL-C will leave a Python process running in the background.
 
 Installing as a Windows Service
 -------------------------------
 
 ### Option 1
 
-To install as a Windows service, get the [\<span
-class=\"icon\"\>​\</span\>SRVANY](http://www.google.com/search?q=srvany.exe)
-utility and run:
+To install as a Windows service, get the
+[​SRVANY](http://www.google.com/search?q=srvany.exe) utility and run:
 
      C:\path\to\instsrv.exe tracd C:\path\to\srvany.exe
      reg add HKLM\SYSTEM\CurrentControlSet\Services\tracd\Parameters /v Application /d "\"C:\path\to\python.exe\" \"C:\path\to\python\scripts\tracd-script.py\" <your tracd parameters>"
      net start tracd
 
-**DO NOT** use \<tt\>tracd.exe\</tt\>. Instead register
-\<tt\>python.exe\</tt\> directly with \<tt\>tracd-script.py\</tt\> as a
-parameter. If you use \<tt\>tracd.exe\</tt\>, it will spawn the python
-process without SRVANY\'s knowledge. This python process will survive a
-\<tt\>net stop tracd\</tt\>.
+**DO NOT** use tracd.exe. Instead register python.exe directly with
+tracd-script.py as a parameter. If you use tracd.exe, it will spawn the
+python process without SRVANY\'s knowledge. This python process will
+survive a net stop tracd.
 
 If you want tracd to start automatically when you boot Windows, do:
 
@@ -96,30 +86,20 @@ If you want tracd to start automatically when you boot Windows, do:
 
 The spacing here is important.
 
-\<div class=\"wikipage\"\>
-
 Once the service is installed, it might be simpler to run the Registry
-Editor rather than use the \<tt\>reg add\</tt\> command documented
-above. Navigate to:\
-\<tt\>HKEY\_LOCAL\_MACHINE\\SYSTEM\\CurrentControlSet\\Services\\tracd\\Parameters\</tt\>
+Editor rather than use the reg add command documented above. Navigate
+to:\
+HKEY\_LOCAL\_MACHINE\\SYSTEM\\CurrentControlSet\\Services\\tracd\\Parameters
 
 Three (string) parameters are provided:
 
-\<tbody\>
-
-AppDirectory
-
-C:\\Python26\\
-
-Application
-
-python.exe
-
-AppParameters
-
-scripts\\tracd-script.py -p 8080 ...
-
-\</tbody\>
++---------------+--------------------------------------+
+| AppDirectory  | C:\\Python26\\                       |
++---------------+--------------------------------------+
+| Application   | python.exe                           |
++---------------+--------------------------------------+
+| AppParameters | scripts\\tracd-script.py -p 8080 ... |
++---------------+--------------------------------------+
 
 Note that, if the AppDirectory is set as above, the paths of the
 executable *and* of the script name and parameter values are relative to
@@ -129,12 +109,8 @@ path to the .htpasswd file, as well, despite the documentation calling
 out the /full/path/to/htpasswd; however, you may not wish to store that
 file under the Python directory.)
 
-\</div\>
-
 For Windows 7 User, srvany.exe may not be an option, so you can use
-[\<span
-class=\"icon\"\>​\</span\>WINSERV](http://www.google.com/search?q=winserv.exe)
-utility and run:
+[​WINSERV](http://www.google.com/search?q=winserv.exe) utility and run:
 
     "C:\path\to\winserv.exe" install tracd -displayname "tracd" -start auto "C:\path\to\python.exe" c:\path\to\python\scripts\tracd-script.py <your tracd parameters>"
 
@@ -142,11 +118,10 @@ utility and run:
 
 ### Option 2
 
-Use [\<span
-class=\"icon\"\>​\</span\>WindowsServiceScript](http://trac-hacks.org/wiki/WindowsServiceScript)
-, available at [\<span class=\"icon\"\>​\</span\>Trac
-Hacks](http://trac-hacks.org/) . Installs, removes, starts, stops, etc.
-your Trac service.
+Use
+[​WindowsServiceScript](http://trac-hacks.org/wiki/WindowsServiceScript)
+, available at [​Trac Hacks](http://trac-hacks.org/) . Installs,
+removes, starts, stops, etc. your Trac service.
 
 ### Option 3
 
@@ -166,8 +141,7 @@ htpasswd or htdigest; see below for alternatives)
 
 Tracd provides support for both Basic and Digest authentication. Digest
 is considered more secure. The examples below use Digest; to use Basic
-authentication, replace \<tt\>\--auth\</tt\> with
-\<tt\>\--basic-auth\</tt\> in the command line.
+authentication, replace \--auth with \--basic-auth in the command line.
 
 The general format for using authentication is:
 
@@ -177,10 +151,9 @@ where:
 
 -   **base\_project\_dir** : the base directory of the project specified
     as follows:
-    -   when serving multiple projects: *relative* to the
-        \<tt\>project\_path\</tt\>
-    -   when serving only a single project (\<tt\>-s\</tt\>): the name
-        of the project directory
+    -   when serving multiple projects: *relative* to the project\_path
+    -   when serving only a single project (-s): the name of the project
+        directory
 
 > Don\'t use an absolute path here as this won\'t work. *Note:* This
 > parameter is case-sensitive even for environments on Windows.
@@ -191,9 +164,8 @@ where:
 
 <!-- -->
 
--   **\<tt\>\--auth\</tt\>** in the above means use Digest
-    authentication, replace \<tt\>\--auth\</tt\> with
-    \<tt\>\--basic-auth\</tt\> if you want to use Basic auth. Although
+-   **\--auth** in the above means use Digest authentication, replace
+    \--auth with \--basic-auth if you want to use Basic auth. Although
     Basic authentication does not require a \"realm\", the command
     parser does, so the second comma is required, followed directly by
     the closing quote for an empty realm name.
@@ -220,18 +192,16 @@ project name:
 
 ### Basic Authorization: Using a htpasswd password file
 
-This section describes how to use \<tt\>tracd\</tt\> with Apache
-.htpasswd files.
+This section describes how to use tracd with Apache .htpasswd files.
 
 > Note: It is necessary (at least with Python 2.6) to install the fcrypt
 > package in order to decode some htpasswd formats. Trac source code
-> attempt an \<tt\>import crypt\</tt\> first, but there is no such
-> package for Python 2.6. Only \<tt\>SHA-1\</tt\> passwords (since Trac
-> 1.0) work without this module.
+> attempt an import crypt first, but there is no such package for Python
+> 2.6. Only SHA-1 passwords (since Trac 1.0) work without this module.
 
-To create a .htpasswd file use Apache\'s \<tt\>htpasswd\</tt\> command
-(see [below](TracStandalone#GeneratingPasswordsWithoutApache) for a
-method to create these files without using Apache):
+To create a .htpasswd file use Apache\'s htpasswd command (see
+[below](TracStandalone#GeneratingPasswordsWithoutApache) for a method to
+create these files without using Apache):
 
      $ sudo htpasswd -c /path/to/env/.htpasswd username
 
@@ -239,7 +209,7 @@ then for additional users:
 
      $ sudo htpasswd /path/to/env/.htpasswd username2
 
-Then to start \<tt\>tracd\</tt\> run something like this:
+Then to start tracd run something like this:
 
      $ tracd -p 8080 --basic-auth="projectdirname,/fullpath/environmentname/.htpasswd,realmname" /fullpath/environmentname
 
@@ -254,75 +224,69 @@ platforms (OpenBSD).
 
 If you have Apache available, you can use the htdigest command to
 generate the password file. Type \'htdigest\' to get some usage
-instructions, or read [\<span class=\"icon\"\>​\</span\>this
+instructions, or read [​this
 page](http://httpd.apache.org/docs/2.0/programs/htdigest.html) from the
 Apache manual to get precise instructions. You\'ll be prompted for a
 password to enter for each user that you create. For the name of the
 password file, you can use whatever you like, but if you use something
-like \<tt\>users.htdigest\</tt\> it will remind you what the file
-contains. As a suggestion, put it in your \<projectname\>/conf folder
-along with the [trac.ini](TracIni) file.
+like users.htdigest it will remind you what the file contains. As a
+suggestion, put it in your \<projectname\>/conf folder along with the
+[trac.ini](TracIni) file.
 
-Note that you can start tracd without the \<tt\>\--auth\</tt\> argument,
-but if you click on the *Login* link you will get an error.
+Note that you can start tracd without the \--auth argument, but if you
+click on the *Login* link you will get an error.
 
 ### Generating Passwords Without Apache
 
-Basic Authorization can be accomplished via this [\<span
-class=\"icon\"\>​\</span\>online HTTP Password
+Basic Authorization can be accomplished via this [​online HTTP Password
 generator](http://aspirine.org/htpasswd_en.html) which also supports
-\<tt\>SHA-1\</tt\>. Copy the generated password-hash line to the
-.htpasswd file on your system. Note that Windows Python lacks the
-\"crypt\" module that is the default hash type for htpasswd ; Windows
-Python can grok MD5 password hashes just fine and you should use MD5.
+SHA-1. Copy the generated password-hash line to the .htpasswd file on
+your system. Note that Windows Python lacks the \"crypt\" module that is
+the default hash type for htpasswd ; Windows Python can grok MD5
+password hashes just fine and you should use MD5.
 
 You can use this simple Python script to generate a **digest** password
 file:
 
-\<div class=\"code\"\>
+    from optparse import OptionParser
+    # The md5 module is deprecated in Python 2.5
+    try:
+        from hashlib import md5
+    except ImportError:
+        from md5 import md5
+    realm = 'trac'
 
-    <span class="kn">from</span> <span class="nn">optparse</span> <span class="kn">import</span> OptionParser
-    <span class="c"># The md5 module is deprecated in Python 2.5</span>
-    <span class="k">try</span><span class="p">:</span>
-        <span class="kn">from</span> <span class="nn">hashlib</span> <span class="kn">import</span> md5
-    <span class="k">except</span> <span class="ne">ImportError</span><span class="p">:</span>
-        <span class="kn">from</span> <span class="nn">md5</span> <span class="kn">import</span> md5
-    realm <span class="o">=</span> <span class="s">'trac'</span>
+    # build the options
+    usage = "usage: %prog [options]"
+    parser = OptionParser(usage=usage)
+    parser.add_option("-u", "--username",action="store", dest="username", type = "string",
+                      help="the username for whom to generate a password")
+    parser.add_option("-p", "--password",action="store", dest="password", type = "string",
+                      help="the password to use")
+    parser.add_option("-r", "--realm",action="store", dest="realm", type = "string",
+                      help="the realm in which to create the digest")
+    (options, args) = parser.parse_args()
 
-    <span class="c"># build the options</span>
-    usage <span class="o">=</span> <span class="s">"usage: %prog [options]"</span>
-    parser <span class="o">=</span> OptionParser<span class="p">(</span>usage<span class="o">=</span>usage<span class="p">)</span>
-    parser<span class="o">.</span>add_option<span class="p">(</span><span class="s">"-u"</span><span class="p">,</span> <span class="s">"--username"</span><span class="p">,</span>action<span class="o">=</span><span class="s">"store"</span><span class="p">,</span> dest<span class="o">=</span><span class="s">"username"</span><span class="p">,</span> <span class="nb">type</span> <span class="o">=</span> <span class="s">"string"</span><span class="p">,</span>
-                      help<span class="o">=</span><span class="s">"the username for whom to generate a password"</span><span class="p">)</span>
-    parser<span class="o">.</span>add_option<span class="p">(</span><span class="s">"-p"</span><span class="p">,</span> <span class="s">"--password"</span><span class="p">,</span>action<span class="o">=</span><span class="s">"store"</span><span class="p">,</span> dest<span class="o">=</span><span class="s">"password"</span><span class="p">,</span> <span class="nb">type</span> <span class="o">=</span> <span class="s">"string"</span><span class="p">,</span>
-                      help<span class="o">=</span><span class="s">"the password to use"</span><span class="p">)</span>
-    parser<span class="o">.</span>add_option<span class="p">(</span><span class="s">"-r"</span><span class="p">,</span> <span class="s">"--realm"</span><span class="p">,</span>action<span class="o">=</span><span class="s">"store"</span><span class="p">,</span> dest<span class="o">=</span><span class="s">"realm"</span><span class="p">,</span> <span class="nb">type</span> <span class="o">=</span> <span class="s">"string"</span><span class="p">,</span>
-                      help<span class="o">=</span><span class="s">"the realm in which to create the digest"</span><span class="p">)</span>
-    <span class="p">(</span>options<span class="p">,</span> args<span class="p">)</span> <span class="o">=</span> parser<span class="o">.</span>parse_args<span class="p">()</span>
-
-    <span class="c"># check options</span>
-    <span class="k">if</span> <span class="p">(</span>options<span class="o">.</span>username <span class="ow">is</span> <span class="bp">None</span><span class="p">)</span> <span class="ow">or</span> <span class="p">(</span>options<span class="o">.</span>password <span class="ow">is</span> <span class="bp">None</span><span class="p">):</span>
-       parser<span class="o">.</span>error<span class="p">(</span><span class="s">"You must supply both the username and password"</span><span class="p">)</span>
-    <span class="k">if</span> <span class="p">(</span>options<span class="o">.</span>realm <span class="ow">is</span> <span class="ow">not</span> <span class="bp">None</span><span class="p">):</span>
-       realm <span class="o">=</span> options<span class="o">.</span>realm
+    # check options
+    if (options.username is None) or (options.password is None):
+       parser.error("You must supply both the username and password")
+    if (options.realm is not None):
+       realm = options.realm
        
-    <span class="c"># Generate the string to enter into the htdigest file</span>
-    kd <span class="o">=</span> <span class="k">lambda</span> x<span class="p">:</span> md5<span class="p">(</span><span class="s">':'</span><span class="o">.</span>join<span class="p">(</span>x<span class="p">))</span><span class="o">.</span>hexdigest<span class="p">()</span>
-    <span class="k">print</span> <span class="s">':'</span><span class="o">.</span>join<span class="p">((</span>options<span class="o">.</span>username<span class="p">,</span> realm<span class="p">,</span> kd<span class="p">([</span>options<span class="o">.</span>username<span class="p">,</span> realm<span class="p">,</span> options<span class="o">.</span>password<span class="p">])))</span>
+    # Generate the string to enter into the htdigest file
+    kd = lambda x: md5(':'.join(x)).hexdigest()
+    print ':'.join((options.username, realm, kd([options.username, realm, options.password])))
 
-\</div\>
-
-Note: If you use the above script you must set the realm in the
-\<tt\>\--auth\</tt\> argument to **\<tt\>trac\</tt\>** . Example usage
-(assuming you saved the script as trac-digest.py):
+Note: If you use the above script you must set the realm in the \--auth
+argument to **trac** . Example usage (assuming you saved the script as
+trac-digest.py):
 
      $ python trac-digest.py -u username -p password >> c:\digest.txt
      $ tracd --port 8000 --auth=proj_name,c:\digest.txt,trac c:\path\to\proj_name
 
-\<h4 id=\"Usingmd5sum\"\>Using \<tt\>md5sum\</tt\>\</h4\>
+Using md5sum
 
-It is possible to use \<tt\>md5sum\</tt\> utility to generate
-digest-password file:
+It is possible to use md5sum utility to generate digest-password file:
 
     user=
     realm=
@@ -333,7 +297,7 @@ digest-password file:
 Reference
 ---------
 
-Here\'s the online help, as a reminder (\<tt\>tracd \--help\</tt\>):
+Here\'s the online help, as a reminder (tracd \--help):
 
     Usage: tracd [options] [projenv] ...
 
@@ -372,24 +336,22 @@ Tips
 
 ### Serving static content
 
-If \<tt\>tracd\</tt\> is the only web server used for the project, it
-can also be used to distribute static content (tarballs, Doxygen
-documentation, etc.)
+If tracd is the only web server used for the project, it can also be
+used to distribute static content (tarballs, Doxygen documentation,
+etc.)
 
-This static content should be put in the \<tt\>\$TRAC\_ENV/htdocs\</tt\>
-folder, and is accessed by URLs like
-\<tt\>\<project\_URL\>/chrome/site/\...\</tt\>.
+This static content should be put in the \$TRAC\_ENV/htdocs folder, and
+is accessed by URLs like \<project\_URL\>/chrome/site/\....
 
-Example: given a \<tt\>\$TRAC\_ENV/htdocs/software-0.1.tar.gz\</tt\>
-file, the corresponding relative URL would be
-\<tt\>/\<project\_name\>/chrome/site/software-0.1.tar.gz\</tt\>, which
-in turn can be written as \<tt\>htdocs:software-0.1.tar.gz\</tt\> (
-[TracLinks](TracLinks) syntax) or
-\<tt\>\[/\<project\_name\>/chrome/site/software-0.1.tar.gz\]\</tt\>
-(relative link syntax).
+Example: given a \$TRAC\_ENV/htdocs/software-0.1.tar.gz file, the
+corresponding relative URL would be
+/\<project\_name\>/chrome/site/software-0.1.tar.gz, which in turn can be
+written as htdocs:software-0.1.tar.gz ( [TracLinks](TracLinks) syntax)
+or \[/\<project\_name\>/chrome/site/software-0.1.tar.gz\] (relative link
+syntax).
 
-> *Support for \<tt\>htdocs:\</tt\> [TracLinks](TracLinks) syntax was
-> added in version 0.10*
+> *Support for htdocs: [TracLinks](TracLinks) syntax was added in
+> version 0.10*
 
 ### Using tracd behind a proxy
 
@@ -398,27 +360,25 @@ web server.
 
 In this situation, you might experience issues with redirects, like
 being redirected to URLs with the wrong host or protocol. In this case
-(and only in this case), setting the \<tt\>\[trac\]
-use\_base\_url\_for\_redirect\</tt\> to \<tt\>true\</tt\> can help, as
-this will force Trac to use the value of \<tt\>\[trac\] base\_url\</tt\>
-for doing the redirects.
+(and only in this case), setting the \[trac\]
+use\_base\_url\_for\_redirect to true can help, as this will force Trac
+to use the value of \[trac\] base\_url for doing the redirects.
 
-If you\'re using the AJP protocol to connect with \<tt\>tracd\</tt\>
-(which is possible if you have flup installed), then you might
-experience problems with double quoting. Consider adding the
-\<tt\>\--unquote\</tt\> parameter.
+If you\'re using the AJP protocol to connect with tracd (which is
+possible if you have flup installed), then you might experience problems
+with double quoting. Consider adding the \--unquote parameter.
 
-See also [\<span
-class=\"icon\"\>​\</span\>TracOnWindowsIisAjp](http://trac.edgewall.org/intertrac/TracOnWindowsIisAjp "TracOnWindowsIisAjp in Trac project trac")
-, [\<span
-class=\"icon\"\>​\</span\>TracNginxRecipe](http://trac.edgewall.org/intertrac/TracNginxRecipe "TracNginxRecipe in Trac project trac")
+See also
+[​TracOnWindowsIisAjp](http://trac.edgewall.org/intertrac/TracOnWindowsIisAjp "TracOnWindowsIisAjp in Trac project trac")
+,
+[​TracNginxRecipe](http://trac.edgewall.org/intertrac/TracNginxRecipe "TracNginxRecipe in Trac project trac")
 .
 
 ### Authentication for tracd behind a proxy
 
 It is convenient to provide central external authentication to your
-tracd instances, instead of using \<tt\>\--basic-auth\</tt\>. There is
-some discussion about this in \#9206 .
+tracd instances, instead of using \--basic-auth. There is some
+discussion about this in \#9206 .
 
 Below is example configuration based on Apache 2.2, mod\_proxy,
 mod\_authnz\_ldap.
@@ -439,26 +399,22 @@ will get converted to **Foo-Bar** during processing. Name it something
 like **remote-user-auth.py** and drop it into **proxified/plugins**
 directory:
 
-\<div class=\"code\"\>
+    from trac.core import *
+    from trac.config import BoolOption
+    from trac.web.api import IAuthenticator
 
-    <span class="kn">from</span> <span class="nn">trac.core</span> <span class="kn">import</span> <span class="o">*</span>
-    <span class="kn">from</span> <span class="nn">trac.config</span> <span class="kn">import</span> BoolOption
-    <span class="kn">from</span> <span class="nn">trac.web.api</span> <span class="kn">import</span> IAuthenticator
+    class MyRemoteUserAuthenticator(Component):
 
-    <span class="k">class</span> <span class="nc">MyRemoteUserAuthenticator</span><span class="p">(</span>Component<span class="p">):</span>
+        implements(IAuthenticator)
 
-        implements<span class="p">(</span>IAuthenticator<span class="p">)</span>
+        obey_remote_user_header = BoolOption('trac', 'obey_remote_user_header', 'false', 
+                   """Whether the 'Remote-User:' HTTP header is to be trusted for user logins 
+                    (''since ??.??').""") 
 
-        obey_remote_user_header <span class="o">=</span> BoolOption<span class="p">(</span><span class="s">'trac'</span><span class="p">,</span> <span class="s">'obey_remote_user_header'</span><span class="p">,</span> <span class="s">'false'</span><span class="p">,</span> 
-                   <span class="sd">"""Whether the 'Remote-User:' HTTP header is to be trusted for user logins 
-                    (''since ??.??')."""</span><span class="p">)</span> 
-
-        <span class="k">def</span> <span class="nf">authenticate</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> req<span class="p">):</span>
-            <span class="k">if</span> <span class="bp">self</span><span class="o">.</span>obey_remote_user_header <span class="ow">and</span> req<span class="o">.</span>get_header<span class="p">(</span><span class="s">'Remote-User'</span><span class="p">):</span> 
-                <span class="k">return</span> req<span class="o">.</span>get_header<span class="p">(</span><span class="s">'Remote-User'</span><span class="p">)</span> 
-            <span class="k">return</span> <span class="bp">None</span>
-
-\</div\>
+        def authenticate(self, req):
+            if self.obey_remote_user_header and req.get_header('Remote-User'): 
+                return req.get_header('Remote-User') 
+            return None
 
 Add this new parameter to your [TracIni](TracIni) :
 
@@ -476,7 +432,7 @@ Note that if you want to install this plugin for all projects, you have
 to put it in your [global plugins\_dir](TracPlugins#Plugindiscovery) and
 enable it in your global trac.ini.
 
-Global config (e.g. \<tt\>/srv/trac/conf/trac.ini\</tt\>):
+Global config (e.g. /srv/trac/conf/trac.ini):
 
     [components]
     remote-user-auth.* = enabled
@@ -485,7 +441,7 @@ Global config (e.g. \<tt\>/srv/trac/conf/trac.ini\</tt\>):
     [trac]
     obey_remote_user_header = true
 
-Environment config (e.g. \<tt\>/srv/trac/envs/myenv\</tt\>):
+Environment config (e.g. /srv/trac/envs/myenv):
 
     [inherit]
     file = /srv/trac/conf/trac.ini
@@ -500,8 +456,6 @@ Tracd supports serving projects with different base urls than
 ------------------------------------------------------------------------
 
 See also: [TracInstall](TracInstall) , [TracCgi](TracCgi) ,
-[TracModPython](TracModPython) , [TracGuide](TracGuide) , [\<span
-class=\"icon\"\>​\</span\>Running tracd.exe as a Windows
+[TracModPython](TracModPython) , [TracGuide](TracGuide) , [​Running
+tracd.exe as a Windows
 service](http://trac.edgewall.org/intertrac/TracOnWindowsStandalone%23RunningTracdasservice "TracOnWindowsStandalone#RunningTracdasservice in Trac project trac")
-
-\</body\>\</html\>

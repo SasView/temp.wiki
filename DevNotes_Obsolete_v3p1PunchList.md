@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 SasView 3.1.0 Release Punch List
 ================================
 
@@ -13,7 +11,7 @@ This is a running list of things to address for release 3.1
 
 1.  "report" button does nothing (nor for Steve King on build 83)
 
-    > **\<span class=\"wikiextras phrase done\"\>FIXED\</span\>**
+    > **FIXED**
 
 <!-- -->
 
@@ -66,43 +64,41 @@ This is a running list of things to address for release 3.1
     something was wrong. Also limits sometimes show up prepopulated.
     QUESTION: are we accidentally using the new sasmodels? ANSWER: No.
 
-    > **\<span class=\"wikiextras phrase done\"\>FIXED\</span\>**
+    > **FIXED**
 
 <!-- -->
 
 1.  If I set up 3 data sets with constraints, say have
     M2.radius=M1.radius, M3.radius=M1.radius but then fix M1.radius at
     say 30 ang, I would expect the constraints to still work, but I get
-    error message on hitting Fit in constraints page. \<div
-    class=\"code\"\>
+    error message on hitting Fit in constraints page.
 
-                        Traceback <span class="p">(</span>most recent call last<span class="p">):</span>
-          File <span class="s">"sas\perspectives</span><span class="se">\f</span><span class="s">itting</span><span class="se">\f</span><span class="s">it_thread.pyc"</span><span class="p">,</span> line <span class="mi">82</span><span class="p">,</span> <span class="ow">in</span> compute
-          File <span class="s">"sas\perspectives</span><span class="se">\f</span><span class="s">itting</span><span class="se">\f</span><span class="s">it_thread.pyc"</span><span class="p">,</span> line <span class="mi">14</span><span class="p">,</span> <span class="ow">in</span> map_apply
-          File <span class="s">"sas\perspectives</span><span class="se">\f</span><span class="s">itting</span><span class="se">\f</span><span class="s">it_thread.pyc"</span><span class="p">,</span> line <span class="mi">11</span><span class="p">,</span> <span class="ow">in</span> map_getattr
-          File <span class="s">"sas</span><span class="se">\f</span><span class="s">it\BumpsFitting.pyc"</span><span class="p">,</span> line <span class="mi">262</span><span class="p">,</span> <span class="ow">in</span> fit
-          File <span class="s">"sas</span><span class="se">\f</span><span class="s">it\BumpsFitting.pyc"</span><span class="p">,</span> line <span class="mi">345</span><span class="p">,</span> <span class="ow">in</span> run_bumps
-          File <span class="s">"bumps</span><span class="se">\f</span><span class="s">itters.pyc"</span><span class="p">,</span> line <span class="mi">859</span><span class="p">,</span> <span class="ow">in</span> stderr
-          File <span class="s">"bumps\lsqerror.pyc"</span><span class="p">,</span> line <span class="mi">79</span><span class="p">,</span> <span class="ow">in</span> hessian
-          File <span class="s">"bumps</span><span class="se">\n</span><span class="s">umdifftools.pyc"</span><span class="p">,</span> line <span class="mi">1159</span><span class="p">,</span> <span class="ow">in</span> __call__
-          File <span class="s">"bumps</span><span class="se">\n</span><span class="s">umdifftools.pyc"</span><span class="p">,</span> line <span class="mi">1170</span><span class="p">,</span> <span class="ow">in</span> hessian
-          File <span class="s">"bumps</span><span class="se">\n</span><span class="s">umdifftools.pyc"</span><span class="p">,</span> line <span class="mi">1084</span><span class="p">,</span> <span class="ow">in</span> hessdiag
-          File <span class="s">"bumps</span><span class="se">\n</span><span class="s">umdifftools.pyc"</span><span class="p">,</span> line <span class="mi">720</span><span class="p">,</span> <span class="ow">in</span> _partial_der
-          File <span class="s">"bumps</span><span class="se">\n</span><span class="s">umdifftools.pyc"</span><span class="p">,</span> line <span class="mi">424</span><span class="p">,</span> <span class="ow">in</span> _derivative
-          File <span class="s">"bumps</span><span class="se">\n</span><span class="s">umdifftools.pyc"</span><span class="p">,</span> line <span class="mi">686</span><span class="p">,</span> <span class="ow">in</span> _romb_extrap
-        <span class="ne">ValueError</span><span class="p">:</span> operands could <span class="ow">not</span> be broadcast together <span class="k">with</span> shapes <span class="p">(</span><span class="mi">24</span><span class="p">,)</span> <span class="p">(</span><span class="mi">0</span><span class="p">,)</span>
+                        Traceback (most recent call last):
+          File "sas\perspectives\fitting\fit_thread.pyc", line 82, in compute
+          File "sas\perspectives\fitting\fit_thread.pyc", line 14, in map_apply
+          File "sas\perspectives\fitting\fit_thread.pyc", line 11, in map_getattr
+          File "sas\fit\BumpsFitting.pyc", line 262, in fit
+          File "sas\fit\BumpsFitting.pyc", line 345, in run_bumps
+          File "bumps\fitters.pyc", line 859, in stderr
+          File "bumps\lsqerror.pyc", line 79, in hessian
+          File "bumps\numdifftools.pyc", line 1159, in __call__
+          File "bumps\numdifftools.pyc", line 1170, in hessian
+          File "bumps\numdifftools.pyc", line 1084, in hessdiag
+          File "bumps\numdifftools.pyc", line 720, in _partial_der
+          File "bumps\numdifftools.pyc", line 424, in _derivative
+          File "bumps\numdifftools.pyc", line 686, in _romb_extrap
+        ValueError: operands could not be broadcast together with shapes (24,) (0,)
          
-         <span class="bp">None</span>
+         None
 
-    \</div\>OK the work around for this is to also fix M2.radius etc
-    manually. However if I do that and then hit Fit on constraints page,
-    nothing happens not even an error message. So if I "Remove" the
-    constraints on M2.radius and M3.radius, "Fit" now attempts to work
-    but comes back with same error message as above in red, presumably
-    because it now has an issue with radius.width which is still
-    constrained and fitting. Indeed if I remove the constraints on
-    radius.width the fit now works, but with independent values for the
-    polydispersity.
+    OK the work around for this is to also fix M2.radius etc manually.
+    However if I do that and then hit Fit on constraints page, nothing
+    happens not even an error message. So if I "Remove" the constraints
+    on M2.radius and M3.radius, "Fit" now attempts to work but comes
+    back with same error message as above in red, presumably because it
+    now has an issue with radius.width which is still constrained and
+    fitting. Indeed if I remove the constraints on radius.width the fit
+    now works, but with independent values for the polydispersity.
 
 > I would expect the constraints to work regardless of whether the base
 > parameters in them are fixed or adjusting.
@@ -125,7 +121,7 @@ This is a running list of things to address for release 3.1
     repeats of sections 2.2, 2.3 and 2.4. (There is also a note at top
     of screen about proof reading, which is no doubt still true!)
 
-    > **\<span class=\"wikiextras phrase done\"\>FIXED\</span\>**
+    > **FIXED**
 
 <!-- -->
 
@@ -134,7 +130,7 @@ This is a running list of things to address for release 3.1
     documentation/fitting perspective/fitting data/adding your own
     models
 
-    > **\<span class=\"wikiextras phrase done\"\>FIXED\</span\>**
+    > **FIXED**
 
 <!-- -->
 
@@ -215,8 +211,6 @@ This is a running list of things to address for release 3.1
         Exception: 
         ERROR: In Order To Append/Insert A MultiLine Text You Have To Use The Style TR_HAS_VARIABLE_ROW_HEIGHT
 
-    > **\<span class=\"wikiextras phrase done\"\>FIXED\</span\>**
+    > **FIXED**
     > [\#440](http://trac.sasview.org/ticket/440 "defect: Errors generated in mac log on loading project (closed: fixed)") -
     > but ticket cleanup tasks to fix better.
-
-\</body\>\</html\>

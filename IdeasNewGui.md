@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 -   [Link here to some ideas from Richard, now sent to
     tickets](CodeCampV_Planning_WorkingGroups_Richard)
 
@@ -79,5 +77,3 @@ write a new model..... (sigh).
     get its x,y or x,y,z co-ordinates. May or may not want to keep the
     current ability to get x,y of any point on the plot by mousing over
     it.
-
-\</body\>\</html\>

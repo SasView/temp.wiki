@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 Code Camp IV Initial Working Groups
 ===================================
 
@@ -48,5 +46,3 @@ Proposal](http://trac.sasview.org/wiki/Rework%20Proposal)
 
 Model [Documentation
 Checks](http://trac.sasview.org/wiki/Documentation%20Checks)
-
-\</body\>\</html\>

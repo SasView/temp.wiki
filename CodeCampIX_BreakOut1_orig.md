@@ -112,34 +112,38 @@ number of cases).
     is the use of hypergeometric functions. This might also be good for
     integration speeds in general (see below).
 -   MLZ have been working on it too for a few simple models.
-    -   They have some proof of concept in Born Again
-    -   Need to work out API to work with
-        [SasView?](http://trac.sasview.org/wiki/CodeCampIX/SasView){.missing
-        .wiki}
-    -   Plan for this ... \*Aim for next Code Camp to have
-        [BornAgain?](http://trac.sasview.org/wiki/CodeCampIX/BornAgain){.missing
-        .wiki} team integrate their code. \*Check SasFit - Joachim may
-        have implemented already.
+    -   They have some proof of concept in BornAgain
+    -   Need to work out API to work with SasView
 
-### 1D oriented data ... {#a1Dorienteddata}
+AGREED - Aim for next Code Camp to have BornAgain team integrate their
+code. Also check SasFit - Joachim may have implemented already.
 
--   How to fit a slice from a 2D data sets (oriented objects, magnetic
-    scattering, etc.)
+### 1D oriented data - How to fit a slice from a 2D data sets (oriented objects, magnetic scattering, etc.) {#a1Dorienteddata-Howtofitaslicefroma2Ddatasetsorientedobjectsmagneticscatteringetc.}
+
 -   Should we do it?
     -   If we are going to provide live access to fast computers
     -   If not too hard maybe do anyway .. a number of users with good
         cases
 -   How would we do it?
-    -   Make special 1D models?
-    -   Or cut 2D models?
--   Speed ... ?
-    -   Need to look at the speed ...=
--   User interface ... ?
-    -   How to show the slicer options to the user?
+    -   Make special 1D models
+    -   Or use existing 2D models and just pull out appropriate cuts
+-   Using 2D would be better because
+    -   Code exists and keeps us moving in the direction of full use of
+        the data
+    -   Can in fact properly match \"smearing\" from integrating over
+        some angular range (e.g. 90 ± 10 deg)
+    -   BUT need to check if speed is fast enough this way
+-   How to present to the user (UI)
+    -   Probably use existing slicer infrastructure
+        -   How to show the slicer options to the user?
+        -   Need to move slicer computational code out of GUI package
+            (there is a ticket)
 -   Narayan / Sylvain to find some example data.
     -   Maybe start with simulation and treat as real data to test
         process
--   AJJ to make some simulated data and share with everyone.
+
+AGREED - AJJ to make some simulated data and share with everyone.
+Sylvain to try scripting 1D from 2D to validate and check speed.
 
 ### Project to do benchmarking of optimisers {#Projecttodobenchmarkingofoptimisers}
 
@@ -151,24 +155,35 @@ number of cases).
         -   Test SasView optimisers against their defined problems
         -   Identify classes of problems that would be representative
             for the SANS community
-    -   AJJ - need to know the answer?
+    -   AJJ - Do you need to know the answer? Else how to benchmark?
     -   AJJ - how is SANS mathematically different from other test
         cases?
     -   RKH - What about things where we have models that have multiple
         possible simulations?
 
+AGREED - Wojciech will try to get a better understanding of exactly what
+the SasView community can help with. Simulated data would seem to be the
+best for this?
+
 ### Computation speed and integration options and approaches {#Computationspeedandintegrationoptionsandapproaches}
 
--   Ingo : Suggestion - improve the integrations inside models.
-    -   Get rid of nested integrals
-    -   Use lebchev(?) Integrals? - some unrolled already- but other
-        would require balancing competing requirements?
-    -   How to include with GPU code ?
-    -   Testing already ... some models have numerical integration
-        problems. Work underway.
+-   Ingo : Suggestion - Can we improve the integrations inside models.
+    -   Goal: to get rid of nested integrals
+        -   Need to ensure that solution works with GPUs, multi cpu and
+            headless modes of operatoin and is compatible with our BSD
+            license so may be balancing competing requirements?
+        -   Testing already ... some models have numerical integration
+            problems. Work underway.
     -   Richard - will always have convergence issues for large
         particles. Or at least with particles that have one dimension
         that is massively larger than the other.
--   Hypergeometric functions
-    -   Can we implement them for more models?
-    -   AJJ to find code from Johan.
+    -   Use lebchev(?) Integrals? - some unrolled already- but other
+        would require
+    -   Hypergeometric functions (see Scatter discussion above) in
+        principle can help with very fast integration but are they
+        generic enough a solution to be implemented in models of
+        SasView?
+
+AGREED - AJJ to find code from Johan on hypergeometric integrals. Then
+get summer student to demonstrate use in some existing models along with
+performance enhancement metrics.

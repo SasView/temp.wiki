@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 Current Processes and Procedures for the SasView Project
 ========================================================
 
@@ -14,7 +12,5 @@ Current Processes and Procedures for the SasView Project
     webpages](DevNotes_Processeses_WebPageInstructions)
 -   [UTK Server Admin notes and
     history](DevNotes_Processeses_UTKServerAdminNotes)
--   download statistics (via external web site) [\<span
-    class=\"icon\"\>​\</span\>http://www.somsubhra.com/github-release-stats/?username=sasview&repository=sasview](http://www.somsubhra.com/github-release-stats/?username=sasview&repository=sasview)
-
-\</body\>\</html\>
+-   download statistics (via external web site)
+    [​http://www.somsubhra.com/github-release-stats/?username=sasview&repository=sasview](http://www.somsubhra.com/github-release-stats/?username=sasview&repository=sasview)

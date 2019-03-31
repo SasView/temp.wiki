@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 Developer Setup for Windows (32-bit)
 ====================================
 
@@ -15,8 +13,8 @@ Developer Setup for Windows (32-bit)
 Install Python
 --------------
 
--   Install python 2.7 from [\<span
-    class=\"icon\"\>​\</span\>http://www.python.org/download/releases/](http://www.python.org/download/releases/)\
+-   Install python 2.7 from
+    [​http://www.python.org/download/releases/](http://www.python.org/download/releases/)\
 
 <!-- -->
 
@@ -45,8 +43,8 @@ Install Python
 Install wxPython 3.0
 --------------------
 
--   Get wxPython 3.0 from [\<span
-    class=\"icon\"\>​\</span\>http://www.wxpython.org/download.php\#stable](http://www.wxpython.org/download.php#stable)
+-   Get wxPython 3.0 from
+    [​http://www.wxpython.org/download.php\#stable](http://www.wxpython.org/download.php#stable)
 
 Install other external packages
 -------------------------------
@@ -80,9 +78,8 @@ Get the source code
 -------------------
 
 -   To obtain the source code you need to have git running. if you
-    haven\'t already got it, it can be obtained from [\<span
-    class=\"icon\"\>​\</span\>github](https://github.com/msysgit/msysgit/releases/)
-    .
+    haven\'t already got it, it can be obtained from
+    [​github](https://github.com/msysgit/msysgit/releases/) .
 
 <!-- -->
 
@@ -95,9 +92,7 @@ Get the source code
 <!-- -->
 
 -   Alternatively one can install git with a GUI. A good one can be
-    obtained from [\<span
-    class=\"icon\"\>​\</span\>tortoise](https://code.google.com/p/tortoisegit/)
-    .
+    obtained from [​tortoise](https://code.google.com/p/tortoisegit/) .
 
 Build SasView
 -------------
@@ -120,8 +115,8 @@ Build SasView
     can generate compatible binaries\". To solve this issue we recommend
     using Cygwin and to compile with MinGW32. The best thing about this
     is that you don\'t have to actually use Cygwin. First go to the
-    download page of MinGW and download the latest version. [\<span
-    class=\"icon\"\>​\</span\>https://sourceforge.net/projects/mingw/files/](https://sourceforge.net/projects/mingw/files/)
+    download page of MinGW and download the latest version.
+    [​https://sourceforge.net/projects/mingw/files/](https://sourceforge.net/projects/mingw/files/)
     (Making sure it\'s 32-bit or 64 bit compatible depending on your
     setup). Next make sure the PATH variable is set to the folder
     containing the MinGW32 GCC. (Usually found in \'C:\\MinGW\\bin\').
@@ -142,8 +137,8 @@ Install SasView
     c:\sasview\trunk>python setup.py install --user
 
 -   Note: If you get an error message saying it is Unable to find
-    vcvarsall.bat then see the solution on [\<span
-    class=\"icon\"\>​\</span\>Stackoverflow](http://stackoverflow.com/questions/2817869/error-unable-to-find-vcvarsall-bat)
+    vcvarsall.bat then see the solution on
+    [​Stackoverflow](http://stackoverflow.com/questions/2817869/error-unable-to-find-vcvarsall-bat)
     . In particular, you may want to create or edit distutils.cfg
     located at C:\\Python26\\Lib\\distutils\\distutils.cfg to contain:
 
@@ -178,5 +173,3 @@ Building the Help Docs
 
 The process for building the help docs has been steadily evolving. The
 latest instructions might be found [here](BuildDocs)
-
-\</body\>\</html\>

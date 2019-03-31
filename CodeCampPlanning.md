@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 Code Camp Planning Page
 =======================
 
@@ -66,5 +64,3 @@ development with developing and engaging the broader community.
 ### Boot camps
 
 [http://trac.sasview.org/wiki/BootCamp](BootCamp)
-
-\</body\>\</html\>

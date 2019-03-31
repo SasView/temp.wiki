@@ -1,9 +1,7 @@
-\<html\>\<body\>
-
 The Trac User and Administration Guide
 ======================================
 
-\<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
+Table of Contents
 
 -   [Index](TracGuide)
 -   [Installation](TracInstall)
@@ -30,13 +28,10 @@ The Trac User and Administration Guide
 -   [RSS Support](TracRss)
 -   [Notification](TracNotification)
 
-\</div\>
-
-\<span style=\"font-size:90%\"\> *The [TracGuide](TracGuide) is meant to
-serve as a starting point for all documentation regarding Trac usage and
-development. The guide is a free document, a collaborative effort, and a
-part of the [\<span class=\"icon\"\>​\</span\>Trac
-Project](http://trac.edgewall.org) itself.* \</span\>
+*The [TracGuide](TracGuide) is meant to serve as a starting point for
+all documentation regarding Trac usage and development. The guide is a
+free document, a collaborative effort, and a part of the [​Trac
+Project](http://trac.edgewall.org) itself.*
 
 Introduction
 ------------
@@ -122,21 +117,18 @@ Administrator Guide
 Support and Other Sources of Information
 ----------------------------------------
 
--   [\<span class=\"icon\"\>​\</span\>Trac
+-   [​Trac
     FAQ](http://trac.edgewall.org/intertrac/TracFaq "TracFaq in Trac project trac")
     --- A collection of Frequently Asked Questions (on the project
     website).
--   [\<span
-    class=\"icon\"\>​\</span\>TracDev](http://trac.edgewall.org/intertrac/TracDev "TracDev in Trac project trac")
-    and [\<span class=\"icon\"\>​\</span\>API
+-   [​TracDev](http://trac.edgewall.org/intertrac/TracDev "TracDev in Trac project trac")
+    and [​API
     docs](http://trac.edgewall.org/intertrac/TracDev/ApiDocs "TracDev/ApiDocs in Trac project trac")
     --- Trac Developer documentation
 -   [TracSupport](TracSupport) --- How to get more information
 
 If you are looking for a good place to ask a question about Trac, look
-no further than the [\<span
-class=\"icon\"\>​\</span\>MailingList](http://trac.edgewall.org/wiki/MailingList)
-. It provides a friendly environment to discuss openly among Trac users
-and developers.
-
-\</body\>\</html\>
+no further than the
+[​MailingList](http://trac.edgewall.org/wiki/MailingList) . It provides
+a friendly environment to discuss openly among Trac users and
+developers.

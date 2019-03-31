@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 CodeCampV Working Group Sasmodels
 ---------------------------------
 
@@ -46,5 +44,3 @@ integration: Models hosting, suppling F(q) !Sasmodels atributes
 
 [\#665](http://trac.sasview.org/ticket/665) - seems to be working
 requires some extra testing on different platform (Windows)
-
-\</body\>\</html\>

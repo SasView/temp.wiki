@@ -1,9 +1,7 @@
-\<html\>\<body\>
-
 The Trac Ticket System
 ======================
 
-\<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
+Table of Contents
 
 -   [Index](TracGuide)
 -   [Installation](TracInstall)
@@ -30,8 +28,6 @@ The Trac Ticket System
 -   [RSS Support](TracRss)
 -   [Notification](TracNotification)
 
-\</div\>
-
 The Trac ticket database provides simple but effective tracking of
 issues and bugs within a project.
 
@@ -48,13 +44,12 @@ An issue is assigned to a person who must resolve it or reassign the
 ticket to someone else. All tickets can be edited, annotated, assigned,
 prioritized and discussed at any time.
 
-\<span class=\"wikianchor\" id=\"edit-permissions\"\>\</span\> However,
-some Trac installations may put restrictions in place about who can
-change what. For example, the default installation doesn\'t permit to
-non-authenticated users (\"anonymous\" users) to change anything, even
-to comment on an issue, for obvious spam prevention reasons. Check the
-local contributing policy, which you can usually find on the front page
-[WikiStart](WikiStart) , or contact your local Trac administrator.
+However, some Trac installations may put restrictions in place about who
+can change what. For example, the default installation doesn\'t permit
+to non-authenticated users (\"anonymous\" users) to change anything,
+even to comment on an issue, for obvious spam prevention reasons. Check
+the local contributing policy, which you can usually find on the front
+page [WikiStart](WikiStart) , or contact your local Trac administrator.
 
 Ticket Fields
 -------------
@@ -80,11 +75,10 @@ A ticket contains the following information attributes:
 -   **Cc** --- A comma-separated list of other users or E-Mail addresses
     to notify. *Note that this does not imply responsiblity or any other
     policy.*
--   **Resolution** --- Reason for why a ticket was closed. One of
-    \<tt\>fixed\</tt\>, \<tt\>invalid\</tt\>, \<tt\>wontfix\</tt\>,
-    \<tt\>duplicate\</tt\>, \<tt\>worksforme\</tt\>.
--   **Status** --- What is the current status? One of \<tt\>new\</tt\>,
-    \<tt\>assigned\</tt\>, \<tt\>closed\</tt\>, \<tt\>reopened\</tt\>.
+-   **Resolution** --- Reason for why a ticket was closed. One of fixed,
+    invalid, wontfix, duplicate, worksforme.
+-   **Status** --- What is the current status? One of new, assigned,
+    closed, reopened.
 -   **Summary** --- A brief description summarizing the problem or
     issue. Simple text without [WikiFormatting](WikiFormatting) .
 -   **Description** --- The body of the ticket. A good description
@@ -104,19 +98,19 @@ A ticket contains the following information attributes:
 
 <!-- -->
 
--   the [\<span
-    class=\"icon\"\>​\</span\>type](http://trac.edgewall.org/intertrac/TicketTypes "TicketTypes in Trac project trac")
-    , [\<span
-    class=\"icon\"\>​\</span\>component](http://trac.edgewall.org/intertrac/TicketComponent "TicketComponent in Trac project trac")
+-   the
+    [​type](http://trac.edgewall.org/intertrac/TicketTypes "TicketTypes in Trac project trac")
+    ,
+    [​component](http://trac.edgewall.org/intertrac/TicketComponent "TicketComponent in Trac project trac")
     , version, priority and severity fields can be managed with
-    [trac-admin](TracAdmin) or with the [\<span
-    class=\"icon\"\>​\</span\>WebAdmin](http://trac.edgewall.org/intertrac/WebAdmin "WebAdmin in Trac project trac")
+    [trac-admin](TracAdmin) or with the
+    [​WebAdmin](http://trac.edgewall.org/intertrac/WebAdmin "WebAdmin in Trac project trac")
     plugin.
 
 <!-- -->
 
--   Description of the builtin *priority* values is available at [\<span
-    class=\"icon\"\>​\</span\>TicketTypes](http://trac.edgewall.org/intertrac/TicketTypes%23Whyistheseverityfieldgone "TicketTypes#Whyistheseverityfieldgone in Trac project trac")
+-   Description of the builtin *priority* values is available at
+    [​TicketTypes](http://trac.edgewall.org/intertrac/TicketTypes%23Whyistheseverityfieldgone "TicketTypes#Whyistheseverityfieldgone in Trac project trac")
 
 Changing and Commenting Tickets
 -------------------------------
@@ -163,27 +157,25 @@ Default Values for Drop-Down Fields
 -----------------------------------
 
 The option selected by default for the various drop-down fields can be
-set in [trac.ini](TracIni) , in the \<tt\>\[ticket\]\</tt\> section:
+set in [trac.ini](TracIni) , in the \[ticket\] section:
 
--   \<tt\>default\_component\</tt\>: Name of the component selected by
-    default
--   \<tt\>default\_milestone\</tt\>: Name of the default milestone
--   \<tt\>default\_priority\</tt\>: Default priority value
--   \<tt\>default\_severity\</tt\>: Default severity value
--   \<tt\>default\_type\</tt\>: Default ticket type
--   \<tt\>default\_version\</tt\>: Name of the default version
--   \<tt\>default\_owner\</tt\>: Name of the default owner. If set to
-    the text \"\< default \>\" (the default value), the component owner
-    is used.
+-   default\_component: Name of the component selected by default
+-   default\_milestone: Name of the default milestone
+-   default\_priority: Default priority value
+-   default\_severity: Default severity value
+-   default\_type: Default ticket type
+-   default\_version: Name of the default version
+-   default\_owner: Name of the default owner. If set to the text \"\<
+    default \>\" (the default value), the component owner is used.
 
 If any of these options are omitted, the default value will either be
 the first in the list, or an empty value, depending on whether the field
 in question is required to be set. Some of these can be chosen through
-the [\<span
-class=\"icon\"\>​\</span\>WebAdmin](http://trac.edgewall.org/intertrac/WebAdmin "WebAdmin in Trac project trac")
+the
+[​WebAdmin](http://trac.edgewall.org/intertrac/WebAdmin "WebAdmin in Trac project trac")
 plugin in the \"Ticket System\" section (others in the
 [\[ticket\]](http://trac.sasview.org/wiki/TracIni#ticket-section)
-section in \<tt\>trac.ini\</tt\>).
+section in trac.ini).
 
 Hiding Fields and Adding Custom Fields
 --------------------------------------
@@ -202,36 +194,35 @@ Assign-to as Drop-Down List
 
 If the list of possible ticket owners is finite, you can change the
 *assign-to* ticket field from a text input to a drop-down list. This is
-done by setting the \<tt\>restrict\_owner\</tt\> option of the
-\<tt\>\[ticket\]\</tt\> section in [trac.ini](TracIni) to "true". In
-that case, Trac will use the list of all users who have accessed the
-project to populate the drop-down field.
+done by setting the restrict\_owner option of the \[ticket\] section in
+[trac.ini](TracIni) to "true". In that case, Trac will use the list of
+all users who have accessed the project to populate the drop-down field.
 
 To appear in the dropdown list, a user needs be registered with the
 project, *i.e.* a user session should exist in the database. Such an
 entry is automatically created in the database the first time the user
 submits a change in the project, for example when editing the user\'s
 details in the *Settings* page, or simply by authenticating if the user
-has a login. Also, the user must have \<tt\>TICKET\_MODIFY\</tt\>
+has a login. Also, the user must have TICKET\_MODIFY
 [permissions](TracPermissions) .
 
 **Notes:**
 
--   See [\<span class=\"icon\"\>​\</span\>Populating Assign To Drop
+-   See [​Populating Assign To Drop
     Down](http://pacopablo.com/wiki/pacopablo/blog/set-assign-to-drop-down)
     on how to add user entries at database level
 
 <!-- -->
 
 -   If you need serious flexibility and aren\'t afraid of a little
-    plugin coding of your own, see [\<span
-    class=\"icon\"\>​\</span\>FlexibleAssignTo](http://trac-hacks.org/wiki/FlexibleAssignToPlugin)
+    plugin coding of your own, see
+    [​FlexibleAssignTo](http://trac-hacks.org/wiki/FlexibleAssignToPlugin)
     (disclosure: I\'m the author)
 
 <!-- -->
 
 -   Activating this option may cause some performance degradation, read
-    more about this in the [\<span class=\"icon\"\>​\</span\>Trac
+    more about this in the [​Trac
     performance](http://trac.edgewall.org/intertrac/TracPerformance%23Configuration "TracPerformance#Configuration in Trac project trac")
     page.
 
@@ -239,8 +230,7 @@ Preset Values for New Tickets
 -----------------------------
 
 To create a link to the new-ticket form filled with preset values, you
-need to call the \<tt\>/newticket?\</tt\> URL with
-\<tt\>variable=value\</tt\> separated by \<tt\>&\</tt\>.
+need to call the /newticket? URL with variable=value separated by &.
 
 Possible variables are :
 
@@ -258,7 +248,7 @@ Possible variables are :
 -   **cc** --- The list of emails for notifying about the ticket change
 
 Example:
-*\<tt\>\[/newticket?summary=Compile%20Error&version=1.0&component=gui\]\</tt\>*\
+*\[/newticket?summary=Compile%20Error&version=1.0&component=gui\]*\
 
 ------------------------------------------------------------------------
 
@@ -266,5 +256,3 @@ See also: [TracGuide](TracGuide) , [TracWiki](TracWiki) ,
 [TracTicketsCustomFields](TracTicketsCustomFields) ,
 [TracNotification](TracNotification) , [TracReports](TracReports) ,
 [TracQuery](TracQuery)
-
-\</body\>\</html\>

@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 Release Process
 ===============
 
@@ -8,13 +6,12 @@ The following outlines the SasView release process.
 Reminders
 ---------
 
--   The SasView builds can be found here: [\<span
-    class=\"icon\"\>​\</span\>https://jenkins.esss.dk/sasview/view/Master-Builds/](https://jenkins.esss.dk/sasview/view/Master-Builds/)
+-   The SasView builds can be found here:
+    [​https://jenkins.esss.dk/sasview/view/Master-Builds/](https://jenkins.esss.dk/sasview/view/Master-Builds/)
     . Note we are not releasing Unix versions at this time despite the
     Ubuntu build machine.
--   The released software is available for download on [\<span
-    class=\"icon\"\>​\</span\>GitHub](https://github.com/SasView/sasview/releases)
-    .
+-   The released software is available for download on
+    [​GitHub](https://github.com/SasView/sasview/releases) .
 
 Planning a new major release
 ----------------------------
@@ -27,8 +24,8 @@ Planning a new major release
     branches till after the release.
 -   Completed approved changes should be reviewed and then merged to
     master. NOTE: don\'t forget to close the relevant tickets upon
-    merging either with the \<tt\>closes \#ticketno\</tt\> key phrase in
-    the merge notes or manually.
+    merging either with the closes \#ticketno key phrase in the merge
+    notes or manually.
 -   Once all approved changes have been merged into master (or is
     clearly imminent), the release should be discussed at the following
     conference call.
@@ -65,25 +62,24 @@ Penultimate release steps performed by the release manager
 -   Update the /sasview/docs/sphinx-docs/source/user/RELEASE.rst with
     the latest version of the release notes
 -   Obtain the Zenodo DOI
--   Update \<tt\>src/sas/sasview/\_init\_.py\</tt\> with
+-   Update src/sas/sasview/\_init\_.py with
     -   The Zenodo link
     -   The new version number
     -   The year of the release (used in various copyright notices)
 -   Currently we also need to manually update the current year string in
     two places:
-    -   \<tt\>LICENSE.TXT\</tt\>
-    -   \<tt\>/installers/license.txt\</tt\>
+    -   LICENSE.TXT
+    -   /installers/license.txt
 -   When branch changes (mainly release notes) are approved merge the
     proposed release branch into master - then delete the branch.
 -   Tag HEAD or the appropriate SasView commit point for the release.
     This can be done either by:
-    -   Use git to tag HEAD or a commit \<tt\>\$ git tag -a vx.y.z -m
-        \"SasView version x.y.z\"\</tt\>or
+    -   Use git to tag HEAD or a commit \$ git tag -a vx.y.z -m
+        \"SasView version x.y.z\"or
     -   create a pre-release from github following instructions
-        published on GitHub [\<span
-        class=\"icon\"\>​\</span\>https://help.github.com/articles/creating-releases/](https://help.github.com/articles/creating-releases/)
-        . NOTE: creating a \<tt\>Draft release\</tt\> will **NOT**
-        create a tag
+        published on GitHub
+        [​https://help.github.com/articles/creating-releases/](https://help.github.com/articles/creating-releases/)
+        . NOTE: creating a Draft release will **NOT** create a tag
         -   **NOTE** 1: It is impotant at this point to label as
             pre-release so that the link from the webpage continues to
             send people to the old version as there is no executable yet
@@ -103,17 +99,16 @@ unless there is a compelling reason to release from the current
 sasmodels HEAD. Assuming this release is against a **NEW** version of
 sasmodels
 
--   Make sure to update \<tt\>sasmodels.\_\_init\_\_.py\</tt\> to the
-    correct version number
+-   Make sure to update sasmodels.\_\_init\_\_.py to the correct version
+    number
 -   Tag HEAD, or the appropriate commit with the release number. To do
     so one can either:
-    -   Use git to tag HEAD or a commit \<tt\>\$ git tag -a vx.y.z -m
-        \"sasmodels version x.y.z\"\</tt\>or
+    -   Use git to tag HEAD or a commit \$ git tag -a vx.y.z -m
+        \"sasmodels version x.y.z\"or
     -   Create a release from github following instructions published at
-        GitHub [\<span
-        class=\"icon\"\>​\</span\>https://help.github.com/articles/creating-releases/](https://help.github.com/articles/creating-releases/)
-        . NOTE: creating a \<tt\>Draft release\</tt\> will **NOT**
-        create a tag
+        GitHub
+        [​https://help.github.com/articles/creating-releases/](https://help.github.com/articles/creating-releases/)
+        . NOTE: creating a Draft release will **NOT** create a tag
 
 ### Create the Jenkins release builds
 
@@ -129,8 +124,8 @@ sasmodels
     builds from the Jenkins release build tab and upload the binaries to
     the releases page. Note that the mac and windows builds will need to
     be renamed appropriately. Current naming convention is:
-    -   Windows: \<tt\>setupSasView-V.v.v-x64.exe\</tt\>
-    -   mac: \<tt\>SasView-V.v.v-MacOSX.dmg\</tt\>
+    -   Windows: setupSasView-V.v.v-x64.exe
+    -   mac: SasView-V.v.v-MacOSX.dmg
 -   The portion of the release notes in the RELEASE.rst for this new
     release version should be entered in the Release Description section
     (i.e do not copy the full release notes which includes notes for ALL
@@ -150,9 +145,9 @@ Final release steps
     have been propagated over to the release server so some rudimentary
     testing should be done to double check that all is well.
 -   Once final approval is given
-    -   Update the github release page to remove the
-        \<tt\>pre-release\</tt\> tag which will make this now the
-        current release found by SasView web pages.
+    -   Update the github release page to remove the pre-release tag
+        which will make this now the current release found by SasView
+        web pages.
     -   The release number should be updated in latestversion.json on
         the SasView website repo which will alert all SasView users that
         a new version is available.
@@ -165,17 +160,17 @@ Currently we maintain both an html and a PDF copy of the documentation
 available on the SasView website. Make sure to follow **BOTH** steps
 below.
 
-\<h4 id=\"HTMLversion\"\>HTML version\</h4\>
+HTML version
 
 -   The documentation folder contents (html version) needs to be moved
     to the docs repo.
     -   **NOTE:** this is **no longer** in the sasview.github.io website
         repository. It is in its own separate repository called docs
 -   The first step it to git create a new folder (docs\_x.y.z) under
-    \<tt\>docs/old\_docs\</tt\> where x.y.z is the version number being
-    superseded (i.e. the version of the docs currently in the repo).
+    docs/old\_docs where x.y.z is the version number being superseded
+    (i.e. the version of the docs currently in the repo).
 -   Git move all the folders and files currently under docs to
-    \<tt\>old\_docs/docs\_x.y.z\</tt\>
+    old\_docs/docs\_x.y.z
 -   Git copy the new html docs (all folders and files) to the docs
     repository
     -   **NOTE:** While the docs could be built locally, for consistency
@@ -185,7 +180,7 @@ below.
         repo folder.
 -   Commit and push these changes
 
-\<h4 id=\"PDFVersion\"\>PDF Version\</h4\>
+PDF Version
 
 -   The documentation is also built as a PDF and the PDF link for the
     website also needs to be updated to the new PDF version.
@@ -220,10 +215,9 @@ Post release steps
 ------------------
 
 Once the release is completely done and out, it is recommended that the
-version numbers in \<tt\>src/sas/sasview/\_init\_.py\</tt\> of master
-get updated to the next planned release version number so that
-developers testing can easily tell they are running a post release
-version.
+version numbers in src/sas/sasview/\_init\_.py of master get updated to
+the next planned release version number so that developers testing can
+easily tell they are running a post release version.
 
 Patch releases
 --------------
@@ -237,5 +231,3 @@ Pre releases (alpha and beta releases)
 Pre-releases follow a much less formal acceptance process but otherwise
 follows the same technical process - make sure to click \"This is a
 pre-release\" check box when drafting a new release on GitHub.
-
-\</body\>\</html\>

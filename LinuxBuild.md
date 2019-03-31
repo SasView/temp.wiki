@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 Building and Running Sasview on Linux
 -------------------------------------
 
@@ -46,14 +44,14 @@ replace such commands with the correct ones for your distro.
 
 <!-- -->
 
--   Intel : [\<span
-    class=\"icon\"\>​\</span\>https://software.intel.com/en-us/articles/opencl-drivers](https://software.intel.com/en-us/articles/opencl-drivers)
--   NVIDIA: [\<span
-    class=\"icon\"\>​\</span\>https://developer.nvidia.com/opencl](https://developer.nvidia.com/opencl)
+-   Intel :
+    [​https://software.intel.com/en-us/articles/opencl-drivers](https://software.intel.com/en-us/articles/opencl-drivers)
+-   NVIDIA:
+    [​https://developer.nvidia.com/opencl](https://developer.nvidia.com/opencl)
     (either install the correct video drivers or you might need to
     install the CUDA developers kit)
--   AMD : [\<span
-    class=\"icon\"\>​\</span\>http://support.amd.com/en-us/kb-articles/Pages/OpenCL2-Driver.aspx](http://support.amd.com/en-us/kb-articles/Pages/OpenCL2-Driver.aspx)
+-   AMD :
+    [​http://support.amd.com/en-us/kb-articles/Pages/OpenCL2-Driver.aspx](http://support.amd.com/en-us/kb-articles/Pages/OpenCL2-Driver.aspx)
 
 ### Install dependencies using apt-get
 
@@ -104,5 +102,3 @@ Building the Help Docs
 
 The process for building the help docs has been steadily evolving. The
 latest instructions might be found [here](BuildDocs)
-
-\</body\>\</html\>

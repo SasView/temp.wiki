@@ -1,12 +1,7 @@
-\<html\>\<body\>
-
-\<div class=\"wiki-toc\"\>
-
 1.  [Trac with FastCGI](#TracwithFastCGI)
     1.  [Simple Apache configuration](#SimpleApacheconfiguration)
-        1.  [Set up with
-            \<tt\>mod\_fastcgi\</tt\>](#Setupwithmod_fastcgi)
-        2.  [Set up with \<tt\>mod\_fcgid\</tt\>](#Setupwithmod_fcgid)
+        1.  [Set up with mod\_fastcgi](#Setupwithmod_fastcgi)
+        2.  [Set up with mod\_fcgid](#Setupwithmod_fcgid)
         3.  [alternative environment
             setup](#alternativeenvironmentsetup)
     2.  [Simple Cherokee Configuration](#SimpleCherokeeConfiguration)
@@ -14,39 +9,34 @@
     4.  [Simple LiteSpeed Configuration](#SimpleLiteSpeedConfiguration)
     5.  [Simple Nginx Configuration](#SimpleNginxConfiguration)
 
-\</div\>
-
 Trac with FastCGI
 =================
 
-[\<span class=\"icon\"\>​\</span\>FastCGI](http://www.fastcgi.com/)
-interface allows Trac to remain resident much like with
-[mod\_python](TracModPython) or [mod\_wsgi](TracModWSGI) . It is faster
-than external CGI interfaces which must start a new process for each
-request. Additionally, it is supported by much wider variety of web
-servers.
+[​FastCGI](http://www.fastcgi.com/) interface allows Trac to remain
+resident much like with [mod\_python](TracModPython) or
+[mod\_wsgi](TracModWSGI) . It is faster than external CGI interfaces
+which must start a new process for each request. Additionally, it is
+supported by much wider variety of web servers.
 
-Note that unlike mod\_python, FastCGI supports [\<span
-class=\"icon\"\>​\</span\>Apache
+Note that unlike mod\_python, FastCGI supports [​Apache
 SuEXEC](http://httpd.apache.org/docs/suexec.html) , i.e. run with
-different permissions than web server running with
-(\<tt\>mod\_wsgi\</tt\> supports the \<tt\>WSGIDaemonProcess\</tt\> with
-user / group parameters to achieve the same effect).
+different permissions than web server running with (mod\_wsgi supports
+the WSGIDaemonProcess with user / group parameters to achieve the same
+effect).
 
 **Note for Windows:** Trac\'s FastCGI does not run under Windows, as
-Windows does not implement \<tt\>Socket.fromfd\</tt\>, which is used by
-\<tt\>\_fcgi.py\</tt\>. If you want to connect to IIS, you may want to
-try [\<span
-class=\"icon\"\>​\</span\>AJP](http://trac.edgewall.org/intertrac/TracOnWindowsIisAjp "TracOnWindowsIisAjp in Trac project trac")
-/ [\<span
-class=\"icon\"\>​\</span\>ISAPI](http://trac.edgewall.org/intertrac/TracOnWindowsIisAjp "TracOnWindowsIisAjp in Trac project trac")
+Windows does not implement Socket.fromfd, which is used by \_fcgi.py. If
+you want to connect to IIS, you may want to try
+[​AJP](http://trac.edgewall.org/intertrac/TracOnWindowsIisAjp "TracOnWindowsIisAjp in Trac project trac")
+/
+[​ISAPI](http://trac.edgewall.org/intertrac/TracOnWindowsIisAjp "TracOnWindowsIisAjp in Trac project trac")
 .
 
-\<h4\>Overview\</h4\>
+Overview
 
 1.  [Simple Apache configuration](#SimpleApacheconfiguration)
-    1.  [Set up with \<tt\>mod\_fastcgi\</tt\>](#Setupwithmod_fastcgi)
-    2.  [Set up with \<tt\>mod\_fcgid\</tt\>](#Setupwithmod_fcgid)
+    1.  [Set up with mod\_fastcgi](#Setupwithmod_fastcgi)
+    2.  [Set up with mod\_fcgid](#Setupwithmod_fcgid)
     3.  [alternative environment setup](#alternativeenvironmentsetup)
 2.  [Simple Cherokee Configuration](#SimpleCherokeeConfiguration)
 3.  [Simple Lighttpd Configuration](#SimpleLighttpdConfiguration)
@@ -57,8 +47,7 @@ Simple Apache configuration
 ---------------------------
 
 There are two FastCGI modules commonly available for Apache:
-\<tt\>mod\_fastcgi\</tt\> and \<tt\>mod\_fcgid\</tt\> (preferred). The
-latter is more up-to-date.
+mod\_fastcgi and mod\_fcgid (preferred). The latter is more up-to-date.
 
 The following sections focus on the FCGI specific setup, see also
 [TracModWSGI](TracModWSGI#ConfiguringAuthentication) for configuring the
@@ -70,11 +59,10 @@ specific permissions errors, mod\_fcgid will throw an ambiguous error if
 this has not been done. (Connection reset by peer: mod\_fcgid: error
 reading data from FastCGI server)
 
-### Set up with \<tt\>mod\_fastcgi\</tt\>
+### Set up with mod\_fastcgi
 
-\<tt\>mod\_fastcgi\</tt\> uses \<tt\>FastCgiIpcDir\</tt\> and
-\<tt\>FastCgiConfig\</tt\> directives that should be added to an
-appropriate Apache configuration file:
+mod\_fastcgi uses FastCgiIpcDir and FastCgiConfig directives that should
+be added to an appropriate Apache configuration file:
 
     # Enable fastcgi for .fcgi files
     # (If you're using a distro package for mod_fcgi, something like
@@ -85,17 +73,15 @@ appropriate Apache configuration file:
     </IfModule>
     LoadModule fastcgi_module /usr/lib/apache2/modules/mod_fastcgi.so
 
-Setting \<tt\>FastCgiIpcDir\</tt\> is optional if the default is
-suitable. Note that the \<tt\>LoadModule\</tt\> line must be after the
-\<tt\>IfModule\</tt\> group.
+Setting FastCgiIpcDir is optional if the default is suitable. Note that
+the LoadModule line must be after the IfModule group.
 
-Configure \<tt\>ScriptAlias\</tt\> or similar options as described in
-[TracCgi](TracCgi) , but calling \<tt\>trac.fcgi\</tt\> instead of
-\<tt\>trac.cgi\</tt\>.
+Configure ScriptAlias or similar options as described in
+[TracCgi](TracCgi) , but calling trac.fcgi instead of trac.cgi.
 
 Add the following to the Apache configuration file (below the
-\<tt\>FastCgiIpcDir\</tt\> line) if you intend to set up the
-\<tt\>TRAC\_ENV\</tt\> as an overall default:
+FastCgiIpcDir line) if you intend to set up the TRAC\_ENV as an overall
+default:
 
     FastCgiConfig -initial-env TRAC_ENV=/path/to/env/trac
 
@@ -104,29 +90,27 @@ adding this:
 
     FastCgiConfig -initial-env TRAC_ENV_PARENT_DIR=/parent/dir/of/projects
 
-### Set up with \<tt\>mod\_fcgid\</tt\>
+### Set up with mod\_fcgid
 
-Configure \<tt\>ScriptAlias\</tt\> (see [TracCgi](TracCgi) for details),
-but call \<tt\>trac.fcgi\</tt\> instead of \<tt\>trac.cgi\</tt\>. Note
-that slash at the end - it is important.
+Configure ScriptAlias (see [TracCgi](TracCgi) for details), but call
+trac.fcgi instead of trac.cgi. Note that slash at the end - it is
+important.
 
     ScriptAlias /trac /path/to/www/trac/cgi-bin/trac.fcgi/
 
-To set up Trac environment for \<tt\>mod\_fcgid\</tt\> it is necessary
-to use \<tt\>DefaultInitEnv\</tt\> directive. It cannot be used in
-\<tt\>Directory\</tt\> or \<tt\>Location\</tt\> context, so if you need
-to support multiple projects, try alternative environment setup below.
+To set up Trac environment for mod\_fcgid it is necessary to use
+DefaultInitEnv directive. It cannot be used in Directory or Location
+context, so if you need to support multiple projects, try alternative
+environment setup below.
 
     DefaultInitEnv TRAC_ENV /path/to/env/trac/
 
 ### alternative environment setup
 
 A better method to specify path to Trac environment is to embed the path
-into \<tt\>trac.fcgi\</tt\> script itself. That doesn\'t require
-configuration of server environment variables, works for both
-[FastCgi?](FastCgi) modules (and for [\<span
-class=\"icon\"\>​\</span\>lighttpd](http://www.lighttpd.net/) and CGI as
-well):
+into trac.fcgi script itself. That doesn\'t require configuration of
+server environment variables, works for both [FastCgi?](FastCgi) modules
+(and for [​lighttpd](http://www.lighttpd.net/) and CGI as well):
 
     import os
     os.environ['TRAC_ENV'] = "/path/to/projectenv"
@@ -137,9 +121,9 @@ or
     os.environ['TRAC_ENV_PARENT_DIR'] = "/path/to/project/parent/dir"
 
 With this method different projects can be supported by using different
-\<tt\>.fcgi\</tt\> scripts with different \<tt\>ScriptAliases\</tt\>.
+.fcgi scripts with different ScriptAliases.
 
-See [\<span class=\"icon\"\>​\</span\>this fcgid example
+See [​this fcgid example
 config](https://coderanger.net/~coderanger/httpd/fcgi_example.conf)
 which uses a ScriptAlias directive with trac.fcgi with a trailing / like
 this:
@@ -180,9 +164,8 @@ resources).
 
 Note:\
 If the tracd process fails to start up, and cherokee displays a 503
-error page, you might be missing the [\<span
-class=\"icon\"\>​\</span\>python-flup](http://trac.saddi.com/flup)
-package.\
+error page, you might be missing the
+[​python-flup](http://trac.saddi.com/flup) package.\
 Python-flup is a dependency which provides trac with SCGI capability.
 You can install it on debian based systems with:
 
@@ -192,16 +175,15 @@ Simple Lighttpd Configuration
 -----------------------------
 
 The FastCGI front-end was developed primarily for use with alternative
-webservers, such as [\<span
-class=\"icon\"\>​\</span\>lighttpd](http://www.lighttpd.net/) .
+webservers, such as [​lighttpd](http://www.lighttpd.net/) .
 
 lighttpd is a secure, fast, compliant and very flexible web-server that
 has been optimized for high-performance environments. It has a very low
 memory footprint compared to other web servers and takes care of CPU
 load.
 
-For using \<tt\>trac.fcgi\</tt\>(prior to 0.11) / fcgi\_frontend.py
-(0.11) with lighttpd add the following to your lighttpd.conf:
+For using trac.fcgi(prior to 0.11) / fcgi\_frontend.py (0.11) with
+lighttpd add the following to your lighttpd.conf:
 
     #var.fcgi_binary="/usr/bin/python /path/to/fcgi_frontend.py" # 0.11 if installed with easy_setup, it is inside the egg directory
     var.fcgi_binary="/path/to/cgi-bin/trac.fcgi" # 0.10 name of prior fcgi executable
@@ -217,25 +199,23 @@ For using \<tt\>trac.fcgi\</tt\>(prior to 0.11) / fcgi\_frontend.py
                        )
                      )
 
-Note that you will need to add a new entry to
-\<tt\>fastcgi.server\</tt\> for each separate Trac instance that you
-wish to run. Alternatively, you may use the
-\<tt\>TRAC\_ENV\_PARENT\_DIR\</tt\> variable instead of
-\<tt\>TRAC\_ENV\</tt\> as described above, and you may set one of the
-two in \<tt\>trac.fcgi\</tt\> instead of in \<tt\>lighttpd.conf\</tt\>
-using \<tt\>bin-environment\</tt\> (as in the section above on Apache
+Note that you will need to add a new entry to fastcgi.server for each
+separate Trac instance that you wish to run. Alternatively, you may use
+the TRAC\_ENV\_PARENT\_DIR variable instead of TRAC\_ENV as described
+above, and you may set one of the two in trac.fcgi instead of in
+lighttpd.conf using bin-environment (as in the section above on Apache
 configuration).
 
 Note that lighttpd has a bug related to \'SCRIPT\_NAME\' and
 \'PATH\_INFO\' when the uri of fastcgi.server is \'/\' instead of
-\'/trac\' in this example (see [\<span
-class=\"icon\"\>​\</span\>\#2418](http://trac.edgewall.org/intertrac/%232418 "#2418 in Trac project trac")
+\'/trac\' in this example (see
+[​\#2418](http://trac.edgewall.org/intertrac/%232418 "#2418 in Trac project trac")
 ). This is fixed in lighttpd 1.5, and under lighttpd 1.4.23 or later the
-workaround is to add \<tt\>\"fix-root-scriptname\" =\> \"enable\"\</tt\>
-as a parameter of fastcgi.server.
+workaround is to add \"fix-root-scriptname\" =\> \"enable\" as a
+parameter of fastcgi.server.
 
 For using two projects with lighttpd add the following to your
-\<tt\>lighttpd.conf\</tt\>:
+lighttpd.conf:
 
     fastcgi.server = ("/first" =>
                        ("first" =>
@@ -258,19 +238,14 @@ For using two projects with lighttpd add the following to your
                     )
 
 Note that field values are different. If you prefer setting the
-environment variables in the \<tt\>.fcgi\</tt\> scripts, then
-copy/rename \<tt\>trac.fcgi\</tt\>, e.g., to \<tt\>first.fcgi\</tt\> and
-\<tt\>second.fcgi\</tt\>, and reference them in the above settings. Note
-that the above will result in different processes in any event, even if
-both are running from the same \<tt\>trac.fcgi\</tt\> script.
-
-\<div class=\"important\"\>
+environment variables in the .fcgi scripts, then copy/rename trac.fcgi,
+e.g., to first.fcgi and second.fcgi, and reference them in the above
+settings. Note that the above will result in different processes in any
+event, even if both are running from the same trac.fcgi script.
 
 **Note** It\'s very important the order on which server.modules are
 loaded, if mod\_auth is not loaded **BEFORE** mod\_fastcgi, then the
 server will fail to authenticate the user.
-
-\</div\>
 
 For authentication you should enable mod\_auth in lighttpd.conf
 \'server.modules\', select auth.backend and auth rules:
@@ -389,32 +364,30 @@ variable LC\_TIME
                        )
                      )
 
-For details about languages specification see [\<span
-class=\"icon\"\>​\</span\>TracFaq](http://trac.edgewall.org/intertrac/TracFaq "TracFaq in Trac project trac")
+For details about languages specification see
+[​TracFaq](http://trac.edgewall.org/intertrac/TracFaq "TracFaq in Trac project trac")
 question 2.13.
 
 Other important information like the [mapping static resources
 advices](TracInstall#MappingStaticResources) are useful for non-fastcgi
 specific installation aspects. \]
 
-Relaunch lighttpd, and browse to
-\<tt\>http://yourhost.example.org/trac\</tt\> to access Trac.
+Relaunch lighttpd, and browse to http://yourhost.example.org/trac to
+access Trac.
 
 Note about running lighttpd with reduced permissions:
 
 If nothing else helps and trac.fcgi doesn\'t start with lighttpd
-settings \<tt\>server.username = \"www-data\"\</tt\>,
-\<tt\>server.groupname = \"www-data\"\</tt\>, then in the
-\<tt\>bin-environment\</tt\> section set \<tt\>PYTHON\_EGG\_CACHE\</tt\>
-to the home directory of \<tt\>www-data\</tt\> or some other directory
-accessible to this account for writing.
+settings server.username = \"www-data\", server.groupname =
+\"www-data\", then in the bin-environment section set PYTHON\_EGG\_CACHE
+to the home directory of www-data or some other directory accessible to
+this account for writing.
 
 Simple LiteSpeed Configuration
 ------------------------------
 
 The FastCGI front-end was developed primarily for use with alternative
-webservers, such as [\<span
-class=\"icon\"\>​\</span\>LiteSpeed](http://www.litespeedtech.com/) .
+webservers, such as [​LiteSpeed](http://www.litespeedtech.com/) .
 
 LiteSpeed web server is an event-driven asynchronous Apache replacement
 designed from the ground-up to be secure, scalable, and operate with
@@ -463,8 +436,8 @@ file and is targeted for business-critical environments.
     User DB Location: /fullpathto/htpasswd <--- path to your htpasswd file
 
 If you don't have a htpasswd file or don't know how to create the
-entries within one, go to [\<span
-class=\"icon\"\>​\</span\>http://sherylcanter.com/encrypt.php](http://sherylcanter.com/encrypt.php)
+entries within one, go to
+[​http://sherylcanter.com/encrypt.php](http://sherylcanter.com/encrypt.php)
 , to generate the user:password combos.
 
 1.  Go to "PythonVhost → Contexts" and create a new "FCGI Context".
@@ -475,7 +448,7 @@ class=\"icon\"\>​\</span\>http://sherylcanter.com/encrypt.php](http://sherylca
     Fast CGI App: [VHost Level] MyTractFCGI  <--- select the trac fcgi extapp we just created
     Realm: TracUserDB                        <--- only if (4) is set. select realm created in (4)
 
-1.  Modify \<tt\>/fullpathto/mytracproject/conf/trac.ini\</tt\>
+1.  Modify /fullpathto/mytracproject/conf/trac.ini
 
 <!-- -->
 
@@ -611,12 +584,11 @@ The above assumes that:
 
 -   There is a user named \'trac\' for running trac instances and
     keeping trac environments in its home directory.
--   \<tt\>/home/trac/instance\</tt\> contains a trac environment
--   \<tt\>/home/trac/htpasswd\</tt\> contains authentication information
--   \<tt\>/home/trac/run\</tt\> is owned by the same group the nginx
-    runs under
-    -   and if your system is Linux the \<tt\>/home/trac/run\</tt\> has
-        setgid bit set (\<tt\>chmod g+s run\</tt\>)
+-   /home/trac/instance contains a trac environment
+-   /home/trac/htpasswd contains authentication information
+-   /home/trac/run is owned by the same group the nginx runs under
+    -   and if your system is Linux the /home/trac/run has setgid bit
+        set (chmod g+s run)
     -   and patch from ticket \#T7239 is applied, or you\'ll have to fix
         the socket file permissions every time
 
@@ -634,7 +606,4 @@ ticket \#T6224
 
 See also: [TracGuide](TracGuide) , [TracInstall](TracInstall) ,
 [ModWSGI](TracModWSGI) , [CGI](TracCgi) , [ModPython](TracModPython) ,
-[\<span
-class=\"icon\"\>​\</span\>TracNginxRecipe](http://trac.edgewall.org/intertrac/TracNginxRecipe "TracNginxRecipe in Trac project trac")
-
-\</body\>\</html\>
+[​TracNginxRecipe](http://trac.edgewall.org/intertrac/TracNginxRecipe "TracNginxRecipe in Trac project trac")

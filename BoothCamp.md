@@ -1,5 +1,3 @@
-\<html\>\<body\>
-
 ### GOAL
 
 Lower entry barrier for new developers. Teach python basics, introduce
@@ -33,5 +31,3 @@ programmers will skip Day 1.
     -   Plugin model editor 30min
     -   Lunch
     -   Write your own model 4h
-
-\</body\>\</html\>

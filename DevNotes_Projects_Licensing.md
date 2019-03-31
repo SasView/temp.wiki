@@ -1,31 +1,26 @@
-\<html\>\<body\>
-
 License Compliance Project
 ==========================
 
 Package Licenses
 ----------------
 
--   Python - PSF [\<span
-    class=\"icon\"\>​\</span\>https://docs.python.org/2/license.html](https://docs.python.org/2/license.html)
+-   Python - PSF
+    [​https://docs.python.org/2/license.html](https://docs.python.org/2/license.html)
 -   wxPython (wxWidgets, wxWindows) - L-GPL with exception that user can
-    do whatever on redistribute [\<span
-    class=\"icon\"\>​\</span\>http://www.wxwidgets.org/about/licence/](http://www.wxwidgets.org/about/licence/)
+    do whatever on redistribute
+    [​http://www.wxwidgets.org/about/licence/](http://www.wxwidgets.org/about/licence/)
 -   matplot lib "uses BSD compatible code, and its license is based on
     the PSF license"
 -   SciPy - Free to do as we like as long as copyright is included
-    [\<span
-    class=\"icon\"\>​\</span\>http://www.scipy.org/scipylib/license.html](http://www.scipy.org/scipylib/license.html)
+    [​http://www.scipy.org/scipylib/license.html](http://www.scipy.org/scipylib/license.html)
 -   lxml - BSD
 -   NumPy - Free to do as we like as long as copyright is included
-    [\<span
-    class=\"icon\"\>​\</span\>http://docs.scipy.org/doc/numpy/license.html](http://docs.scipy.org/doc/numpy/license.html)
+    [​http://docs.scipy.org/doc/numpy/license.html](http://docs.scipy.org/doc/numpy/license.html)
 -   PyParsing - MIT license
--   Pisa - Apache License 2.0 see [\<span
-    class=\"icon\"\>​\</span\>http://www.apache.org/licenses/LICENSE-2.0.html](http://www.apache.org/licenses/LICENSE-2.0.html)
+-   Pisa - Apache License 2.0 see
+    [​http://www.apache.org/licenses/LICENSE-2.0.html](http://www.apache.org/licenses/LICENSE-2.0.html)
 -   html5lib - Free to do as we like as long as copyright is included
-    [\<span
-    class=\"icon\"\>​\</span\>https://github.com/html5lib/html5lib-python/blob/master/LICENSE](https://github.com/html5lib/html5lib-python/blob/master/LICENSE)
+    [​https://github.com/html5lib/html5lib-python/blob/master/LICENSE](https://github.com/html5lib/html5lib-python/blob/master/LICENSE)
 -   reportlab - BSD
 -   PIL - Python (MIT style)
 -   setuptools - PSF or ZPL (Zope PL)
@@ -53,12 +48,11 @@ Package Licenses
     -   pyopencl - MIT, BSD and Apache
     -   tinycc - LGPL
     -   xmlrunner - BSD
-    -   cephes - BSD, depending on where we get it [\<span
-        class=\"icon\"\>​\</span\>https://lists.debian.org/debian-legal/2004/12/msg00295.html](https://lists.debian.org/debian-legal/2004/12/msg00295.html)
-    -   numerical ... - Henrik Vestermark License [\<span
-        class=\"icon\"\>​\</span\>http://hvks.com](http://hvks.com) -
-        free for non-commercial use (used in
-        models/c\_extension/libigor/2Y\_cpoly.cpp)
+    -   cephes - BSD, depending on where we get it
+        [​https://lists.debian.org/debian-legal/2004/12/msg00295.html](https://lists.debian.org/debian-legal/2004/12/msg00295.html)
+    -   numerical ... - Henrik Vestermark License
+        [​http://hvks.com](http://hvks.com) - free for non-commercial
+        use (used in models/c\_extension/libigor/2Y\_cpoly.cpp)
 -   bumps - Public Domain
     -   numpy, scipy, matplotlib, six
     -   mpi4py - two clause BSD
@@ -79,8 +73,8 @@ Licenses in sasview code
 -   setup.py = PSF (Python Softwre Foundation)
 -   data\_utils/odict.py = BSD
 -   DANSE stuff
-    -   Check on Caltech vs UTK license [\<span
-        class=\"icon\"\>​\</span\>http://danse.us/trac/all/wiki/license](http://danse.us/trac/all/wiki/license)
+    -   Check on Caltech vs UTK license
+        [​http://danse.us/trac/all/wiki/license](http://danse.us/trac/all/wiki/license)
     -   is there a UTK License?
     -   Add at beginning the DMR and use of danse code (see danse
         license above)
@@ -101,5 +95,3 @@ by Ctrl-V+Ctrl-M. With gnu sed, \\r might work. Or maybe \\\\r.
 Sasview uses lots of implicit relative imports, so the results are
 noisy. These should be changed to relative imports because they are
 safer.
-
-\</body\>\</html\>
