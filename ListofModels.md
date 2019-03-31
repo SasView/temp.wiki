@@ -5,9 +5,7 @@ The err columns are the result of running multi\_compare.sh, which
 generates random parameters for comparison against sasview. double
 should be at most 5e-14 relative error, single should be 5e-5.
 
-./multi\_compare.sh MODEL 200 1d200 mono double ./multi\_compare.sh
-MODEL 200 1d200 mono single ./multi\_compare.sh MODEL 200 2d32 mono
-double ./multi\_compare.sh MODEL 200 2d32 mono single
+    ./multi_compare.sh MODEL 200 1d200 mono double ./multi_compare.sh MODEL 200 1d200 mono single ./multi_compare.sh MODEL 200 2d32 mono double ./multi_compare.sh MODEL 200 2d32 mono single 
 
 Some models still have issues when run using single precision
 (lamellarPC for example).
