@@ -23,26 +23,26 @@ Below, follows a collection of some of those.
 TicketImportPlugin
 ------------------
 
-[​TicketImportPlugin](http://trac-hacks.org/wiki/TicketImportPlugin)mainly,
-but not only, this plug-in lets you import or up-date into Trac a series
-of tickets from a **CSV file** or (if the [​xlrd
+[​TicketImportPlugin](http://trac-hacks.org/wiki/TicketImportPlugin)
+mainly, but not only, this plug-in lets you import or up-date into Trac
+a series of tickets from a **CSV file** or (if the [​xlrd
 library](http://pypi.python.org/pypi/xlrd) is installed) from an **Excel
-file**.
+file** .
 
 ExportImportXlsPlugin
 ---------------------
 
-[​ExportImportXlsPlugin](http://trac-hacks.org/wiki/ExportImportXlsPlugin)this
-plug-in add an admin panel for export and import tickets via **XLS
-file**.
+[​ExportImportXlsPlugin](http://trac-hacks.org/wiki/ExportImportXlsPlugin)
+this plug-in add an admin panel for export and import tickets via **XLS
+file** .
 
 -   It depends on the python packages xlwt/rxld.
 
 Bugzilla
 --------
 
-[​BugzillaIssueTrackingPlugin](http://trac-hacks.org/wiki/BugzillaIssueTrackingPlugin)integrates
-Bugzilla into Trac keeping [TracLinks](#)
+[​BugzillaIssueTrackingPlugin](http://trac-hacks.org/wiki/BugzillaIssueTrackingPlugin)
+integrates Bugzilla into Trac keeping [TracLinks](TracLinks.html)
 
 Ticket data can be imported from Bugzilla using the
 [​bugzilla2trac.py](http://trac.edgewall.org/browser/trunk/contrib/bugzilla2trac.py)
@@ -82,9 +82,9 @@ at the top of the script.
 Jira
 ----
 
-[​JiraToTracIntegration](http://trac-hacks.org/wiki/JiraToTracIntegration)provides
-tools to import Atlassian Jira backup files into Trac. The plug-in
-consists of a Python 3.1 commandline tool that:
+[​JiraToTracIntegration](http://trac-hacks.org/wiki/JiraToTracIntegration)
+provides tools to import Atlassian Jira backup files into Trac. The
+plug-in consists of a Python 3.1 commandline tool that:
 
 -   Parses the Jira backup XML file
 -   Sends the imported Jira data and attachments to Trac using the
@@ -95,8 +95,8 @@ consists of a Python 3.1 commandline tool that:
 Mantis
 ------
 
-[​MantisImportScript](http://trac-hacks.org/wiki/MantisImportScript)script
-to import from Mantis into Trac the following data:
+[​MantisImportScript](http://trac-hacks.org/wiki/MantisImportScript)
+script to import from Mantis into Trac the following data:
 
 -   bugs
 -   bug comments
@@ -107,8 +107,8 @@ to import from Mantis into Trac the following data:
 PlanetForge
 -----------
 
-[​PlanetForgeImportExportPlugin](http://trac-hacks.org/wiki/PlanetForgeImportExportPlugin)this
-plugin exports Trac data (wiki, tickets, compoments, permissions,
+[​PlanetForgeImportExportPlugin](http://trac-hacks.org/wiki/PlanetForgeImportExportPlugin)
+this plugin exports Trac data (wiki, tickets, compoments, permissions,
 repositories, etc.) using the open format designed by the COCLICO
 project. It extends the webadmin panel and the \'trac admin \...\'
 command. Still has no \'import\' feature.
@@ -116,15 +116,15 @@ command. Still has no \'import\' feature.
 Scarab
 ------
 
-[​ScarabToTracScript](http://trac-hacks.org/wiki/ScarabToTracScript)script
-that migrates Scarab issues to Trac tickets
+[​ScarabToTracScript](http://trac-hacks.org/wiki/ScarabToTracScript)
+script that migrates Scarab issues to Trac tickets
 
 -   Requires [​XmlRpcPlugin](http://trac-hacks.org/wiki/XmlRpcPlugin)
 
 Sourceforge
 -----------
 
-[​SfnToTracScript](http://trac-hacks.org/wiki/SfnToTracScript)importer
+[​SfnToTracScript](http://trac-hacks.org/wiki/SfnToTracScript) importer
 of SourceForge\'s new backup file (originated from \#Trac3521)
 
 Also, ticket data can be imported from Sourceforge using the
@@ -154,5 +154,6 @@ for severity and priority are swapped.
 
 See also:
 
--   to import/export wiki pages: [TracAdmin](#),
--   to export tickets: [TracTickets](#), [TracQuery](#)
+-   to import/export wiki pages: [TracAdmin](TracAdmin.html) ,
+-   to export tickets: [TracTickets](TracTickets.html) ,
+    [TracQuery](TracQuery.html)

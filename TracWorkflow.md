@@ -3,30 +3,30 @@ The Trac Ticket Workflow System
 
 Table of Contents
 
--   [Index](#)
--   [Installation](#)
--   [Customization](#)
--   [Plugins](#)
--   [Upgrading](#)
--   [Configuration](#)
--   [Administration](#)
--   [Backup](#)
--   [Logging](#)
--   [Permissions](#)
--   [The Wiki](#)
--   [Wiki Formatting](#)
--   [Timeline](#)
--   [Repository Browser](#)
--   [Revision Log](#)
--   [Changesets](#)
--   [Tickets](#)
--   [Workflow](#)
--   [Roadmap](#)
--   [Ticket Queries](#)
--   [Batch Modify](#)
--   [Reports](#)
--   [RSS Support](#)
--   [Notification](#)
+-   [Index](TracGuide.html)
+-   [Installation](TracInstall.html)
+-   [Customization](TracInterfaceCustomization.html)
+-   [Plugins](TracPlugins.html)
+-   [Upgrading](TracUpgrade.html)
+-   [Configuration](TracIni.html)
+-   [Administration](TracAdmin.html)
+-   [Backup](TracBackup.html)
+-   [Logging](TracLogging.html)
+-   [Permissions](TracPermissions.html)
+-   [The Wiki](TracWiki.html)
+-   [Wiki Formatting](WikiFormatting.html)
+-   [Timeline](TracTimeline.html)
+-   [Repository Browser](TracBrowser.html)
+-   [Revision Log](TracRevisionLog.html)
+-   [Changesets](TracChangeset.html)
+-   [Tickets](TracTickets.html)
+-   [Workflow](TracWorkflow.html)
+-   [Roadmap](TracRoadmap.html)
+-   [Ticket Queries](TracQuery.html)
+-   [Batch Modify](TracBatchModify.html)
+-   [Reports](TracReports.html)
+-   [RSS Support](TracRss.html)
+-   [Notification](TracNotification.html)
 
 The Trac issue database provides a configurable workflow.
 
@@ -107,12 +107,12 @@ The available operations are:
 
 -   del\_owner --- Clear the owner field.
 -   set\_owner --- Sets the owner to the selected or entered owner.
-    -   *actionname*.set\_owner may optionally be set to a comma
+    -   *actionname* .set\_owner may optionally be set to a comma
         delimited list or a single value.
 -   set\_owner\_to\_self --- Sets the owner to the logged in user.
 -   del\_resolution --- Clears the resolution field
 -   set\_resolution --- Sets the resolution to the selected value.
-    -   *actionname*.set\_resolution may optionally be set to a comma
+    -   *actionname* .set\_resolution may optionally be set to a comma
         delimited list or a single value. Example: resolve\_new = new
         -\> closed resolve\_new.name = resolve resolve\_new.operations =
         set\_resolution resolve\_new.permissions = TICKET\_MODIFY
@@ -192,11 +192,12 @@ fixed
 The
 [​tracopt.ticket.commit\_updater](http://trac.edgewall.org/intertrac/source%3Atrunk/tracopt/ticket/commit_updater.py "source:trunk/tracopt/ticket/commit_updater.py in Trac project trac")
 is the optional component that [replaces the old
-trac-post-commit-hook](http://trac.sasview.org/wiki/TracRepositoryAdmin#trac-post-commit-hook),
-in Trac 0.12.
+trac-post-commit-hook](http://trac.sasview.org/wiki/TracRepositoryAdmin#trac-post-commit-hook)
+, in Trac 0.12.
 
 By default it reacts on some keywords found in changeset message logs
-like *close*, *fix* etc. and performs the corresponding workflow action.
+like *close* , *fix* etc. and performs the corresponding workflow
+action.
 
 If you have a more complex workflow, like the testing stage described
 above and you want the *closes* keyword to move the ticket to the
@@ -294,7 +295,8 @@ Adding Workflow States to Milestone Progress Bars
 
 If you add additional states to your workflow, you may want to customize
 your milestone progress bars as well. See
-[TracIni](http://trac.sasview.org/wiki/TracIni#milestone-groups-section).
+[TracIni](http://trac.sasview.org/wiki/TracIni#milestone-groups-section)
+.
 
 some ideas for next steps
 -------------------------
@@ -309,9 +311,9 @@ If you have a response to the comments below, create an enhancement
 ticket, and replace the description below with a link to the ticket.
 
 -   the \"operation\" could be on the nodes, possible operations are:
-    -   **preops**: automatic, before entering the state/activity
-    -   **postops**: automatic, when leaving the state/activity
-    -   **actions**: can be chosen by the owner in the list at the
+    -   **preops** : automatic, before entering the state/activity
+    -   **postops** : automatic, when leaving the state/activity
+    -   **actions** : can be chosen by the owner in the list at the
         bottom, and/or drop-down/pop-up together with the default
         actions of leaving the node on one of the arrows.
 
@@ -338,8 +340,8 @@ to be clarified.*
     Workflows for different tickets)
 
 *Look into the
-[​AdvancedTicketWorkflowPlugin](http://trac-hacks.org/wiki/AdvancedTicketWorkflowPlugin)\'s
-triage operation.*
+[​AdvancedTicketWorkflowPlugin](http://trac-hacks.org/wiki/AdvancedTicketWorkflowPlugin)
+\'s triage operation.*
 
 -   I\'d wish to have an option to perform automatic status changes. In
     my case, I do not want to start with \"new\", but with \"assigned\".

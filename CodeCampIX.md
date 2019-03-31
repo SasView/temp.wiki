@@ -4,7 +4,7 @@ Code Camp IX
 The ninth SasView Code Camp was be held in Grenoble, France starting
 March 25th 2019.
 
-Planning details are on the [Planning Page](#)
+Planning details are on the [Planning Page](CodeCampIX_Planning.html)
 
 Photos
 ------
@@ -43,9 +43,10 @@ tickets](http://trac.sasview.org/query?status=accepted&status=assigned&status=ne
 SasView Publication Database Package Jeff Krzywon Krzywon(remotely)
 [\#483](http://trac.sasview.org/ticket/483 "task: Create web page / section with list of publications using SasView. (assigned)")
 Magnetic Scattering/pol beam Package Honecker, Dresen, (Maranville)
-[Magnetic SANS](#) SysAdmin Package (FIX mail archive, move to new DANSE
-machine, fix twitter and slack feeds, Trac→GitHub migration, etc) Andrew
-Jackson Jackson, Wojciech, Snow [Support Infrastructure
+[Magnetic SANS](CodeCampIX_MagenticSANS.html) SysAdmin Package (FIX mail
+archive, move to new DANSE machine, fix twitter and slack feeds,
+Trac→GitHub migration, etc) Andrew Jackson Jackson, Wojciech, Snow
+[Support Infrastructure
 Tickets](http://trac.sasview.org/query?status=accepted&status=assigned&status=new&status=reopened&workpackage=Support+Infrastructure&group=workpackage&col=id&col=summary&col=status&col=type&col=priority&col=milestone&col=owner&report=12&order=priority)
 Bug Fixing SPRINT? EVERYONE? [Bug
 Tickets](http://trac.sasview.org/query?status=accepted&status=assigned&status=new&status=reopened&workpackage=SasView+Bug+Fixing&group=workpackage&col=id&col=summary&col=status&col=type&col=priority&col=milestone&col=owner&report=12&order=priority)
@@ -242,7 +243,7 @@ FOR 5.0 GUI work ONLY:
 -   JIRA :
     [​https://jira.esss.lu.se/secure/RapidBoard.jspa?rapidView=692&quickFilter=2252](https://jira.esss.lu.se/secure/RapidBoard.jspa?rapidView=692&quickFilter=2252)
 -   Conda setup for 5.0:
-    <http://trac.sasview.org/wiki/DevNotes/DevGuide/CondaDevSetup5.0>\]
+    <http://trac.sasview.org/wiki/DevNotes/DevGuide/CondaDevSetup5.0> \]
 
 OTHERWISE:
 
@@ -295,11 +296,11 @@ Agenda (tentative)
 -   13:00 Work
 -   15:00 Split
     -   Work
-    -   [Discussion I:](#) From Roadmap - Next sasmodels enhancements
-        discussion (reparametrize models, other structure factors,
-        scatter 2D modeling, 1D oriented data, etc); New item -
-        computational speeds - benchmarking, exploring integration
-        options, etc
+    -   [Discussion I:](CodeCampIX_BreakOut1.html) From Roadmap - Next
+        sasmodels enhancements discussion (reparametrize models, other
+        structure factors, scatter 2D modeling, 1D oriented data, etc);
+        New item - computational speeds - benchmarking, exploring
+        integration options, etc
 -   17:30 Work
 -   20:00 Dinner
 
@@ -326,7 +327,8 @@ Agenda (tentative)
 -   13:30 Split
     -   New developer orientation
     -   Work
-    -   [TOF resolution](#) : How to calculate/represent TOF resolution
+    -   [TOF resolution](CodeCampIX_TOFResolutionBreakout.html) : How to
+        calculate/represent TOF resolution
 -   15:30 Work
 -   20:00 Dinner
 
@@ -366,7 +368,7 @@ Agenda (tentative)
 -   9:00 Arrival at ESRF/ILL site - start Work
 -   9:15 start work
 -   12:15 Lunch
--   13:30 [\*\*General Discussion\*\*](#)
+-   13:30 [\*\*General Discussion\*\*](CodeCampIX_RoadmapDiscuss.html)
     -   From Roadmap: expanding and engaging a broader community
     -   Roadmap assessment and updates
 -   15:30 work

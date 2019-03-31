@@ -12,14 +12,14 @@ Delft](http://www.tnw.tudelft.nl/en/cooperation/facilities/reactor-instituut-del
 at [​TU Delft](http://tudelft.nl) in The Netherlands.
 
 Local arrangements were made by Wim Bouwman with details on the
-[planning page](#).
+[planning page](CodeCampIV_Planning.html) .
 
 Initial Goals
 -------------
 
 The primary goals of this code camp were those from the
-[​roadmap](https://github.com/SasView/documents/blob/master/SasView%20Roadmap.md),
-namely:
+[​roadmap](https://github.com/SasView/documents/blob/master/SasView%20Roadmap.md)
+, namely:
 
 -   Move models to new independent sasmodels package
 -   Review all model documentation for accuracy
@@ -100,7 +100,7 @@ code to a point where it is available for users of the instruments in
 Delft and ISIS was another key goal.
 
 To achieve this, the development team was broken into [working
-groups](#) focusing on:
+groups](CodeCampIV_Planning_WorkingGroups.html) focusing on:
 
 -   Implementation of SESANS fitting
 -   Development of the sasmodels package
@@ -134,14 +134,14 @@ Over the camp 30 tickets related to the release 4.0 milestone were
 closed.
 
 Over the period of the camp, nine developers contributed to the
-[​SasView code repository](http://github.com/sasview/sasview). There
+[​SasView code repository](http://github.com/sasview/sasview) . There
 were 141 commits to all branches and master had 2,364 files changed with
 13,351 additions and 201,308 deletions.
 
 There were contributions from 11 developers to the [​sasmodels code
-repository](http://github.com/sasview/sasmodels). There were 244 commits
-to all branches and master had 201 commits, with 301 files changed and
-11,538 additions and 7,489 deletions.
+repository](http://github.com/sasview/sasmodels) . There were 244
+commits to all branches and master had 201 commits, with 301 files
+changed and 11,538 additions and 7,489 deletions.
 
 Next Steps
 ----------

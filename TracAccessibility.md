@@ -22,12 +22,12 @@ Trac supports accessibility keys for the most common operations.
 Global Access Keys
 ------------------
 
--   1 - [WikiStart](#)
--   2 - [Timeline](#)
--   3 - [Roadmap](#)
--   4 - [Search](#)
--   6 - [Trac Guide / Documentation](#)
--   7 - [New Ticket](#)
+-   1 - [WikiStart](WikiStart.html)
+-   2 - [Timeline](TracTimeline.html)
+-   3 - [Roadmap](TracRoadmap.html)
+-   4 - [Search](TracSearch.html)
+-   6 - [Trac Guide / Documentation](TracGuide.html)
+-   7 - [New Ticket](TracTickets.html)
 -   9 - [About Trac](http://trac.sasview.org/about)
 -   0 - This page
 -   e - Edit this page
@@ -35,4 +35,4 @@ Global Access Keys
 
 ------------------------------------------------------------------------
 
-See also: [TracGuide](#)
+See also: [TracGuide](TracGuide.html)

@@ -3,30 +3,30 @@ Viewing Revision Logs
 
 Table of Contents
 
--   [Index](#)
--   [Installation](#)
--   [Customization](#)
--   [Plugins](#)
--   [Upgrading](#)
--   [Configuration](#)
--   [Administration](#)
--   [Backup](#)
--   [Logging](#)
--   [Permissions](#)
--   [The Wiki](#)
--   [Wiki Formatting](#)
--   [Timeline](#)
--   [Repository Browser](#)
--   [Revision Log](#)
--   [Changesets](#)
--   [Tickets](#)
--   [Workflow](#)
--   [Roadmap](#)
--   [Ticket Queries](#)
--   [Batch Modify](#)
--   [Reports](#)
--   [RSS Support](#)
--   [Notification](#)
+-   [Index](TracGuide.html)
+-   [Installation](TracInstall.html)
+-   [Customization](TracInterfaceCustomization.html)
+-   [Plugins](TracPlugins.html)
+-   [Upgrading](TracUpgrade.html)
+-   [Configuration](TracIni.html)
+-   [Administration](TracAdmin.html)
+-   [Backup](TracBackup.html)
+-   [Logging](TracLogging.html)
+-   [Permissions](TracPermissions.html)
+-   [The Wiki](TracWiki.html)
+-   [Wiki Formatting](WikiFormatting.html)
+-   [Timeline](TracTimeline.html)
+-   [Repository Browser](TracBrowser.html)
+-   [Revision Log](TracRevisionLog.html)
+-   [Changesets](TracChangeset.html)
+-   [Tickets](TracTickets.html)
+-   [Workflow](TracWorkflow.html)
+-   [Roadmap](TracRoadmap.html)
+-   [Ticket Queries](TracQuery.html)
+-   [Batch Modify](TracBatchModify.html)
+-   [Reports](TracReports.html)
+-   [RSS Support](TracRss.html)
+-   [Notification](TracNotification.html)
 
 When you browse the repository, it\'s always possible to query the
 *Revision Log* view corresponding to the path you\'re currently seeing.
@@ -47,8 +47,8 @@ listed.
 
 Also, there are three modes of operation of the revision log.
 
-By default, the revision log *stops on copy*, which means that whenever
-an *Add*, *Copy* or *Rename* operation is detected, no older revision
+By default, the revision log *stops on copy* , which means that whenever
+an *Add* , *Copy* or *Rename* operation is detected, no older revision
 will be shown. That\'s very convenient when working with branches, as
 one only sees the history corresponding to what has been done on the
 branch.
@@ -61,12 +61,12 @@ way, the changes on the different paths are easily grouped together
 visually.
 
 It\'s even possible to go past an *Add* change, in order to see if there
-has been a *Delete* change on that path, before that *Add*. This mode
-corresponds to the mode called *Show only adds, moves and deletes*.
+has been a *Delete* change on that path, before that *Add* . This mode
+corresponds to the mode called *Show only adds, moves and deletes* .
 While quite useful at times, be aware that this operation is quite
 resource intensive.
 
-Finally, there\'s also a checkbox *Show full log messages*, which
+Finally, there\'s also a checkbox *Show full log messages* , which
 controls whether the full content of the commit log message should be
 displayed for each change, or only a shortened version of it.
 
@@ -77,21 +77,22 @@ For each revision log entry, there are 7 columns:
 
 1.  The first column contains a pair of radio buttons and should be used
     for selecting the *old* and the *new* revisions that will be used
-    for [viewing the actual changes](#).
-2.  A color code (similar to the one used for the [changesets](#))
-    indicating kind of change. Clicking on this column refreshes the
-    revision log so that it restarts with this change.
+    for [viewing the actual changes](TracRevisionLog.html) .
+2.  A color code (similar to the one used for the
+    [changesets](TracChangeset.html) ) indicating kind of change.
+    Clicking on this column refreshes the revision log so that it
+    restarts with this change.
 3.  The **Revision** number, displayed as \@xyz. This is a link to the
-    [TracBrowser](#), using the displayed revision as the base line.
-    Next to it, you can see a little \"wheel\" icon
-    [](http://trac.sasview.org/chrome/site/../common/changeset.png),
-    which is clickable and leads to the [TracChangeset](#) view for that
-    revision.
+    [TracBrowser](TracBrowser.html) , using the displayed revision as
+    the base line. Next to it, you can see a little \"wheel\" icon
+    [](http://trac.sasview.org/chrome/site/../common/changeset.png) ,
+    which is clickable and leads to the
+    [TracChangeset](TracChangeset.html) view for that revision.
 4.  The **Date** at which the change was made. The date is displayed as
     the time elapsed from the date of the revision. The time elapsed is
     displayed as the number of hours, days, weeks, months, or years.
 5.  The **Author** of the change.
-6.  The **Log Message**, which contains either the truncated or full
+6.  The **Log Message** , which contains either the truncated or full
     commit log message, depending on the value of the *Show full log
     messages* checkbox in the form above.
 
@@ -102,11 +103,11 @@ The *View changes\...* buttons (placed above and below the list of
 changes, on the left side) will show the set of differences
 corresponding to the aggregated changes starting from the *old* revision
 (first radio-button) to the *new* revision (second radio-button), in the
-[TracChangeset](#) view.
+[TracChangeset](TracChangeset.html) view.
 
 Note that the *old* revision doesn\'t need to be actually *older* than
 the *new* revision: it simply gives a base for the diff. It\'s therefore
-entirely possible to easily generate a *reverse diff*, for reverting
+entirely possible to easily generate a *reverse diff* , for reverting
 what has been done in the given range of revisions.
 
 Finally, if the two revisions are identical, the corresponding changeset
@@ -126,8 +127,10 @@ matching the usual conventions for ChangeLog files.
 The revision log also provides a RSS feed to monitor the changes. To
 subscribe to a RSS feed for a file or directory, open its revision log
 in the browser and click the orange \'XML\' icon at the bottom of the
-page. For more information on RSS support in Trac, see [TracRss](#).
+page. For more information on RSS support in Trac, see
+[TracRss](TracRss.html) .
 
 ------------------------------------------------------------------------
 
-See also: [TracBrowser](#), [TracChangeset](#), [TracGuide](#)
+See also: [TracBrowser](TracBrowser.html) ,
+[TracChangeset](TracChangeset.html) , [TracGuide](TracGuide.html)

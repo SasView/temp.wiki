@@ -1,6 +1,6 @@
 There are several systems used by different parts of the development
 process. All of these are linked from the [​SasView
-homepage](http://www.sasview.org). The four main components are:
+homepage](http://www.sasview.org) . The four main components are:
 
 -   The SasView homepage at
     [​http://www.sasview.org](http://www.sasview.org) which is designed
@@ -15,7 +15,7 @@ homepage](http://www.sasview.org). The four main components are:
     authorized users can create tickets due to spam problems if it when
     it is open.
 -   The source code repository is hosted at GitHub
-    [​http://github.com/sasview](http://github.com/sasview). Note there
+    [​http://github.com/sasview](http://github.com/sasview) . Note there
     are actually 5 repos there. SasView is an organizational account
     with over 20 members. the sasmodels and sasview repos currently have
     a number of branches and are the two main active repos for

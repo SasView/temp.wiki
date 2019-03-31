@@ -53,7 +53,7 @@ conda update -n base -c defaults conda
 
 Otherwise, depending on the installed versions, the following error
 might interrupt the installation of the packages required for
-[SasView?](#):
+[SasView?](DevNotes_DevGuide_SasView.html) :
 
 ERROR conda.core.link:\_execute(507): An error occurred while installing
 package \'conda-forge::ipykernel-X.Y.Z-py36\_0\'. PermissionError(13,
@@ -65,9 +65,9 @@ In this case, update conda as shown above, delete the environment folder
 Step 2 - Download SasView and sasmodels from github
 ---------------------------------------------------
 
-If you don\'t have git installed, go to the GIT section below ([Step
-7](http://trac.sasview.org/wiki/DevNotes/DevGuide/CondaDevSetup5.0#anchor1))
-for instructions, otherwise simply run
+If you don\'t have git installed, go to the GIT section below ( [Step
+7](http://trac.sasview.org/wiki/DevNotes/DevGuide/CondaDevSetup5.0#anchor1)
+) for instructions, otherwise simply run
 
 git clone https://github.com/SasView/sasview.git sasview git clone
 https://github.com/SasView/sasmodels.git sasmodels

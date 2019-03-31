@@ -3,37 +3,37 @@ The Trac Repository Browser
 
 Table of Contents
 
--   [Index](#)
--   [Installation](#)
--   [Customization](#)
--   [Plugins](#)
--   [Upgrading](#)
--   [Configuration](#)
--   [Administration](#)
--   [Backup](#)
--   [Logging](#)
--   [Permissions](#)
--   [The Wiki](#)
--   [Wiki Formatting](#)
--   [Timeline](#)
--   [Repository Browser](#)
--   [Revision Log](#)
--   [Changesets](#)
--   [Tickets](#)
--   [Workflow](#)
--   [Roadmap](#)
--   [Ticket Queries](#)
--   [Batch Modify](#)
--   [Reports](#)
--   [RSS Support](#)
--   [Notification](#)
+-   [Index](TracGuide.html)
+-   [Installation](TracInstall.html)
+-   [Customization](TracInterfaceCustomization.html)
+-   [Plugins](TracPlugins.html)
+-   [Upgrading](TracUpgrade.html)
+-   [Configuration](TracIni.html)
+-   [Administration](TracAdmin.html)
+-   [Backup](TracBackup.html)
+-   [Logging](TracLogging.html)
+-   [Permissions](TracPermissions.html)
+-   [The Wiki](TracWiki.html)
+-   [Wiki Formatting](WikiFormatting.html)
+-   [Timeline](TracTimeline.html)
+-   [Repository Browser](TracBrowser.html)
+-   [Revision Log](TracRevisionLog.html)
+-   [Changesets](TracChangeset.html)
+-   [Tickets](TracTickets.html)
+-   [Workflow](TracWorkflow.html)
+-   [Roadmap](TracRoadmap.html)
+-   [Ticket Queries](TracQuery.html)
+-   [Batch Modify](TracBatchModify.html)
+-   [Reports](TracReports.html)
+-   [RSS Support](TracRss.html)
+-   [Notification](TracNotification.html)
 
 The Trac repository browser can be used to browse specific revisions of
 directories and files stored in the repositories associated with the
 Trac environment.
 
-*(since 0.12)*: At the top-level of the repository browser is the
-**Repository Index**, listing all the configured repositories. Each
+*(since 0.12)* : At the top-level of the repository browser is the
+**Repository Index** , listing all the configured repositories. Each
 repository has a name which is used as a path prefix in a \"virtual\"
 file hierarchy encompassing all the available repositories. One of the
 repositories can be configured with an empty name; this is the default
@@ -42,22 +42,22 @@ files and directories are also listed, in a **Default Repository**
 section placed before the repository index. If the default repository is
 the only repository associated with the Trac environment the
 **Repository Index** will be omitted
-^[(1)](http://trac.sasview.org/wiki/TracBrowser#note-multirepos)^.
+^[(1)](http://trac.sasview.org/wiki/TracBrowser#note-multirepos)^ .
 
 Directory entries are displayed in a list with sortable columns. The
-list entries can be sorted by *Name*, *Size*, *Age* or *Author* by
+list entries can be sorted by *Name* , *Size* , *Age* or *Author* by
 clicking on the column headers. The sort order can be reversed by
 clicking on a given column header again.
 
 The browser can be used to navigate through the directory structure by
 clicking on the directory names. Clicking on a file name will show the
 contents of the file. Clicking on the revision number of a file or
-directory will take you to the [TracRevisionLog](#) for that file. Note
-that there\'s also a *Revision Log* navigation link that will do the
-same for the path currently being examined. Clicking on the *diff* icon
-after revision number will display the changes made to the files
-modified in that revision. Clicking on the *Age* of the file - will take
-you to that changeset in the timeline.
+directory will take you to the [TracRevisionLog](TracRevisionLog.html)
+for that file. Note that there\'s also a *Revision Log* navigation link
+that will do the same for the path currently being examined. Clicking on
+the *diff* icon after revision number will display the changes made to
+the files modified in that revision. Clicking on the *Age* of the file -
+will take you to that changeset in the timeline.
 
 It\'s also possible to browse directories or files as they were in
 history, at any given repository revision. The default behavior is to
@@ -67,7 +67,7 @@ selected using the *View revision* input field at the top of the page.
 The color bar next to the *Age* column gives a visual indication of the
 age of the last change to a file or directory, following the convention
 that **blue** is oldest and **red** is newest, but this can be
-[configured](http://trac.sasview.org/wiki/TracIni#browser-section).
+[configured](http://trac.sasview.org/wiki/TracIni#browser-section) .
 
 At the top of the browser page, there\'s a *Visit* drop-down menu which
 you can use to select some interesting places in the repository, for
@@ -106,7 +106,8 @@ available:
 -   Support for the svn:mergeinfo property showing the merged and
     eligible information
 -   Support for browsing the svn:externals property (which can be
-    [configured](http://trac.sasview.org/wiki/TracIni#svn:externals-section))
+    [configured](http://trac.sasview.org/wiki/TracIni#svn:externals-section)
+    )
 -   The svn:mime-type property is used to select the syntax highlighter
     for rendering the file. For example, setting svn:mime-type to
     text/html will ensure the file is highlighted as HTML, regardless of
@@ -115,7 +116,7 @@ available:
     encoded in UTF-8, set svn:mime-type to text/html;charset=utf-8. The
     charset= specification overrides the default encoding defined in the
     default\_charset option of the \[trac\] section of
-    [trac.ini](http://trac.sasview.org/wiki/TracIni#trac-section).
+    [trac.ini](http://trac.sasview.org/wiki/TracIni#trac-section) .
 
 ------------------------------------------------------------------------
 
@@ -124,5 +125,6 @@ available:
 browser will look and feel the same, that single repository becoming
 automatically the \"default\" repository.
 
-See also: [TracGuide](#), [TracChangeset](#),
-[TracFineGrainedPermissions](#)
+See also: [TracGuide](TracGuide.html) ,
+[TracChangeset](TracChangeset.html) ,
+[TracFineGrainedPermissions](TracFineGrainedPermissions.html)

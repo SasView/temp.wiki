@@ -13,11 +13,11 @@ through the end of the day on October 11th.
 Schedule
 --------
 
-[Tickets to be addressed at code camp](#)
+[Tickets to be addressed at code camp](CodeCampV_Planning_Tickets.html)
 
-[Work done at the code camp](#)
+[Work done at the code camp](CodeCampV_Planning_WorkDone.html)
 
-[Code Camp Working Groups](#)
+[Code Camp Working Groups](CodeCampV_Planning_WorkingGroups.html)
 
 Tuesday 4
 
@@ -107,7 +107,7 @@ Travel and Accommodation
 
 -   The hotel is about 30 minutes aways from [​McGhee Tyson
     Airport](http://www.flyknoxville.com/) in Knoxville. See
-    [​directions](https://goo.gl/maps/CJiFZA8JJD72).
+    [​directions](https://goo.gl/maps/CJiFZA8JJD72) .
 -   SNS is a [​short drive](https://goo.gl/maps/zcEetJzYXwq) away from
     the hotel.
 

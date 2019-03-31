@@ -3,30 +3,30 @@ Email Notification of Ticket Changes
 
 Table of Contents
 
--   [Index](#)
--   [Installation](#)
--   [Customization](#)
--   [Plugins](#)
--   [Upgrading](#)
--   [Configuration](#)
--   [Administration](#)
--   [Backup](#)
--   [Logging](#)
--   [Permissions](#)
--   [The Wiki](#)
--   [Wiki Formatting](#)
--   [Timeline](#)
--   [Repository Browser](#)
--   [Revision Log](#)
--   [Changesets](#)
--   [Tickets](#)
--   [Workflow](#)
--   [Roadmap](#)
--   [Ticket Queries](#)
--   [Batch Modify](#)
--   [Reports](#)
--   [RSS Support](#)
--   [Notification](#)
+-   [Index](TracGuide.html)
+-   [Installation](TracInstall.html)
+-   [Customization](TracInterfaceCustomization.html)
+-   [Plugins](TracPlugins.html)
+-   [Upgrading](TracUpgrade.html)
+-   [Configuration](TracIni.html)
+-   [Administration](TracAdmin.html)
+-   [Backup](TracBackup.html)
+-   [Logging](TracLogging.html)
+-   [Permissions](TracPermissions.html)
+-   [The Wiki](TracWiki.html)
+-   [Wiki Formatting](WikiFormatting.html)
+-   [Timeline](TracTimeline.html)
+-   [Repository Browser](TracBrowser.html)
+-   [Revision Log](TracRevisionLog.html)
+-   [Changesets](TracChangeset.html)
+-   [Tickets](TracTickets.html)
+-   [Workflow](TracWorkflow.html)
+-   [Roadmap](TracRoadmap.html)
+-   [Ticket Queries](TracQuery.html)
+-   [Batch Modify](TracBatchModify.html)
+-   [Reports](TracReports.html)
+-   [RSS Support](TracRss.html)
+-   [Notification](TracNotification.html)
 
 Trac supports notification of ticket changes via email.
 
@@ -37,13 +37,13 @@ changes to a dedicated mailing list. For example, this is how the
 list is set up.
 
 Disabled by default, notification can be activated and configured in
-[trac.ini](#).
+[trac.ini](TracIni.html) .
 
 Receiving Notification Mails
 ----------------------------
 
 When reporting a new ticket or adding a comment, enter a valid email
-address or your username in the *reporter*, *assigned to/owner* or *cc*
+address or your username in the *reporter* , *assigned to/owner* or *cc*
 field. Trac will automatically send you an email when changes are made
 to the ticket (depending on how notification is configured).
 
@@ -56,85 +56,88 @@ To receive notification mails, you can either enter a full email address
 or your username. To get notified with a simple username or login, you
 need to specify a valid email address in the *Preferences* page.
 
-Alternatively, a default domain name (**smtp\_default\_domain**) can be
-set in the [TracIni](#) file (see [Configuration Options](#) below). In
-this case, the default domain will be appended to the username, which
-can be useful for an \"Intranet\" kind of installation.
+Alternatively, a default domain name ( **smtp\_default\_domain** ) can
+be set in the [TracIni](TracIni.html) file (see [Configuration
+Options](TracNotification.html) below). In this case, the default domain
+will be appended to the username, which can be useful for an
+\"Intranet\" kind of installation.
 
 When using apache and mod\_kerb for authentication against Kerberos /
-Active Directory, usernames take the form (**username\@EXAMPLE.LOCAL**).
-To avoid this being interpreted as an email address, add the Kerberos
-domain to (**ignore\_domains**).
+Active Directory, usernames take the form ( **username\@EXAMPLE.LOCAL**
+). To avoid this being interpreted as an email address, add the Kerberos
+domain to ( **ignore\_domains** ).
 
 Configuring SMTP Notification
 -----------------------------
 
-**Important:** For [TracNotification](#) to work correctly, the \[trac\]
-base\_url option must be set in [trac.ini](#).
+**Important:** For [TracNotification](TracNotification.html) to work
+correctly, the \[trac\] base\_url option must be set in
+[trac.ini](TracIni.html) .
 
 ### Configuration Options
 
 These are the available options for the \[notification\] section in
 trac.ini.
 
--   **smtp\_enabled**: Enable email notification.
--   **smtp\_from**: Email address to use for *Sender*-headers in
+-   **smtp\_enabled** : Enable email notification.
+-   **smtp\_from** : Email address to use for *Sender* -headers in
     notification emails.
--   **smtp\_from\_name**: Sender name to use for *Sender*-headers in
+-   **smtp\_from\_name** : Sender name to use for *Sender* -headers in
     notification emails.
--   **smtp\_from\_author**: (*since 1.0*) Use the author of a change
+-   **smtp\_from\_author** : ( *since 1.0* ) Use the author of a change
     (the reporter of a new ticket, or the author of a comment) as the
     From: header value in notification e-mails (default: false). If the
     author hasn\'t set an e-mail address, smtp\_from and
     smtp\_from\_name are used instead.
--   **smtp\_replyto**: Email address to use for *Reply-To*-headers in
+-   **smtp\_replyto** : Email address to use for *Reply-To* -headers in
     notification emails.
--   **smtp\_default\_domain**: (*since 0.10*) Append the specified
+-   **smtp\_default\_domain** : ( *since 0.10* ) Append the specified
     domain to addresses that do not contain one. Fully qualified
     addresses are not modified. The default domain is appended to all
     username/login for which an email address cannot be found from the
     user settings.
--   **smtp\_always\_cc**: List of email addresses to always send
+-   **smtp\_always\_cc** : List of email addresses to always send
     notifications to. *Typically used to post ticket changes to a
     dedicated mailing list.*
--   **smtp\_always\_bcc**: (*since 0.10*) List of email addresses to
+-   **smtp\_always\_bcc** : ( *since 0.10* ) List of email addresses to
     always send notifications to, but keeps addresses not visible from
     other recipients of the notification email
--   **smtp\_subject\_prefix**: (*since 0.10.1*) Text that is inserted
+-   **smtp\_subject\_prefix** : ( *since 0.10.1* ) Text that is inserted
     before the subject of the email. Set to \"\_\_default\_\_\" by
     default.
--   **always\_notify\_reporter**: Always send notifications to any
+-   **always\_notify\_reporter** : Always send notifications to any
     address in the reporter field (default: false).
--   **always\_notify\_owner**: (*since 0.9*) Always send notifications
-    to the address in the owner field (default: false).
--   **always\_notify\_updater**: (*since 0.10*) Always send a
+-   **always\_notify\_owner** : ( *since 0.9* ) Always send
+    notifications to the address in the owner field (default: false).
+-   **always\_notify\_updater** : ( *since 0.10* ) Always send a
     notification to the updater of a ticket (default: true).
--   **use\_public\_cc**: (*since 0.10*) Addresses in To: (owner,
+-   **use\_public\_cc** : ( *since 0.10* ) Addresses in To: (owner,
     reporter) and Cc: lists are visible by all recipients (default is
     *Bcc:* - hidden copy).
--   **use\_short\_addr**: (*since 0.10*) Enable delivery of
+-   **use\_short\_addr** : ( *since 0.10* ) Enable delivery of
     notifications to addresses that do not contain a domain (i.e. do not
-    end with *@\<domain.com\>*).This option is useful for intranets,
+    end with *@\<domain.com\>* ).This option is useful for intranets,
     where the SMTP server can handle local addresses and map the
     username/login to a local mailbox. See also smtp\_default\_domain.
     Do not use this option with a public SMTP server.
--   **ignore\_domains**: Comma-separated list of domains that should not
-    be considered part of email addresses (for usernames with Kerberos
-    domains).
--   **mime\_encoding**: (*since 0.10*) This option allows selecting the
-    MIME encoding scheme. Supported values:
+-   **ignore\_domains** : Comma-separated list of domains that should
+    not be considered part of email addresses (for usernames with
+    Kerberos domains).
+-   **mime\_encoding** : ( *since 0.10* ) This option allows selecting
+    the MIME encoding scheme. Supported values:
     -   none: default value, uses 7bit encoding if the text is plain
         ASCII, or 8bit otherwise.
     -   base64: works with any kind of content. May cause some issues
         with touchy anti-spam/anti-virus engines.
     -   qp or quoted-printable: best for european languages (more
         compact than base64) if 8bit encoding cannot be used.
--   **ticket\_subject\_template**: (*since 0.11*) A [​Genshi text
+-   **ticket\_subject\_template** : ( *since 0.11* ) A [​Genshi text
     template](http://genshi.edgewall.org/wiki/Documentation/text-templates.html)
     snippet used to get the notification subject.
--   **email\_sender**: (*since 0.12*) Name of the component implementing
-    IEmailSender. This component is used by the notification system to
-    send emails. Trac currently provides the following components:
+-   **email\_sender** : ( *since 0.12* ) Name of the component
+    implementing IEmailSender. This component is used by the
+    notification system to send emails. Trac currently provides the
+    following components:
     -   SmtpEmailSender: connects to an SMTP server (default).
     -   SendmailEmailSender: runs a sendmail-compatible executable.
 
@@ -143,22 +146,23 @@ otherwise Trac refuses to send notification mails.
 
 The following options are specific to email delivery through SMTP.
 
--   **smtp\_server**: SMTP server used for notification messages.
--   **smtp\_port**: (*since 0.9*) Port used to contact the SMTP server.
--   **smtp\_user**: (*since 0.9*) User name for authentication SMTP
+-   **smtp\_server** : SMTP server used for notification messages.
+-   **smtp\_port** : ( *since 0.9* ) Port used to contact the SMTP
+    server.
+-   **smtp\_user** : ( *since 0.9* ) User name for authentication SMTP
     account.
--   **smtp\_password**: (*since 0.9*) Password for authentication SMTP
-    account.
--   **use\_tls**: (*since 0.10*) Toggle to send notifications via a SMTP
-    server using
-    [​TLS](http://en.wikipedia.org/wiki/Transport_Layer_Security), such
+-   **smtp\_password** : ( *since 0.9* ) Password for authentication
+    SMTP account.
+-   **use\_tls** : ( *since 0.10* ) Toggle to send notifications via a
+    SMTP server using
+    [​TLS](http://en.wikipedia.org/wiki/Transport_Layer_Security) , such
     as GMail.
 
 The following option is specific to email delivery through a
 sendmail-compatible executable.
 
--   **sendmail\_path**: (*since 0.12*) Path to the sendmail executable.
-    The sendmail program must accept the -i and -f options.
+-   **sendmail\_path** : ( *since 0.12* ) Path to the sendmail
+    executable. The sendmail program must accept the -i and -f options.
 
 ### Example Configuration (SMTP)
 
@@ -187,13 +191,14 @@ snippet. The default value is:
 The following variables are available in the template:
 
 -   env: The project environment (see
-    [​env.py](http://trac.edgewall.org/intertrac/source%3A/trunk/trac/env.py "source:/trunk/trac/env.py in Trac project trac")).
+    [​env.py](http://trac.edgewall.org/intertrac/source%3A/trunk/trac/env.py "source:/trunk/trac/env.py in Trac project trac")
+    ).
 -   prefix: The prefix defined in smtp\_subject\_prefix.
 -   summary: The ticket summary, with the old value if the summary was
     edited.
 -   ticket: The ticket model object (see
-    [​model.py](http://trac.edgewall.org/intertrac/source%3A/trunk/trac/ticket/model.py "source:/trunk/trac/ticket/model.py in Trac project trac")).
-    Individual ticket fields can be addressed by appending the field
+    [​model.py](http://trac.edgewall.org/intertrac/source%3A/trunk/trac/ticket/model.py "source:/trunk/trac/ticket/model.py in Trac project trac")
+    ). Individual ticket fields can be addressed by appending the field
     name separated by a dot, e.g. \$ticket.milestone.
 
 ### Customizing the e-mail content
@@ -239,13 +244,14 @@ Out-of-the-box, MS Outlook normally presents plain text e-mails with a
 variable-width font; the ticket properties table will most certainly
 look like a mess in MS Outlook. This can be fixed with some
 customization of the [e-mail
-template](http://trac.sasview.org/wiki/TracNotification#Customizingthee-mailcontent).
+template](http://trac.sasview.org/wiki/TracNotification#Customizingthee-mailcontent)
+.
 
 Replace the following second row in the template:
 
 \$ticket\_props
 
-with this instead (*requires Python 2.6 or later*):
+with this instead ( *requires Python 2.6 or later* ):
 
 \-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\--
 {% with pv = \[(a\[0\].strip(), a\[1\].strip()) for a in
@@ -282,7 +288,7 @@ I\'m interested too!\
 Ticket URL: \<http://example.com/trac/ticket/42\>\
 My Project \<http://myproj.example.com/\>\
 
-**Important**: Only those ticket fields that are listed in sel are part
+**Important** : Only those ticket fields that are listed in sel are part
 of the HTML mail. If you have defined custom ticket fields which shall
 be part of the mail they have to be added to sel, example:
 
@@ -327,7 +333,8 @@ from:(\<smtp\_from\>) ((\"Reporter: \<username\>\" -Changes -Comment) OR
 to delete these notifications.
 
 In Thunderbird, there is no such solution if you use IMAP (see
-[​http://kb.mozillazine.org/Filters\_(Thunderbird)\#Filtering\_the\_message\_body](http://kb.mozillazine.org/Filters_(Thunderbird)#Filtering_the_message_body)).
+[​http://kb.mozillazine.org/Filters\_(Thunderbird)\#Filtering\_the\_message\_body](http://kb.mozillazine.org/Filters_(Thunderbird)#Filtering_the_message_body)
+).
 
 The best you can do is to set \"always\_notify\_updater\" in
 conf/trac.ini to false. You will however still get an email if you
@@ -341,7 +348,8 @@ Troubleshooting
 
 If you cannot get the notification working, first make sure the log is
 activated and have a look at the log to find if an error message has
-been logged. See [TracLogging](#) for help about the log feature.
+been logged. See [TracLogging](TracLogging.html) for help about the log
+feature.
 
 Notification errors are not reported through the web interface, so the
 user who submit a change or a new ticket never gets notified about a
@@ -412,4 +420,5 @@ resolving it.
 
 ------------------------------------------------------------------------
 
-See also: [TracTickets](#), [TracIni](#), [TracGuide](#)
+See also: [TracTickets](TracTickets.html) , [TracIni](TracIni.html) ,
+[TracGuide](TracGuide.html)

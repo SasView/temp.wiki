@@ -8,12 +8,12 @@ SasView Code Camp-II
 Code Camp-II was held at the [​Rutherford Appleton
 Laboratory](http://www.stfc.ac.uk/2489.aspx) (RAL), UK, home to
 [​ISIS](http://www.isis.stfc.ac.uk/) & the [​Diamond Light
-Source](http://www.diamond.ac.uk/). The Camp ran from the morning of
+Source](http://www.diamond.ac.uk/) . The Camp ran from the morning of
 Monday 31 March until lunchtime on Sunday 6 April 2014 with a
 \'meet-and-greet\' over dinner on the evening of Sunday 30 March.
 
 The local arrangements were kindly made by Steve King (ISIS) with
-details on the [planning page](#)
+details on the [planning page](CodeCampII_Proposal.html)
 
 **Purpose of the Code Camp**
 
@@ -61,23 +61,23 @@ There were over 100 commits to the SasView code repository, and over 50
 tickets were addressed, created or updated during the week.
 
 A survey of which versions of packages were being used was made (ticket
-[\#213](http://trac.sasview.org/ticket/213 "task: Determine which versions of packages are being used vs nominal ... (closed: fixed)"))
-and a table of results is available [in
-pdf](http://trac.sasview.org/raw-attachment/ticket/213/sasview-dependencies-survey.pdf "Attachment 'sasview-dependencies-survey.pdf' in Ticket #213").
-Excellent progress was made on migrating to wx 3.0 (ticket
-[\#216](http://trac.sasview.org/ticket/216 "enhancement: Update trunk to wx 3.0 (closed: fixed)"))
-but was deemed too large a change to risk on a relase anticipated by the
-end of the month and so will be actually implemented once the release is
-made. Likewise, the change to the repository structure to remove the
-last vestiges of the name \*sans\* and make the code layout in the
-development environment more closely match that in the deployed
+[\#213](http://trac.sasview.org/ticket/213 "task: Determine which versions of packages are being used vs nominal ... (closed: fixed)")
+) and a table of results is available [in
+pdf](http://trac.sasview.org/raw-attachment/ticket/213/sasview-dependencies-survey.pdf "Attachment 'sasview-dependencies-survey.pdf' in Ticket #213")
+. Excellent progress was made on migrating to wx 3.0 (ticket
+[\#216](http://trac.sasview.org/ticket/216 "enhancement: Update trunk to wx 3.0 (closed: fixed)")
+) but was deemed too large a change to risk on a relase anticipated by
+the end of the month and so will be actually implemented once the
+release is made. Likewise, the change to the repository structure to
+remove the last vestiges of the name \*sans\* and make the code layout
+in the development environment more closely match that in the deployed
 environement (ticket
-[\#218](http://trac.sasview.org/ticket/218 "defect: Finish code reorg including removal of all mention of sans (closed: fixed)"))
-was ready to push but deemed to risky so close to a release. It too will
-be done after this release. Finally the project to replace the optimizer
-(ticket
-[\#214](http://trac.sasview.org/ticket/214 "enhancement: Integrate BUMPS as new optimization engine (closed: fixed)"))
-is mostly complete but again is viewed as too risky to deploy for this
+[\#218](http://trac.sasview.org/ticket/218 "defect: Finish code reorg including removal of all mention of sans (closed: fixed)")
+) was ready to push but deemed to risky so close to a release. It too
+will be done after this release. Finally the project to replace the
+optimizer (ticket
+[\#214](http://trac.sasview.org/ticket/214 "enhancement: Integrate BUMPS as new optimization engine (closed: fixed)")
+) is mostly complete but again is viewed as too risky to deploy for this
 release.
 
 Aside from these, work covering a lot of ground was done during the code

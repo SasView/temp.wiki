@@ -14,7 +14,7 @@ Centre](http://europeanspallationsource.se/data-management-and-software)
 in Copenhagen.
 
 Local arrangements were made by Torben Nielsen and Thomas Larsen with
-details on the [planning page](#).
+details on the [planning page](CodeCampIII_Planning.html) .
 
 Initial goals set for the Code Camp
 -----------------------------------
@@ -76,13 +76,15 @@ from TUD) interested in adding support for SESANS data to the SasView
 package.
 
 The Camp began with an [introduction by Paul
-Butler](http://trac.sasview.org/attachment/wiki/CodeCampIII/CodeCampIIIKickOff.pptx "Attachment 'CodeCampIIIKickOff.pptx' in CodeCampIII")[​](http://trac.sasview.org/raw-attachment/wiki/CodeCampIII/CodeCampIIIKickOff.pptx "Download")
+Butler](http://trac.sasview.org/attachment/wiki/CodeCampIII/CodeCampIIIKickOff.pptx "Attachment 'CodeCampIIIKickOff.pptx' in CodeCampIII")
+[​](http://trac.sasview.org/raw-attachment/wiki/CodeCampIII/CodeCampIIIKickOff.pptx "Download")
 outlining the goals for the week. Three major themes were identified as
 critical to the long term viability of SasView as a collaborative,
 community project: good and well maintained documentation, both user and
 developer, low barrier to entry for new developers, and ease of
 including new models both for developers and users. A [schedule and
-series of work packages](#) were formulated to guide the work.
+series of work packages](CodeCampIII_ScheduleAndWork.html) were
+formulated to guide the work.
 
 Besides addressing feature requests and bug fixes, the first task was to
 migrate the SasView code repository from SourceForge, which has been
@@ -152,7 +154,8 @@ analyzed with SasView using the command line using any models which have
 been ported to the new structure. Adding support for analytical SESANS
 models and fully integrating with the GUI will be the next steps. A
 [report of SESANS
-activities](http://trac.sasview.org/attachment/wiki/CodeCampIII/SESANSinSASVIEW5.pdf "Attachment 'SESANSinSASVIEW5.pdf' in CodeCampIII")[​](http://trac.sasview.org/raw-attachment/wiki/CodeCampIII/SESANSinSASVIEW5.pdf "Download")
+activities](http://trac.sasview.org/attachment/wiki/CodeCampIII/SESANSinSASVIEW5.pdf "Attachment 'SESANSinSASVIEW5.pdf' in CodeCampIII")
+[​](http://trac.sasview.org/raw-attachment/wiki/CodeCampIII/SESANSinSASVIEW5.pdf "Download")
 at the camp is attached
 
 Finally, the group spent a half day discussing the long term needs,

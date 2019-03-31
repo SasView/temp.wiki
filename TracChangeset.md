@@ -3,40 +3,40 @@ Trac Changeset Module
 
 Table of Contents
 
--   [Index](#)
--   [Installation](#)
--   [Customization](#)
--   [Plugins](#)
--   [Upgrading](#)
--   [Configuration](#)
--   [Administration](#)
--   [Backup](#)
--   [Logging](#)
--   [Permissions](#)
--   [The Wiki](#)
--   [Wiki Formatting](#)
--   [Timeline](#)
--   [Repository Browser](#)
--   [Revision Log](#)
--   [Changesets](#)
--   [Tickets](#)
--   [Workflow](#)
--   [Roadmap](#)
--   [Ticket Queries](#)
--   [Batch Modify](#)
--   [Reports](#)
--   [RSS Support](#)
--   [Notification](#)
+-   [Index](TracGuide.html)
+-   [Installation](TracInstall.html)
+-   [Customization](TracInterfaceCustomization.html)
+-   [Plugins](TracPlugins.html)
+-   [Upgrading](TracUpgrade.html)
+-   [Configuration](TracIni.html)
+-   [Administration](TracAdmin.html)
+-   [Backup](TracBackup.html)
+-   [Logging](TracLogging.html)
+-   [Permissions](TracPermissions.html)
+-   [The Wiki](TracWiki.html)
+-   [Wiki Formatting](WikiFormatting.html)
+-   [Timeline](TracTimeline.html)
+-   [Repository Browser](TracBrowser.html)
+-   [Revision Log](TracRevisionLog.html)
+-   [Changesets](TracChangeset.html)
+-   [Tickets](TracTickets.html)
+-   [Workflow](TracWorkflow.html)
+-   [Roadmap](TracRoadmap.html)
+-   [Ticket Queries](TracQuery.html)
+-   [Batch Modify](TracBatchModify.html)
+-   [Reports](TracReports.html)
+-   [RSS Support](TracRss.html)
+-   [Notification](TracNotification.html)
 
 Trac has a built-in functionality for visualizing "diffs" - changes to
 files.
 
-There are different kinds of *change sets*. Some can correspond to
+There are different kinds of *change sets* . Some can correspond to
 revisions made in the repositories, others can aggregate changes made in
 several revisions, but in the end, any kind of differences can be shown.
 
 The changeset view consists of two parts, the *header* and the *diff
-views*.
+views* .
 
 Changeset Header
 ----------------
@@ -53,7 +53,7 @@ information such as:
 -   Files --- A list of files affected by this changeset
 
 If more than one revision is involved in the set of changes being
-displayed, the *Timestamp*, *Author* and *Message* fields won\'t be
+displayed, the *Timestamp* , *Author* and *Message* fields won\'t be
 shown.
 
 In front of each listed file, you\'ll find a colored rectangle. The
@@ -104,31 +104,33 @@ The Different Ways to Get a Diff
 ### Examining a Changeset
 
 When viewing a repository check-in, such as when following a changeset
-[link](#) or a changeset event in the [timeline](#), Trac will display
-the exact changes made by the check-in.
+[link](TracLinks.html) or a changeset event in the
+[timeline](TracTimeline.html) , Trac will display the exact changes made
+by the check-in.
 
 There will be also navigation links to the *Previous Changeset* to and
-*Next Changeset*.
+*Next Changeset* .
 
 ### Examining Differences Between Revisions
 
 Often you\'ll want to look at changes made on a file or on a directory
 spanning multiple revisions. The easiest way to get there is from the
-[TracRevisionLog](#), where you can select the *old* and the *new*
-revisions of the file or directory, and then click the *View changes*
-button.
+[TracRevisionLog](TracRevisionLog.html) , where you can select the *old*
+and the *new* revisions of the file or directory, and then click the
+*View changes* button.
 
 ### Examining Differences Between Branches
 
 One of the core features of version control systems is the possibility
-to work simultaneously on different *Lines of Developments*, commonly
+to work simultaneously on different *Lines of Developments* , commonly
 called "branches". Trac enables you to examine the exact differences
 between such branches.
 
-Using the **View changes \...** button in the [TracBrowser](#) allows
-you to enter *From:* and *To:* path/revision pairs. The resulting set of
-differences consist of the changes that should be applied to the *From:*
-content in order to get to the *To:* content.
+Using the **View changes \...** button in the
+[TracBrowser](TracBrowser.html) allows you to enter *From:* and *To:*
+path/revision pairs. The resulting set of differences consist of the
+changes that should be applied to the *From:* content in order to get to
+the *To:* content.
 
 For convenience, it is possible to invert the roles of the *old* and the
 *new* path/revision pairs by clicking the *Reverse Diff* link on the
@@ -137,7 +139,7 @@ changeset page.
 ### Checking the Last Change
 
 The last possibility for examining changes is to use the *Last Change*
-link provided by the [TracBrowser](#).
+link provided by the [TracBrowser](TracBrowser.html) .
 
 This link will take you to the last change that was made on that path.
 From there, you can use the *Previous Change* and *Next Change* links to
@@ -145,4 +147,4 @@ traverse the change history of the file or directory.
 
 ------------------------------------------------------------------------
 
-See also: [TracGuide](#), [TracBrowser](#)
+See also: [TracGuide](TracGuide.html) , [TracBrowser](TracBrowser.html)

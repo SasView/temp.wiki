@@ -43,7 +43,7 @@ also being validated against those from SASfit, FISH and Matlab.
     [​https://doi.org/10.1107/S1600576716012929](https://doi.org/10.1107/S1600576716012929)
 -   *SANS from concentrated dispersion.* S Kline. *NCNR Summer School.
     Neutron Small Angle Scattering and Reflectometry from Submicron
-    Structures*. June 5 - 9, (2000)
+    Structures* . June 5 - 9, (2000)
     [​https://www.ncnr.nist.gov/programs/sans/pdf/sans\_conc\_disp.pdf](https://www.ncnr.nist.gov/programs/sans/pdf/sans_conc_disp.pdf)
 
 Contributors

@@ -87,7 +87,10 @@ is meant to be flexible and responsive changing needs
 Links to pages describing the work plans or tasks that will be worked on
 during the Code Camp.
 
--   [SESANS Analysis Work Package](#)
--   [Sasmodels Work Package](#)
--   [Administration Work Package](#)
--   [Documentation Work Package](#)
+-   [SESANS Analysis Work Package](SESANSAnalysis.html)
+-   [Sasmodels Work
+    Package](CodeCampIII_ScheduleAndWork_SasModelsWP.html)
+-   [Administration Work
+    Package](CodeCampIII_ScheduleAndWork_AdministrationWP.html)
+-   [Documentation Work
+    Package](CodeCampIII_ScheduleAndWork_DocumentationWP.html)

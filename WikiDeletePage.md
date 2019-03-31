@@ -13,14 +13,16 @@ the page and use it as a redirection page instead of completely deleting
 it, as to not frustrate the visitor with broken links when coming to the
 site from a search engine.
 
-In this situation, chances are that you actually wanted to [rename](#)
-the page instead of doing a copy + delete. The *Rename* operation also
-offers you the possibility to create a redirection page. A redirection
-page is a short page that contains a link such as "See SomeOtherPage".
+In this situation, chances are that you actually wanted to
+[rename](WikiNewPage.html) the page instead of doing a copy + delete.
+The *Rename* operation also offers you the possibility to create a
+redirection page. A redirection page is a short page that contains a
+link such as "See SomeOtherPage".
 
 However, deleting specific versions or even complete pages can make
 sense to remove spam or other abusive submissions.
 
 ------------------------------------------------------------------------
 
-See also: [TracWiki](#), [TracPermissions](#)
+See also: [TracWiki](TracWiki.html) ,
+[TracPermissions](TracPermissions.html)

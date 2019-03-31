@@ -16,23 +16,24 @@ The radius of the sphere was varied, using values of 20, 30, 40, 50 A.
 The figure above shows the results for 20 and 50 A. Looking at the
 scattering curves, I observe that \...
 
-You should write up the following tasks from [Lab 1A](#) and [Lab 1B](#)
+You should write up the following tasks from [Lab 1A](KEMM37_Lab1A.html)
+and [Lab 1B](KEMM37_Lab1B.html)
 
 ### Scattering Models
 
-Include your plot results from tasks [5](#) and [7](#) and answer the
-questions there.
+Include your plot results from tasks [5](KEMM37_Lab1A.html) and
+[7](KEMM37_Lab1A.html) and answer the questions there.
 
 ### Polydispersity and Resolution
 
-Include your plot results from tasks [8](#) and [9](#). Answer the
-questions there and compare the effects of polydispersity and resolution
-on the data.
+Include your plot results from tasks [8](KEMM37_Lab1A.html) and
+[9](KEMM37_Lab1A.html) . Answer the questions there and compare the
+effects of polydispersity and resolution on the data.
 
 ### SLD Calculation
 
 Calculate SLD by hand and using one other method from the list in task
-[12](#). Show your working for the hand calculation.
+[12](KEMM37_Lab1B.html) . Show your working for the hand calculation.
 
 ### Data Processing
 
@@ -40,8 +41,9 @@ Include your plot from task 14 and answer the questions there.
 
 ### Data Analysis
 
-Include your plot from task 17. Answer the questions in tasks [18](#),
-[20](#) & [21](#).
+Include your plot from task 17. Answer the questions in tasks
+[18](KEMM37_Lab1B.html) , [20](KEMM37_Lab1B.html) &
+[21](KEMM37_Lab1B.html) .
 
 In writing up this section, you should describe your approach to fitting
 - which parameters you allowed to be free and which were fixed, which

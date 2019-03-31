@@ -10,11 +10,11 @@ Langevin (ILL) in Grenoble, France from 4th to 11th April 2017.
 Schedule
 --------
 
-[Tickets to be addressed at code camp](#)
+[Tickets to be addressed at code camp](CodeCampVI_Planning_Tickets.html)
 
-[Work done at the code camp](#)
+[Work done at the code camp](CodeCampVI_Planning_WorkDone.html)
 
-[Code Camp Working Groups](#)
+[Code Camp Working Groups](CodeCampVI_Planning_WorkingGroups.html)
 
 **ESRF MD 1.21**
 
@@ -33,8 +33,8 @@ Tuesday 4
 -   10:45 work plan discussion - v4.2 goals and working groups and rules
     of engagement (AJJ, PDB, SMK)
 -   12:00 Lunch - cantine
--   13:00 [Parallel Session I](#) - New Contributor Introduction to
-    SasView (PDB,AJJ,SMK,WP) in MD 1.21
+-   13:00 [Parallel Session I](DevIntroTutorial.html) - New Contributor
+    Introduction to SasView (PDB,AJJ,SMK,WP) in MD 1.21
     -   Git Introduction :
         [​http://rogerdudler.github.io/git-guide/](http://rogerdudler.github.io/git-guide/)
     -   Git Cheat Sheet :
@@ -95,8 +95,9 @@ Travel and Accommodation
 
 ### Hotel Suggestion
 
-The code camp hotel is Royal Hotel
-([​http://www.royalhotelgrenoble.com](http://www.royalhotelgrenoble.com)).
+The code camp hotel is Royal Hotel (
+[​http://www.royalhotelgrenoble.com](http://www.royalhotelgrenoble.com)
+).
 
 The hotel is near the train station. The rate is 65.90 euros/night,
 breakfast included. Free wifi. While the lobby is small, in the evening
@@ -131,8 +132,8 @@ Secretary: Brigitte Dubouloz (phone +33 476 20 72 26)
 Entrance to the ILL
 -------------------
 
-Please check if you have an account in the ILL User Club
-([​http://userclub.ill.eu](http://userclub.ill.eu)). If not, create one
+Please check if you have an account in the ILL User Club (
+[​http://userclub.ill.eu](http://userclub.ill.eu) ). If not, create one
 in order to be added to the ILL database, so that we can request your
 entrance permission. Bring your passport when you arrive to the ILL.
 

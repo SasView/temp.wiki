@@ -1,7 +1,8 @@
 SasView Tutorials: The Next Generation - Author Instructions
 ============================================================
 
-Click [here](#) to jump straight to the current list of Tutorials.
+Click [here](TutorialsTNGForAuthors.html) to jump straight to the
+current list of Tutorials.
 
 Software
 --------
@@ -96,7 +97,7 @@ changes are not compromised by another authors changes.
 
 *Warning: Unless you really are a [​steely-eyed missile
 man/woman](https://en.wiktionary.org/wiki/steely-eyed_missile_man) we do
-not advise that you edit the XML directly*!!!
+not advise that you edit the XML directly* !!!
 
 -   Edit the Tutorial in LibreOffice Writer!
 -   Save the Tutorial!
@@ -120,10 +121,10 @@ Tutorials & Authors
 The following table lists required and requested tutorials, their
 authors, and production status:
 
-**TutorialTypeAuthorStatusComment** Getting StartedrequiredSteveDone
-Simple 1D FittingrequiredSteveDone Simultaneous 1D
-FittingrequiredSteveDone Batch & Chain 1D Fittingrequired Should include
-Combined Batch Fitting Using Constraintsrequired Working with
+**Tutorial** **Type** **Author** **Status** **Comment** Getting
+StartedrequiredSteveDone Simple 1D FittingrequiredSteveDone Simultaneous
+1D FittingrequiredSteveDone Batch & Chain 1D Fittingrequired Should
+include Combined Batch Fitting Using Constraintsrequired Working with
 Polydispersity Functionsrequired 2D Fittingrequired Fitting Magnetic
 SANSrequired Fitting SESANSrequired P(r) Analysisrequired Invariant
 Analysisrequired Correlation Function AnalysisrequiredSteveDone Writing

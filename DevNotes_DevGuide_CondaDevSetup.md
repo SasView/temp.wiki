@@ -33,8 +33,9 @@ and run it.
 Step 2 - Download SasView and sasmodels from github
 ---------------------------------------------------
 
-If you don\'t have git installed, go to the GIT section below ([Step
-7](#)) for instructions, otherwise simply run
+If you don\'t have git installed, go to the GIT section below ( [Step
+7](DevNotes_DevGuide_CondaDevSetup.html) ) for instructions, otherwise
+simply run
 
 git clone https://github.com/SasView/sasview.git sasview git clone
 https://github.com/SasView/sasmodels.git sasmodels
@@ -71,7 +72,7 @@ Ensure that you add the install directory to your PATH.
 Likewise on WIndows 10, *python setup.py docs* for some reason still
 needs a gcc compiler even though the main compile uses MSVC, type gcc to
 see if it is a recognised command, install mingw and make sure your path
-has e.g. *c:/mingw/bin*.
+has e.g. *c:/mingw/bin* .
 
 You may have to delete some old .so compiled files from
 \[c:/users/yourusername/.sasmodels/compiled\_models
@@ -113,15 +114,15 @@ line 867, in resolve raise DistributionNotFound(req, requirers)
 DistributionNotFound: The \'mock\' distribution was not found and is
 required by matplotlib
 
-Also install the dependencies *mock* and *nose*.
+Also install the dependencies *mock* and *nose* .
 
 Step 6 - try the new sasview 5 with qt gui
 ------------------------------------------
 
 Sasview is being reworked, in the ESS\_GUI git branch, to use PyQT 5.0
-for the GUI. Please note that this branch uses **exclusively Python 3**.
-There is no need to install Anaconda again, because the environment YAML
-file (see below) will ensure that Python 3 is installed.
+for the GUI. Please note that this branch uses **exclusively Python 3**
+. There is no need to install Anaconda again, because the environment
+YAML file (see below) will ensure that Python 3 is installed.
 
 Using Git Bash, cd to your sasview directory and run:
 
@@ -157,7 +158,7 @@ if you are using Windows 10) are selected. Finally, click Install.
 
 You can now run python run.py as usual to start the application.
 
-*If you then get a* fatal error LNK1158: cannot run rc.exe*, then
+*If you then get a* fatal error LNK1158: cannot run rc.exe *, then
 following some advice found on web, try copying files* rc.exe *and*
 rcdll.exe *from e.g.* C:\\Program Files (x86)\\Windows
 Kit\\10\\bin\\10.0.17763.0 *to* Program files (x86)\\Microsoft visual

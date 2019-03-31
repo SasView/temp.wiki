@@ -1,9 +1,12 @@
 KEMM37 Lab 1B - SANS Data Analysis using SasView
 ================================================
 
-**Table of Contents** [5. Fitting SANS data](#) [5.1 Background
-Information](#) [5.2 Calculating Scattering Length Density](#) [5.3
-Fitting the data](#) [Resources](#)
+**Table of Contents** [5. Fitting SANS
+data](Tutorials_Swedness_Lab1C.html) [5.1 Background
+Information](Tutorials_Swedness_Lab1C.html) [5.2 Calculating Scattering
+Length Density](Tutorials_Swedness_Lab1C.html) [5.3 Fitting the
+data](Tutorials_Swedness_Lab1C.html)
+[Resources](Tutorials_Swedness_Lab1C.html)
 
 5. Fitting SANS data
 --------------------
@@ -25,18 +28,21 @@ eutectic mixture, the melting point is significantly depressed to values
 below room temperature.
 
 Here we will examine the self-assembly of a
-[​surfactant](https://en.wikipedia.org/wiki/Surfactant), [​sodium
+[​surfactant](https://en.wikipedia.org/wiki/Surfactant) , [​sodium
 dodecyl sulfate
 (SDS)](https://en.wikipedia.org/wiki/Sodium_dodecyl_sulfate) in the deep
 eutectic solvent formed from a 1:2 molar ratio mixture of [​choline
 chloride](https://en.wikipedia.org/wiki/Choline_chloride) and
-[​urea](https://en.wikipedia.org/wiki/Urea).
+[​urea](https://en.wikipedia.org/wiki/Urea) .
 
 Sodium Dodecyl SulfateCholine ChlorideUrea
-[](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1C/kemm37_sds.png)[](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1C/kemm37_choline.png)[](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1C/kemm37_urea.png)
+[](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1C/kemm37_sds.png)
+[](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1C/kemm37_choline.png)
+[](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1C/kemm37_urea.png)
 
 **TASK 11:** If you haven\'t already done so download the SANS data :
-[SwednessSasViewTutorialData.zip](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1C/SwednessSasViewTutorialData.zip "Attachment 'SwednessSasViewTutorialData.zip' in Tutorials/Swedness/Lab1C")[​](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1C/SwednessSasViewTutorialData.zip "Download")
+[SwednessSasViewTutorialData.zip](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1C/SwednessSasViewTutorialData.zip "Attachment 'SwednessSasViewTutorialData.zip' in Tutorials/Swedness/Lab1C")
+[​](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1C/SwednessSasViewTutorialData.zip "Download")
 and unzip the file in a known location on your filesystem. Note where
 you have placed the data.
 

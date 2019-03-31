@@ -2,7 +2,7 @@ Using HTML in Wiki Text
 =======================
 
 Trac supports inserting HTML into any wiki context, accomplished using
-the \#!html [WikiProcessor](#).
+the \#!html [WikiProcessor](WikiProcessors.html) .
 
 However a constraint is that this HTML has to be well-formed. In
 particular you can\'t insert a start tag in an \#!html block, resume
@@ -66,7 +66,7 @@ is specified.
 **compact** is another predefined class reducing the padding within the
 \<div\> to a minimum.
 
-Classes can be combined (here **wikipage** and **compact**) which
+Classes can be combined (here **wikipage** and **compact** ) which
 results in this case in reduced *vertical* padding but there\'s still
 some horizontal space for coping with headings.
 
@@ -80,14 +80,15 @@ bottom margin of the contents, add the compact class to the \#!div.
 Another predefined class besides wikipage and compact is important,
 which can be used to make a paragraph stand out. Extra CSS classes can
 be defined via the site/style.css file for example, see
-[TracInterfaceCustomization\#SiteAppearance](#).
+[TracInterfaceCustomization\#SiteAppearance](TracInterfaceCustomization.html)
+.
 
 For spans, you should rather use the Macro call syntax:
 
 Wiki Markup Hello \[\[span(\'\'WORLD\'\' (click \[\#anchor here\]),
 style=color: green; font-size: 120%, id=anchor)\]\]! Display
 
-Hello *WORLD* (click [here](#))!
+Hello *WORLD* (click [here](WikiHtml.html) )!
 
 How to use \#!td and other table related processors
 ---------------------------------------------------
@@ -141,8 +142,8 @@ RightContent
 
 Pick the style the more appropriate to your content
 
-See [WikiFormatting\#Tables](#) for details on the pipe-based table
-syntax.
+See [WikiFormatting\#Tables](WikiFormatting.html) for details on the
+pipe-based table syntax.
 
 If one needs to add some attributes to the table itself\...
 
@@ -172,7 +173,7 @@ Wiki Markup Display {{{\#!table class=\"\" \|\| 0\|\| 1\|\| 2\|\| \|\|
 =\|\| }}} 0 1 2 10 20 30 11 22 33 numbers
 
 Other classes can be specified as alternatives (remember that you can
-define your own in [site/style.css](#)).
+define your own in [site/style.css](TracInterfaceCustomization.html) ).
 
 Wiki Markup Display {{{\#!table class=\"listing\" \|\| 0\|\| 1\|\| 2\|\|
 \|\| 10\|\| 20\|\| 30\|\| \|\| 11\|\| 22\|\| 33\|\| \|\|\|\|\|\|=
@@ -204,5 +205,6 @@ More Information
 
 ------------------------------------------------------------------------
 
-See also: [WikiProcessors](#), [WikiFormatting](#),
-[WikiRestructuredText](#)
+See also: [WikiProcessors](WikiProcessors.html) ,
+[WikiFormatting](WikiFormatting.html) ,
+[WikiRestructuredText](WikiRestructuredText.html)

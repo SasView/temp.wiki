@@ -86,7 +86,8 @@ Change it according to the path you installed the Trac libs at.
 A somewhat robust and generic version of this file can be created using
 the trac-admin \<env\> deploy \<dir\> command which automatically
 substitutes the required paths (see
-[TracInstall\#cgi-bin](http://trac.sasview.org/wiki/TracInstall#cgi-bin)).
+[TracInstall\#cgi-bin](http://trac.sasview.org/wiki/TracInstall#cgi-bin)
+).
 
 Mapping requests to the script
 ------------------------------
@@ -101,7 +102,7 @@ WSGIScriptAlias /trac /usr/local/trac/mysite/apache/mysite.wsgi
 Here, the script is in a subdirectory of the Trac environment.
 
 If you followed the directions [​Generating the Trac cgi-bin
-directory](http://trac.edgewall.org/wiki/TracInstall#cgi-bin), your
+directory](http://trac.edgewall.org/wiki/TracInstall#cgi-bin) , your
 Apache configuration file should look like following:
 
 WSGIScriptAlias /trac /usr/share/trac/cgi-bin/trac.wsgi \<Directory
@@ -160,7 +161,7 @@ for user john
 *See the man page for htpasswd for full documentation.*
 
 After you\'ve created the users, you can set their permissions using
-[TracPermissions](#).
+[TracPermissions](TracPermissions.html) .
 
 Now, you\'ll need to enable authentication against the password file in
 the Apache configuration:
@@ -270,13 +271,13 @@ Require ldap-group CN=Trac Users,CN=Users,DC=example,DC=com
 
 See also:
 
--   [​mod\_authnz\_ldap](http://httpd.apache.org/docs/2.2/mod/mod_authnz_ldap.html),
-    documentation for mod\_authnz\_ldap
--   [​mod\_ldap](http://httpd.apache.org/docs/2.2/mod/mod_ldap.html),
+-   [​mod\_authnz\_ldap](http://httpd.apache.org/docs/2.2/mod/mod_authnz_ldap.html)
+    , documentation for mod\_authnz\_ldap
+-   [​mod\_ldap](http://httpd.apache.org/docs/2.2/mod/mod_ldap.html) ,
     documentation for mod\_ldap, which provides connection pooling and a
     shared cache.
 -   [​TracHacks:LdapPlugin](http://trac-hacks.org/wiki/LdapPlugin) for
-    storing [TracPermissions](#) in LDAP.
+    storing [TracPermissions](TracPermissions.html) in LDAP.
 
 ### Using SSPI Authentication
 
@@ -295,13 +296,16 @@ so you may have to re-add permissions and such. If you do not want the
 domain to be part of the username, set SSPIOmitDomain On instead.
 
 Some common problems with SSPI authentication:
-[​\#1055](http://trac.edgewall.org/intertrac/%231055 "#1055 in Trac project trac"),
+[​\#1055](http://trac.edgewall.org/intertrac/%231055 "#1055 in Trac project trac")
+,
 [​\#1168](http://trac.edgewall.org/intertrac/%231168 "#1168 in Trac project trac")
 and
-[​\#3338](http://trac.edgewall.org/intertrac/%233338 "#3338 in Trac project trac").
+[​\#3338](http://trac.edgewall.org/intertrac/%233338 "#3338 in Trac project trac")
+.
 
 See also
-[​TracOnWindows/Advanced](http://trac.edgewall.org/intertrac/TracOnWindows/Advanced "TracOnWindows/Advanced in Trac project trac").
+[​TracOnWindows/Advanced](http://trac.edgewall.org/intertrac/TracOnWindows/Advanced "TracOnWindows/Advanced in Trac project trac")
+.
 
 ### Using Apache authentication with the Account Manager plugin\'s Login form
 
@@ -309,7 +313,8 @@ To begin with, see the basic instructions for using the Account Manager
 plugin\'s [​Login
 module](http://trac-hacks.org/wiki/AccountManagerPlugin/Modules#LoginModule)
 and its [​HttpAuthStore authentication
-module](http://trac-hacks.org/wiki/AccountManagerPlugin/AuthStores#HttpAuthStore).
+module](http://trac-hacks.org/wiki/AccountManagerPlugin/AuthStores#HttpAuthStore)
+.
 
 **Note:** If is difficult to get HttpAuthStore to work with WSGI when
 using any Account Manager version prior to acct\_mgr-0.4. Upgrading is
@@ -381,13 +386,13 @@ formatting of HTML pages will appear not to work due to style sheet
 files not loading properly. Another frequent symptom is that binary
 attachment downloads are truncated. See mod\_wsgi tickets
 [​\#100](http://code.google.com/p/modwsgi/issues/detail?id=100) and
-[​\#132](http://code.google.com/p/modwsgi/issues/detail?id=132).
+[​\#132](http://code.google.com/p/modwsgi/issues/detail?id=132) .
 
 *Note: using mod\_wsgi 2.5 and Python 2.6.1 gave an Internal Server
 Error on my system (Apache 2.2.11 and Trac 0.11.2.1). Upgrading to
 Python 2.6.2 (as suggested
-[​here](http://www.mail-archive.com/modwsgi@googlegroups.com/msg01917.html))
-solved this for me\
+[​here](http://www.mail-archive.com/modwsgi@googlegroups.com/msg01917.html)
+) solved this for me\
 --- Graham Shanks*
 
 If you plan to use mod\_wsgi in embedded mode on Windows or with the MPM
@@ -445,8 +450,8 @@ wiki page.*
 ### Other resources
 
 For more troubleshooting tips, see also the [mod\_python
-troubleshooting](#) section, as most Apache-related issues are quite
-similar, plus discussion of potential [​application
+troubleshooting](TracModPython.html) section, as most Apache-related
+issues are quite similar, plus discussion of potential [​application
 issues](http://code.google.com/p/modwsgi/wiki/ApplicationIssues) when
 using mod\_wsgi. The wsgi page also has a [​Integration With
 Trac](http://code.google.com/p/modwsgi/wiki/IntegrationWithTrac)
@@ -454,6 +459,6 @@ document.
 
 ------------------------------------------------------------------------
 
-See also: [TracGuide](#), [TracInstall](#), [FastCGI](#),
-[ModPython](#),
+See also: [TracGuide](TracGuide.html) , [TracInstall](TracInstall.html)
+, [FastCGI](TracFastCgi.html) , [ModPython](TracModPython.html) ,
 [​TracNginxRecipe](http://trac.edgewall.org/intertrac/TracNginxRecipe "TracNginxRecipe in Trac project trac")

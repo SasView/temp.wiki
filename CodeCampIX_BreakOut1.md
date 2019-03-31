@@ -13,8 +13,8 @@ Sasmodels Enhancement Discussion
         -   Structure factors that include the form factor directly
         -   How/who? resources?
     -   scatter 2D modeling of crystal structures
-        -   Stephan Forster Scatter
-            -[​http://www.esrf.eu/UsersAndScience/Experiments/CRG/BM26/SaxsWaxs/DataAnalysis/Scatter](http://www.esrf.eu/UsersAndScience/Experiments/CRG/BM26/SaxsWaxs/DataAnalysis/Scatter)
+        -   Stephan Forster Scatter -
+            [​http://www.esrf.eu/UsersAndScience/Experiments/CRG/BM26/SaxsWaxs/DataAnalysis/Scatter](http://www.esrf.eu/UsersAndScience/Experiments/CRG/BM26/SaxsWaxs/DataAnalysis/Scatter)
         -   How/who?
     -   1D oriented data (i.e. 1D cuts through anisotropic data)
         -   Do we bother?

@@ -3,48 +3,50 @@ Trac Reports
 
 Table of Contents
 
--   [Index](#)
--   [Installation](#)
--   [Customization](#)
--   [Plugins](#)
--   [Upgrading](#)
--   [Configuration](#)
--   [Administration](#)
--   [Backup](#)
--   [Logging](#)
--   [Permissions](#)
--   [The Wiki](#)
--   [Wiki Formatting](#)
--   [Timeline](#)
--   [Repository Browser](#)
--   [Revision Log](#)
--   [Changesets](#)
--   [Tickets](#)
--   [Workflow](#)
--   [Roadmap](#)
--   [Ticket Queries](#)
--   [Batch Modify](#)
--   [Reports](#)
--   [RSS Support](#)
--   [Notification](#)
+-   [Index](TracGuide.html)
+-   [Installation](TracInstall.html)
+-   [Customization](TracInterfaceCustomization.html)
+-   [Plugins](TracPlugins.html)
+-   [Upgrading](TracUpgrade.html)
+-   [Configuration](TracIni.html)
+-   [Administration](TracAdmin.html)
+-   [Backup](TracBackup.html)
+-   [Logging](TracLogging.html)
+-   [Permissions](TracPermissions.html)
+-   [The Wiki](TracWiki.html)
+-   [Wiki Formatting](WikiFormatting.html)
+-   [Timeline](TracTimeline.html)
+-   [Repository Browser](TracBrowser.html)
+-   [Revision Log](TracRevisionLog.html)
+-   [Changesets](TracChangeset.html)
+-   [Tickets](TracTickets.html)
+-   [Workflow](TracWorkflow.html)
+-   [Roadmap](TracRoadmap.html)
+-   [Ticket Queries](TracQuery.html)
+-   [Batch Modify](TracBatchModify.html)
+-   [Reports](TracReports.html)
+-   [RSS Support](TracRss.html)
+-   [Notification](TracNotification.html)
 
 The Trac reports module provides a simple, yet powerful reporting
 facility to present information about tickets in the Trac database.
 
-Rather than have its own report definition format, [TracReports](#)
-relies on standard SQL SELECT statements for custom report definition.
+Rather than have its own report definition format,
+[TracReports](TracReports.html) relies on standard SQL SELECT statements
+for custom report definition.
 
 **Note:** *The report module is being phased out in its current form
 because it seriously limits the ability of the Trac team to make
 adjustments to the underlying database schema. We believe that the
-[query module](#) is a good replacement that provides more flexibility
-and better usability. While there are certain reports that cannot yet be
-handled by the query module, we intend to further enhance it so that at
-some point the reports module can be completely removed. This also means
-that there will be no major enhancements to the report module anymore.*
+[query module](TracQuery.html) is a good replacement that provides more
+flexibility and better usability. While there are certain reports that
+cannot yet be handled by the query module, we intend to further enhance
+it so that at some point the reports module can be completely removed.
+This also means that there will be no major enhancements to the report
+module anymore.*
 
 *You can already completely replace the reports module by the query
-module simply by disabling the former in [trac.ini](#):*
+module simply by disabling the former in [trac.ini](TracIni.html) :*
 
 \[components\] trac.ticket.report.\* = disabled
 
@@ -57,7 +59,7 @@ A report consists of these basic parts:
 -   **ID** --- Unique (sequential) identifier
 -   **Title** --- Descriptive title
 -   **Description** --- A brief description of the report, in
-    [WikiFormatting](#) text.
+    [WikiFormatting](WikiFormatting.html) text.
 -   **Report Body** --- List of results from report query, formatted
     according to the methods described below.
 -   **Footer** --- Links to alternative download formats for this
@@ -78,7 +80,7 @@ Changing Report Numbering
 There may be instances where you need to change the ID of the report,
 perhaps to organize the reports better. At present this requires changes
 to the trac database. The *report* table has the following schema
-*(since 0.10)*:
+*(since 0.10)* :
 
 -   id integer PRIMARY KEY
 -   author text
@@ -111,8 +113,8 @@ You can safely edit any of the tickets and continue to navigate through
 the results using the *Next/Previous/Back to Report* links after saving
 your results, but when you return to the report, there will be no hint
 about what has changed, as would happen if you were navigating a list of
-tickets obtained from a query (see [TracQuery\#NavigatingTickets](#)).
-*(since 0.11)*
+tickets obtained from a query (see
+[TracQuery\#NavigatingTickets](TracQuery.html) ). *(since 0.11)*
 
 Alternative Download Formats
 ----------------------------
@@ -137,7 +139,7 @@ Like above, but uses tabs (\\t) instead of comma.
 
 All reports support syndication using XML/RSS 2.0. To subscribe to an
 RSS feed, click the orange \'XML\' icon at the bottom of the page. See
-[TracRss](#) for general information on RSS support in Trac.
+[TracRss](TracRss.html) for general information on RSS support in Trac.
 
 ------------------------------------------------------------------------
 
@@ -146,8 +148,8 @@ Creating Custom Reports
 
 *Creating a custom report requires a comfortable knowledge of SQL.*
 
-**Note that you need to set up [permissions](#) in order to see the
-buttons for adding or editing reports.**
+**Note that you need to set up [permissions](TracPermissions.html) in
+order to see the buttons for adding or editing reports.**
 
 A report is basically a single named SQL query, executed and presented
 by Trac. Reports can be viewed and created from a custom SQL expression
@@ -179,7 +181,8 @@ The *ticket* table has the following columns:
 -   description
 -   keywords
 
-See [TracTickets](#) for a detailed description of the column fields.
+See [TracTickets](TracTickets.html) for a detailed description of the
+column fields.
 
 Example: **All active tickets, sorted by priority and time**
 
@@ -226,7 +229,7 @@ does not have to be changed) to allow practical reports.
 
 -   \$USER --- Username of logged in user.
 
-Example (*List all tickets assigned to me*):
+Example ( *List all tickets assigned to me* ):
 
 SELECT id AS ticket,summary FROM ticket WHERE owner=\$USER
 
@@ -240,15 +243,15 @@ report engine.
 
 ### Special Columns
 
-To format reports, [TracReports](#) looks for \'magic\' column names in
-the query result. These \'magic\' names are processed and affect the
-layout and style of the final report.
+To format reports, [TracReports](TracReports.html) looks for \'magic\'
+column names in the query result. These \'magic\' names are processed
+and affect the layout and style of the final report.
 
 ### Automatically formatted columns
 
 -   **ticket** --- Ticket ID number. Becomes a hyperlink to that ticket.
 -   **id** --- same as **ticket** above when **realm** is not set
--   **realm** --- together with **id**, can be used to create links to
+-   **realm** --- together with **id** , can be used to create links to
     other resources than tickets (e.g. a realm of *wiki* and an *id* to
     a page name will create a link to that wiki page)
 -   **created, modified, date, time** --- Format cell as a date and/or
@@ -261,16 +264,16 @@ layout and style of the final report.
 SELECT id AS ticket, created, status, summary FROM ticket
 
 Those columns can also be defined but marked as hidden, see
-[below](http://trac.sasview.org/wiki/TracReports#column-syntax).
+[below](http://trac.sasview.org/wiki/TracReports#column-syntax) .
 
 See
 [​trac:wiki/CookBook/Configuration/Reports](http://trac.edgewall.org/intertrac/wiki/CookBook/Configuration/Reports "wiki/CookBook/Configuration/Reports in Trac project trac")
-for some example of creating reports for realms other than *ticket*.
+for some example of creating reports for realms other than *ticket* .
 
 ### Custom formatting columns
 
 Columns whose names begin and end with 2 underscores (Example:
-**\_\_color\_\_**) are assumed to be *formatting hints*, affecting the
+**\_\_color\_\_** ) are assumed to be *formatting hints* , affecting the
 appearance of the row.
 
 -   **\_\_group\_\_** --- Group results based on values in this column.
@@ -308,14 +311,14 @@ By default, all columns on each row are display on a single row in the
 HTML report, possibly formatted according to the descriptions above.
 However, it\'s also possible to create multi-line report entries.
 
--   **column\_** --- *Break row after this*. By appending an underscore
+-   **column\_** --- *Break row after this* . By appending an underscore
     (\'\_\') to the column name, the remaining columns will be continued
     on a second line.
--   **\_column\_** --- *Full row*. By adding an underscore (\'\_\') both
-    at the beginning and the end of a column name, the data will be
+-   **\_column\_** --- *Full row* . By adding an underscore (\'\_\')
+    both at the beginning and the end of a column name, the data will be
     shown on a separate row.
--   **\_column** --- *Hide data*. Prepending an underscore (\'\_\') to a
-    column name instructs Trac to hide the contents from the HTML
+-   **\_column** --- *Hide data* . Prepending an underscore (\'\_\') to
+    a column name instructs Trac to hide the contents from the HTML
     output. This is useful for information to be visible only if
     downloaded in other formats (like CSV or RSS/XML). This can be used
     to hide any kind of column, even important ones required for
@@ -339,9 +342,9 @@ p.type=\'priority\' ORDER BY t.milestone, p.value, t.severity, t.time
 ### Reporting on custom fields
 
 If you have added custom fields to your tickets (a feature since v0.8,
-see [TracTicketsCustomFields](#)), you can write a SQL query to cover
-them. You\'ll need to make a join on the ticket\_custom table, but this
-isn\'t especially easy.
+see [TracTicketsCustomFields](TracTicketsCustomFields.html) ), you can
+write a SQL query to cover them. You\'ll need to make a join on the
+ticket\_custom table, but this isn\'t especially easy.
 
 If you have tickets in the database *before* you declare the extra
 fields in trac.ini, there will be no associated data in the
@@ -415,5 +418,6 @@ ORDER BY \_\_group\_\_, p.value, \@SORT\_COLUMN@, severity, time
 
 ------------------------------------------------------------------------
 
-See also: [TracTickets](#), [TracQuery](#), [TracGuide](#), [​Query
-Language Understood by SQLite](http://www.sqlite.org/lang_expr.html)
+See also: [TracTickets](TracTickets.html) , [TracQuery](TracQuery.html)
+, [TracGuide](TracGuide.html) , [​Query Language Understood by
+SQLite](http://www.sqlite.org/lang_expr.html)

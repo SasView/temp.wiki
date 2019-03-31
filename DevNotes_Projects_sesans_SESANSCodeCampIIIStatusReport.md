@@ -1,9 +1,9 @@
 Status report on inclusion of SESANS data analysis in SASVIEW during Sasview Code Camp III (February 2015)
 ==========================================================================================================
 
-Jurrian Bakker
-([​j.h.bakker\@tudelft.nl](mailto:j.h.bakker@tudelft.nl)), Wim Bouwman
-([​w.g.bouwman\@tudelft.nl](mailto:w.g.bouwman@tudelft.nl))
+Jurrian Bakker ( [​j.h.bakker\@tudelft.nl](mailto:j.h.bakker@tudelft.nl)
+), Wim Bouwman (
+[​w.g.bouwman\@tudelft.nl](mailto:w.g.bouwman@tudelft.nl) )
 
 April 10, 2015
 
@@ -74,9 +74,9 @@ The neutron wavelength appears in both scattering power (Σ) and spin
 echo length (δ), making data analysis more complicated for
 Time-of-Flight SESANS than for Monochromatic SESANS.
 
-Σ = λ^2^t(∆ρ0)^2^φ(1 − φ)ξ (1)
+Σ = λ ^2^ t(∆ρ0) ^2^ φ(1 − φ)ξ (1)
 
-δ = cλ^2^BL/(2π tan (θ0)) (2)
+δ = cλ ^2^ BL/(2π tan (θ0)) (2)
 
 After discussion with partners (DUT/ISIS/ESS/ORNL, etc.), we might add
 more items to the header. Extending the header will not be a problem,
@@ -90,7 +90,8 @@ a separator elegantly avoids problems with whitespaces and special
 characters when parsing the data (keeps the dataloader code short,
 simple and flexible).
 
-[DataFileTitle?](#) Polystyrene of Markus Strobl, Full Sine, ++ only
+[DataFileTitle?](DevNotes_Projects_sesans_DataFileTitle.html)
+Polystyrene of Markus Strobl, Full Sine, ++ only
 
 Sample Polystyrene 2 um in 53% H2O, 47% D2O
 
@@ -101,13 +102,14 @@ Operator CPD
 
 Date ma 7 jul 2014 18:54:43
 
-[ScanType?](#) sine one element scan
+[ScanType?](DevNotes_Projects_sesans_ScanType.html) sine one element
+scan
 
 Thickness \[mm\] 2
 
-Q\_zmax \[\\AA^-1\]\ 0.05^
+Q\_zmax \[\\AA ^-1\]\ 0.05^
 
-Q\_ymax \[\\AA^-1\]\ 0.05^
+Q\_ymax \[\\AA ^-1\]\ 0.05^
 
 spin echo length \[nm\] error SEL wavelength \[nm\] error wavelength
 polarisation error pol
@@ -136,19 +138,20 @@ impact on the code of the dataloader.
 
 One new file was created in the Sasview source code to load in data:
 
--   [​sesans\_reader.py](https://github.com/SasView/sasview/blob/master/src/sas/sascalc/dataloader/readers/sesans_reader.py)::
-    The code for this file has been added to this document in Appendix 7
+-   [​sesans\_reader.py](https://github.com/SasView/sasview/blob/master/src/sas/sascalc/dataloader/readers/sesans_reader.py)
+    :: The code for this file has been added to this document in
+    Appendix 7
 
 Three existing files of the source code were modified:
 
--   [​data\_info.py](https://github.com/SasView/sasview/blob/master/src/sas/sascalc/dataloader/data_info.py)::
-    added the SESANSData1D class to handle SESANS data as opposed to
+-   [​data\_info.py](https://github.com/SasView/sasview/blob/master/src/sas/sascalc/dataloader/data_info.py)
+    :: added the SESANSData1D class to handle SESANS data as opposed to
     Data1D or Data2D for SANS/SAXS data. Added the plottable sesans1D
     class to handle SESANS plots.
--   [​associations.py](https://github.com/SasView/sasview/blob/master/src/sas/sascalc/dataloader/readers/associations.py)::
-    added sesans reader to the registry to allow use in Sasview.
--   [​defaults.json](https://github.com/SasView/sasview/blob/master/src/sas/sascalc/dataloader/readers/defaults.json)::
-    added default file extension .ses to allow automatic detection of
+-   [​associations.py](https://github.com/SasView/sasview/blob/master/src/sas/sascalc/dataloader/readers/associations.py)
+    :: added sesans reader to the registry to allow use in Sasview.
+-   [​defaults.json](https://github.com/SasView/sasview/blob/master/src/sas/sascalc/dataloader/readers/defaults.json)
+    :: added default file extension .ses to allow automatic detection of
     SESANS data files; this is not yet working as intended.
 
 4. Wrapper from SAS model to SESANS in absolute units
@@ -174,7 +177,7 @@ which is an instrumental parameter that is read in from the measurement
 file. From 3 we can calculate the polarisation that we measure in a
 SESANS experiment:
 
-P(δ) = e^t(λπ\ )^2^(Ge(δ)−Ge(0)),\ (4)^
+P(δ) = e ^t(λπ\ )^ 2 ^(Ge(δ)−Ge(0)),\ (4)^
 
 in which t is the thickness of the sample and λ is the wavelength of the
 neutrons. For collimation by a supermirror analyser the Qmax will be
@@ -182,12 +185,14 @@ fixed.
 
 Two new files were created for fitting the SESANS data:
 
-[​sesansfit.py](https://github.com/SasView/sasmodels/blob/master/example/sesansfit.py)::
+[​sesansfit.py](https://github.com/SasView/sasmodels/blob/master/example/sesansfit.py)
+::
 
 The file containing the fit model and parameter boundaries to be used in
 the fitting
 
-[​sesans.py](https://github.com/SasView/sasmodels/blob/master/sasmodels/sesans.py)::
+[​sesans.py](https://github.com/SasView/sasmodels/blob/master/sasmodels/sesans.py)
+::
 
 The file containing the Hankel transform
 
@@ -223,10 +228,10 @@ Appendix 1: Installation Guide
 ------------------------------
 
 For the moment, Sasview, and with it, the SESANS fitting module can only
-be used on Windows operating systems. Firstly, follow the
-\[[AnacondaSetup?](#)\]. Be sure to create a Github account if you have
-none. After completing the installation of sasview, perform the
-following steps:
+be used on Windows operating systems. Firstly, follow the \[
+[AnacondaSetup?](DevNotes_Projects_sesans_AnacondaSetup.html) \]. Be
+sure to create a Github account if you have none. After completing the
+installation of sasview, perform the following steps:
 
 Clone the sasmodels package from github by entering the following into
 the command-line:
@@ -238,8 +243,8 @@ Download Intel Opencl drivers from:
 and install it (this is to make the BUMPS package work).
 
 From
-[​http://www.lfd.uci.edu/\~gohlke/pythonlibs/\#pyopencl](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyopencl),
-Download pyopencl- 2015.1-cp27-none-win32.whl Enter the following into
+[​http://www.lfd.uci.edu/\~gohlke/pythonlibs/\#pyopencl](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyopencl)
+, Download pyopencl- 2015.1-cp27-none-win32.whl Enter the following into
 the command-line:
 
 pip install pyopencl- 2015.1-cp27-none-win32.whl (make sure to be in the

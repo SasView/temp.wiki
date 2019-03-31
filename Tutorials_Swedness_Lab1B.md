@@ -1,9 +1,11 @@
 Swedness SANS Course - SANS Data Analysis using SasView
 =======================================================
 
-**Table of Contents** [4. Rapid Evaluation of SANS data](#) [4.1
-Background Information](#) [4.2 Evaluation of the SANS data](#) . [4.3
-Guiner and Kratky Plots](#)
+**Table of Contents** [4. Rapid Evaluation of SANS
+data](Tutorials_Swedness_Lab1B.html) [4.1 Background
+Information](Tutorials_Swedness_Lab1B.html) [4.2 Evaluation of the SANS
+data](Tutorials_Swedness_Lab1B.html) . [4.3 Guiner and Kratky
+Plots](Tutorials_Swedness_Lab1B.html)
 
 5. Rapid Evaluation of SANS data
 --------------------------------
@@ -13,8 +15,8 @@ exercise - taken from a study of surfactant self assembly in deep
 eutectic solvents (DES).
 
 If you are continuing directly from the first part of the exercise -
-\"Familiarisation with [SasView?](#) and Data Handling\" you can skip to
-TASK 17, otherwise start with TASK 10.
+\"Familiarisation with [SasView?](Tutorials_Swedness_SasView.html) and
+Data Handling\" you can skip to TASK 17, otherwise start with TASK 10.
 
 **TASK 10:** Restart SasView
 
@@ -29,18 +31,21 @@ eutectic mixture, the melting point is significantly depressed to values
 below room temperature.
 
 Here we will examine the self-assembly of a
-[​surfactant](https://en.wikipedia.org/wiki/Surfactant), [​sodium
+[​surfactant](https://en.wikipedia.org/wiki/Surfactant) , [​sodium
 dodecyl sulfate
 (SDS)](https://en.wikipedia.org/wiki/Sodium_dodecyl_sulfate) in the deep
 eutectic solvent formed from a 1:2 molar ratio mixture of [​choline
 chloride](https://en.wikipedia.org/wiki/Choline_chloride) and
-[​urea](https://en.wikipedia.org/wiki/Urea).
+[​urea](https://en.wikipedia.org/wiki/Urea) .
 
 Sodium Dodecyl SulfateCholine ChlorideUrea
-[](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_sds.png)[](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_choline.png)[](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_urea.png)
+[](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_sds.png)
+[](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_choline.png)
+[](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_urea.png)
 
 **TASK 11:** If you haven\'t already done so, download the SANS data :
-[SwednessSasViewTutorialData.zip](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1B/SwednessSasViewTutorialData.zip "Attachment 'SwednessSasViewTutorialData.zip' in Tutorials/Swedness/Lab1B")[​](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1B/SwednessSasViewTutorialData.zip "Download")
+[SwednessSasViewTutorialData.zip](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1B/SwednessSasViewTutorialData.zip "Attachment 'SwednessSasViewTutorialData.zip' in Tutorials/Swedness/Lab1B")
+[​](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1B/SwednessSasViewTutorialData.zip "Download")
 and unzip the file in a known location on your filesystem. Note where
 you have placed the data.
 
@@ -135,7 +140,7 @@ What\'s Next?
 -------------
 
 You can now move on to the next exercise [SLD Calculation and Data
-Fitting](#)
+Fitting](Tutorials_Swedness_Lab1C.html)
 
 Resources
 ---------

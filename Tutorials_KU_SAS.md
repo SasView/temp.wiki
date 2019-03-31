@@ -1,12 +1,17 @@
 Exercise 9 - SANS Data Analysis using SasView
 =============================================
 
-**Table of Contents** [Introduction](#) [1. Familiarisation with
-SasView](#) [2. Exploring geometrical models](#) [2.1 Spheres](#) [2.2
-Cylinders](#) [2.3 Polydispersity](#) [2.4 Resolution](#) [3. Fitting
-SANS data](#) [3.1 Background Information](#) [3.2 Calculating
-Scattering Length Density](#) [3.3 Loading and Plotting the data](#)
-[3.4 Fitting the data](#) [Resources](#)
+**Table of Contents** [Introduction](Tutorials_KU_SAS.html) [1.
+Familiarisation with SasView](Tutorials_KU_SAS.html) [2. Exploring
+geometrical models](Tutorials_KU_SAS.html) [2.1
+Spheres](Tutorials_KU_SAS.html) [2.2 Cylinders](Tutorials_KU_SAS.html)
+[2.3 Polydispersity](Tutorials_KU_SAS.html) [2.4
+Resolution](Tutorials_KU_SAS.html) [3. Fitting SANS
+data](Tutorials_KU_SAS.html) [3.1 Background
+Information](Tutorials_KU_SAS.html) [3.2 Calculating Scattering Length
+Density](Tutorials_KU_SAS.html) [3.3 Loading and Plotting the
+data](Tutorials_KU_SAS.html) [3.4 Fitting the
+data](Tutorials_KU_SAS.html) [Resources](Tutorials_KU_SAS.html)
 
 Introduction
 ------------
@@ -19,17 +24,17 @@ real SANS data and attempt to fit models to the data in SasView.
 
 This first exercise is divided into 2 sections:
 
-1.  [Familiarisation with SasView](#)
-2.  [Exploring geometrical models](#)
+1.  [Familiarisation with SasView](Tutorials_KU_SAS.html)
+2.  [Exploring geometrical models](Tutorials_KU_SAS.html)
 
 Before beginning the exercise, you must first ensure that SasView is
 installed. If you have not done so already, follow [these installation
-instructions](#).
+instructions](KEMM37_InstallSasView.html) .
 
 Tasks you should perform are shown thus:
 
 **TASK 0:** Install SasView. Installation instructions can be found
-here: [KEMM37/InstallSasView](#)
+here: [KEMM37/InstallSasView](KEMM37_InstallSasView.html)
 
 1. Familiarisation with SasView
 -------------------------------
@@ -131,7 +136,8 @@ tab, choose the model category \"Cylinder\" and the model \"cylinder\".
 The fit panel and a plot panel that appears should look like the
 following:
 
-[](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_fitpage2_1.png)[](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_cylinder.png)
+[](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_fitpage2_1.png)
+[](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_cylinder.png)
 
 **TASK 7:** Change the parameters and note the changes in the scattering
 pattern.
@@ -217,18 +223,21 @@ eutectic mixture, the melting point is significantly depressed to values
 below room temperature.
 
 Here we will examine the self-assembly of a
-[​surfactant](https://en.wikipedia.org/wiki/Surfactant), [​sodium
+[​surfactant](https://en.wikipedia.org/wiki/Surfactant) , [​sodium
 dodecyl sulfate
 (SDS)](https://en.wikipedia.org/wiki/Sodium_dodecyl_sulfate) in the deep
 eutectic solvent formed from a 1:2 molar ratio mixture of [​choline
 chloride](https://en.wikipedia.org/wiki/Choline_chloride) and
-[​urea](https://en.wikipedia.org/wiki/Urea).
+[​urea](https://en.wikipedia.org/wiki/Urea) .
 
 Sodium Dodecyl SulfateCholine ChlorideUrea
-[](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_sds.png)[](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_choline.png)[](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_urea.png)
+[](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_sds.png)
+[](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_choline.png)
+[](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_urea.png)
 
 **TASK 11:** Download the SANS data :
-[KUSasViewTutorialData.zip](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/KUSasViewTutorialData.zip "Attachment 'KUSasViewTutorialData.zip' in Tutorials/KU/SAS")[​](http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/KUSasViewTutorialData.zip "Download")
+[KUSasViewTutorialData.zip](http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/KUSasViewTutorialData.zip "Attachment 'KUSasViewTutorialData.zip' in Tutorials/KU/SAS")
+[​](http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/KUSasViewTutorialData.zip "Download")
 and unzip the file in a known location on your filesystem. Note where
 you have placed the data.
 
@@ -394,7 +403,7 @@ and click "Send to\" fitting.
 -   Fill in parameters you know and adjust the others to see how close
     you get to the data.
     -   You calculated the solvent SLD earlier, and the SLD of
-        protonated SDS is 0.33x10^-6^ A^-2^
+        protonated SDS is 0.33x10 ^-6^ A ^-2^
 -   Select parameters to fit and run the fit by clicking \"Fit\" at the
     bottom of the fitting panel.
     -   Do you get a good fit?

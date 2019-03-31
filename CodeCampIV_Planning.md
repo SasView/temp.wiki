@@ -12,8 +12,8 @@ Travel and Accommodation
 
 ### Hotel Suggestion
 
--   We recommend the Hotel [​Leeuwenbrug](http://www.leeuwenbrug.nl). It
-    is a very pleasant hotel in the centre of Delft with good
+-   We recommend the Hotel [​Leeuwenbrug](http://www.leeuwenbrug.nl) .
+    It is a very pleasant hotel in the centre of Delft with good
     connections and wifi. The best way to make a reservation is to send
     an e-mail to : \[sales(at)leeuwenbrug.nl\] and mention that you are
     coming for the "codecamp SASVIEW" to get a 10% reduction off the
@@ -31,7 +31,7 @@ minutes after the hour a direct train is going, usually from platform 5
 or 6, but please check this. Alternatively you can take the train every
 27 and 57 minutes after the hour with a change over at Leiden Centraal,
 where you have to go to the diagonally other side of the platform. For
-more information check [​http://www.ns.nl/en](http://www.ns.nl/en).\
+more information check [​http://www.ns.nl/en](http://www.ns.nl/en) .\
 
 In Delft, take the main exit on the east side and walk to the hotel in 7
 minutes. [​https://goo.gl/c3Q0XZ](https://goo.gl/c3Q0XZ)
@@ -103,11 +103,11 @@ Confirmed participants
 Schedule
 --------
 
-[Tickets to be addressed at code camp](#)
+[Tickets to be addressed at code camp](CodeCampIV_Planning_Tickets.html)
 
-[Work done at the code camp](#)
+[Work done at the code camp](CodeCampIV_Planning_WorkDone.html)
 
-[Code Camp Working Groups](#)
+[Code Camp Working Groups](CodeCampIV_Planning_WorkingGroups.html)
 
 Tuesday 15
 
@@ -179,8 +179,8 @@ De Kromme:
 [​http://www.restaurantdekromme.nl/](http://www.restaurantdekromme.nl/)\
 De Kurk: [​http://www.dekurk.nl/](http://www.dekurk.nl/)\
 De Waag: [​http://www.de-waag.nl/](http://www.de-waag.nl/)\
-Het
-Postkantoor:[​http://www.postkantoordelft.nl/](http://www.postkantoordelft.nl/)\
+Het Postkantoor:
+[​http://www.postkantoordelft.nl/](http://www.postkantoordelft.nl/)\
 Redjeki: [​http://www.redjeki.com/](http://www.redjeki.com/)\
 Het gulden ABC:
 [​http://www.hetguldenabc.nl/](http://www.hetguldenabc.nl/)\

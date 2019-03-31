@@ -13,25 +13,26 @@ Trac Macros
 
 Trac macros are plugins to extend the Trac engine with custom
 \'functions\' written in Python. A macro inserts dynamic HTML data in
-any context supporting [WikiFormatting](#). Its syntax is
-\[\[macro-name(optional-arguments)\]\].
+any context supporting [WikiFormatting](WikiFormatting.html) . Its
+syntax is \[\[macro-name(optional-arguments)\]\].
 
-The [WikiProcessors](#) are another kind of macros. They typically deal
-with alternate markup formats and transformation of larger \"blocks\" of
-information (like source code highlighting). They are used for
-processing the multiline {{{\#!wiki-processor-name \... }}} blocks.
+The [WikiProcessors](WikiProcessors.html) are another kind of macros.
+They typically deal with alternate markup formats and transformation of
+larger \"blocks\" of information (like source code highlighting). They
+are used for processing the multiline {{{\#!wiki-processor-name \... }}}
+blocks.
 
 Using Macros
 ------------
 
-Macro calls are enclosed in two *square brackets*. Like Python
+Macro calls are enclosed in two *square brackets* . Like Python
 functions, macros can also have arguments, a comma separated list within
 parentheses.
 
 ### Getting Detailed Help
 
 The list of available macros and the full help can be obtained using the
-MacroList macro, as seen [below](#).
+MacroList macro, as seen [below](WikiMacros.html) .
 
 A brief list can be obtained via \[\[MacroList(\*)\]\] or \[\[?\]\].
 
@@ -48,12 +49,14 @@ Wiki Markup Display \[\[RecentChanges(Trac,3)\]\]
 
 ### Oct 5, 2016
 
--   [TracNavigation](#)
-    ([diff](http://trac.sasview.org/wiki/TracNavigation?action=diff&version=4))
--   [TracIni](#)
-    ([diff](http://trac.sasview.org/wiki/TracIni?action=diff&version=4))
--   [TracModPython](#)
-    ([diff](http://trac.sasview.org/wiki/TracModPython?action=diff&version=3))
+-   [TracNavigation](TracNavigation.html) (
+    [diff](http://trac.sasview.org/wiki/TracNavigation?action=diff&version=4)
+    )
+-   [TracIni](TracIni.html) (
+    [diff](http://trac.sasview.org/wiki/TracIni?action=diff&version=4) )
+-   [TracModPython](TracModPython.html) (
+    [diff](http://trac.sasview.org/wiki/TracModPython?action=diff&version=3)
+    )
 
 \[\[RecentChanges?(Trac,3)\]\]
 
@@ -101,7 +104,7 @@ prefixes.
 ### \[\[KnownMimeTypes\]\]
 
 List all known mime-types which can be used as
-[WikiProcessors](/wiki/WikiProcessors). Can be \...
+[WikiProcessors](/wiki/WikiProcessors) . Can be \...
 
 etc.
 
@@ -110,7 +113,7 @@ Available Macros
 
 *Note that the following list will only contain the macro documentation
 if you\'ve not enabled -OO optimizations, or not set the PythonOptimize
-option for [mod\_python](#).*
+option for [mod\_python](TracModPython.html) .*
 
 ### \[\[AboutWikiBoxes\]\]
 
@@ -160,7 +163,7 @@ yellow, red/yellow)\]\] \[\[Color(Yellow background, /yellow)\]\]
 To set the foreground color for a larger block, the processor variant
 can be used *(background color and font size may not display as expected
 due to the mechanisms of cascading style sheets, be advised and use the*
-color *parameter only)*:
+color *parameter only)* :
 
 {{{\#!Color color=green \... }}}
 
@@ -215,7 +218,7 @@ Embed an image in wiki-formatted text.
 The first argument is the file specification. The file specification may
 reference attachments in three ways:
 
--   module:id:file, where module can be either **wiki** or **ticket**,
+-   module:id:file, where module can be either **wiki** or **ticket** ,
     to refer to the attachment named *file* of the specified wiki page
     or ticket.
 -   id:file: same as above, but id is either a ticket shorthand or a
@@ -239,8 +242,8 @@ attributes and style of the rendered \<img\> element:
     alignment for the image (alternatively, the first three can be
     specified using align=\... and the last three using valign=\...)
 -   link=some TracLinks\... replaces the link to the image source by the
-    one specified using a [TracLinks](#). If no value is specified, the
-    link is simply removed.
+    one specified using a [TracLinks](TracLinks.html) . If no value is
+    specified, the link is simply removed.
 -   nolink means without link to image source (deprecated, use link=)
 -   key=value style are interpreted as HTML attributes or CSS style
     indications for the image. Valid keys are:
@@ -265,20 +268,22 @@ You can use image from other page, other ticket or other module.
 \# straight from the repository! \[\[Image(htdocs:foo/bar.png)\]\] \#
 image file in project htdocs dir.
 
-*Adapted from the Image.py macro created by Shun-ichi Goto
-\<[​gotoh\@taiyo.co.jp](mailto:gotoh@taiyo.co.jp)\>*
+*Adapted from the Image.py macro created by Shun-ichi Goto \<
+[​gotoh\@taiyo.co.jp](mailto:gotoh@taiyo.co.jp) \>*
 
 ### \[\[InterTrac\]\]
 
-Provide a list of known [InterTrac](#) prefixes.
+Provide a list of known [InterTrac](InterTrac.html) prefixes.
 
 ### \[\[InterWiki\]\]
 
-Provide a description list for the known [InterWiki](#) prefixes.
+Provide a description list for the known [InterWiki](InterWiki.html)
+prefixes.
 
 ### \[\[KnownMimeTypes\]\]
 
-List all known mime-types which can be used as [WikiProcessors](#).
+List all known mime-types which can be used as
+[WikiProcessors](WikiProcessors.html) .
 
 Can be given an optional argument which is interpreted as mime-type
 filter.
@@ -371,7 +376,7 @@ Can be given the following named arguments:
 \'\*\') *order* Order repositories by the given column (one of \"name\",
 \"date\" or \"author\") *desc* When set to 1, order by descending order
 
-(*since 0.12*)
+( *since 0.12* )
 
 ### \[\[ShowEntities\]\]
 
@@ -454,10 +459,11 @@ This macro accepts a comma-separated list of keyed parameters, in the
 form \"key=value\".
 
 If the key is the name of a field, the value must use the syntax of a
-filter specifier as defined in [TracQuery\#QueryLanguage](#). Note that
-this is *not* the same as the simplified URL syntax used for query:
-links starting with a ? character. Commas (,) can be included in field
-values by escaping them with a backslash (\\).
+filter specifier as defined in
+[TracQuery\#QueryLanguage](TracQuery.html) . Note that this is *not* the
+same as the simplified URL syntax used for query: links starting with a
+? character. Commas (,) can be included in field values by escaping them
+with a backslash (\\).
 
 Groups of field constraints to be OR-ed together can be separated by a
 litteral or argument.
@@ -477,19 +483,19 @@ The format parameter determines how the list of tickets is presented:
 -   **progress** --- a view similar to the milestone progress bars
 
 The max parameter can be used to limit the number of tickets shown
-(defaults to **0**, i.e. no maximum).
+(defaults to **0** , i.e. no maximum).
 
 The order parameter sets the field used for ordering tickets (defaults
-to **id**).
+to **id** ).
 
 The desc parameter indicates whether the order of the tickets should be
-reversed (defaults to **false**).
+reversed (defaults to **false** ).
 
 The group parameter sets the field used for grouping tickets (defaults
 to not being set).
 
 The groupdesc parameter indicates whether the natural display order of
-the groups should be reversed (defaults to **false**).
+the groups should be reversed (defaults to **false** ).
 
 The verbose parameter can be set to a true value in order to get the
 description for the listed tickets. For **table** format only.
@@ -549,27 +555,29 @@ command \[\[TracAdminHelp(upgrade)\]\] \# the upgrade command
 Display a table of content for the Trac guide.
 
 This macro shows a quick and dirty way to make a table-of-contents for
-the [Help/Guide?](#). The table of contents will contain the Trac\* and
-[WikiFormatting](#) pages, and can\'t be customized. Search for
-[TocMacro?](#) for a a more customizable table of contents.
+the [Help/Guide?](Help_Guide.html) . The table of contents will contain
+the Trac\* and [WikiFormatting](WikiFormatting.html) pages, and can\'t
+be customized. Search for [TocMacro?](TocMacro.html) for a a more
+customizable table of contents.
 
 ### \[\[TracIni\]\]
 
 Produce documentation for the Trac configuration file.
 
-Typically, this will be used in the [TracIni](#) page. Optional
-arguments are a configuration section filter, and a configuration option
-name filter: only the configuration options whose section and name start
-with the filters are output.
+Typically, this will be used in the [TracIni](TracIni.html) page.
+Optional arguments are a configuration section filter, and a
+configuration option name filter: only the configuration options whose
+section and name start with the filters are output.
 
 ### \[\[Workflow\]\]
 
 Render a workflow graph.
 
-This macro accepts a [TracWorkflow](#) configuration and renders the
-states and transitions as a directed graph. If no parameters are given,
-the current ticket workflow is rendered. In [WikiProcessors](#) mode the
-width and height arguments can be specified.
+This macro accepts a [TracWorkflow](TracWorkflow.html) configuration and
+renders the states and transitions as a directed graph. If no parameters
+are given, the current ticket workflow is rendered. In
+[WikiProcessors](WikiProcessors.html) mode the width and height
+arguments can be specified.
 
 (Defaults: width = 800 and heigth = 600)
 
@@ -768,17 +776,17 @@ Macros from around the world
 ----------------------------
 
 The [​Trac Hacks](http://trac-hacks.org/) site provides a wide
-collection of macros and other Trac [plugins](#) contributed by the Trac
-community. If you\'re looking for new macros, or have written one that
-you\'d like to share with the world, please don\'t hesitate to visit
-that site.
+collection of macros and other Trac [plugins](TracPlugins.html)
+contributed by the Trac community. If you\'re looking for new macros, or
+have written one that you\'d like to share with the world, please don\'t
+hesitate to visit that site.
 
 Developing Custom Macros
 ------------------------
 
 Macros, like Trac itself, are written in the [​Python programming
 language](http://python.org/) and are developed as part of
-[TracPlugins](#).
+[TracPlugins](TracPlugins.html) .
 
 For more information about developing macros, see the [​development
 resources](http://trac.edgewall.org/intertrac/TracDev "TracDev in Trac project trac")
@@ -796,8 +804,8 @@ which provides a little more insight about the transition.
 ### Macro without arguments
 
 To test the following code, you should saved it in a
-timestamp\_sample.py file located in the [TracEnvironment](#)\'s
-plugins/ directory.
+timestamp\_sample.py file located in the
+[TracEnvironment](TracEnvironment.html) \'s plugins/ directory.
 
 from datetime import datetime \# Note: since Trac 0.11, datetime objects
 are used internally from genshi.builder import tag from
@@ -810,8 +818,8 @@ text): t = datetime.now(utc) return tag.b(format\_datetime(t, \'%c\'))
 ### Macro with arguments
 
 To test the following code, you should saved it in a
-helloworld\_sample.py file located in the [TracEnvironment](#)\'s
-plugins/ directory.
+helloworld\_sample.py file located in the
+[TracEnvironment](TracEnvironment.html) \'s plugins/ directory.
 
 from genshi.core import Markup from trac.wiki.macros import
 WikiMacroBase class HelloWorldMacro(WikiMacroBase): \"\"\"Simple
@@ -830,11 +838,12 @@ parenthesis (like in, e.g. \[\[HelloWorld\]\]), then \`text\` is
 using a \`\#!HelloWorld\` code block. \"\"\" return \'Hello World, text
 = %s, args = %s\' % \\ (Markup.escape(text), Markup.escape(repr(args)))
 
-Note that expand\_macro optionally takes a 4^th^ parameter *args*. When
-the macro is called as a [WikiProcessor](#), it\'s also possible to pass
-key=value [processor parameters](#). If given, those are stored in a
+Note that expand\_macro optionally takes a 4 ^th^ parameter *args* .
+When the macro is called as a [WikiProcessor](WikiProcessors.html) ,
+it\'s also possible to pass key=value [processor
+parameters](WikiProcessors.html) . If given, those are stored in a
 dictionary and passed in this extra args parameter. On the contrary,
-when called as a macro, args is None. (*since 0.12*).
+when called as a macro, args is None. ( *since 0.12* ).
 
 For example, when writing:
 

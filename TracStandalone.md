@@ -10,9 +10,10 @@ Pros
 
 -   Fewer dependencies: You don\'t need to install apache or any other
     web-server.
--   Fast: Should be almost as fast as the [mod\_python](#) version (and
-    much faster than the [CGI](#)), even more so since version 0.12
-    where the HTTP/1.1 version of the protocol is enabled by default
+-   Fast: Should be almost as fast as the
+    [mod\_python](TracModPython.html) version (and much faster than the
+    [CGI](TracCgi.html) ), even more so since version 0.12 where the
+    HTTP/1.1 version of the protocol is enabled by default
 -   Automatic reloading: For development, Tracd can be used in
     *auto\_reload* mode, which will automatically restart the server
     whenever you make a change to the code (in Trac itself or in a
@@ -31,20 +32,20 @@ Cons
 Usage examples
 --------------
 
-A single project on port 8080.
-([​http://localhost:8080/](http://localhost:8080/))
+A single project on port 8080. (
+[​http://localhost:8080/](http://localhost:8080/) )
 
 \$ tracd -p 8080 /path/to/project
 
 Stricly speaking this will make your Trac accessible to everybody from
-your network rather than *localhost only*. To truly limit it use
+your network rather than *localhost only* . To truly limit it use
 *---hostname* option.
 
 \$ tracd \--hostname=localhost -p 8080 /path/to/project
 
-With more than one project.
-([​http://localhost:8080/project1/](http://localhost:8080/project1/) and
-[​http://localhost:8080/project2/](http://localhost:8080/project2/))
+With more than one project. (
+[​http://localhost:8080/project1/](http://localhost:8080/project1/) and
+[​http://localhost:8080/project2/](http://localhost:8080/project2/) )
 
 \$ tracd -p 8080 /path/to/project1 /path/to/project2
 
@@ -116,9 +117,9 @@ parameters\>\" net start tracd
 ### Option 2
 
 Use
-[​WindowsServiceScript](http://trac-hacks.org/wiki/WindowsServiceScript),
-available at [​Trac Hacks](http://trac-hacks.org/). Installs, removes,
-starts, stops, etc. your Trac service.
+[​WindowsServiceScript](http://trac-hacks.org/wiki/WindowsServiceScript)
+, available at [​Trac Hacks](http://trac-hacks.org/) . Installs,
+removes, starts, stops, etc. your Trac service.
 
 ### Option 3
 
@@ -148,7 +149,7 @@ The general format for using authentication is:
 
 where:
 
--   **base\_project\_dir**: the base directory of the project specified
+-   **base\_project\_dir** : the base directory of the project specified
     as follows:
     -   when serving multiple projects: *relative* to the project\_path
     -   when serving only a single project (-s): the name of the project
@@ -157,9 +158,9 @@ where:
 Don\'t use an absolute path here as this won\'t work. *Note:* This
 parameter is case-sensitive even for environments on Windows.
 
--   **password\_file\_path**: path to the password file
--   **realm**: the realm name (can be anything)
--   **project\_path**: path of the project
+-   **password\_file\_path** : path to the password file
+-   **realm** : the realm name (can be anything)
+-   **project\_path** : path of the project
 -   **\--auth** in the above means use Digest authentication, replace
     \--auth with \--basic-auth if you want to use Basic auth. Although
     Basic authentication does not require a \"realm\", the command
@@ -196,7 +197,8 @@ attempt an import crypt first, but there is no such package for Python
 2.6. Only SHA-1 passwords (since Trac 1.0) work without this module.
 
 To create a .htpasswd file use Apache\'s htpasswd command (see
-[below](#) for a method to create these files without using Apache):
+[below](TracStandalone.html) for a method to create these files without
+using Apache):
 
 \$ sudo htpasswd -c /path/to/env/.htpasswd username
 
@@ -230,7 +232,7 @@ password to enter for each user that you create. For the name of the
 password file, you can use whatever you like, but if you use something
 like users.htdigest it will remind you what the file contains. As a
 suggestion, put it in your \<projectname\>/conf folder along with the
-[trac.ini](#) file.
+[trac.ini](TracIni.html) file.
 
 Note that you can start tracd without the \--auth argument, but if you
 click on the *Login* link you will get an error.
@@ -267,7 +269,7 @@ options.realm \# Generate the string to enter into the htdigest file kd
 options.password\])))
 
 Note: If you use the above script you must set the realm in the \--auth
-argument to **trac**. Example usage (assuming you saved the script as
+argument to **trac** . Example usage (assuming you saved the script as
 trac-digest.py):
 
 \$ python trac-digest.py -u username -p password \>\> c:\\digest.txt \$
@@ -322,11 +324,12 @@ is accessed by URLs like \<project\_URL\>/chrome/site/\....
 Example: given a \$TRAC\_ENV/htdocs/software-0.1.tar.gz file, the
 corresponding relative URL would be
 /\<project\_name\>/chrome/site/software-0.1.tar.gz, which in turn can be
-written as htdocs:software-0.1.tar.gz ([TracLinks](#) syntax) or
-\[/\<project\_name\>/chrome/site/software-0.1.tar.gz\] (relative link
-syntax).
+written as htdocs:software-0.1.tar.gz ( [TracLinks](TracLinks.html)
+syntax) or \[/\<project\_name\>/chrome/site/software-0.1.tar.gz\]
+(relative link syntax).
 
-*Support for htdocs: [TracLinks](#) syntax was added in version 0.10*
+*Support for htdocs: [TracLinks](TracLinks.html) syntax was added in
+version 0.10*
 
 ### Using tracd behind a proxy
 
@@ -344,14 +347,16 @@ possible if you have flup installed), then you might experience problems
 with double quoting. Consider adding the \--unquote parameter.
 
 See also
-[​TracOnWindowsIisAjp](http://trac.edgewall.org/intertrac/TracOnWindowsIisAjp "TracOnWindowsIisAjp in Trac project trac"),
-[​TracNginxRecipe](http://trac.edgewall.org/intertrac/TracNginxRecipe "TracNginxRecipe in Trac project trac").
+[​TracOnWindowsIisAjp](http://trac.edgewall.org/intertrac/TracOnWindowsIisAjp "TracOnWindowsIisAjp in Trac project trac")
+,
+[​TracNginxRecipe](http://trac.edgewall.org/intertrac/TracNginxRecipe "TracNginxRecipe in Trac project trac")
+.
 
 ### Authentication for tracd behind a proxy
 
 It is convenient to provide central external authentication to your
 tracd instances, instead of using \--basic-auth. There is some
-discussion about this in \#9206.
+discussion about this in \#9206 .
 
 Below is example configuration based on Apache 2.2, mod\_proxy,
 mod\_authnz\_ldap.
@@ -380,7 +385,7 @@ obey\_remote\_user\_header = BoolOption(\'trac\',
 self.obey\_remote\_user\_header and req.get\_header(\'Remote-User\'):
 return req.get\_header(\'Remote-User\') return None
 
-Add this new parameter to your [TracIni](#):
+Add this new parameter to your [TracIni](TracIni.html) :
 
 \... \[trac\] \... obey\_remote\_user\_header = true \...
 
@@ -389,8 +394,8 @@ Run tracd:
 tracd -p 8101 -r -s proxified \--base-path=/project/proxified
 
 Note that if you want to install this plugin for all projects, you have
-to put it in your [global plugins\_dir](#) and enable it in your global
-trac.ini.
+to put it in your [global plugins\_dir](TracPlugins.html) and enable it
+in your global trac.ini.
 
 Global config (e.g. /srv/trac/conf/trac.ini):
 
@@ -410,6 +415,7 @@ Tracd supports serving projects with different base urls than
 
 ------------------------------------------------------------------------
 
-See also: [TracInstall](#), [TracCgi](#), [TracModPython](#),
-[TracGuide](#), [​Running tracd.exe as a Windows
+See also: [TracInstall](TracInstall.html) , [TracCgi](TracCgi.html) ,
+[TracModPython](TracModPython.html) , [TracGuide](TracGuide.html) ,
+[​Running tracd.exe as a Windows
 service](http://trac.edgewall.org/intertrac/TracOnWindowsStandalone%23RunningTracdasservice "TracOnWindowsStandalone#RunningTracdasservice in Trac project trac")

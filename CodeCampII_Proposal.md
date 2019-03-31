@@ -8,7 +8,7 @@ SasView Code Camp-II Planning
 Code Camp-II will be held at the [​Rutherford Appleton
 Laboratory](http://www.stfc.ac.uk/2489.aspx) (RAL), UK, home to
 [​ISIS](http://www.isis.stfc.ac.uk/) & the [​Diamond Light
-Source](http://www.diamond.ac.uk/).
+Source](http://www.diamond.ac.uk/) .
 
 **When**
 
@@ -22,8 +22,8 @@ evening of Sunday 30 March.
 
 **Getting to/from RAL**
 
-The nearest international airport is London Heathrow
-([​LHR](http://www.heathrowairport.com/)). Journey time by car or taxi
+The nearest international airport is London Heathrow (
+[​LHR](http://www.heathrowairport.com/) ). Journey time by car or taxi
 (latter is \~£120 one way) is approximately 50 min.
 
 The nearest railway station is Didcot Parkway (DID) on the mainline from
@@ -40,8 +40,8 @@ Air](http://www.railair.com/) coach service.
 
 Taxis between Didcot at RAL cost \~£12, or there is a bus service
 (service numbers
-[​32/X1/X32](http://www.thames-travel.co.uk/timetables-fares/oxfordshire-and-reading/x32/)).
-Get off at the Harwell Campus Bus Station.
+[​32/X1/X32](http://www.thames-travel.co.uk/timetables-fares/oxfordshire-and-reading/x32/)
+). Get off at the Harwell Campus Bus Station.
 
 **Taxis**
 
@@ -98,8 +98,9 @@ to be pre-registered by the Local Organiser in order to get a Site Pass
 and wireless network access.** Please email the Local Organiser your
 arrival and departure dates.
 
-A Site Pass is not necessary to access the Visitor [Guesthouse](#), but
-is necessary to access the RAL Restaurant!
+A Site Pass is not necessary to access the Visitor
+[Guesthouse](CodeCampII_Proposal.html) , but is necessary to access the
+RAL Restaurant!
 
 **The registration deadline is March 1 2014.**
 
@@ -111,7 +112,7 @@ Organiser so that a track can be kept on attendance*
 There is only limited accommodation in the immediate vicinity of RAL and
 so if participants *do not* wish to commute each day they are strongly
 encouraged to use the RAL Visitor Guesthouse, [​\'Ridgeway
-House\'](http://www.stfc.ac.uk/1442.aspx). **Please note: Ridgeway is
+House\'](http://www.stfc.ac.uk/1442.aspx) . **Please note: Ridgeway is
 now fully booked (17 Dec).**
 
 The suggested alternative accommodation is at the [​\'Premier
@@ -127,14 +128,14 @@ Hotel](http://oxford-abingdon-hotel.four-pillars.co.uk/) in Abingdon.
 This is 8 miles from RAL and 1 mile from the centre of Abingdon. This
 option really requires a hire car (there is a bus but the journey is \~1
 hour). *NOTE: There is also a Four Pillars Hotel in Oxford; you DO NOT
-want that one*!
+want that one* !
 
 If you do not mind sharing an apartment (with separate bedrooms!) with
 another participant you might consider the [​Chilton
-Apartments](http://www.chiltonapartments.co.uk/). The village of Chilton
-is 1 mile from RAL and you could easily walk in. If this option
+Apartments](http://www.chiltonapartments.co.uk/) . The village of
+Chilton is 1 mile from RAL and you could easily walk in. If this option
 interests you, talk to Paul Butler. *NOTE: There are no shops/stores in
-Chilton, but there is a pub*!
+Chilton, but there is a pub* !
 
 **Housekeeping**
 

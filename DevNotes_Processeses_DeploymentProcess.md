@@ -7,11 +7,11 @@ Reminders
 ---------
 
 -   The SasView builds can be found here:
-    [​https://jenkins.esss.dk/sasview/view/Master-Builds/](https://jenkins.esss.dk/sasview/view/Master-Builds/).
-    Note we are not releasing Unix versions at this time despite the
+    [​https://jenkins.esss.dk/sasview/view/Master-Builds/](https://jenkins.esss.dk/sasview/view/Master-Builds/)
+    . Note we are not releasing Unix versions at this time despite the
     Ubuntu build machine.
 -   The released software is available for download on
-    [​GitHub](https://github.com/SasView/sasview/releases).
+    [​GitHub](https://github.com/SasView/sasview/releases) .
 
 Planning a new major release
 ----------------------------
@@ -29,7 +29,7 @@ Planning a new major release
 -   Once all approved changes have been merged into master (or is
     clearly imminent), the release should be discussed at the following
     conference call.
--   During that call, a \"**release manager**\" will be appointed for
+-   During that call, a \" **release manager** \" will be appointed for
     that release. That person is responsible for following the release
     process below and communicating progress to the team. The release
     manager will need to have release privileges on the repository and
@@ -78,8 +78,8 @@ Penultimate release steps performed by the release manager
         \"SasView version x.y.z\"or
     -   create a pre-release from github following instructions
         published on GitHub
-        [​https://help.github.com/articles/creating-releases/](https://help.github.com/articles/creating-releases/).
-        NOTE: creating a Draft release will **NOT** create a tag
+        [​https://help.github.com/articles/creating-releases/](https://help.github.com/articles/creating-releases/)
+        . NOTE: creating a Draft release will **NOT** create a tag
         -   **NOTE** 1: It is impotant at this point to label as
             pre-release so that the link from the webpage continues to
             send people to the old version as there is no executable yet
@@ -107,8 +107,8 @@ sasmodels
         \"sasmodels version x.y.z\"or
     -   Create a release from github following instructions published at
         GitHub
-        [​https://help.github.com/articles/creating-releases/](https://help.github.com/articles/creating-releases/).
-        NOTE: creating a Draft release will **NOT** create a tag
+        [​https://help.github.com/articles/creating-releases/](https://help.github.com/articles/creating-releases/)
+        . NOTE: creating a Draft release will **NOT** create a tag
 
 ### Create the Jenkins release builds
 

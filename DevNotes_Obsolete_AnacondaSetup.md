@@ -138,7 +138,7 @@ recently-installed Anaconda version. If not, you have two options:
     the system environment variables\" and hitting Enter. The built-in
     Windows way of doing this is not very nice. An easier way to edit
     environment variables is by installing
-    [​RapidEE](http://www.rapidee.com/en/download).
+    [​RapidEE](http://www.rapidee.com/en/download) .
 
 Some things to consider:
 
@@ -204,4 +204,5 @@ Step 10 - Building the Help Docs
 --------------------------------
 
 The process for building the help docs has been steadily evolving. The
-latest instructions might be found [here](#)
+latest instructions might be found
+[here](DevNotes_DevGuide_BuildDocs.html)

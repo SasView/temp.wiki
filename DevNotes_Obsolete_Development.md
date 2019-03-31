@@ -8,7 +8,8 @@ when the code based was migrated from SVN at sourforge to git at Github.
 These may still be useful if trying to edit source code from versions
 prior to 3.1 which are on sourceforge SVN. For instructions on setting
 up a developer environment with the current code visit the [Easy
-Developer Setup on Windows Using Anaconda](#) page
+Developer Setup on Windows Using
+Anaconda](DevNotes_Obsolete_AnacondaSetup.html) page
 
 Installation & Setup
 --------------------
@@ -25,8 +26,9 @@ this document was originally written whilst using Ganymede.
 ### Setting Proxy
 
 If your internet access is normally via a proxy server, locate and edit
-your C:\\Users\\userid\\[AppData?](#)\\Roaming\\Subversion\\servers file
-and add under the \"global\" section:
+your C:\\Users\\userid\\ [AppData?](DevNotes_Obsolete_AppData.html)
+\\Roaming\\Subversion\\servers file and add under the \"global\"
+section:
 
 http-proxy-host = site\_proxy\_server\_address http-proxy-port =
 site\_proxy\_server\_port
@@ -48,7 +50,8 @@ If PyDev is not listed as a perspective it will be necessary to install
 it:
 
 Help → Install New Software\... and in the Work With: drop-down select
-the [PyDev?](#) Update Site. Let the list of available software refresh.
+the [PyDev?](DevNotes_Obsolete_PyDev.html) Update Site. Let the list of
+available software refresh.
 
 Check the box next to PyDev and click Next. The plug-in will install.
 
@@ -125,8 +128,9 @@ public):
 2.  authorised by Paul Butler
 
 Eclipse will attempt to download the trunk. In the process it may be
-necessary to enter your [SourceForge?](#) login details several times
-(because you are required to authenticate at each level of the
+necessary to enter your
+[SourceForge?](DevNotes_Obsolete_SourceForge.html) login details several
+times (because you are required to authenticate at each level of the
 repository) so check the 'Save details' box to speed up the
 authentication process.
 
@@ -141,8 +145,8 @@ change any of the other default settings on this dialog box!
 
 Click OK
 
-Preparing to Build [SasView?](#)
---------------------------------
+Preparing to Build [SasView?](DevNotes_Obsolete_SasView.html)
+-------------------------------------------------------------
 
 NB: THIS MAY NOT WORK PROPERLY IF YOU ARE BEHIND A FIREWALL BECAUSE THE
 BUILD MAKES USE OF PYTHON EASY\_INSTALL WHICH DYNAMICALLY DOWNLOADS
@@ -205,7 +209,7 @@ IF no\_launch\_configuration shown:
     the box marked 'Program arguments'
 -   Click OK
 
-### Building [SasView?](#) the First Time
+### Building [SasView?](DevNotes_Obsolete_SasView.html) the First Time
 
 Right-click on setup.py → Run As → Run Configurations\...
 
@@ -220,7 +224,7 @@ If you get an error about msvcr90.dll or msvcr90d.dll not being found,
 copy these from the Visual C++ Redistributable installation (if present)
 or from a reputable website and put in your MinGW/bin folder.
 
-### Re-building [SasView?](#) after Development
+### Re-building [SasView?](DevNotes_Obsolete_SasView.html) after Development
 
 Navigate to the setup.py within the trunk
 
@@ -232,7 +236,7 @@ The locally-built version of SasView should appear in
 drive:\\path\\Eclipse\_workspace\\workspace\_location\\dist as something
 similar to sasview-3.0.0\_r0-py2.7-win32.egg
 
-### Running [SasView?](#) from Eclipse
+### Running [SasView?](DevNotes_Obsolete_SasView.html) from Eclipse
 
 Navigate to the run.py within the trunk
 

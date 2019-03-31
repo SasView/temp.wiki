@@ -23,7 +23,8 @@ maintaining the McSAS distribution output as a fixed array
 polydispersity on that parameter. Of course the primary output of McSAS
 would be the plots of the distribution of the parameters which actually
 should use the underlying infrastructure created for ticket
-[\#17](http://trac.sasview.org/ticket/17 "enhancement: Ability to plot the distribution functions from polydispersity (closed: fixed)").
+[\#17](http://trac.sasview.org/ticket/17 "enhancement: Ability to plot the distribution functions from polydispersity (closed: fixed)")
+.
 
 ### Tasks
 

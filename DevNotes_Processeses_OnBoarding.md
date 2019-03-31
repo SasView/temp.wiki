@@ -1,15 +1,15 @@
 New developer onboarding checklist
 ==================================
 
-[Instructions for new developers](#) accounts to set up
--------------------------------------------------------
+[Instructions for new developers](NewDevInst.html) accounts to set up
+---------------------------------------------------------------------
 
 -   GitHub account - if developer does not have one should sign up. They
     can then be added as developers to the SasView project.
 -   Add to mailing list(s)
 -   Access to danse machine
 -   Access to trak system (user goes to [​trac
-    page](http://sasview.org/trac/)) and registers
+    page](http://sasview.org/trac/) ) and registers
 
 Resources
 ---------

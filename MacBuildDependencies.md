@@ -11,7 +11,8 @@ Mac OS X 10.6 build machine:
     [​https://sourceforge.net/projects/matplotlib/files](https://sourceforge.net/projects/matplotlib/files)
 
 (Read the following for [​OSX
-installation](http://matplotlib.sourceforge.net/faq/installing_faq.html#install-osx-binaries))
+installation](http://matplotlib.sourceforge.net/faq/installing_faq.html#install-osx-binaries)
+)
 
 -   SciPy 0.10.0
     [​https://sourceforge.net/projects/scipy/files/](https://sourceforge.net/projects/scipy/files/)

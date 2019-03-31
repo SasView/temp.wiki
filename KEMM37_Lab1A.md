@@ -1,9 +1,11 @@
 Exercise 9 - SANS Data Analysis using SasView
 =============================================
 
-**Table of Contents** [Introduction](#) [1. Familiarisation with
-SasView](#) [2. Exploring geometrical models](#) [2.1 Spheres](#) [2.2
-Cylinders](#) [2.3 Polydispersity](#) [2.4 Resolution](#)
+**Table of Contents** [Introduction](KEMM37_Lab1A.html) [1.
+Familiarisation with SasView](KEMM37_Lab1A.html) [2. Exploring
+geometrical models](KEMM37_Lab1A.html) [2.1 Spheres](KEMM37_Lab1A.html)
+[2.2 Cylinders](KEMM37_Lab1A.html) [2.3
+Polydispersity](KEMM37_Lab1A.html) [2.4 Resolution](KEMM37_Lab1A.html)
 
 Introduction
 ------------
@@ -17,17 +19,17 @@ to the data in SasView.
 
 This first exercise is divided into 2 sections:
 
-1.  [Familiarisation with SasView](#)
-2.  [Exploring geometrical models](#)
+1.  [Familiarisation with SasView](KEMM37_Lab1A.html)
+2.  [Exploring geometrical models](KEMM37_Lab1A.html)
 
 Before beginning the exercise, you must first ensure that SasView is
 installed. If you have not done so already, follow [these installation
-instructions](#).
+instructions](KEMM37_InstallSasView.html) .
 
 Tasks you should perform are shown thus:
 
 **TASK 0:** Install SasView. Installation instructions can be found
-here: [KEMM37/InstallSasView](#)
+here: [KEMM37/InstallSasView](KEMM37_InstallSasView.html)
 
 1. Familiarisation with SasView
 -------------------------------
@@ -129,7 +131,8 @@ tab, choose the model category \"Cylinder\" and the model \"cylinder\".
 The fit panel and a plot panel that appears should look like the
 following:
 
-[](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1A/kemm37_fitpage2_1.png)[](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1A/kemm37_cylinder.png)
+[](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1A/kemm37_fitpage2_1.png)
+[](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1A/kemm37_cylinder.png)
 
 **TASK 7:** Change the parameters and note the changes in the scattering
 pattern.
@@ -200,4 +203,4 @@ What\'s Next?
 -------------
 
 You can now move on to the second lab session looking at fitting of data
-: [Lab 1B Data Fitting](#)
+: [Lab 1B Data Fitting](KEMM37_Lab1B.html)

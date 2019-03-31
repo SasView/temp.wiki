@@ -1,32 +1,32 @@
-[TracAdmin](#)
-==============
+[TracAdmin](TracAdmin.html)
+===========================
 
 Table of Contents
 
--   [Index](#)
--   [Installation](#)
--   [Customization](#)
--   [Plugins](#)
--   [Upgrading](#)
--   [Configuration](#)
--   [Administration](#)
--   [Backup](#)
--   [Logging](#)
--   [Permissions](#)
--   [The Wiki](#)
--   [Wiki Formatting](#)
--   [Timeline](#)
--   [Repository Browser](#)
--   [Revision Log](#)
--   [Changesets](#)
--   [Tickets](#)
--   [Workflow](#)
--   [Roadmap](#)
--   [Ticket Queries](#)
--   [Batch Modify](#)
--   [Reports](#)
--   [RSS Support](#)
--   [Notification](#)
+-   [Index](TracGuide.html)
+-   [Installation](TracInstall.html)
+-   [Customization](TracInterfaceCustomization.html)
+-   [Plugins](TracPlugins.html)
+-   [Upgrading](TracUpgrade.html)
+-   [Configuration](TracIni.html)
+-   [Administration](TracAdmin.html)
+-   [Backup](TracBackup.html)
+-   [Logging](TracLogging.html)
+-   [Permissions](TracPermissions.html)
+-   [The Wiki](TracWiki.html)
+-   [Wiki Formatting](WikiFormatting.html)
+-   [Timeline](TracTimeline.html)
+-   [Repository Browser](TracBrowser.html)
+-   [Revision Log](TracRevisionLog.html)
+-   [Changesets](TracChangeset.html)
+-   [Tickets](TracTickets.html)
+-   [Workflow](TracWorkflow.html)
+-   [Roadmap](TracRoadmap.html)
+-   [Ticket Queries](TracQuery.html)
+-   [Batch Modify](TracBatchModify.html)
+-   [Reports](TracReports.html)
+-   [RSS Support](TracRss.html)
+-   [Notification](TracNotification.html)
 
 Trac is distributed with a powerful command-line configuration tool.
 This tool can be used to configure and customize your Trac-installation
@@ -41,8 +41,8 @@ Usage
 -----
 
 For nearly every trac-admin command, you\'ll need to specify the path to
-the [TracEnvironment](#) that you want to administer as the first
-argument, for example:
+the [TracEnvironment](TracEnvironment.html) that you want to administer
+as the first argument, for example:
 
 trac-admin /path/to/projenv wiki list
 
@@ -65,8 +65,8 @@ trac-admin /path/to/projenv help \<command\>
 ### trac-admin \<targetdir\> initenv
 
 This subcommand is very important as it\'s the one used to create a
-[TracEnvironment](#) in the specified \<targetdir\>. That directory must
-not exist prior to the call.
+[TracEnvironment](TracEnvironment.html) in the specified \<targetdir\>.
+That directory must not exist prior to the call.
 
 initenv \[\<projectname\> \<db\> \[\<repostype\> \<repospath\>\]\]
 Create and initialize a new environment If no arguments are given, then
@@ -86,14 +86,14 @@ file in your newly created environment, but the advantage of specifying
 the inherited configuration file at environment creation time is that
 only the options *not* already specified in the global configuration
 file will be written in the created environment\'s conf/trac.ini file.
-See [TracIni\#GlobalConfiguration](#).
+See [TracIni\#GlobalConfiguration](TracIni.html) .
 
 Note that in version 0.11 of Trac, initenv lost an extra last argument
 \<templatepath\>, which was used in previous versions to point to the
 templates folder. If you are using the one-liner \'trac-admin
 /path/to/trac/ initenv \<projectname\> \<db\> \<repostype\>
 \<repospath\>\' in the above and getting an error that reads **\'Wrong
-number of arguments to initenv: 4**\', then this is because you\'re
+number of arguments to initenv: 4** \', then this is because you\'re
 using a trac-admin script from an **older** version of Trac.
 
 Interactive Mode
@@ -264,6 +264,7 @@ version
 
 ------------------------------------------------------------------------
 
-See also: [TracGuide](#), [TracBackup](#), [TracPermissions](#),
-[TracEnvironment](#), [TracIni](#),
+See also: [TracGuide](TracGuide.html) , [TracBackup](TracBackup.html) ,
+[TracPermissions](TracPermissions.html) ,
+[TracEnvironment](TracEnvironment.html) , [TracIni](TracIni.html) ,
 [​TracMigrate](http://trac.edgewall.org/intertrac/TracMigrate "TracMigrate in Trac project trac")

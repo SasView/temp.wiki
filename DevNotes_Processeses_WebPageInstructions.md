@@ -2,8 +2,8 @@ How to update the webpages
 ==========================
 
 Check out web pages from from GitHub at
-[​https://github.com/SasView/sasview.github.io](https://github.com/SasView/sasview.github.io).
-This can be done with
+[​https://github.com/SasView/sasview.github.io](https://github.com/SasView/sasview.github.io)
+. This can be done with
 
 -   Eclipse (or some other IDE)
 -   GUI git (like tortoiseGit for example) - this will require having

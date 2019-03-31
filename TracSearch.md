@@ -8,9 +8,9 @@ keywords and substrings in wiki pages, tickets and changeset properties
 Using the Trac search facility is straightforward and its interface
 should be familiar to most users.
 
-Apart from the [Search module](http://trac.sasview.org/search), you will
-also find a small search field above the navigation bar at all time. It
-provides convenient access to the search module from all pages.
+Apart from the [Search module](http://trac.sasview.org/search) , you
+will also find a small search field above the navigation bar at all
+time. It provides convenient access to the search module from all pages.
 
 The search results show the most recent modifications ranked first in
 the results rather than the most relevant result.
@@ -19,8 +19,8 @@ the results rather than the most relevant result.
 ----------------------
 
 For quick access to various project resources, the quick-search field at
-the top of every page can be used to enter a [wiki link](#), which will
-take you directly to the resource identified by that link.
+the top of every page can be used to enter a [wiki link](TracLinks.html)
+, which will take you directly to the resource identified by that link.
 
 For example:
 
@@ -49,4 +49,5 @@ search: links:
 
 ------------------------------------------------------------------------
 
-See also: [TracGuide](#), [TracLinks](#), [TracQuery](#)
+See also: [TracGuide](TracGuide.html) , [TracLinks](TracLinks.html) ,
+[TracQuery](TracQuery.html)

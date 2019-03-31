@@ -1,19 +1,22 @@
-Support for [InterWiki](#) links
-================================
+Support for [InterWiki](InterWiki.html) links
+=============================================
 
 *(since
-[​0.10](http://trac.edgewall.org/intertrac/milestone%3A0.10 "milestone:0.10 in Trac project trac"))*
+[​0.10](http://trac.edgewall.org/intertrac/milestone%3A0.10 "milestone:0.10 in Trac project trac")
+)*
 
 Definition
 ----------
 
-An [InterWiki](#) link can be used for referring to a Wiki page located
-in another Wiki system, and by extension, to any object located in any
-other Web application, provided a simple URL mapping can be done.
+An [InterWiki](InterWiki.html) link can be used for referring to a Wiki
+page located in another Wiki system, and by extension, to any object
+located in any other Web application, provided a simple URL mapping can
+be done.
 
-At the extreme, [InterWiki](#) prefixes can even be used to simply
-introduce links to new protocols, such as tsvn: used by
-[​TortoiseSvn](http://trac.edgewall.org/intertrac/TortoiseSvn "TortoiseSvn in Trac project trac").
+At the extreme, [InterWiki](InterWiki.html) prefixes can even be used to
+simply introduce links to new protocols, such as tsvn: used by
+[​TortoiseSvn](http://trac.edgewall.org/intertrac/TortoiseSvn "TortoiseSvn in Trac project trac")
+.
 
 Link Syntax
 -----------
@@ -22,27 +25,30 @@ Link Syntax
 
 The link is composed by the targeted Wiki (or system) name, followed by
 a colon (e.g. MeatBall:), followed by a page specification in the
-target. Note that, as for [InterTrac](#) prefixes, **[InterWiki](#)
-prefixes are case insensitive**.
+target. Note that, as for [InterTrac](InterTrac.html) prefixes,
+**[InterWiki](InterWiki.html) prefixes are case insensitive** .
 
 The target Wiki URL is looked up in the \[interwiki\] section of
-[TracIni](#) or in the [InterMapTxt](#) wiki page, modeled after
-[​MeatBall:InterMapTxt](http://www.usemod.com/cgi-bin/mb.pl?InterMapTxt "InterMapTxt in MeatBall").
-If a prefix is defined in both the \[interwiki\] section and
-[InterMapTxt](#), the \[interwiki\] section takes precedence.
+[TracIni](TracIni.html) or in the [InterMapTxt](InterMapTxt.html) wiki
+page, modeled after
+[​MeatBall:InterMapTxt](http://www.usemod.com/cgi-bin/mb.pl?InterMapTxt "InterMapTxt in MeatBall")
+. If a prefix is defined in both the \[interwiki\] section and
+[InterMapTxt](InterMapTxt.html) , the \[interwiki\] section takes
+precedence.
 
-In addition to traditional [InterWiki](#) links, where the target is
-simply *appended* to the URL, Trac supports parametric [InterWiki](#)
-URLs: identifiers \$1, \$2, \... in the URL will be replaced by
-corresponding arguments. The argument list is formed by splitting the
-page identifier using the \":\" separator.
+In addition to traditional [InterWiki](InterWiki.html) links, where the
+target is simply *appended* to the URL, Trac supports parametric
+[InterWiki](InterWiki.html) URLs: identifiers \$1, \$2, \... in the URL
+will be replaced by corresponding arguments. The argument list is formed
+by splitting the page identifier using the \":\" separator.
 
 ### \[interwiki\]
 
-Every option in the \[interwiki\] section in [TracIni](#) defines one
-[InterWiki](#) prefix. The option name defines the prefix. The option
-value defines the URL, optionally followed by a description separated
-from the URL by whitespace. Parametric URLs are supported as well.
+Every option in the \[interwiki\] section in [TracIni](TracIni.html)
+defines one [InterWiki](InterWiki.html) prefix. The option name defines
+the prefix. The option value defines the URL, optionally followed by a
+description separated from the URL by whitespace. Parametric URLs are
+supported as well.
 
 **Example:**
 
@@ -53,7 +59,8 @@ tsvn = tsvn: Interact with TortoiseSvn
 Examples
 --------
 
-If the following is an excerpt of the [InterMapTxt](#) page:
+If the following is an excerpt of the [InterMapTxt](InterMapTxt.html)
+page:
 
 = InterMapTxt = == This is the place for defining InterWiki prefixes ==
 Currently active prefixes: \[\[InterWiki\]\] This page is modelled after
@@ -80,4 +87,4 @@ Then,
 
 ------------------------------------------------------------------------
 
-See also: [InterTrac](#), [InterMapTxt](#)
+See also: [InterTrac](InterTrac.html) , [InterMapTxt](InterMapTxt.html)

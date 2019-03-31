@@ -2,36 +2,37 @@ The Trac Configuration File
 ===========================
 
 *\[Note To Editors\] Please discuss documentation changes in the
-[\#Discussion](#) section. Even better, send us [documentation
-patches?](#) against the* code *(i.e. where the configuration entries
-are documented), either on Trac-dev or on new tickets.*
+[\#Discussion](TracIni.html) section. Even better, send us
+[documentation patches?](TracDev_SubmittingPatches.html) against the*
+code *(i.e. where the configuration entries are documented), either on
+Trac-dev or on new tickets.*
 
 Table of Contents
 
--   [Index](#)
--   [Installation](#)
--   [Customization](#)
--   [Plugins](#)
--   [Upgrading](#)
--   [Configuration](#)
--   [Administration](#)
--   [Backup](#)
--   [Logging](#)
--   [Permissions](#)
--   [The Wiki](#)
--   [Wiki Formatting](#)
--   [Timeline](#)
--   [Repository Browser](#)
--   [Revision Log](#)
--   [Changesets](#)
--   [Tickets](#)
--   [Workflow](#)
--   [Roadmap](#)
--   [Ticket Queries](#)
--   [Batch Modify](#)
--   [Reports](#)
--   [RSS Support](#)
--   [Notification](#)
+-   [Index](TracGuide.html)
+-   [Installation](TracInstall.html)
+-   [Customization](TracInterfaceCustomization.html)
+-   [Plugins](TracPlugins.html)
+-   [Upgrading](TracUpgrade.html)
+-   [Configuration](TracIni.html)
+-   [Administration](TracAdmin.html)
+-   [Backup](TracBackup.html)
+-   [Logging](TracLogging.html)
+-   [Permissions](TracPermissions.html)
+-   [The Wiki](TracWiki.html)
+-   [Wiki Formatting](WikiFormatting.html)
+-   [Timeline](TracTimeline.html)
+-   [Repository Browser](TracBrowser.html)
+-   [Revision Log](TracRevisionLog.html)
+-   [Changesets](TracChangeset.html)
+-   [Tickets](TracTickets.html)
+-   [Workflow](TracWorkflow.html)
+-   [Roadmap](TracRoadmap.html)
+-   [Ticket Queries](TracQuery.html)
+-   [Batch Modify](TracBatchModify.html)
+-   [Reports](TracReports.html)
+-   [RSS Support](TracRss.html)
+-   [Notification](TracNotification.html)
 
 1.  [The Trac Configuration File](#TheTracConfigurationFile)
     1.  [Global Configuration](#GlobalConfiguration)
@@ -69,8 +70,8 @@ Multiple files can be specified using a comma-separated list.
 
 Note that you can also specify a global option file when creating a new
 project, by adding the option \--inherit=/path/to/global/trac.ini to
-[trac-admin](#)\'s initenv command. If you do not do this but
-nevertheless intend to use a global option file with your new
+[trac-admin](TracAdmin.html) \'s initenv command. If you do not do this
+but nevertheless intend to use a global option file with your new
 environment, you will have to go through the newly generated
 conf/trac.ini file and delete the entries that will otherwise override
 those set in the global file.
@@ -83,13 +84,14 @@ shared configuration file, and in fact, configuration files can even be
 chained if you specify another \[inherit\] file there.
 
 Note that the templates found in the templates/ directory of the
-[TracEnvironment](#) have precedence over those found in \[inherit\]
-templates\_dir. In turn, the latter have precedence over the installed
-templates, so be careful about what you put there, notably if you
-override a default template be sure to refresh your modifications when
-you upgrade to a new version of Trac (the preferred way to perform
-[TracInterfaceCustomization](#) being still to write a custom plugin
-doing an appropriate ITemplateStreamFilter transformation).
+[TracEnvironment](TracEnvironment.html) have precedence over those found
+in \[inherit\] templates\_dir. In turn, the latter have precedence over
+the installed templates, so be careful about what you put there, notably
+if you override a default template be sure to refresh your modifications
+when you upgrade to a new version of Trac (the preferred way to perform
+[TracInterfaceCustomization](TracInterfaceCustomization.html) being
+still to write a custom plugin doing an appropriate
+ITemplateStreamFilter transformation).
 
 Reference for settings
 ----------------------
@@ -205,18 +207,18 @@ recreatable Message-IDs based on the resources in the realm. The
 resources must have a unique and immutable id, name or str()
 representation in it\'s realmticket,wikiemail\_toDefault To:
 fieldundisclosed-recipients: ;filter\_exception\_realmsThe
-[PermissionFilter?](#) will filter announcements, for which the user
-doesn\'t have \${REALM}\_VIEW permission. If there is some realm that
-doesn\'t use a permission called \${REALM}\_VIEW, then you should add it
-to this list and create a custom filter to enforce it\'s permissions. Be
-careful, or permissions could be bypassed using the
-[AnnouncerPlugin?](#).acct\_mgrgpg\_binaryGnuPG binary name, allows for
-full path too. Value \'gpg\' is same default as in python-gnupg itself.
-For usual installations location of the gpg binary is
-auto-detected.gpggpg\_homeDirectory containing keyring files. In case of
-wrong configuration missing keyring files without content will be
-created in the configured location, provided necessary write permssion
-is granted for the corresponding parent directory.(no
+[PermissionFilter?](PermissionFilter.html) will filter announcements,
+for which the user doesn\'t have \${REALM}\_VIEW permission. If there is
+some realm that doesn\'t use a permission called \${REALM}\_VIEW, then
+you should add it to this list and create a custom filter to enforce
+it\'s permissions. Be careful, or permissions could be bypassed using
+the [AnnouncerPlugin?](AnnouncerPlugin.html) .acct\_mgrgpg\_binaryGnuPG
+binary name, allows for full path too. Value \'gpg\' is same default as
+in python-gnupg itself. For usual installations location of the gpg
+binary is auto-detected.gpggpg\_homeDirectory containing keyring files.
+In case of wrong configuration missing keyring files without content
+will be created in the configured location, provided necessary write
+permssion is granted for the corresponding parent directory.(no
 default)gpg\_signing\_keyKeyid of private key (last 8 chars or more)
 used for signing. If unset, a private key will be selected from keyring
 automagicly. The password must be available i.e. provided by running
@@ -273,65 +275,64 @@ event and action objects.Page: \${page.name} \${action}
 max\_sizeMaximum allowed file size (in bytes) for ticket and wiki
 attachments.262144max\_zip\_sizeMaximum allowed total size (in bytes)
 for an attachment list to be downloadable as a .zip. Set this to -1 to
-disable download as .zip. (*since
-1.0*)2097152render\_unsafe\_contentWhether attachments should be
-rendered in the browser, or only made downloadable. Pretty much any file
-may be interpreted as HTML by the browser, which allows a malicious user
-to attach a file containing cross-site scripting attacks. For public
-sites where anonymous users can create attachments it is recommended to
-leave this option disabled (which is the default).false
+disable download as .zip. ( *since 1.0*
+)2097152render\_unsafe\_contentWhether attachments should be rendered in
+the browser, or only made downloadable. Pretty much any file may be
+interpreted as HTML by the browser, which allows a malicious user to
+attach a file containing cross-site scripting attacks. For public sites
+where anonymous users can create attachments it is recommended to leave
+this option disabled (which is the default).false
 
 ### \[browser\]
 
 color\_scaleEnable colorization of the *age* column. This uses the same
 color scale as the source code annotation: blue is older, red is newer.
-(*since 0.11*)truedownloadable\_pathsList of repository paths that can
+( *since 0.11* )truedownloadable\_pathsList of repository paths that can
 be downloaded. Leave this option empty if you want to disable all
 downloads, otherwise set it to a comma-separated list of authorized
 paths (those paths are glob patterns, i.e. \"\*\" can be used as a wild
 card). In a multi-repository environment, the path must be qualified
 with the repository name if the path does not point to the default
 repository (e.g. /reponame/trunk). Note that a simple prefix matching is
-performed on the paths, so aliases won\'t get automatically resolved.
-(*since 0.10*)/trunk, /branches/\*,
+performed on the paths, so aliases won\'t get automatically resolved. (
+*since 0.10* )/trunk, /branches/\*,
 /tags/\*hide\_propertiesComma-separated list of version control
-properties to hide from the repository browser. (*since
-0.9*)svk:mergeintermediate\_color(r,g,b) color triple to use for the
-color corresponding to the intermediate color, if two linear
-interpolations are used for the color scale (see intermediate\_point).
-If not set, the intermediate color between oldest\_color and
-newest\_color will be used. (*since 0.11*)(no
-default)intermediate\_pointIf set to a value between 0 and 1
-(exclusive), this will be the point chosen to set the
-intermediate\_color for interpolating the color value. (*since 0.11*)(no
-default)newest\_color(r,g,b) color triple to use for the color
+properties to hide from the repository browser. ( *since 0.9*
+)svk:mergeintermediate\_color(r,g,b) color triple to use for the color
+corresponding to the intermediate color, if two linear interpolations
+are used for the color scale (see intermediate\_point). If not set, the
+intermediate color between oldest\_color and newest\_color will be used.
+( *since 0.11* )(no default)intermediate\_pointIf set to a value between
+0 and 1 (exclusive), this will be the point chosen to set the
+intermediate\_color for interpolating the color value. ( *since 0.11*
+)(no default)newest\_color(r,g,b) color triple to use for the color
 corresponding to the newest color, for the color scale used in *blame*
-or the browser *age* column if color\_scale is enabled. (*since
-0.11*)(255, 136, 136)oldest\_color(r,g,b) color triple to use for the
-color corresponding to the oldest color, for the color scale used in
-*blame* or the browser *age* column if color\_scale is enabled. (*since
-0.11*)(136, 136, 255)oneliner\_propertiesComma-separated list of version
+or the browser *age* column if color\_scale is enabled. ( *since 0.11*
+)(255, 136, 136)oldest\_color(r,g,b) color triple to use for the color
+corresponding to the oldest color, for the color scale used in *blame*
+or the browser *age* column if color\_scale is enabled. ( *since 0.11*
+)(136, 136, 255)oneliner\_propertiesComma-separated list of version
 control properties to render as oneliner wiki content in the repository
-browser. (*since 0.11*)trac:summaryrender\_unsafe\_contentWhether raw
+browser. ( *since 0.11* )trac:summaryrender\_unsafe\_contentWhether raw
 files should be rendered in the browser, or only made downloadable.
 Pretty much any file may be interpreted as HTML by the browser, which
 allows a malicious user to create a file containing cross-site scripting
 attacks. For open repositories where anyone can check-in a file, it is
 recommended to leave this option disabled (which is the
 default).falsewiki\_propertiesComma-separated list of version control
-properties to render as wiki content in the repository browser. (*since
-0.11*)trac:description
+properties to render as wiki content in the repository browser. ( *since
+0.11* )trac:description
 
 ### \[changeset\]
 
 max\_diff\_bytesMaximum total size in bytes of the modified files (their
 old size plus their new size) for which the changeset view will attempt
-to show the diffs inlined (*since 0.10*).10000000max\_diff\_filesMaximum
-number of modified files for which the changeset view will attempt to
-show the diffs inlined (*since 0.10*).0wiki\_format\_messagesWhether
-wiki formatting should be applied to changeset messages. If this option
-is disabled, changeset messages will be rendered as pre-formatted
-text.true
+to show the diffs inlined ( *since 0.10*
+).10000000max\_diff\_filesMaximum number of modified files for which the
+changeset view will attempt to show the diffs inlined ( *since 0.10*
+).0wiki\_format\_messagesWhether wiki formatting should be applied to
+changeset messages. If this option is disabled, changeset messages will
+be rendered as pre-formatted text.true
 
 ### \[components\]
 
@@ -352,15 +353,16 @@ Consider the following configuration snippet:
 \[components\] trac.ticket.report.ReportModule = disabled webadmin.\* =
 enabled
 
-The first option tells Trac to disable the [report module](#). The
-second option instructs Trac to enable all components in the webadmin
-package. Note that the trailing wildcard is required for module/package
-matching.
+The first option tells Trac to disable the [report
+module](TracReports.html) . The second option instructs Trac to enable
+all components in the webadmin package. Note that the trailing wildcard
+is required for module/package matching.
 
 To view the list of active components, go to the *Plugins* page on
-*About Trac* (requires CONFIG\_VIEW [permissions](#)).
+*About Trac* (requires CONFIG\_VIEW [permissions](TracPermissions.html)
+).
 
-See also: [TracPlugins](#)
+See also: [TracPlugins](TracPlugins.html)
 
 ### \[fullblog\]
 
@@ -408,8 +410,9 @@ image in pixels.-1linkURL to link to, from the header logo.(no
 default)srcURL of the image to use as header logo. It can be absolute,
 server relative or relative. If relative, it is relative to one of the
 /chrome locations: site/your-logo.png if your-logo.png is located in the
-htdocs folder within your [TracEnvironment](#); common/your-logo.png if
-your-logo.png is located in the folder mapped to the
+htdocs folder within your [TracEnvironment](TracEnvironment.html) ;
+common/your-logo.png if your-logo.png is located in the folder mapped to
+the
 [htdocs\_location](http://trac.sasview.org/wiki/TracIni#trac-section)
 URL. Only specifying your-logo.png is equivalent to the
 latter.site/your\_project\_logo.pngwidthWidth of the header logo image
@@ -417,45 +420,48 @@ in pixels.-1
 
 ### \[inherit\]
 
-htdocs\_dirPath to the *shared htdocs directory*. Static resources in
+htdocs\_dirPath to the *shared htdocs directory* . Static resources in
 that directory are mapped to /chrome/shared under the environment URL,
 in addition to common and site locations. This can be useful in
 site.html for common interface customization of multiple Trac
-environments. (*since 1.0*)(no default)plugins\_dirPath to the *shared
-plugins directory*. Plugins in that directory are loaded in addition to
+environments. ( *since 1.0* )(no default)plugins\_dirPath to the *shared
+plugins directory* . Plugins in that directory are loaded in addition to
 those in the directory of the environment plugins, with this one taking
-precedence. (*since 0.11*)(no default)templates\_dirPath to the *shared
-templates directory*. Templates in that directory are loaded in addition
-to those in the environments templates directory, but the latter take
-precedence. (*since 0.11*)(no default)
+precedence. ( *since 0.11* )(no default)templates\_dirPath to the
+*shared templates directory* . Templates in that directory are loaded in
+addition to those in the environments templates directory, but the
+latter take precedence. ( *since 0.11* )(no default)
 
 ### \[intertrac\]
 
-This section configures [InterTrac](#) prefixes. Options in this section
-whose name contain a \".\" define aspects of the [InterTrac](#) prefix
-corresponding to the option name up to the \".\". Options whose name
-don\'t contain a \".\" define an alias.
+This section configures [InterTrac](InterTrac.html) prefixes. Options in
+this section whose name contain a \".\" define aspects of the
+[InterTrac](InterTrac.html) prefix corresponding to the option name up
+to the \".\". Options whose name don\'t contain a \".\" define an alias.
 
 The .url is mandatory and is used for locating the other Trac. This can
 be a relative URL in case that Trac environment is located on the same
 server.
 
 The .title information is used for providing a useful tooltip when
-moving the cursor over an [InterTrac](#) link.
+moving the cursor over an [InterTrac](InterTrac.html) link.
 
 The .compat option can be used to activate or disable a *compatibility*
 mode:
 
 -   If the targeted Trac is running a version below
     [​0.10](http://trac.edgewall.org/intertrac/milestone%3A0.10 "milestone:0.10 in Trac project trac")
-    ([​r3526](http://trac.edgewall.org/intertrac/r3526 "r3526 in Trac project trac")
+    (
+    [​r3526](http://trac.edgewall.org/intertrac/r3526 "r3526 in Trac project trac")
     to be precise), then it doesn\'t know how to dispatch an
-    [InterTrac](#) link, and it\'s up to the local Trac to prepare the
-    correct link. Not all links will work that way, but the most common
-    do. This is called the compatibility mode, and is true by default.
+    [InterTrac](InterTrac.html) link, and it\'s up to the local Trac to
+    prepare the correct link. Not all links will work that way, but the
+    most common do. This is called the compatibility mode, and is true
+    by default.
 -   If you know that the remote Trac knows how to dispatch
-    [InterTrac](#) links, you can explicitly disable this compatibility
-    mode and then *any* [TracLinks](#) can become [InterTrac](#) links.
+    [InterTrac](InterTrac.html) links, you can explicitly disable this
+    compatibility mode and then *any* [TracLinks](TracLinks.html) can
+    become [InterTrac](InterTrac.html) links.
 
 Example configuration:
 
@@ -465,10 +471,11 @@ trac.url = http://trac.edgewall.org
 
 ### \[interwiki\]
 
-Every option in the \[interwiki\] section defines one [InterWiki](#)
-prefix. The option name defines the prefix. The option value defines the
-URL, optionally followed by a description separated from the URL by
-whitespace. Parametric URLs are supported as well.
+Every option in the \[interwiki\] section defines one
+[InterWiki](InterWiki.html) prefix. The option name defines the prefix.
+The option value defines the URL, optionally followed by a description
+separated from the URL by whitespace. Parametric URLs are supported as
+well.
 
 **Example:**
 
@@ -484,14 +491,14 @@ environment.trac.loglog\_formatCustom logging format. If nothing is set,
 the following will be used: Trac\[\$(module)s\] \$(levelname)s:
 \$(message)s In addition to regular key names supported by the Python
 logger library (see
-[​http://docs.python.org/library/logging.html](http://docs.python.org/library/logging.html)),
-one could use: - \$(path)s the path for the current environment -
+[​http://docs.python.org/library/logging.html](http://docs.python.org/library/logging.html)
+), one could use: - \$(path)s the path for the current environment -
 \$(basename)s the last path component of the current environment -
 \$(project)s the project name Note the usage of \$(\...)s instead of
 %(\...)s as the latter form would be interpreted by the
-[ConfigParser?](#) itself. Example: (\$(thread)d)
+[ConfigParser?](ConfigParser.html) itself. Example: (\$(thread)d)
 Trac\[\$(basename)s:\$(module)s\] \$(levelname)s: \$(message)s *(since
-0.10.5)*(no default)log\_levelLevel of verbosity in log. Should be one
+0.10.5)* (no default)log\_levelLevel of verbosity in log. Should be one
 of (CRITICAL, ERROR, WARN, INFO, DEBUG).DEBUGlog\_typeLogging facility
 to use. Should be one of (none, file, stderr, syslog, winlog).none
 
@@ -510,11 +517,11 @@ is maybe not appropriate in all cases. This section enables one to
 easily create *groups* of states that will be shown in different colors
 in the milestone progress bar.
 
-Note that the groups can only be based on the ticket *status*, nothing
+Note that the groups can only be based on the ticket *status* , nothing
 else. In particular, it\'s not possible to distinguish between different
-closed tickets based on the *resolution*.
+closed tickets based on the *resolution* .
 
-Example configuration with three groups, *closed*, *new* and *active*
+Example configuration with three groups, *closed* , *new* and *active*
 (the default only has closed and active):
 
 \# the \'closed\' group correspond to the \'closed\' tickets closed =
@@ -538,22 +545,22 @@ remaining states to one catch-all group.
 The CSS class can be one of: new (yellow), open (no color) or closed
 (green). Other styles can easily be added using custom CSS rule:
 table.progress td.\<class\> { background: \<color\> } to a
-[site/style.css](#) file for example.
+[site/style.css](TracInterfaceCustomization.html) file for example.
 
-(*since 0.11*)
+( *since 0.11* )
 
 ### \[mimeviewer\]
 
-max\_preview\_sizeMaximum file size for HTML preview. (*since
-0.9*)262144mime\_mapList of additional MIME types and keyword mappings.
+max\_preview\_sizeMaximum file size for HTML preview. ( *since 0.9*
+)262144mime\_mapList of additional MIME types and keyword mappings.
 Mappings are comma-separated, and for each MIME type, there\'s a colon
-(\":\") separated list of associated keywords or file extensions.
-(*since 0.10*)text/x-dylan:dylan, text/x-idl:ice,
+(\":\") separated list of associated keywords or file extensions. (
+*since 0.10* )text/x-dylan:dylan, text/x-idl:ice,
 text/x-ada:ads:adbmime\_map\_patternsList of additional MIME types
 associated to filename patterns. Mappings are comma-separated, and each
 mapping consists of a MIME type and a Python regexp used for matching
-filenames, separated by a colon (\":\"). (*since
-1.0*)text/plain:README\|INSTALL\|COPYING.\*pygments\_default\_styleThe
+filenames, separated by a colon (\":\"). ( *since 1.0*
+)text/plain:README\|INSTALL\|COPYING.\*pygments\_default\_styleThe
 default style to use for Pygments syntax
 highlighting.tracpygments\_modesList of additional MIME types known by
 Pygments. For each, a tuple mimetype:mode:quality has to be specified,
@@ -561,16 +568,16 @@ where mimetype is the MIME type, mode is the corresponding Pygments mode
 to be used for the conversion and quality is the quality ratio
 associated to this conversion. That can also be used to override the
 default quality ratio used by the Pygments render.(no
-default)tab\_widthDisplayed tab width in file preview. (*since
-0.9*)8treat\_as\_binaryComma-separated list of MIME types that should be
-treated as binary data. (*since 0.11.5*)application/octet-stream,
+default)tab\_widthDisplayed tab width in file preview. ( *since 0.9*
+)8treat\_as\_binaryComma-separated list of MIME types that should be
+treated as binary data. ( *since 0.11.5* )application/octet-stream,
 application/pdf, application/postscript,
 application/msword,application/rtf,
 
 ### \[notification\]
 
-always\_notify\_ownerAlways send notifications to the ticket owner
-(*since 0.9*).falsealways\_notify\_reporterAlways send notifications to
+always\_notify\_ownerAlways send notifications to the ticket owner (
+*since 0.9* ).falsealways\_notify\_reporterAlways send notifications to
 any address in the *reporter* field.falsealways\_notify\_updaterAlways
 send notifications to the person who causes the ticket property change
 and to any previous updater of that
@@ -578,14 +585,14 @@ ticket.trueambiguous\_char\_widthWhich width of ambiguous characters
 (e.g. \'single\' or \'double\') should be used in the table of
 notification mail. If \'single\', the same width as characters in
 US-ASCII. This is expected by most users. If \'double\', twice the width
-of US-ASCII characters. This is expected by CJK users. *(since
-0.12.2)*singlebatch\_subject\_templateLike ticket\_subject\_template but
-for batch modifications. By default, the template is \$prefix Batch
-modify: \$tickets\_descr. *(since 1.0)*\$prefix Batch modify:
+of US-ASCII characters. This is expected by CJK users. *(since 0.12.2)*
+singlebatch\_subject\_templateLike ticket\_subject\_template but for
+batch modifications. By default, the template is \$prefix Batch modify:
+\$tickets\_descr. *(since 1.0)* \$prefix Batch modify:
 \$tickets\_descrticket\_subject\_templateA Genshi text template snippet
 used to get the notification subject. By default, the subject template
 is \$prefix \#\$ticket.id: \$summary. \$prefix being the value of the
-smtp\_subject\_prefix option. *(since 0.11)*\$prefix \#\$ticket.id:
+smtp\_subject\_prefix option. *(since 0.11)* \$prefix \#\$ticket.id:
 \$summary
 
 ### \[project\]
@@ -594,7 +601,7 @@ adminE-Mail address of the project\'s administrator.(no
 default)admin\_trac\_urlBase URL of a Trac instance where errors in this
 Trac should be reported. This can be an absolute or relative URL, or
 \'.\' to reference this Trac instance. An empty value will disable the
-reporting buttons. (*since 0.11.3*).descrShort description of the
+reporting buttons. ( *since 0.11.3* ).descrShort description of the
 project.My example projectfooterPage footer text (right-aligned).Visit
 the Trac open source project at\<br /\>\<a
 href=\"http://trac.edgewall.org/\"\>http://trac.edgewall.org/\</a\>iconURL
@@ -605,22 +612,24 @@ the base\_url resides. This is used in notification e-mails.(no default)
 ### \[query\]
 
 default\_anonymous\_queryThe default query for anonymous users. The
-query is either in [query language](#) syntax, or a URL query string
-starting with ? as used in query: [Trac links](#). (*since
-0.11.2*)status!=closed&cc\~=\$USERdefault\_queryThe default query for
-authenticated users. The query is either in [query language](#) syntax,
-or a URL query string starting with ? as used in query: [Trac links](#).
-(*since 0.11.2*)status!=closed&owner=\$USERitems\_per\_pageNumber of
-tickets displayed per page in ticket queries, by default (*since
-0.11*)100ticketlink\_queryThe base query to be used when linkifying
-values of ticket fields. The query is a URL query string starting with ?
-as used in query: [Trac links](#). (*since 0.12*)?status=!closed
+query is either in [query language](TracQuery.html) syntax, or a URL
+query string starting with ? as used in query: [Trac
+links](TracQuery.html) . ( *since 0.11.2*
+)status!=closed&cc\~=\$USERdefault\_queryThe default query for
+authenticated users. The query is either in [query
+language](TracQuery.html) syntax, or a URL query string starting with ?
+as used in query: [Trac links](TracQuery.html) . ( *since 0.11.2*
+)status!=closed&owner=\$USERitems\_per\_pageNumber of tickets displayed
+per page in ticket queries, by default ( *since 0.11*
+)100ticketlink\_queryThe base query to be used when linkifying values of
+ticket fields. The query is a URL query string starting with ? as used
+in query: [Trac links](TracQuery.html) . ( *since 0.12* )?status=!closed
 
 ### \[report\]
 
 items\_per\_pageNumber of tickets displayed per page in ticket reports,
-by default (*since 0.11*)100items\_per\_page\_rssNumber of tickets
-displayed in the rss feeds for reports (*since 0.11*)0
+by default ( *since 0.11* )100items\_per\_page\_rssNumber of tickets
+displayed in the rss feeds for reports ( *since 0.11* )0
 
 ### \[repositories\]
 
@@ -636,14 +645,15 @@ See
 for details about the format adopted for this section and the rest of
 that page for the other alternatives.
 
-(*since 0.12*)
+( *since 0.12* )
 
 ### \[revisionlog\]
 
 default\_log\_limitDefault value for the limit argument in the
-[TracRevisionLog](#). (*since 0.11*)100graph\_colorsComma-separated list
-of colors to use for the [TracRevisionLog](#) graph display. (*since
-1.0*)\#cc0, \#0c0, \#0cc, \#00c, \#c0c, \#c00
+[TracRevisionLog](TracRevisionLog.html) . ( *since 0.11*
+)100graph\_colorsComma-separated list of colors to use for the
+[TracRevisionLog](TracRevisionLog.html) graph display. ( *since 1.0*
+)\#cc0, \#0c0, \#0cc, \#00c, \#c0c, \#c00
 
 ### \[roadmap\]
 
@@ -696,7 +706,7 @@ server.(no default)
 ### \[sqlite\]
 
 extensionsPaths to sqlite extensions, relative to Trac environment\'s
-directory or absolute. (*since 0.12*)(no default)
+directory or absolute. ( *since 0.12* )(no default)
 
 ### \[svn\]
 
@@ -710,15 +720,15 @@ entries found below that path will be included. Example: /tags/\*,
 
 ### \[svn:externals\]
 
-The [TracBrowser](#) for Subversion can interpret the svn:externals
-property of folders. By default, it only turns the URLs into links as
-Trac can\'t browse remote repositories.
+The [TracBrowser](TracBrowser.html) for Subversion can interpret the
+svn:externals property of folders. By default, it only turns the URLs
+into links as Trac can\'t browse remote repositories.
 
 However, if you have another Trac instance (or an other repository
-browser like [​ViewVC](http://www.viewvc.org/)) configured to browse the
-target repository, then you can instruct Trac which other repository
+browser like [​ViewVC](http://www.viewvc.org/) ) configured to browse
+the target repository, then you can instruct Trac which other repository
 browser to use for which external URL. This mapping is done in the
-\[svn:externals\] section of the [TracIni](#).
+\[svn:externals\] section of the [TracIni](TracIni.html) .
 
 Example:
 
@@ -746,7 +756,7 @@ Finally, the relative URLs introduced in [​Subversion
 1.5](http://subversion.apache.org/docs/release-notes/1.5.html#externals)
 are not yet supported.
 
-(*since 0.11*)
+( *since 0.11* )
 
 ### \[tags\]
 
@@ -801,77 +811,79 @@ the changeset.addresses re references refs
 seecommit\_ticket\_update\_envelopeRequire commands to be enclosed in an
 envelope. Must be empty or contain two characters. For example, if set
 to \"\[\]\", then commands must be in the form of \[closes
-[\#4](http://trac.sasview.org/ticket/4 "defect: Clean up warnings in C/C++ code (closed: wontfix)")\].(no
-default)commit\_ticket\_update\_notifySend ticket change notification
-when updating a ticket.truedefault\_ccDefault cc: list for newly created
-tickets.(no default)default\_componentDefault component for newly
-created tickets.(no default)default\_descriptionDefault description for
-newly created tickets.(no default)default\_keywordsDefault keywords for
-newly created tickets.(no default)default\_milestoneDefault milestone
-for newly created tickets.(no default)default\_ownerDefault owner for
-newly created tickets.\< default \>default\_priorityDefault priority for
-newly created tickets.majordefault\_resolutionDefault resolution for
-resolving (closing) tickets (*since 0.11*).fixeddefault\_severityDefault
+[\#4](http://trac.sasview.org/ticket/4 "defect: Clean up warnings in C/C++ code (closed: wontfix)")
+\].(no default)commit\_ticket\_update\_notifySend ticket change
+notification when updating a ticket.truedefault\_ccDefault cc: list for
+newly created tickets.(no default)default\_componentDefault component
+for newly created tickets.(no default)default\_descriptionDefault
+description for newly created tickets.(no
+default)default\_keywordsDefault keywords for newly created tickets.(no
+default)default\_milestoneDefault milestone for newly created
+tickets.(no default)default\_ownerDefault owner for newly created
+tickets.\< default \>default\_priorityDefault priority for newly created
+tickets.majordefault\_resolutionDefault resolution for resolving
+(closing) tickets ( *since 0.11* ).fixeddefault\_severityDefault
 severity for newly created tickets.(no default)default\_summaryDefault
 summary (title) for newly created tickets.(no
-default)default\_typeDefault type for newly created tickets (*since
-0.9*).defectdefault\_versionDefault version for newly created
+default)default\_typeDefault type for newly created tickets ( *since
+0.9* ).defectdefault\_versionDefault version for newly created
 tickets.(no default)max\_comment\_sizeDon\'t accept tickets with a too
-big comment. (*since 0.11.2*)262144max\_description\_sizeDon\'t accept
-tickets with a too big description. (*since
-0.11*).262144preserve\_newlinesWhether Wiki formatter should respect the
-new lines present in the Wiki text. If set to \'default\', this is
+big comment. ( *since 0.11.2* )262144max\_description\_sizeDon\'t accept
+tickets with a too big description. ( *since 0.11*
+).262144preserve\_newlinesWhether Wiki formatter should respect the new
+lines present in the Wiki text. If set to \'default\', this is
 equivalent to \'yes\' for new environments but keeps the old behavior
-for upgraded environments (i.e. \'no\'). (*since
-0.11*).defaultrestrict\_ownerMake the owner field of tickets use a
-drop-down menu. Be sure to understand the performance implications
-before activating this option. See [Assign-to as Drop-Down
-List](http://trac.sasview.org/wiki/TracTickets#Assign-toasDrop-DownList).
-Please note that e-mail addresses are **not** obfuscated in the
+for upgraded environments (i.e. \'no\'). ( *since 0.11*
+).defaultrestrict\_ownerMake the owner field of tickets use a drop-down
+menu. Be sure to understand the performance implications before
+activating this option. See [Assign-to as Drop-Down
+List](http://trac.sasview.org/wiki/TracTickets#Assign-toasDrop-DownList)
+. Please note that e-mail addresses are **not** obfuscated in the
 resulting drop-down menu, so this option should not be used if e-mail
-addresses must remain protected. (*since 0.9*)falseworkflowOrdered list
-of workflow controllers to use for ticket actions (*since
-0.11*).ConfigurableTicketWorkflow
+addresses must remain protected. ( *since 0.9* )falseworkflowOrdered
+list of workflow controllers to use for ticket actions ( *since 0.11*
+).ConfigurableTicketWorkflow
 
 ### \[ticket-custom\]
 
 In this section, you can define additional fields for tickets. See
-[TracTicketsCustomFields](#) for more details.
+[TracTicketsCustomFields](TracTicketsCustomFields.html) for more
+details.
 
 ### \[ticket-workflow\]
 
 The workflow for tickets is controlled by plugins. By default, there\'s
 only a ConfigurableTicketWorkflow component in charge. That component
 allows the workflow to be configured via this section in the trac.ini
-file. See [TracWorkflow](#) for more details.
+file. See [TracWorkflow](TracWorkflow.html) for more details.
 
-(*since 0.11*)
+( *since 0.11* )
 
 ### \[timeline\]
 
 abbreviated\_messagesWhether wiki-formatted event messages should be
 truncated or not. This only affects the default rendering, and can be
-overriden by specific event providers, see their own documentation.
-(*Since 0.11*)truechangeset\_collapse\_eventsWhether consecutive
+overriden by specific event providers, see their own documentation. (
+*Since 0.11* )truechangeset\_collapse\_eventsWhether consecutive
 changesets from the same author having exactly the same message should
 be presented as one event. That event will link to the range of
-changesets in the log view. (*since
-0.11*)falsechangeset\_long\_messagesWhether wiki-formatted changeset
-messages should be multiline or not. If this option is not specified or
-is false and wiki\_format\_messages is set to true, changeset messages
-will be single line only, losing some formatting (bullet points,
+changesets in the log view. ( *since 0.11*
+)falsechangeset\_long\_messagesWhether wiki-formatted changeset messages
+should be multiline or not. If this option is not specified or is false
+and wiki\_format\_messages is set to true, changeset messages will be
+single line only, losing some formatting (bullet points,
 etc).falsechangeset\_show\_filesNumber of files to show (-1 for
 unlimited, 0 to disable). This can also be location, for showing the
 common prefix for the changed files. (since
 0.11).0default\_daysbackDefault number of days displayed in the
-Timeline, in days. (*since 0.9.*)30max\_daysbackMaximum number of days
-(-1 for unlimited) displayable in the Timeline. (*since
-0.11*)90newticket\_formatterWhich formatter flavor (e.g. \'html\' or
+Timeline, in days. ( *since 0.9.* )30max\_daysbackMaximum number of days
+(-1 for unlimited) displayable in the Timeline. ( *since 0.11*
+)90newticket\_formatterWhich formatter flavor (e.g. \'html\' or
 \'oneliner\') should be used when presenting the description for new
 tickets. If \'oneliner\', the \[timeline\] abbreviated\_messages option
-applies. (*since 0.11*).onelinerticket\_show\_detailsEnable the display
-of all ticket changes in the timeline, not only open / close operations
-(*since 0.9*).false
+applies. ( *since 0.11* ).onelinerticket\_show\_detailsEnable the
+display of all ticket changes in the timeline, not only open / close
+operations ( *since 0.9* ).false
 
 ### \[trac\]
 
@@ -879,12 +891,12 @@ auth\_cookie\_lifetimeLifetime of the authentication cookie, in seconds.
 This value determines how long the browser will cache authentication
 information, and therefore, after how much inactivity a user will have
 to log in again. The default value of 0 makes the cookie expire at the
-end of the browsing session. (*since 0.12*)0auth\_cookie\_pathPath for
+end of the browsing session. ( *since 0.12* )0auth\_cookie\_pathPath for
 the authentication cookie. Set this to the common base path of several
-Trac instances if you want them to share the cookie. (*since 0.12*)(no
+Trac instances if you want them to share the cookie. ( *since 0.12* )(no
 default)authz\_fileThe path to the Subversion [​authorization (authz)
-file](http://svnbook.red-bean.com/en/1.5/svn.serverconfig.pathbasedauthz.html).
-To enable authz permission checking, the AuthzSourcePolicy permission
+file](http://svnbook.red-bean.com/en/1.5/svn.serverconfig.pathbasedauthz.html)
+. To enable authz permission checking, the AuthzSourcePolicy permission
 policy must be added to \[trac\] permission\_policies.(no
 default)authz\_module\_nameThe module prefix used in the authz\_file for
 the default repository. If left empty, the global section is used.(no
@@ -892,29 +904,30 @@ default)auto\_preview\_timeoutInactivity timeout in seconds after which
 the automatic wiki preview triggers an update. This option can contain
 floating-point values. The lower the setting, the more requests will be
 made to the server. Set this to 0 to disable automatic preview. The
-default is 2.0 seconds. (*since 0.12*)2.0auto\_reloadAutomatically
+default is 2.0 seconds. ( *since 0.12* )2.0auto\_reloadAutomatically
 reload template files after modification.falsebackup\_dirDatabase backup
 locationdbbase\_urlReference URL for the Trac deployment. This is the
 base URL that will be used when producing documents that will be used
 outside of the web browsing context, like for example when inserting
 URLs pointing to Trac resources in notification e-mails.(no
 default)check\_auth\_ipWhether the IP address of the user should be
-checked for authentication (*since 0.9*).falsedatabaseDatabase
-connection [string](#) for this projectsqlite:db/trac.dbdebug\_sqlShow
-the SQL queries in the Trac log, at DEBUG level. *(Since
-0.11.5)*falsedefault\_charsetCharset to be used when in
-doubt.utf-8default\_date\_formatThe date format. Valid options are
-\'iso8601\' for selecting ISO 8601 format, or leave it empty which means
-the default date format will be inferred from the browser\'s default
-language. (*since 1.0*)(no default)default\_dateinfo\_formatThe date
-information format. Valid options are \'relative\' for displaying
-relative format and \'absolute\' for displaying absolute format. (*since
-1.0*)relativedefault\_handlerName of the component that handles requests
-to the base URL. Options include TimelineModule, RoadmapModule,
+checked for authentication ( *since 0.9* ).falsedatabaseDatabase
+connection [string](TracEnvironment.html) for this
+projectsqlite:db/trac.dbdebug\_sqlShow the SQL queries in the Trac log,
+at DEBUG level. *(Since 0.11.5)* falsedefault\_charsetCharset to be used
+when in doubt.utf-8default\_date\_formatThe date format. Valid options
+are \'iso8601\' for selecting ISO 8601 format, or leave it empty which
+means the default date format will be inferred from the browser\'s
+default language. ( *since 1.0* )(no
+default)default\_dateinfo\_formatThe date information format. Valid
+options are \'relative\' for displaying relative format and \'absolute\'
+for displaying absolute format. ( *since 1.0*
+)relativedefault\_handlerName of the component that handles requests to
+the base URL. Options include TimelineModule, RoadmapModule,
 BrowserModule, QueryModule, ReportModule, TicketModule and WikiModule.
-The default is WikiModule. (*since 0.9*)WikiModuledefault\_languageThe
-preferred language to use if no user preference has been set. (*since
-0.12.1*)(no default)default\_timezoneThe default timezone to use(no
+The default is WikiModule. ( *since 0.9* )WikiModuledefault\_languageThe
+preferred language to use if no user preference has been set. ( *since
+0.12.1* )(no default)default\_timezoneThe default timezone to use(no
 default)genshi\_cache\_sizeThe maximum number of templates that the
 template loader will cache in memory. The default value is 128. You may
 want to choose a higher value if your site uses a larger number of
@@ -922,58 +935,63 @@ templates, and you have enough memory to spare, or you can reduce it if
 you are short on memory.128htdocs\_locationBase URL for serving the core
 static resources below /chrome/common/. It can be left empty, and Trac
 will simply serve those resources itself. Advanced users can use this
-together with [trac-admin \... deploy \<deploydir\>](#) to allow serving
-the static resources for Trac directly from the web server. Note however
-that this only applies to the \<deploydir\>/htdocs/common directory, the
-other deployed resources (i.e. those from plugins) will not be made
-available this way and additional rewrite rules will be needed in the
-web server.(no default)ignore\_auth\_caseWhether login names should be
-converted to lower case (*since 0.9*).falsejquery\_locationLocation of
-the jQuery JavaScript library (version 1.7.2). An empty value loads
-jQuery from the copy bundled with Trac. Alternatively, jQuery could be
-loaded from a CDN, for example:
-[​http://code.jquery.com/jquery-1.7.2.min.js](http://code.jquery.com/jquery-1.7.2.min.js),
+together with [trac-admin \... deploy \<deploydir\>](TracAdmin.html) to
+allow serving the static resources for Trac directly from the web
+server. Note however that this only applies to the
+\<deploydir\>/htdocs/common directory, the other deployed resources
+(i.e. those from plugins) will not be made available this way and
+additional rewrite rules will be needed in the web server.(no
+default)ignore\_auth\_caseWhether login names should be converted to
+lower case ( *since 0.9* ).falsejquery\_locationLocation of the jQuery
+JavaScript library (version 1.7.2). An empty value loads jQuery from the
+copy bundled with Trac. Alternatively, jQuery could be loaded from a
+CDN, for example:
+[​http://code.jquery.com/jquery-1.7.2.min.js](http://code.jquery.com/jquery-1.7.2.min.js)
+,
 [​http://ajax.aspnetcdn.com/ajax/jQuery/jquery-1.7.2.min.js](http://ajax.aspnetcdn.com/ajax/jQuery/jquery-1.7.2.min.js)
 or
-[​https://ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js](https://ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js).
-(*since 1.0*)(no default)jquery\_ui\_locationLocation of the jQuery UI
-JavaScript library (version 1.8.21). An empty value loads jQuery UI from
-the copy bundled with Trac. Alternatively, jQuery UI could be loaded
-from a CDN, for example:
+[​https://ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js](https://ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js)
+. ( *since 1.0* )(no default)jquery\_ui\_locationLocation of the jQuery
+UI JavaScript library (version 1.8.21). An empty value loads jQuery UI
+from the copy bundled with Trac. Alternatively, jQuery UI could be
+loaded from a CDN, for example:
 [​https://ajax.googleapis.com/ajax/libs/jqueryui/1.8.21/jquery-ui.min.js](https://ajax.googleapis.com/ajax/libs/jqueryui/1.8.21/jquery-ui.min.js)
 or
-[​http://ajax.aspnetcdn.com/ajax/jquery.ui/1.8.21/jquery-ui.min.js](http://ajax.aspnetcdn.com/ajax/jquery.ui/1.8.21/jquery-ui.min.js).
-(*since 1.0*)(no default)jquery\_ui\_theme\_locationLocation of the
+[​http://ajax.aspnetcdn.com/ajax/jquery.ui/1.8.21/jquery-ui.min.js](http://ajax.aspnetcdn.com/ajax/jquery.ui/1.8.21/jquery-ui.min.js)
+. ( *since 1.0* )(no default)jquery\_ui\_theme\_locationLocation of the
 theme to be used with the jQuery UI JavaScript library (version 1.8.21).
 An empty value loads the custom Trac jQuery UI theme from the copy
 bundled with Trac. Alternatively, a jQuery UI theme could be loaded from
 a CDN, for example:
 [​https://ajax.googleapis.com/ajax/libs/jqueryui/1.8.21/themes/start/jquery-ui.css](https://ajax.googleapis.com/ajax/libs/jqueryui/1.8.21/themes/start/jquery-ui.css)
 or
-[​http://ajax.aspnetcdn.com/ajax/jquery.ui/1.8.21/themes/start/jquery-ui.css](http://ajax.aspnetcdn.com/ajax/jquery.ui/1.8.21/themes/start/jquery-ui.css).
-(*since 1.0*)(no default)mainnavOrder of the items to display in the
+[​http://ajax.aspnetcdn.com/ajax/jquery.ui/1.8.21/themes/start/jquery-ui.css](http://ajax.aspnetcdn.com/ajax/jquery.ui/1.8.21/themes/start/jquery-ui.css)
+. ( *since 1.0* )(no default)mainnavOrder of the items to display in the
 mainnav navigation bar, listed by IDs. See also
-[TracNavigation](#).wiki, timeline, roadmap, browser, tickets,
-newticket, searchmetanavOrder of the items to display in the metanav
-navigation bar, listed by IDs. See also [TracNavigation](#).login,
-logout, prefs, help, aboutmysqldump\_pathLocation of mysqldump for MySQL
-database backupsmysqldumpnever\_obfuscate\_mailtoNever obfuscate mailto:
-links explicitly written in the wiki, even if show\_email\_addresses is
-false or the user has not the EMAIL\_VIEW permission (*since
-0.11.6*).falsepermission\_policiesList of components implementing
+[TracNavigation](TracNavigation.html) .wiki, timeline, roadmap, browser,
+tickets, newticket, searchmetanavOrder of the items to display in the
+metanav navigation bar, listed by IDs. See also
+[TracNavigation](TracNavigation.html) .login, logout, prefs, help,
+aboutmysqldump\_pathLocation of mysqldump for MySQL database
+backupsmysqldumpnever\_obfuscate\_mailtoNever obfuscate mailto: links
+explicitly written in the wiki, even if show\_email\_addresses is false
+or the user has not the EMAIL\_VIEW permission ( *since 0.11.6*
+).falsepermission\_policiesList of components implementing
 IPermissionPolicy, in the order in which they will be applied. These
 components manage fine-grained access control to Trac resources.
-Defaults to the [DefaultPermissionPolicy?](#) (pre-0.11 behavior) and
-[LegacyAttachmentPolicy?](#) (map ATTACHMENT\_\* permissions to realm
-specific ones)DefaultPermissionPolicy,
+Defaults to the [DefaultPermissionPolicy?](DefaultPermissionPolicy.html)
+(pre-0.11 behavior) and
+[LegacyAttachmentPolicy?](LegacyAttachmentPolicy.html) (map
+ATTACHMENT\_\* permissions to realm specific
+ones)DefaultPermissionPolicy,
 LegacyAttachmentPolicypermission\_storeName of the component
 implementing IPermissionStore, which is used for managing user and group
 permissions.DefaultPermissionStorepg\_dump\_pathLocation of pg\_dump for
 Postgres database backupspg\_dumprepository\_dirPath to the default
-repository. This can also be a relative path (*since 0.11*). This option
-is deprecated, and repositories should be defined in the
+repository. This can also be a relative path ( *since 0.11* ). This
+option is deprecated, and repositories should be defined in the
 [repositories](http://trac.sasview.org/wiki/TracIni#repositories-section)
-section, or using the \"Repositories\" admin panel. (*since 0.12*)(no
+section, or using the \"Repositories\" admin panel. ( *since 0.12* )(no
 default)repository\_sync\_per\_requestList of repositories that should
 be synchronized on every page request. Leave this option empty if you
 have set up post-commit hooks calling trac-admin \$ENV changeset added
@@ -981,36 +999,36 @@ on all your repositories (recommended). Otherwise, set it to a
 comma-separated list of repository names. Note that this will negatively
 affect performance, and will prevent changeset listeners from receiving
 events from the repositories specified here. The default is to
-synchronize the default repository, for backward compatibility. (*since
-0.12*)(default)repository\_typeDefault repository connector type.
-(*since 0.10*) This is also used as the default repository type for
+synchronize the default repository, for backward compatibility. ( *since
+0.12* )(default)repository\_typeDefault repository connector type. (
+*since 0.10* ) This is also used as the default repository type for
 repositories defined in [TracIni\#repositories-section
 repositories](http://trac.sasview.org/wiki/TracIni#repositories-section%20repositories)
-or using the \"Repositories\" admin panel. (*since
-0.12*)svnrequest\_filtersOrdered list of filters to apply to all
-requests (*since 0.10*).(no default)resizable\_textareasMake
-\<textarea\> fields resizable. Requires JavaScript. (*since
-0.12*)truesecure\_cookiesRestrict cookies to HTTPS connections. When
-true, set the secure flag on all cookies so that they are only sent to
-the server on HTTPS connections. Use this if your Trac instance is only
-accessible through HTTPS. (*since
-0.11.2*)falseshow\_email\_addressesShow email addresses instead of
-usernames. If false, we obfuscate email addresses. (*since
-0.11*)falseshow\_ip\_addressesShow IP addresses for resource edits (e.g.
-wiki). (*since 0.11.3*)falsetimeoutTimeout value for database
-connection, in seconds. Use \'0\' to specify *no timeout*. *(Since
-0.11)*20use\_base\_url\_for\_redirectOptionally use \[trac\] base\_url
+or using the \"Repositories\" admin panel. ( *since 0.12*
+)svnrequest\_filtersOrdered list of filters to apply to all requests (
+*since 0.10* ).(no default)resizable\_textareasMake \<textarea\> fields
+resizable. Requires JavaScript. ( *since 0.12*
+)truesecure\_cookiesRestrict cookies to HTTPS connections. When true,
+set the secure flag on all cookies so that they are only sent to the
+server on HTTPS connections. Use this if your Trac instance is only
+accessible through HTTPS. ( *since 0.11.2*
+)falseshow\_email\_addressesShow email addresses instead of usernames.
+If false, we obfuscate email addresses. ( *since 0.11*
+)falseshow\_ip\_addressesShow IP addresses for resource edits (e.g.
+wiki). ( *since 0.11.3* )falsetimeoutTimeout value for database
+connection, in seconds. Use \'0\' to specify *no timeout* . *(Since
+0.11)* 20use\_base\_url\_for\_redirectOptionally use \[trac\] base\_url
 for redirects. In some configurations, usually involving running Trac
 behind a HTTP proxy, Trac can\'t automatically reconstruct the URL that
 is used to access it. You may need to use this option to force Trac to
 use the base\_url setting also for redirects. This introduces the
 obvious limitation that this environment will only be usable when
 accessible from that URL, as redirects are frequently used. *(since
-0.10.5)*falseuse\_xsendfileWhen true, send a X-Sendfile header and no
+0.10.5)* falseuse\_xsendfileWhen true, send a X-Sendfile header and no
 content when sending files from the filesystem, so that the web server
 handles the content. This requires a web server that knows how to handle
-such a header, like Apache with mod\_xsendfile or lighttpd. (*since
-1.0*)false
+such a header, like Apache with mod\_xsendfile or lighttpd. ( *since
+1.0* )false
 
 ### \[tracmath\]
 
@@ -1030,32 +1048,33 @@ enabled.false
 ### \[tracwysiwyg\]
 
 templatesList of template names that the plugin will show a WYSIWYG
-editor on each [TracWiki](#) textarea. The plugin shows on all pages by
-default.(no default)wysiwyg\_stylesheetsAdd stylesheets to the WYSIWYG
-editor(no default)
+editor on each [TracWiki](TracWiki.html) textarea. The plugin shows on
+all pages by default.(no default)wysiwyg\_stylesheetsAdd stylesheets to
+the WYSIWYG editor(no default)
 
 ### \[versioncontrol\]
 
 allowed\_repository\_dir\_prefixesComma-separated list of allowed
 prefixes for repository directories when adding and editing repositories
 in the repository admin panel. If the list is empty, all repository
-directories are allowed. (*since 0.12.1*)(no default)
+directories are allowed. ( *since 0.12.1* )(no default)
 
 ### \[wiki\]
 
-ignore\_missing\_pagesEnable/disable highlighting [CamelCase](#) links
-to missing pages (*since 0.9*).falsemax\_sizeMaximum allowed wiki page
-size in bytes. (*since
-0.11.2*)262144render\_unsafe\_contentEnable/disable the use of unsafe
+ignore\_missing\_pagesEnable/disable highlighting
+[CamelCase](CamelCase.html) links to missing pages ( *since 0.9*
+).falsemax\_sizeMaximum allowed wiki page size in bytes. ( *since
+0.11.2* )262144render\_unsafe\_contentEnable/disable the use of unsafe
 HTML tags such as \<script\> or \<embed\> with the HTML
-[WikiProcessor](#) (*since 0.10.4*). For public sites where anonymous
-users can edit the wiki it is recommended to leave this option disabled
-(which is the default).falsesafe\_schemesList of URI schemes considered
-\"safe\", that will be rendered as external links even if \[wiki\]
-render\_unsafe\_content is false. (*since 0.11.8*)cvs, file, ftp, git,
-irc, http, https, news, sftp, smb, ssh, svn,
-svn+sshsplit\_page\_namesEnable/disable splitting the [WikiPageNames](#)
-with space characters (*since 0.10*).false
+[WikiProcessor](WikiProcessors.html) ( *since 0.10.4* ). For public
+sites where anonymous users can edit the wiki it is recommended to leave
+this option disabled (which is the default).falsesafe\_schemesList of
+URI schemes considered \"safe\", that will be rendered as external links
+even if \[wiki\] render\_unsafe\_content is false. ( *since 0.11.8*
+)cvs, file, ftp, git, irc, http, https, news, sftp, smb, ssh, svn,
+svn+sshsplit\_page\_namesEnable/disable splitting the
+[WikiPageNames](WikiPageNames.html) with space characters ( *since 0.10*
+).false
 
 ### \[wikiextras\]
 
@@ -1148,4 +1167,5 @@ symbols.false
 
 ------------------------------------------------------------------------
 
-See also: [TracGuide](#), [TracAdmin](#), [TracEnvironment](#)
+See also: [TracGuide](TracGuide.html) , [TracAdmin](TracAdmin.html) ,
+[TracEnvironment](TracEnvironment.html)

@@ -4,7 +4,7 @@ Work Plan for Code Camp V
 The primary work plan consists of the tickets that the team have [marked
 as blocker or critical for
 release](http://trac.sasview.org/wiki/CodeCampV/Planning/Tickets#TicketsMarkedCriticalorBlockerforRelease4.1)
-and [SESANS sub-project tasks](#).
+and [SESANS sub-project tasks](CodeCampV_Planning_Tickets.html) .
 
 Once all the [critical/blocker
 tickets](http://trac.sasview.org/wiki/CodeCampV/Planning/Tickets#TicketsMarkedCriticalorBlockerforRelease4.1)
@@ -13,7 +13,7 @@ issues](http://trac.sasview.org/wiki/CodeCampV/Planning/Tickets#OtherTicketsforR
 can be looked at.
 
 As tickets are closed or updated during the Code Camp they will appear
-on the [work done list](#).
+on the [work done list](CodeCampV_Planning_WorkDone.html) .
 
 Tickets Marked Critical or Blocker for Release 4.1
 --------------------------------------------------
@@ -29,7 +29,7 @@ No tickets found
 SESANS Integration Tickets Progress:
 ------------------------------------
 
-[SESANS Analysis Project Page](#)
+[SESANS Analysis Project Page](SESANSAnalysis.html)
 
 [Ticket](http://trac.sasview.org/query?workpackage=SESANS+Integration&max=0&col=id&col=summary&col=owner&col=reporter&col=workpackage&order=id "Sort by Ticket (ascending)")
 [Summary](http://trac.sasview.org/query?workpackage=SESANS+Integration&max=0&col=id&col=summary&col=owner&col=reporter&col=workpackage&order=summary "Sort by Summary (ascending)")

@@ -11,7 +11,8 @@ models belonging to the selected category.
 
 Categories of a given model can be modified and the model shown/hidden
 from the UI using the Category Manager. This can be accessed via View ⇒
-[CategoryManager?](#). A model can also belong to multiple categories.
+[CategoryManager?](DevNotes_Projects_CategoryManager.html) . A model can
+also belong to multiple categories.
 
 Architecture
 ------------
@@ -46,8 +47,10 @@ master dict will create master category dict from by model dict and
 model enabled dict. regenerate model dict will create by model dict and
 model enabled dict from master category dict. These methods are
 implemented in different places depending on the exact usage. A good
-place to start is with the methods and docs in [CategoryManager?](#).
-They're also implemented in basepage.py and [CategoryInstaller?](#).
+place to start is with the methods and docs in
+[CategoryManager?](DevNotes_Projects_CategoryManager.html) . They're
+also implemented in basepage.py and
+[CategoryInstaller?](DevNotes_Projects_CategoryInstaller.html) .
 
 Contact
 -------

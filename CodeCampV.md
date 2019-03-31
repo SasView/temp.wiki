@@ -5,11 +5,11 @@ Introduction
 ------------
 
 The fifth SasView Code Camp was held at the [​Spallation Neutron
-Source](http://neutrons.ornl.gov), Oak Ridge, Tennessee from 4th to 11th
-October, 2016
+Source](http://neutrons.ornl.gov) , Oak Ridge, Tennessee from 4th to
+11th October, 2016
 
 Local arrangements were made by Mathieu Doucet with details on the
-[planning page](#).
+[planning page](CodeCampV_Planning.html) .
 
 Initial Goals
 -------------
@@ -23,12 +23,12 @@ through its SINE2020 funding to work on refactoring the GUI, an activity
 targeted for 2019 in the roadmap, makes moot some of the smaller GUI
 enhancements envisaged earlier. Further, the final release of SasView
 version 4.0, completing the work from the [previous Code Camp in
-Delft](#), was released just prior to the code camp. The plan was
-presented to the developers and after a brief disscussion the primary
-goals for the code camp, which will be translated to the next update to
-the
-[​roadmap](https://github.com/SasView/documents/blob/master/SasView%20Roadmap.md),
-were agreed:
+Delft](CodeCampIV.html) , was released just prior to the code camp. The
+plan was presented to the developers and after a brief disscussion the
+primary goals for the code camp, which will be translated to the next
+update to the
+[​roadmap](https://github.com/SasView/documents/blob/master/SasView%20Roadmap.md)
+, were agreed:
 
 -   TBA from list of tickets
 -   Add a new corfunc perspective
@@ -109,7 +109,7 @@ smooth transition as the time approaches.
 To focus the work for the code camp, the management team made proposed
 we target late 2016 for a v4.1 release of the features discussed and
 agreed. In order to achieve this, the development team was placed in
-[groups?](#) focusing on:
+[groups?](CodeCampVWorkingGroups.html) focusing on:
 
 -   New GUI
 -   SESANS analysis integration
@@ -160,12 +160,12 @@ Overall, very good progress was made towards the 4.1 release goals.
 Over the camp 81 tickets were closed.
 
 Over the period of the camp, ten developers contributed to the
-[​!SasView code repository](http://github.com/sasview/sasview). There
+[​!SasView code repository](http://github.com/sasview/sasview) . There
 were 113 commits to all branches and master had 344 files changed with
 79,668 additions and 39,499 deletions.
 
 There were contributions from 10 developers to the [​sasmodels code
-repository](http://github.com/sasview/sasmodels). There were 52 commits
+repository](http://github.com/sasview/sasmodels) . There were 52 commits
 to all branches and master had 1 pull request and a total of 46 commits.
 57 files changed with 1,462 additions and 550 deletions.
 

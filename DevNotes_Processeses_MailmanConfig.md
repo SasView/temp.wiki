@@ -14,10 +14,11 @@ Useful links:
 -   [​https://serverfault.com/questions/635293/postfix-as-email-forwarder-to-gmail-spf-problems](https://serverfault.com/questions/635293/postfix-as-email-forwarder-to-gmail-spf-problems)
 -   [​https://seasonofcode.com/posts/setting-up-dkim-and-srs-in-postfix.html](https://seasonofcode.com/posts/setting-up-dkim-and-srs-in-postfix.html)
 
-Install PostSRSd
-([​https://github.com/roehling/postsrsd](https://github.com/roehling/postsrsd))
-from [GitHub?](#) (instructions from
-[​https://www.mind-it.info/2014/02/22/forward-postfix-spf-srs/](https://www.mind-it.info/2014/02/22/forward-postfix-spf-srs/))
+Install PostSRSd (
+[​https://github.com/roehling/postsrsd](https://github.com/roehling/postsrsd)
+) from [GitHub?](DevNotes_Processeses_GitHub.html) (instructions from
+[​https://www.mind-it.info/2014/02/22/forward-postfix-spf-srs/](https://www.mind-it.info/2014/02/22/forward-postfix-spf-srs/)
+)
 
 \# download and compile the software: \$ cd \~ \$ wget
 https://github.com/roehling/postsrsd/archive/master.zip \$ unzip master
@@ -41,8 +42,9 @@ Installed multiple copies of mailman using the script and instructions
 from
 [​https://github.com/dpocock/mailmen](https://github.com/dpocock/mailmen)
 - a tarball of the code is attached to this page for posterity, and the
-instructions are as follows (copied from [GitHub?](#) and modified based
-on experience):
+instructions are as follows (copied from
+[GitHub?](DevNotes_Processeses_GitHub.html) and modified based on
+experience):
 
 The aim of this script is to rapidly deploy multiple copies of Mailman
 on a single host for virtual hosting. Mailman\'s design has very limited

@@ -2,7 +2,8 @@ Installing Trac as CGI
 ======================
 
 *Please note that using Trac via CGI is the slowest deployment method
-available. It is slower than [mod\_python](#), [FastCGI](#) and even
+available. It is slower than [mod\_python](TracModPython.html) ,
+[FastCGI](TracFastCgi.html) and even
 [​IIS/AJP](http://trac.edgewall.org/intertrac/TracOnWindowsIisAjp "TracOnWindowsIisAjp in Trac project trac")
 on Windows.*
 
@@ -12,7 +13,7 @@ an application is made. To generate the trac.cgi script run:
 trac-admin /path/to/env deploy /path/to/www/trac
 
 trac.cgi will be in the cgi-bin folder inside the given path. *Make sure
-it is executable by your web server*. This command also copies static
+it is executable by your web server* . This command also copies static
 resource files to a htdocs directory of a given destination.
 
 Apache web-server configuration
@@ -61,7 +62,8 @@ import os os.environ\[\'TRAC\_ENV\_PARENT\_DIR\'\] =
 
 If you are using the [​Apache
 suEXEC](http://httpd.apache.org/docs/suexec.html) feature please see
-[​http://trac.edgewall.org/wiki/ApacheSuexec](http://trac.edgewall.org/wiki/ApacheSuexec).
+[​http://trac.edgewall.org/wiki/ApacheSuexec](http://trac.edgewall.org/wiki/ApacheSuexec)
+.
 
 On some systems, you *may* need to edit the shebang line in the trac.cgi
 file to point to your real Python installation path. On a Windows system
@@ -72,22 +74,23 @@ you may need to configure Windows to know how to execute a .cgi file
 
 You can run a [​WSGI
 handler](http://henry.precheur.org/python/how_to_serve_cgi) [​under
-CGI](http://pythonweb.org/projects/webmodules/doc/0.5.3/html_multipage/lib/example-webserver-web-wsgi-simple-cgi.html).
-You can [write your own application
-function](http://trac.sasview.org/wiki/TracModWSGI#Thetrac.wsgiscript),
+CGI](http://pythonweb.org/projects/webmodules/doc/0.5.3/html_multipage/lib/example-webserver-web-wsgi-simple-cgi.html)
+. You can [write your own application
+function](http://trac.sasview.org/wiki/TracModWSGI#Thetrac.wsgiscript) ,
 or use the deployed trac.wsgi\'s application.
 
 Mapping Static Resources
 ------------------------
 
-See [TracInstall\#MappingStaticResources](#).
+See [TracInstall\#MappingStaticResources](TracInstall.html) .
 
 Adding Authentication
 ---------------------
 
-See [TracInstall\#ConfiguringAuthentication](#).
+See [TracInstall\#ConfiguringAuthentication](TracInstall.html) .
 
 ------------------------------------------------------------------------
 
-See also: [TracGuide](#), [TracInstall](#), [TracModWSGI](#),
-[TracFastCgi](#), [TracModPython](#)
+See also: [TracGuide](TracGuide.html) , [TracInstall](TracInstall.html)
+, [TracModWSGI](TracModWSGI.html) , [TracFastCgi](TracFastCgi.html) ,
+[TracModPython](TracModPython.html)

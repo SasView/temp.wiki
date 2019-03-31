@@ -13,13 +13,13 @@ Trac with FastCGI
 =================
 
 [​FastCGI](http://www.fastcgi.com/) interface allows Trac to remain
-resident much like with [mod\_python](#) or [mod\_wsgi](#). It is faster
-than external CGI interfaces which must start a new process for each
-request. Additionally, it is supported by much wider variety of web
-servers.
+resident much like with [mod\_python](TracModPython.html) or
+[mod\_wsgi](TracModWSGI.html) . It is faster than external CGI
+interfaces which must start a new process for each request.
+Additionally, it is supported by much wider variety of web servers.
 
 Note that unlike mod\_python, FastCGI supports [​Apache
-SuEXEC](http://httpd.apache.org/docs/suexec.html), i.e. run with
+SuEXEC](http://httpd.apache.org/docs/suexec.html) , i.e. run with
 different permissions than web server running with (mod\_wsgi supports
 the WSGIDaemonProcess with user / group parameters to achieve the same
 effect).
@@ -27,7 +27,10 @@ effect).
 **Note for Windows:** Trac\'s FastCGI does not run under Windows, as
 Windows does not implement Socket.fromfd, which is used by \_fcgi.py. If
 you want to connect to IIS, you may want to try
-[​AJP](http://trac.edgewall.org/intertrac/TracOnWindowsIisAjp "TracOnWindowsIisAjp in Trac project trac")/[​ISAPI](http://trac.edgewall.org/intertrac/TracOnWindowsIisAjp "TracOnWindowsIisAjp in Trac project trac").
+[​AJP](http://trac.edgewall.org/intertrac/TracOnWindowsIisAjp "TracOnWindowsIisAjp in Trac project trac")
+/
+[​ISAPI](http://trac.edgewall.org/intertrac/TracOnWindowsIisAjp "TracOnWindowsIisAjp in Trac project trac")
+.
 
 Overview
 
@@ -47,7 +50,8 @@ There are two FastCGI modules commonly available for Apache:
 mod\_fastcgi and mod\_fcgid (preferred). The latter is more up-to-date.
 
 The following sections focus on the FCGI specific setup, see also
-[TracModWSGI](#) for configuring the authentication in Apache.
+[TracModWSGI](TracModWSGI.html) for configuring the authentication in
+Apache.
 
 Regardless of which cgi module is used, be sure the web server has
 executable permissions on the cgi-bin folder. While FastCGI will throw
@@ -69,8 +73,8 @@ fastcgi\_module /usr/lib/apache2/modules/mod\_fastcgi.so
 Setting FastCgiIpcDir is optional if the default is suitable. Note that
 the LoadModule line must be after the IfModule group.
 
-Configure ScriptAlias or similar options as described in [TracCgi](#),
-but calling trac.fcgi instead of trac.cgi.
+Configure ScriptAlias or similar options as described in
+[TracCgi](TracCgi.html) , but calling trac.fcgi instead of trac.cgi.
 
 Add the following to the Apache configuration file (below the
 FastCgiIpcDir line) if you intend to set up the TRAC\_ENV as an overall
@@ -86,8 +90,9 @@ TRAC\_ENV\_PARENT\_DIR=/parent/dir/of/projects
 
 ### Set up with mod\_fcgid
 
-Configure ScriptAlias (see [TracCgi](#) for details), but call trac.fcgi
-instead of trac.cgi. Note that slash at the end - it is important.
+Configure ScriptAlias (see [TracCgi](TracCgi.html) for details), but
+call trac.fcgi instead of trac.cgi. Note that slash at the end - it is
+important.
 
 ScriptAlias /trac /path/to/www/trac/cgi-bin/trac.fcgi/
 
@@ -102,8 +107,8 @@ DefaultInitEnv TRAC\_ENV /path/to/env/trac/
 
 A better method to specify path to Trac environment is to embed the path
 into trac.fcgi script itself. That doesn\'t require configuration of
-server environment variables, works for both [FastCgi?](#) modules (and
-for [​lighttpd](http://www.lighttpd.net/) and CGI as well):
+server environment variables, works for both [FastCgi?](FastCgi.html)
+modules (and for [​lighttpd](http://www.lighttpd.net/) and CGI as well):
 
 import os os.environ\[\'TRAC\_ENV\'\] = \"/path/to/projectenv\"
 
@@ -138,7 +143,7 @@ Host: localhost:4433 Interpreter: /usr/bin/tracd ---single-env
 If the port was not reachable, the interpreter command would be
 launched. Note that, in the definition of the information source, you
 will have to manually launch the spawner if you use a *Remote host* as
-*Information source* instead of a *Local interpreter*.
+*Information source* instead of a *Local interpreter* .
 
 After doing this, we will just have to create a new rule managed by the
 SCGI handler to access Trac. It can be created in a new virtual server,
@@ -165,7 +170,7 @@ Simple Lighttpd Configuration
 -----------------------------
 
 The FastCGI front-end was developed primarily for use with alternative
-webservers, such as [​lighttpd](http://www.lighttpd.net/).
+webservers, such as [​lighttpd](http://www.lighttpd.net/) .
 
 lighttpd is a secure, fast, compliant and very flexible web-server that
 has been optimized for high-performance environments. It has a very low
@@ -193,8 +198,8 @@ configuration).
 Note that lighttpd has a bug related to \'SCRIPT\_NAME\' and
 \'PATH\_INFO\' when the uri of fastcgi.server is \'/\' instead of
 \'/trac\' in this example (see
-[​\#2418](http://trac.edgewall.org/intertrac/%232418 "#2418 in Trac project trac")).
-This is fixed in lighttpd 1.5, and under lighttpd 1.4.23 or later the
+[​\#2418](http://trac.edgewall.org/intertrac/%232418 "#2418 in Trac project trac")
+). This is fixed in lighttpd 1.5, and under lighttpd 1.4.23 or later the
 workaround is to add \"fix-root-scriptname\" =\> \"enable\" as a
 parameter of fastcgi.server.
 
@@ -289,7 +294,8 @@ For details about languages specification see
 question 2.13.
 
 Other important information like the [mapping static resources
-advices](#) are useful for non-fastcgi specific installation aspects. \]
+advices](TracInstall.html) are useful for non-fastcgi specific
+installation aspects. \]
 
 Relaunch lighttpd, and browse to http://yourhost.example.org/trac to
 access Trac.
@@ -306,7 +312,7 @@ Simple LiteSpeed Configuration
 ------------------------------
 
 The FastCGI front-end was developed primarily for use with alternative
-webservers, such as [​LiteSpeed](http://www.litespeedtech.com/).
+webservers, such as [​LiteSpeed](http://www.litespeedtech.com/) .
 
 LiteSpeed web server is an event-driven asynchronous Apache replacement
 designed from the ground-up to be secure, scalable, and operate with
@@ -341,8 +347,8 @@ path to your htpasswd file
 
 If you don't have a htpasswd file or don't know how to create the
 entries within one, go to
-[​http://sherylcanter.com/encrypt.php](http://sherylcanter.com/encrypt.php),
-to generate the user:password combos.
+[​http://sherylcanter.com/encrypt.php](http://sherylcanter.com/encrypt.php)
+, to generate the user:password combos.
 
 1.  Go to "PythonVhost → Contexts" and create a new "FCGI Context".
 
@@ -444,6 +450,7 @@ ticket \#T6224
 
 ------------------------------------------------------------------------
 
-See also: [TracGuide](#), [TracInstall](#), [ModWSGI](#), [CGI](#),
-[ModPython](#),
+See also: [TracGuide](TracGuide.html) , [TracInstall](TracInstall.html)
+, [ModWSGI](TracModWSGI.html) , [CGI](TracCgi.html) ,
+[ModPython](TracModPython.html) ,
 [​TracNginxRecipe](http://trac.edgewall.org/intertrac/TracNginxRecipe "TracNginxRecipe in Trac project trac")

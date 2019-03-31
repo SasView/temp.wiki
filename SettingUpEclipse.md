@@ -23,11 +23,11 @@ NB: Eclipse requires Java SE!
     anywhere.
 -   Make sure that you are in PyDev mode. You can see this in the top
     right corner of Eclipse.
--   Setup a new project. *File ‣ New ‣ PyDev Project*. Name it something
-    sensible like [SasView?](#) Project. Leave all options as default
-    but make sure the option \"Create \'src\' folder and add it to the
-    PYTHONPATH\" is selected.
--   Then, you have to go to *File ‣ Import*, and choose the File System
+-   Setup a new project. *File ‣ New ‣ PyDev Project* . Name it
+    something sensible like [SasView?](SasView.html) Project. Leave all
+    options as default but make sure the option \"Create \'src\' folder
+    and add it to the PYTHONPATH\" is selected.
+-   Then, you have to go to *File ‣ Import* , and choose the File System
     option:
 
 [](http://1.bp.blogspot.com/_SDci0Pf3tzU/SVokhZBDNfI/AAAAAAAAEbg/_2sVRjA-PCM/s400/Import+Eclipse.jpg)
@@ -36,7 +36,7 @@ NB: Eclipse requires Java SE!
     Folder, and click finish.
 -   Add the directory where the external packages are stored to the
     PyDev settings. *Window ‣ Preferences ‣ PyDev ‣ Interpreter-Python ‣
-    Libraries ‣ New Folder*.
+    Libraries ‣ New Folder* .
 -   If you still have errors with wxPython then remove your interpreter
     and add it again. After a restart of Eclipse the errors should have
     disappeared.

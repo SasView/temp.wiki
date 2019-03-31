@@ -1,8 +1,9 @@
 **NOTE 1:** as of February 2015 the SasView project has moved to [​
-github](https://github.com/SasView/sasview). Thus all instructions in
+github](https://github.com/SasView/sasview) . Thus all instructions in
 the following help and links that apply to the repository are now
 obsolete. For more recent instructions please visit the [Easy Developer
-Setup on Windows Using Anaconda?](#) wiki page.
+Setup on Windows Using Anaconda?](DevNotes_DevGuide_AnacondaSetup.html)
+wiki page.
 
 **NOTE 2:** These instructions are mostly correct. However, release 4.0
 will completely change the architecture for models (see [​ new
@@ -16,13 +17,14 @@ Creating New Models in SasView
 This document provides an introduction for creating new scattering
 models in the software SasView (originallyl known as SansView). For the
 project homepage visit
-[​http://sourceforge.net/projects/sasview](http://sourceforge.net/projects/sasview).
+[​http://sourceforge.net/projects/sasview](http://sourceforge.net/projects/sasview)
+.
 
 Some information on developing models is given below. Other more
 recently written resources can be found at:
-[​http://danse.chem.utk.edu/lecture\_html/model\_les1.html](http://danse.chem.utk.edu/lecture_html/model_les1.html).
-The developer\'s corner page [Developing SasView with Eclipse](#) may
-also be of interest.
+[​http://danse.chem.utk.edu/lecture\_html/model\_les1.html](http://danse.chem.utk.edu/lecture_html/model_les1.html)
+. The developer\'s corner page [Developing SasView with
+Eclipse](DevNotes_Obsolete_Development.html) may also be of interest.
 
 Architecture
 ------------
@@ -56,11 +58,11 @@ version of sansview do
 
 Our C++ model takes the form of a class that naturally has a a header
 file and body. Here we call our model testModel that correspondingly has
-testModel.h and *testModel.cpp*. We place the header file in
+testModel.h and *testModel.cpp* . We place the header file in
 \~/sansmodels/include/ and the source file in
 \~/sansmodels/src/c\_models/ .
 
-We begin with the preprocessor directives for *testModel.h*. The usual
+We begin with the preprocessor directives for *testModel.h* . The usual
 \#ifndef\....\#define\....\#endif are of course required as usual for
 header files.
 
@@ -93,7 +95,7 @@ come the methods for evaluating the rphi function and calculating the
 effective radius.
 
 Next onto *testModel.cpp* implementing these functions. First of course
-comes the includes (don\'t forget *testModel.h*.
+comes the includes (don\'t forget *testModel.h* .
 
 \#include \<math.h\> \#include \"parameters.hh\" \#include
 \"testModel.h\"
@@ -117,8 +119,8 @@ at 1.0 in the model plot.
 Incorporating your Model in SasView
 -----------------------------------
 
-The wrapper for python will create 3 separate chunks of code
---*CtestModel.cpp, CtestModel.py and testModel.py*-- this being what is
+The wrapper for python will create 3 separate chunks of code --
+*CtestModel.cpp, CtestModel.py and testModel.py* -- this being what is
 actually called from Sansview. Make sure your *testModel.cpp* is placed
 correctly in sansmodels/src/c\_models/ and the Sansview installation
 process will pick it up and do all the wrapping automatically.

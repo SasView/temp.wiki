@@ -1,12 +1,18 @@
 Exercise 9 - SANS Data Analysis using SasView
 =============================================
 
-**Table of Contents** [Introduction](#) [1. Familiarisation with
-SasView](#) [2. Exploring geometrical models](#) [2.1 Spheres](#) [2.2
-Cylinders](#) [2.3 Polydispersity](#) [3. Fitting SANS data](#) [3.1
-Background Information](#) [3.2 Calculating Scattering Length
-Density](#) [3.3 Loading, Plotting, and Examining the data](#) [3.4
-Guinier and Kratky Plots](#) [3.5 Fitting the data](#) [Resources](#)
+**Table of Contents** [Introduction](TartuSchoolSasView.html) [1.
+Familiarisation with SasView](TartuSchoolSasView.html) [2. Exploring
+geometrical models](TartuSchoolSasView.html) [2.1
+Spheres](TartuSchoolSasView.html) [2.2
+Cylinders](TartuSchoolSasView.html) [2.3
+Polydispersity](TartuSchoolSasView.html) [3. Fitting SANS
+data](TartuSchoolSasView.html) [3.1 Background
+Information](TartuSchoolSasView.html) [3.2 Calculating Scattering Length
+Density](TartuSchoolSasView.html) [3.3 Loading, Plotting, and Examining
+the data](TartuSchoolSasView.html) [3.4 Guinier and Kratky
+Plots](TartuSchoolSasView.html) [3.5 Fitting the
+data](TartuSchoolSasView.html) [Resources](TartuSchoolSasView.html)
 
 Introduction
 ------------
@@ -19,18 +25,18 @@ SANS data and attempt to fit models to the data in SasView.
 
 The exercise is divided into 3 sections:
 
-1.  [Familiarisation with SasView](#)
-2.  [Exploring geometrical models](#)
-3.  [Fitting SANS data](#)
+1.  [Familiarisation with SasView](TartuSchoolSasView.html)
+2.  [Exploring geometrical models](TartuSchoolSasView.html)
+3.  [Fitting SANS data](TartuSchoolSasView.html)
 
 Before beginning the exercise, you must first ensure that SasView is
 installed. If you have not done so already, follow [these installation
-instructions](#).
+instructions](TartuSchoolSasViewInstall.html) .
 
 Tasks you should perform are shown thus:
 
 **TASK 0:** Install SasView. Installation instructions can be found
-here: [TartuSchoolSasViewInstall](#)
+here: [TartuSchoolSasViewInstall](TartuSchoolSasViewInstall.html)
 
 1. Familiarisation with SasView
 -------------------------------
@@ -132,7 +138,8 @@ tab, choose the model category \"Cylinder\" and the model \"cylinder\".
 The fit panel and a plot panel that appears should look like the
 following:
 
-[](http://trac.sasview.org/attachment/wiki/TartuSchoolSasView/tartu_fitpage2_1.png)[](http://trac.sasview.org/attachment/wiki/TartuSchoolSasView/tartu_cylinder.png)
+[](http://trac.sasview.org/attachment/wiki/TartuSchoolSasView/tartu_fitpage2_1.png)
+[](http://trac.sasview.org/attachment/wiki/TartuSchoolSasView/tartu_cylinder.png)
 
 **TASK 7:** Change the parameters and note the changes in the scattering
 pattern.
@@ -197,18 +204,21 @@ eutectic mixture, the melting point is significantly depressed to values
 below room temperature.
 
 Here we will examine the self-assembly of a
-[​surfactant](https://en.wikipedia.org/wiki/Surfactant), [​sodium
+[​surfactant](https://en.wikipedia.org/wiki/Surfactant) , [​sodium
 dodecyl sulfate
 (SDS)](https://en.wikipedia.org/wiki/Sodium_dodecyl_sulfate) in the deep
 eutectic solvent formed from a 1:2 molar ratio mixture of [​choline
 chloride](https://en.wikipedia.org/wiki/Choline_chloride) and
-[​urea](https://en.wikipedia.org/wiki/Urea).
+[​urea](https://en.wikipedia.org/wiki/Urea) .
 
 Sodium Dodecyl SulfateCholine ChlorideUrea
-[](http://trac.sasview.org/attachment/wiki/TartuSchoolSasView/tartu_sds.png)[](http://trac.sasview.org/attachment/wiki/TartuSchoolSasView/tartu_choline.png)[](http://trac.sasview.org/attachment/wiki/TartuSchoolSasView/tartu_urea.png)
+[](http://trac.sasview.org/attachment/wiki/TartuSchoolSasView/tartu_sds.png)
+[](http://trac.sasview.org/attachment/wiki/TartuSchoolSasView/tartu_choline.png)
+[](http://trac.sasview.org/attachment/wiki/TartuSchoolSasView/tartu_urea.png)
 
 **TASK 10:** Download the SANS data :
-[TartuSasViewTutorialData.zip](http://trac.sasview.org/attachment/wiki/TartuSchoolSasView/TartuSasViewTutorialData.zip "Attachment 'TartuSasViewTutorialData.zip' in TartuSchoolSasView")[​](http://trac.sasview.org/raw-attachment/wiki/TartuSchoolSasView/TartuSasViewTutorialData.zip "Download")
+[TartuSasViewTutorialData.zip](http://trac.sasview.org/attachment/wiki/TartuSchoolSasView/TartuSasViewTutorialData.zip "Attachment 'TartuSasViewTutorialData.zip' in TartuSchoolSasView")
+[​](http://trac.sasview.org/raw-attachment/wiki/TartuSchoolSasView/TartuSasViewTutorialData.zip "Download")
 and unzip the file in a known location on your filesystem. Note where
 you have placed the data.
 
@@ -269,7 +279,7 @@ to calculate the overall scattering length density:
 
 [](http://trac.sasview.org/attachment/wiki/TartuSchoolSasView/kemm37_volumefraction_sld.png)
 
--   The scattering length density of SDS is 0.3x10^-6^ Å^-2^. If you
+-   The scattering length density of SDS is 0.3x10 ^-6^ Å ^-2^ . If you
     have time, convince yourself that this is the correct value.
 
 ### 3.3 Loading, Plotting, and Examining the data
@@ -364,9 +374,11 @@ Resources
 ---------
 
 -   The original
-    [paper](http://trac.sasview.org/attachment/wiki/TartuSchoolSasView/MicelleStructureinDeepEutecticSolvents.pdf "Attachment 'MicelleStructureinDeepEutecticSolvents.pdf' in TartuSchoolSasView")[​](http://trac.sasview.org/raw-attachment/wiki/TartuSchoolSasView/MicelleStructureinDeepEutecticSolvents.pdf "Download")
+    [paper](http://trac.sasview.org/attachment/wiki/TartuSchoolSasView/MicelleStructureinDeepEutecticSolvents.pdf "Attachment 'MicelleStructureinDeepEutecticSolvents.pdf' in TartuSchoolSasView")
+    [​](http://trac.sasview.org/raw-attachment/wiki/TartuSchoolSasView/MicelleStructureinDeepEutecticSolvents.pdf "Download")
     and [supplementary
-    information](http://trac.sasview.org/attachment/wiki/TartuSchoolSasView/MicelleStructureinDeepEutecticSolventsSupplementaryInformation.pdf "Attachment 'MicelleStructureinDeepEutecticSolventsSupplementaryInformation.pdf' in TartuSchoolSasView")[​](http://trac.sasview.org/raw-attachment/wiki/TartuSchoolSasView/MicelleStructureinDeepEutecticSolventsSupplementaryInformation.pdf "Download")
+    information](http://trac.sasview.org/attachment/wiki/TartuSchoolSasView/MicelleStructureinDeepEutecticSolventsSupplementaryInformation.pdf "Attachment 'MicelleStructureinDeepEutecticSolventsSupplementaryInformation.pdf' in TartuSchoolSasView")
+    [​](http://trac.sasview.org/raw-attachment/wiki/TartuSchoolSasView/MicelleStructureinDeepEutecticSolventsSupplementaryInformation.pdf "Download")
 -   NIST SLD calculator
     [​https://www.ncnr.nist.gov/resources/activation/](https://www.ncnr.nist.gov/resources/activation/)
 -   NIST Scattering Length and Scattering Cross Section Database

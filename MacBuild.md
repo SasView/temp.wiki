@@ -52,8 +52,8 @@ Compile SasView
     \--user
 -   The installation process will automatically use easy-install to
     install [​lxml](http://pypi.python.org/pypi/lxml) and
-    [​periodictable](http://pypi.python.org/pypi/periodictable). You can
-    also install those by hand using easy\_install-2.6 lxml
+    [​periodictable](http://pypi.python.org/pypi/periodictable) . You
+    can also install those by hand using easy\_install-2.6 lxml
     easy\_install-2.6 periodictable==1.3.0
 -   Run SansView with:\
     arch -i386 python2.6 sansview.py
@@ -93,4 +93,4 @@ Building the Help Docs
 ----------------------
 
 The process for building the help docs has been steadily evolving. The
-latest instructions might be found [here](#)
+latest instructions might be found [here](BuildDocs.html)

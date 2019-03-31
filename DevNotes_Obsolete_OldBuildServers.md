@@ -1,21 +1,24 @@
 Build Servers
 -------------
 
-Builds of [SasView?](#), both release and trunk, are automated using
-Jenkins [​http://www.jenkins-ci.org](http://www.jenkins-ci.org) on a
-number of servers:
+Builds of [SasView?](DevNotes_Obsolete_SasView.html) , both release and
+trunk, are automated using Jenkins
+[​http://www.jenkins-ci.org](http://www.jenkins-ci.org) on a number of
+servers:
 
--   Windows (XP, Python 2.6) build and installer build hosted at UTK
-    ([​http://build.sasview.org](http://build.sasview.org))
+-   Windows (XP, Python 2.6) build and installer build hosted at UTK (
+    [​http://build.sasview.org](http://build.sasview.org) )
 -   Mac OS (Snow Leopard 10.6, Python 2.6) build and installer build
-    hosted at ISIS
-    ([​http://download.mantidproject.org/jenkins/view/All/job/sasview\_snowleopard\_32bit/](http://download.mantidproject.org/jenkins/view/All/job/sasview_snowleopard_32bit/))
--   RHEL 6 build and installer build hosted at SNS
-    ([​https://builds.sns.gov/view/Other%20Software/view/SasView/job/sasview\_rhel6/](https://builds.sns.gov/view/Other%20Software/view/SasView/job/sasview_rhel6/))
--   Ubuntu (10.04, Python 2.6) egg build hosted at UTK
-    ([​http://build.sasview.org](http://build.sasview.org))
--   Ubuntu (12.04, Python 2.7) egg build hosted at UTK
-    ([​http://build.sasview.org](http://build.sasview.org))
+    hosted at ISIS (
+    [​http://download.mantidproject.org/jenkins/view/All/job/sasview\_snowleopard\_32bit/](http://download.mantidproject.org/jenkins/view/All/job/sasview_snowleopard_32bit/)
+    )
+-   RHEL 6 build and installer build hosted at SNS (
+    [​https://builds.sns.gov/view/Other%20Software/view/SasView/job/sasview\_rhel6/](https://builds.sns.gov/view/Other%20Software/view/SasView/job/sasview_rhel6/)
+    )
+-   Ubuntu (10.04, Python 2.6) egg build hosted at UTK (
+    [​http://build.sasview.org](http://build.sasview.org) )
+-   Ubuntu (12.04, Python 2.7) egg build hosted at UTK (
+    [​http://build.sasview.org](http://build.sasview.org) )
 
 Access
 ------

@@ -20,8 +20,10 @@ Tickets](http://trac.sasview.org/query?status=accepted&status=assigned&status=ne
 Admin/Management/Planning Paul Paul, Andrew [Admin
 Tickets](http://trac.sasview.org/query?status=accepted&status=assigned&status=new&status=reopened&workpackage=SasView+Admin&group=workpackage&col=id&col=summary&col=status&col=type&col=priority&col=milestone&report=12&order=milestone)
 4.2 release Andrew Andrew, Paul, Wojciech
-[\#1143](http://trac.sasview.org/ticket/1143 "task: Validate new orientation distribution (assigned)"),
-[\#1146](http://trac.sasview.org/ticket/1146 "task: Need to add Release notes for 4.2 (closed: fixed)"),
+[\#1143](http://trac.sasview.org/ticket/1143 "task: Validate new orientation distribution (assigned)")
+,
+[\#1146](http://trac.sasview.org/ticket/1146 "task: Need to add Release notes for 4.2 (closed: fixed)")
+,
 [\#1145](http://trac.sasview.org/ticket/1145 "task: Update models in model marketplace to 4.2 when 4.2 is released. (closed: fixed)")
 Paper Paul Paul, Andrew, Steve, Richard etc etc
 
@@ -119,7 +121,8 @@ Agenda (tentative)
 -   13:30-14:30 Road Map discussion (including build system, future
     releases, etc) (issue owner: SasView Managers)
     -   Roadmap Document for discussion : [Sasview Roadmap
-        2018-09-06.pdf](http://trac.sasview.org/attachment/wiki/CodeCampVIII/Sasview%20Roadmap%202018-09-06.pdf "Attachment 'Sasview Roadmap 2018-09-06.pdf' in CodeCampVIII")[​](http://trac.sasview.org/raw-attachment/wiki/CodeCampVIII/Sasview%20Roadmap%202018-09-06.pdf "Download")
+        2018-09-06.pdf](http://trac.sasview.org/attachment/wiki/CodeCampVIII/Sasview%20Roadmap%202018-09-06.pdf "Attachment 'Sasview Roadmap 2018-09-06.pdf' in CodeCampVIII")
+        [​](http://trac.sasview.org/raw-attachment/wiki/CodeCampVIII/Sasview%20Roadmap%202018-09-06.pdf "Download")
 -   13:30 Work groups
 -   18:30 Pack up and head to the bus
 
@@ -177,7 +180,8 @@ fine) :
     -   John Scotts (English style pub, food OK) :
         [​http://johnscotts.se/lund/](http://johnscotts.se/lund/)
     -   The Bishops Arms (English style pub, food OK) :
-        [​https://www.bishopsarms.com/Lund\_(Hotel\_Bishops\_Arms](https://www.bishopsarms.com/Lund_(Hotel_Bishops_Arms))
+        [​https://www.bishopsarms.com/Lund\_(Hotel\_Bishops\_Arms](https://www.bishopsarms.com/Lund_(Hotel_Bishops_Arms)
+        )
 -   Asian:
     -   **Rosegarden** (Asian buffet - sushi, chinese, thai, mongolian)
         :
@@ -218,19 +222,19 @@ Travel and Accommodation
 This is quite busy time in Lund and we don\'t have too many options
 
 -   Elite Hotel Ideon
-    [​https://www.elite.se/sv/hotell/lund/hotel-ideon/](https://www.elite.se/sv/hotell/lund/hotel-ideon/).
-    10 min by bus from Lund C. 15 min by bus and bike and 45 min walk to
-    ESS site (where code camp will be held). They offer rooms with
+    [​https://www.elite.se/sv/hotell/lund/hotel-ideon/](https://www.elite.se/sv/hotell/lund/hotel-ideon/)
+    . 10 min by bus from Lund C. 15 min by bus and bike and 45 min walk
+    to ESS site (where code camp will be held). They offer rooms with
     windows for 8802SEK for 7 nights and without windows (artifical
     windows) for 6996 SEK. Hotel Lobby is spacious and should be good
     for evening activities. There are few eating options close by but
     not that many. City center is 25min walk and 10min by bus, which
     gives more opportunities.
 -   Lundia Hotel
-    [​http://www.lundia.se/en/default.html](http://www.lundia.se/en/default.html),
-    downtown Lund. 25min to ESS site by bus and 1h10min walk. They offer
-    rooms for 10465 SEK for 7 nights. There are plenty of eating options
-    close to hotel.
+    [​http://www.lundia.se/en/default.html](http://www.lundia.se/en/default.html)
+    , downtown Lund. 25min to ESS site by bus and 1h10min walk. They
+    offer rooms for 10465 SEK for 7 nights. There are plenty of eating
+    options close to hotel.
 
 All hotel rates are for 7 nights (Sep 2nd to 9th) include breakfast and
 ESS discount.

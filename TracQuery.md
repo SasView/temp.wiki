@@ -3,34 +3,34 @@ Trac Ticket Queries
 
 Table of Contents
 
--   [Index](#)
--   [Installation](#)
--   [Customization](#)
--   [Plugins](#)
--   [Upgrading](#)
--   [Configuration](#)
--   [Administration](#)
--   [Backup](#)
--   [Logging](#)
--   [Permissions](#)
--   [The Wiki](#)
--   [Wiki Formatting](#)
--   [Timeline](#)
--   [Repository Browser](#)
--   [Revision Log](#)
--   [Changesets](#)
--   [Tickets](#)
--   [Workflow](#)
--   [Roadmap](#)
--   [Ticket Queries](#)
--   [Batch Modify](#)
--   [Reports](#)
--   [RSS Support](#)
--   [Notification](#)
+-   [Index](TracGuide.html)
+-   [Installation](TracInstall.html)
+-   [Customization](TracInterfaceCustomization.html)
+-   [Plugins](TracPlugins.html)
+-   [Upgrading](TracUpgrade.html)
+-   [Configuration](TracIni.html)
+-   [Administration](TracAdmin.html)
+-   [Backup](TracBackup.html)
+-   [Logging](TracLogging.html)
+-   [Permissions](TracPermissions.html)
+-   [The Wiki](TracWiki.html)
+-   [Wiki Formatting](WikiFormatting.html)
+-   [Timeline](TracTimeline.html)
+-   [Repository Browser](TracBrowser.html)
+-   [Revision Log](TracRevisionLog.html)
+-   [Changesets](TracChangeset.html)
+-   [Tickets](TracTickets.html)
+-   [Workflow](TracWorkflow.html)
+-   [Roadmap](TracRoadmap.html)
+-   [Ticket Queries](TracQuery.html)
+-   [Batch Modify](TracBatchModify.html)
+-   [Reports](TracReports.html)
+-   [RSS Support](TracRss.html)
+-   [Notification](TracNotification.html)
 
-In addition to [reports](#), Trac provides support for *custom ticket
-queries*, used to display lists of tickets meeting a specified set of
-criteria.
+In addition to [reports](TracReports.html) , Trac provides support for
+*custom ticket queries* , used to display lists of tickets meeting a
+specified set of criteria.
 
 To configure and execute a custom query, switch to the *View Tickets*
 module from the navigation bar, and select the *Custom Query* link.
@@ -76,7 +76,7 @@ your results. When you return to the query *any tickets which were
 edited* will be displayed with italicized text. If one of the tickets
 was edited such that it no longer matches the query criteria the text
 will also be greyed. Lastly, if **a new ticket matching the query
-criteria has been created**, it will be shown in bold.
+criteria has been created** , it will be shown in bold.
 
 The query results can be refreshed and cleared of these status
 indicators by clicking the *Update* button again.
@@ -92,7 +92,7 @@ below.
 
 *Note:* one way to easily build queries like the ones below, you can
 build and test the queries in the Custom report module and when ready -
-click *Save query*. This will build the query string for you. All you
+click *Save query* . This will build the query string for you. All you
 need to do is remove the extra line breaks.
 
 *Note:* you must have the **REPORT\_CREATE** permission in order to save
@@ -101,7 +101,7 @@ only appear if you are logged in as a user that has been granted this
 permission. If your account does not have permission to create reports,
 you can still use the methods below to save a query.
 
-### Using [TracLinks](#)
+### Using [TracLinks](TracLinks.html)
 
 You may want to save some queries so that you can come back to them
 later. You can do this by making a link to the query from any Wiki page.
@@ -115,7 +115,7 @@ Which is displayed as:
 1.0](http://trac.sasview.org/query?status=new&status=assigned&status=reopened&order=priority)
 
 This uses a very simple query language to specify the criteria (see
-[Query Language](#)).
+[Query Language](TracQuery.html) ).
 
 Alternatively, you can copy the query string of a query and paste that
 into the Wiki link, including the leading ? character:
@@ -133,7 +133,7 @@ owner](http://trac.sasview.org/query?status=new&status=assigned&status=reopened&
 The
 [​TicketQuery](http://trac.edgewall.org/intertrac/TicketQuery "TicketQuery in Trac project trac")
 macro lets you display lists of tickets matching certain criteria
-anywhere you can use [WikiFormatting](#).
+anywhere you can use [WikiFormatting](WikiFormatting.html) .
 
 Example:
 
@@ -141,70 +141,71 @@ Example:
 
 This is displayed as:
 
-[\#69](/ticket/69 "Add orientation to 1D plots")Add orientation to 1D
-plots[\#202](/ticket/202 "Fix auto build of sphinx documentation")Fix
-auto build of sphinx
-documentation[\#207](/ticket/207 "Batch fitting does not display the correct data")Batch
-fitting does not display the correct
-data[\#258](/ticket/258 "Windows installer problems when previous versions are not uninstalled")Windows
-installer problems when previous versions are not
-uninstalled[\#343](/ticket/343 "SESANS data loader")SESANS data
-loader[\#369](/ticket/369 "clean up ImageViewer interface")clean up
-ImageViewer
-interface[\#380](/ticket/380 "Build number is still 1 in installer version")Build
-number is still 1 in installer
-version[\#388](/ticket/388 "Need BUMPS usage documentation")Need BUMPS
-usage documentation[\#403](/ticket/403 "Two "Fitting" menus")Two
-\"Fitting\"
-menus[\#415](/ticket/415 "Save Project and Save Analysis don't open on double clicking")Save
-Project and Save Analysis don\'t open on double
-clicking[\#537](/ticket/537 "Magnetic sld not implemented for python models")Magnetic
-sld not implemented for python
-models[\#630](/ticket/630 "rev-parse problem when running from non-git/unitilized directory")rev-parse
-problem when running from non-git/unitilized
-directory[\#655](/ticket/655 "Polydispersity array doesn't work")Polydispersity
-array doesn\'t work[\#739](/ticket/739 "Load project issues")Load
-project
-issues[\#748](/ticket/748 "plug-in model unit tests from python shell not always working?")plug-in
-model unit tests from python shell not always
-working?[\#752](/ticket/752 ""compute" button still not working")\"compute\"
-button still not
-working[\#755](/ticket/755 "S(q) models should not have scale and background parameters added")S(q)
-models should not have scale and background parameters
-added[\#781](/ticket/781 "blank fit page when selecting old style plugin after reload")blank
-fit page when selecting old style plugin after
-reload[\#831](/ticket/831 "only process ticket updates from checkin messages when merged to master")only
-process ticket updates from checkin messages when merged to
-master[\#863](/ticket/863 "Load Plugin error")Load Plugin
-error[\#899](/ticket/899 "Igor Reader q calculation")Igor Reader q
-calculation[\#904](/ticket/904 "Separated P(Q) and S(Q) not updated when model changes")Separated
-P(Q) and S(Q) not updated when model
-changes[\#944](/ticket/944 "non fitting or derived parameters in models")non
-fitting or derived parameters in
-models[\#954](/ticket/954 "cross check dll/opencl/python polydispersity and orientation results")cross
-check dll/opencl/python polydispersity and orientation
-results[\#964](/ticket/964 "use Si from cephes")use Si from
-cephes[\#1101](/ticket/1101 "Batch results page not displaying polydispersity values")Batch
-results page not displaying polydispersity
-values[\#1119](/ticket/1119 "external calls to sasmodels needing beta(Q)")external
-calls to sasmodels needing
-beta(Q)[\#1127](/ticket/1127 "File Loader is not loading valid NXcanSAS")File
-Loader is not loading valid
-NXcanSAS[\#1168](/ticket/1168 "Create a separate Teixeira Fractal Structure Factor")Create
-a separate Teixeira Fractal Structure
-Factor[\#1181](/ticket/1181 "Add FitPage name to Graph Title")Add
-FitPage name to Graph
-Title[\#1189](/ticket/1189 "some magnetic parameters need to be hidden for multiplicity models")some
-magnetic parameters need to be hidden for multiplicity
-models[\#1260](/ticket/1260 "Provide enhanced plugin testing in GUI")Provide
-enhanced plugin testing in
-GUI[\#1261](/ticket/1261 "Default parameters for RPA model are generating an invalid example plot")Default
-parameters for RPA model are generating an invalid example plot
+[\#69](/ticket/69 "Add orientation to 1D plots") Add orientation to 1D
+plots [\#202](/ticket/202 "Fix auto build of sphinx documentation") Fix
+auto build of sphinx documentation
+[\#207](/ticket/207 "Batch fitting does not display the correct data")
+Batch fitting does not display the correct data
+[\#258](/ticket/258 "Windows installer problems when previous versions are not uninstalled")
+Windows installer problems when previous versions are not uninstalled
+[\#343](/ticket/343 "SESANS data loader") SESANS data loader
+[\#369](/ticket/369 "clean up ImageViewer interface") clean up
+ImageViewer interface
+[\#380](/ticket/380 "Build number is still 1 in installer version")
+Build number is still 1 in installer version
+[\#388](/ticket/388 "Need BUMPS usage documentation") Need BUMPS usage
+documentation [\#403](/ticket/403 "Two "Fitting" menus") Two \"Fitting\"
+menus
+[\#415](/ticket/415 "Save Project and Save Analysis don't open on double clicking")
+Save Project and Save Analysis don\'t open on double clicking
+[\#537](/ticket/537 "Magnetic sld not implemented for python models")
+Magnetic sld not implemented for python models
+[\#630](/ticket/630 "rev-parse problem when running from non-git/unitilized directory")
+rev-parse problem when running from non-git/unitilized directory
+[\#655](/ticket/655 "Polydispersity array doesn't work") Polydispersity
+array doesn\'t work [\#739](/ticket/739 "Load project issues") Load
+project issues
+[\#748](/ticket/748 "plug-in model unit tests from python shell not always working?")
+plug-in model unit tests from python shell not always working?
+[\#752](/ticket/752 ""compute" button still not working") \"compute\"
+button still not working
+[\#755](/ticket/755 "S(q) models should not have scale and background parameters added")
+S(q) models should not have scale and background parameters added
+[\#781](/ticket/781 "blank fit page when selecting old style plugin after reload")
+blank fit page when selecting old style plugin after reload
+[\#831](/ticket/831 "only process ticket updates from checkin messages when merged to master")
+only process ticket updates from checkin messages when merged to master
+[\#863](/ticket/863 "Load Plugin error") Load Plugin error
+[\#899](/ticket/899 "Igor Reader q calculation") Igor Reader q
+calculation
+[\#904](/ticket/904 "Separated P(Q) and S(Q) not updated when model changes")
+Separated P(Q) and S(Q) not updated when model changes
+[\#944](/ticket/944 "non fitting or derived parameters in models") non
+fitting or derived parameters in models
+[\#954](/ticket/954 "cross check dll/opencl/python polydispersity and orientation results")
+cross check dll/opencl/python polydispersity and orientation results
+[\#964](/ticket/964 "use Si from cephes") use Si from cephes
+[\#1101](/ticket/1101 "Batch results page not displaying polydispersity values")
+Batch results page not displaying polydispersity values
+[\#1119](/ticket/1119 "external calls to sasmodels needing beta(Q)")
+external calls to sasmodels needing beta(Q)
+[\#1127](/ticket/1127 "File Loader is not loading valid NXcanSAS") File
+Loader is not loading valid NXcanSAS
+[\#1168](/ticket/1168 "Create a separate Teixeira Fractal Structure Factor")
+Create a separate Teixeira Fractal Structure Factor
+[\#1181](/ticket/1181 "Add FitPage name to Graph Title") Add FitPage
+name to Graph Title
+[\#1189](/ticket/1189 "some magnetic parameters need to be hidden for multiplicity models")
+some magnetic parameters need to be hidden for multiplicity models
+[\#1260](/ticket/1260 "Provide enhanced plugin testing in GUI") Provide
+enhanced plugin testing in GUI
+[\#1261](/ticket/1261 "Default parameters for RPA model are generating an invalid example plot")
+Default parameters for RPA model are generating an invalid example plot
 
-Just like the [query: wiki links](#), the parameter of this macro
-expects a query string formatted according to the rules of the simple
-[ticket query language](#). This also allows displaying the link and
-description of a single ticket:
+Just like the [query: wiki links](TracQuery.html) , the parameter of
+this macro expects a query string formatted according to the rules of
+the simple [ticket query language](TracQuery.html) . This also allows
+displaying the link and description of a single ticket:
 
 \[\[TicketQuery(id=123)\]\]
 
@@ -219,38 +220,41 @@ available:
 
 This is displayed as:
 
-[\#69](/ticket/69 "Add orientation to 1D plots"),
-[\#202](/ticket/202 "Fix auto build of sphinx documentation"),
-[\#207](/ticket/207 "Batch fitting does not display the correct data"),
-[\#258](/ticket/258 "Windows installer problems when previous versions are not uninstalled"),
-[\#343](/ticket/343 "SESANS data loader"),
-[\#369](/ticket/369 "clean up ImageViewer interface"),
-[\#380](/ticket/380 "Build number is still 1 in installer version"),
-[\#388](/ticket/388 "Need BUMPS usage documentation"),
-[\#403](/ticket/403 "Two "Fitting" menus"),
-[\#415](/ticket/415 "Save Project and Save Analysis don't open on double clicking"),
-[\#537](/ticket/537 "Magnetic sld not implemented for python models"),
-[\#630](/ticket/630 "rev-parse problem when running from non-git/unitilized directory"),
-[\#655](/ticket/655 "Polydispersity array doesn't work"),
-[\#739](/ticket/739 "Load project issues"),
-[\#748](/ticket/748 "plug-in model unit tests from python shell not always working?"),
-[\#752](/ticket/752 ""compute" button still not working"),
-[\#755](/ticket/755 "S(q) models should not have scale and background parameters added"),
-[\#781](/ticket/781 "blank fit page when selecting old style plugin after reload"),
-[\#831](/ticket/831 "only process ticket updates from checkin messages when merged to master"),
-[\#863](/ticket/863 "Load Plugin error"),
-[\#899](/ticket/899 "Igor Reader q calculation"),
-[\#904](/ticket/904 "Separated P(Q) and S(Q) not updated when model changes"),
-[\#944](/ticket/944 "non fitting or derived parameters in models"),
-[\#954](/ticket/954 "cross check dll/opencl/python polydispersity and orientation results"),
-[\#964](/ticket/964 "use Si from cephes"),
-[\#1101](/ticket/1101 "Batch results page not displaying polydispersity values"),
-[\#1119](/ticket/1119 "external calls to sasmodels needing beta(Q)"),
-[\#1127](/ticket/1127 "File Loader is not loading valid NXcanSAS"),
-[\#1168](/ticket/1168 "Create a separate Teixeira Fractal Structure Factor"),
-[\#1181](/ticket/1181 "Add FitPage name to Graph Title"),
-[\#1189](/ticket/1189 "some magnetic parameters need to be hidden for multiplicity models"),
-[\#1260](/ticket/1260 "Provide enhanced plugin testing in GUI"),
+[\#69](/ticket/69 "Add orientation to 1D plots") ,
+[\#202](/ticket/202 "Fix auto build of sphinx documentation") ,
+[\#207](/ticket/207 "Batch fitting does not display the correct data") ,
+[\#258](/ticket/258 "Windows installer problems when previous versions are not uninstalled")
+, [\#343](/ticket/343 "SESANS data loader") ,
+[\#369](/ticket/369 "clean up ImageViewer interface") ,
+[\#380](/ticket/380 "Build number is still 1 in installer version") ,
+[\#388](/ticket/388 "Need BUMPS usage documentation") ,
+[\#403](/ticket/403 "Two "Fitting" menus") ,
+[\#415](/ticket/415 "Save Project and Save Analysis don't open on double clicking")
+, [\#537](/ticket/537 "Magnetic sld not implemented for python models")
+,
+[\#630](/ticket/630 "rev-parse problem when running from non-git/unitilized directory")
+, [\#655](/ticket/655 "Polydispersity array doesn't work") ,
+[\#739](/ticket/739 "Load project issues") ,
+[\#748](/ticket/748 "plug-in model unit tests from python shell not always working?")
+, [\#752](/ticket/752 ""compute" button still not working") ,
+[\#755](/ticket/755 "S(q) models should not have scale and background parameters added")
+,
+[\#781](/ticket/781 "blank fit page when selecting old style plugin after reload")
+,
+[\#831](/ticket/831 "only process ticket updates from checkin messages when merged to master")
+, [\#863](/ticket/863 "Load Plugin error") ,
+[\#899](/ticket/899 "Igor Reader q calculation") ,
+[\#904](/ticket/904 "Separated P(Q) and S(Q) not updated when model changes")
+, [\#944](/ticket/944 "non fitting or derived parameters in models") ,
+[\#954](/ticket/954 "cross check dll/opencl/python polydispersity and orientation results")
+, [\#964](/ticket/964 "use Si from cephes") ,
+[\#1101](/ticket/1101 "Batch results page not displaying polydispersity values")
+, [\#1119](/ticket/1119 "external calls to sasmodels needing beta(Q)") ,
+[\#1127](/ticket/1127 "File Loader is not loading valid NXcanSAS") ,
+[\#1168](/ticket/1168 "Create a separate Teixeira Fractal Structure Factor")
+, [\#1181](/ticket/1181 "Add FitPage name to Graph Title") ,
+[\#1189](/ticket/1189 "some magnetic parameters need to be hidden for multiplicity models")
+, [\#1260](/ticket/1260 "Provide enhanced plugin testing in GUI") ,
 [\#1261](/ticket/1261 "Default parameters for RPA model are generating an invalid example plot")
 
 Finally, if you wish to receive only the number of defects that match
@@ -264,8 +268,8 @@ This is displayed as:
 
 ### Customizing the *table* format
 
-You can also customize the columns displayed in the table format
-(*format=table*) by using *col≤field\>* - you can specify multiple
+You can also customize the columns displayed in the table format (
+*format=table* ) by using *col≤field\>* - you can specify multiple
 fields and what order they are displayed by placing pipes (\|) between
 the columns like below:
 
@@ -360,7 +364,8 @@ example 1D plot in the model documentation.
 testing in GUI](/ticket/1260 "View ticket") smk78 Description
 
 Carried forward from
-[\#668](http://trac.sasview.org/ticket/668 "defect: Update plugin model documentation and testing (closed: fixed)"):
+[\#668](http://trac.sasview.org/ticket/668 "defect: Update plugin model documentation and testing (closed: fixed)")
+:
 
 The run\_one() and compare.main() functions are currently only
 implemented in the developer version of SasView.
@@ -384,13 +389,13 @@ augment the complicated command line usage described in the docs.
 
 ### Query Language
 
-query: [TracLinks](#) and the \[\[TicketQuery\]\] macro both use a mini
-"query language" for specifying query filters. Basically, the filters
-are separated by ampersands (&). Each filter then consists of the ticket
-field name, an operator, and one or more values. More than one value are
-separated by a pipe (\|), meaning that the filter matches any of the
-values. To include a literal & or \| in a value, escape the character
-with a backslash (\\).
+query: [TracLinks](TracLinks.html) and the \[\[TicketQuery\]\] macro
+both use a mini "query language" for specifying query filters.
+Basically, the filters are separated by ampersands (&). Each filter then
+consists of the ticket field name, an operator, and one or more values.
+More than one value are separated by a pipe (\|), meaning that the
+filter matches any of the values. To include a literal & or \| in a
+value, escape the character with a backslash (\\).
 
 The available operators are:
 
@@ -424,4 +429,5 @@ have been inactive for the last 30 days
 
 ------------------------------------------------------------------------
 
-See also: [TracTickets](#), [TracReports](#), [TracGuide](#)
+See also: [TracTickets](TracTickets.html) ,
+[TracReports](TracReports.html) , [TracGuide](TracGuide.html)

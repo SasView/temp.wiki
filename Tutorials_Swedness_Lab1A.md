@@ -1,10 +1,14 @@
 Swedness SANS Course - SANS Data Analysis using SasView
 =======================================================
 
-**Table of Contents** [Introduction](#) [1. Familiarisation with
-SasView](#) [2. Exploring geometrical models](#) [2.1 Spheres](#) [2.2
-Cylinders](#) [2.3 Polydispersity](#) [2.4 Resolution](#) [3. Handling
-SANS Data](#)
+**Table of Contents** [Introduction](Tutorials_Swedness_Lab1A.html) [1.
+Familiarisation with SasView](Tutorials_Swedness_Lab1A.html) [2.
+Exploring geometrical models](Tutorials_Swedness_Lab1A.html) [2.1
+Spheres](Tutorials_Swedness_Lab1A.html) [2.2
+Cylinders](Tutorials_Swedness_Lab1A.html) [2.3
+Polydispersity](Tutorials_Swedness_Lab1A.html) [2.4
+Resolution](Tutorials_Swedness_Lab1A.html) [3. Handling SANS
+Data](Tutorials_Swedness_Lab1A.html)
 
 Introduction
 ------------
@@ -18,18 +22,18 @@ to the data in SasView.
 
 This first exercise is divided into 3 sections:
 
-1.  [Familiarisation with SasView](#)
-2.  [Exploring geometrical models](#)
-3.  [Handling SANS Data](#)
+1.  [Familiarisation with SasView](Tutorials_Swedness_Lab1A.html)
+2.  [Exploring geometrical models](Tutorials_Swedness_Lab1A.html)
+3.  [Handling SANS Data](Tutorials_Swedness_Lab1A.html)
 
 Before beginning the exercise, you must first ensure that SasView is
 installed. If you have not done so already, follow [these installation
-instructions](#).
+instructions](KEMM37_InstallSasView.html) .
 
 Tasks you should perform are shown thus:
 
 **TASK 0:** Install SasView. Installation instructions can be found
-here: [KEMM37/InstallSasView](#)
+here: [KEMM37/InstallSasView](KEMM37_InstallSasView.html)
 
 1. Familiarisation with SasView
 -------------------------------
@@ -131,7 +135,8 @@ tab, choose the model category \"Cylinder\" and the model \"cylinder\".
 The fit panel and a plot panel that appears should look like the
 following:
 
-[](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_fitpage2_1.png)[](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_cylinder.png)
+[](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_fitpage2_1.png)
+[](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_cylinder.png)
 
 **TASK 7:** Change the parameters and note the changes in the scattering
 pattern.
@@ -217,18 +222,21 @@ eutectic mixture, the melting point is significantly depressed to values
 below room temperature.
 
 Here we will examine the self-assembly of a
-[​surfactant](https://en.wikipedia.org/wiki/Surfactant), [​sodium
+[​surfactant](https://en.wikipedia.org/wiki/Surfactant) , [​sodium
 dodecyl sulfate
 (SDS)](https://en.wikipedia.org/wiki/Sodium_dodecyl_sulfate) in the deep
 eutectic solvent formed from a 1:2 molar ratio mixture of [​choline
 chloride](https://en.wikipedia.org/wiki/Choline_chloride) and
-[​urea](https://en.wikipedia.org/wiki/Urea).
+[​urea](https://en.wikipedia.org/wiki/Urea) .
 
 Sodium Dodecyl SulfateCholine ChlorideUrea
-[](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_sds.png)[](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_choline.png)[](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_urea.png)
+[](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_sds.png)
+[](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_choline.png)
+[](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_urea.png)
 
 **TASK 11:** Download the SANS data :
-[SwednessSasViewTutorialData.zip](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/SwednessSasViewTutorialData.zip "Attachment 'SwednessSasViewTutorialData.zip' in Tutorials/Swedness/Lab1A")[​](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1A/SwednessSasViewTutorialData.zip "Download")
+[SwednessSasViewTutorialData.zip](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/SwednessSasViewTutorialData.zip "Attachment 'SwednessSasViewTutorialData.zip' in Tutorials/Swedness/Lab1A")
+[​](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1A/SwednessSasViewTutorialData.zip "Download")
 and unzip the file in a known location on your filesystem. Note where
 you have placed the data.
 
@@ -339,4 +347,5 @@ What\'s Next?
 -------------
 
 You can now move on to the second lab session looking at evaluation of
-data : [Data Analysis II Rapid Evaluation](#)
+data : [Data Analysis II Rapid
+Evaluation](Tutorials_Swedness_Lab1B.html)

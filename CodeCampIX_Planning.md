@@ -34,7 +34,8 @@ soon as they can at the code camp hotel:
     cancellation policy.
 -   Deadline: March 11, 2019
 -   reservation code: SASVIEW
--   website:[​https://www.hoteleuropole.com/](https://www.hoteleuropole.com/)
+-   website:
+    [​https://www.hoteleuropole.com/](https://www.hoteleuropole.com/)
 -   you can register individually by email to resa at hoteleuropole.com.
     You will need a credit card (but you can cancel your reservation
     freely up to 24 h before arriving). Don\'t forget to use the
@@ -57,11 +58,11 @@ possibilities include:
         think. There is a meeting room and gym, but I think that there
         is no bar. Link:
         [​https://wwwbeta.adagio-city.com/fr/hotel-B2R8-hipark-by-adagio-grenoble/index.shtml?utm\_source=google%20Maps&utm\_medium=seo%20maps&utm\_campaign=seo%20maps](https://wwwbeta.adagio-city.com/fr/hotel-B2R8-hipark-by-adagio-grenoble/index.shtml?utm_source=google%20Maps&utm_medium=seo%20maps&utm_campaign=seo%20maps)
-    -   Novotel: 100 euro/night.
-        Link:[​https://www.accorhotels.com/gb/hotel-1624-novotel-grenoble-centre/index.shtml](https://www.accorhotels.com/gb/hotel-1624-novotel-grenoble-centre/index.shtml)
+    -   Novotel: 100 euro/night. Link:
+        [​https://www.accorhotels.com/gb/hotel-1624-novotel-grenoble-centre/index.shtml](https://www.accorhotels.com/gb/hotel-1624-novotel-grenoble-centre/index.shtml)
     -   Also not far from the train station, but on the other side: Ibis
-        Styles Gare: 90 euro/night.
-        Link:[​https://www.accorhotels.com/gb/hotel-7953-ibis-styles-grenoble-centre-gare/index.shtml](https://www.accorhotels.com/gb/hotel-7953-ibis-styles-grenoble-centre-gare/index.shtml)
+        Styles Gare: 90 euro/night. Link:
+        [​https://www.accorhotels.com/gb/hotel-7953-ibis-styles-grenoble-centre-gare/index.shtml](https://www.accorhotels.com/gb/hotel-7953-ibis-styles-grenoble-centre-gare/index.shtml)
 
 A few other options recommended by the ILL at our last user meeting can
 be found here:

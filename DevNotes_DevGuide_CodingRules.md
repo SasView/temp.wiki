@@ -3,26 +3,27 @@ SasView Coding Rules and Practices
 
 The coding rules are based on few already existing rules of SasView and
 other programs available from SINE2020 project (primarily Mantid
-[​http://www.mantidproject.org/Coding\_Standards](http://www.mantidproject.org/Coding_Standards)).
-The idea is to implement the coding rules at ESS and then potentially
+[​http://www.mantidproject.org/Coding\_Standards](http://www.mantidproject.org/Coding_Standards)
+). The idea is to implement the coding rules at ESS and then potentially
 suggest the guideline for future developers within SasView community.
 
 The following document is divided into subsections (Some of these needs
 to be written)
 
--   [Golden Rule](#)
--   [Coding Standards](#)
-    -   [Docstring](#)
-    -   [Naming](#)
-    -   [Imports](#)
-    -   [Exception Handling](#)
-    -   [Coding Style](#)
--   [Testing](#)
--   [GIT](#)
--   [Code reviews](#)
--   [Code Editors](#)
--   [API interface](#)
--   [GUI guidelines (to be included in the future)](#)
+-   [Golden Rule](DevNotes_DevGuide_CodingRules.html)
+-   [Coding Standards](DevNotes_DevGuide_CodingRules.html)
+    -   [Docstring](DevNotes_DevGuide_CodingRules.html)
+    -   [Naming](DevNotes_DevGuide_CodingRules.html)
+    -   [Imports](DevNotes_DevGuide_CodingRules.html)
+    -   [Exception Handling](DevNotes_DevGuide_CodingRules.html)
+    -   [Coding Style](DevNotes_DevGuide_CodingRules.html)
+-   [Testing](DevNotes_DevGuide_CodingRules.html)
+-   [GIT](DevNotes_DevGuide_CodingRules.html)
+-   [Code reviews](DevNotes_DevGuide_CodingRules.html)
+-   [Code Editors](DevNotes_DevGuide_CodingRules.html)
+-   [API interface](DevNotes_DevGuide_CodingRules.html)
+-   [GUI guidelines (to be included in the
+    future)](DevNotes_DevGuide_CodingRules.html)
 
 Golden Rule:
 ------------
@@ -35,9 +36,9 @@ Coding Standards
 
 Docstring
 
-When in doubt, the best is to follow PEP 257
-([​https://www.python.org/dev/peps/pep-0257/](https://www.python.org/dev/peps/pep-0257/)).
-A few rules that are particularly recommended to follow are mentioned
+When in doubt, the best is to follow PEP 257 (
+[​https://www.python.org/dev/peps/pep-0257/](https://www.python.org/dev/peps/pep-0257/)
+). A few rules that are particularly recommended to follow are mentioned
 below:
 
 -   All modules should normally have docstrings, and all functions and
@@ -147,8 +148,9 @@ Exception Handling
 
 Coding Style
 
-When in doubt - follow PEP 8
-([​https://www.python.org/dev/peps/pep-0008/](https://www.python.org/dev/peps/pep-0008/))
+When in doubt - follow PEP 8 (
+[​https://www.python.org/dev/peps/pep-0008/](https://www.python.org/dev/peps/pep-0008/)
+)
 
 Indentation
 
@@ -220,7 +222,8 @@ GIT
     a backup).
 -   Name branches after a ticket number where appropriate, such as
     ticket-835 for ticket
-    [\#835](http://trac.sasview.org/ticket/835 "defect: Fractal model not useable with dQ data due to being undefined for negative ... (closed: fixed)").
+    [\#835](http://trac.sasview.org/ticket/835 "defect: Fractal model not useable with dQ data due to being undefined for negative ... (closed: fixed)")
+    .
 -   When merging a branch with multiple commits use ---squash or
     interactively rebase before pushing to master.
 

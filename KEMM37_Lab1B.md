@@ -1,10 +1,11 @@
 KEMM37 Lab 1B - SANS Data Analysis using SasView
 ================================================
 
-**Table of Contents** [3. Fitting SANS data](#) [3.1 Background
-Information](#) [3.2 Calculating Scattering Length Density](#) [3.3
-Loading and Plotting the data](#) [3.4 Fitting the data](#)
-[Resources](#)
+**Table of Contents** [3. Fitting SANS data](KEMM37_Lab1B.html) [3.1
+Background Information](KEMM37_Lab1B.html) [3.2 Calculating Scattering
+Length Density](KEMM37_Lab1B.html) [3.3 Loading and Plotting the
+data](KEMM37_Lab1B.html) [3.4 Fitting the data](KEMM37_Lab1B.html)
+[Resources](KEMM37_Lab1B.html)
 
 3. Fitting SANS data
 --------------------
@@ -25,18 +26,21 @@ eutectic mixture, the melting point is significantly depressed to values
 below room temperature.
 
 Here we will examine the self-assembly of a
-[​surfactant](https://en.wikipedia.org/wiki/Surfactant), [​sodium
+[​surfactant](https://en.wikipedia.org/wiki/Surfactant) , [​sodium
 dodecyl sulfate
 (SDS)](https://en.wikipedia.org/wiki/Sodium_dodecyl_sulfate) in the deep
 eutectic solvent formed from a 1:2 molar ratio mixture of [​choline
 chloride](https://en.wikipedia.org/wiki/Choline_chloride) and
-[​urea](https://en.wikipedia.org/wiki/Urea).
+[​urea](https://en.wikipedia.org/wiki/Urea) .
 
 Sodium Dodecyl SulfateCholine ChlorideUrea
-[](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1B/kemm37_sds.png)[](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1B/kemm37_choline.png)[](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1B/kemm37_urea.png)
+[](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1B/kemm37_sds.png)
+[](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1B/kemm37_choline.png)
+[](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1B/kemm37_urea.png)
 
 **TASK 11:** Download the SANS data :
-[KEMM37SasViewTutorialData.zip](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1B/KEMM37SasViewTutorialData.zip "Attachment 'KEMM37SasViewTutorialData.zip' in KEMM37/Lab1B")[​](http://trac.sasview.org/raw-attachment/wiki/KEMM37/Lab1B/KEMM37SasViewTutorialData.zip "Download")
+[KEMM37SasViewTutorialData.zip](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1B/KEMM37SasViewTutorialData.zip "Attachment 'KEMM37SasViewTutorialData.zip' in KEMM37/Lab1B")
+[​](http://trac.sasview.org/raw-attachment/wiki/KEMM37/Lab1B/KEMM37SasViewTutorialData.zip "Download")
 and unzip the file in a known location on your filesystem. Note where
 you have placed the data.
 
@@ -217,7 +221,7 @@ What\'s Next?
 -------------
 
 You can now move on to finishing your lab report - details are here :
-[KEMM37 Lab 1 Report](#)
+[KEMM37 Lab 1 Report](KEMM37_Report.html)
 
 Resources
 ---------

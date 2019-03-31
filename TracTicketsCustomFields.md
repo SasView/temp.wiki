@@ -8,8 +8,9 @@ tickets.
 Configuration
 -------------
 
-Configuring custom ticket fields is done in the [trac.ini](#) file. All
-field definitions should be under a section named \[ticket-custom\].
+Configuring custom ticket fields is done in the [trac.ini](TracIni.html)
+file. All field definitions should be under a section named
+\[ticket-custom\].
 
 The syntax of each field definition is:
 
@@ -19,41 +20,42 @@ The example below should help to explain the syntax.
 
 ### Available Field Types and Options
 
--   **text**: A simple (one line) text field.
+-   **text** : A simple (one line) text field.
     -   label: Descriptive label.
     -   value: Default value.
     -   order: Sort order placement. (Determines relative placement in
         forms with respect to other custom fields.)
     -   format: One of:
         -   plain for plain text
-        -   wiki to interpret the content as [WikiFormatting](#) (*since
-            0.11.3*)
-        -   reference to treat the content as a queryable value (*since
-            1.0*)
+        -   wiki to interpret the content as
+            [WikiFormatting](WikiFormatting.html) ( *since 0.11.3* )
+        -   reference to treat the content as a queryable value ( *since
+            1.0* )
         -   list to interpret the content as a list of queryable values,
-            separated by whitespace (*since 1.0*)
--   **checkbox**: A boolean value check box.
+            separated by whitespace ( *since 1.0* )
+-   **checkbox** : A boolean value check box.
     -   label: Descriptive label.
     -   value: Default value (0 or 1).
     -   order: Sort order placement.
--   **select**: Drop-down select box. Uses a list of values.
+-   **select** : Drop-down select box. Uses a list of values.
     -   label: Descriptive label.
     -   options: List of values, separated by **\|** (vertical pipe).
     -   value: Default value (one of the values from options).
     -   order: Sort order placement.
--   **radio**: Radio buttons. Essentially the same as **select**.
+-   **radio** : Radio buttons. Essentially the same as **select** .
     -   label: Descriptive label.
     -   options: List of values, separated by **\|** (vertical pipe).
     -   value: Default value (one of the values from options).
     -   order: Sort order placement.
--   **textarea**: Multi-line text area.
+-   **textarea** : Multi-line text area.
     -   label: Descriptive label.
     -   value: Default text.
     -   cols: Width in columns.
     -   rows: Height in lines.
     -   order: Sort order placement.
     -   format: Either plain for plain text or wiki to interpret the
-        content as [WikiFormatting](#). (*since 0.11.3*)
+        content as [WikiFormatting](WikiFormatting.html) . ( *since
+        0.11.3* )
 
 ### Sample Config
 
@@ -85,7 +87,7 @@ AS progress FROM ticket t, enum p, ticket\_custom c WHERE status IN
 = t.priority AND p.type = \'priority\' ORDER BY p.value
 
 **Note** that this will only show tickets that have progress set in
-them, which is **not the same as showing all tickets**. If you created
+them, which is **not the same as showing all tickets** . If you created
 this custom ticket field *after* you have already created some tickets,
 they will not have that field defined, and thus they will never show up
 on this ticket query. If you go back and modify those tickets, the field
@@ -132,4 +134,4 @@ IN ( SELECT ticket FROM ticket\_custom WHERE name = \'request\_source\'
 
 ------------------------------------------------------------------------
 
-See also: [TracTickets](#), [TracIni](#)
+See also: [TracTickets](TracTickets.html) , [TracIni](TracIni.html)

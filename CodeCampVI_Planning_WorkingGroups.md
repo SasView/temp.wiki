@@ -62,7 +62,7 @@ High long term priority (for a later release)
 -   Joachim Kohlbrecher
 -   Sylvain Prevost
 -   Paul Kienzle
--   [Andrew Jackson](#)
+-   [Andrew Jackson](CodeCampVI_Planning_WorkingGroups_AJJNotes.html)
 
 ### Documentation & Training
 
@@ -106,7 +106,7 @@ Checks](http://trac.sasview.org/wiki/Documentation%20Checks)
 
 <!-- -->
 
--   [Andrew Jackson](#)
+-   [Andrew Jackson](CodeCampVI_Planning_WorkingGroups_AJJNotes.html)
 -   Miguel Gonzalez
 
 Release 4.2
@@ -137,7 +137,7 @@ Release 4.2
 -   Wojciech Potrzebowski
 -   Richard Heenan
 -   Tim Snow
--   [Andrew Jackson](#)
+-   [Andrew Jackson](CodeCampVI_Planning_WorkingGroups_AJJNotes.html)
 
 ### sasmodels new models
 

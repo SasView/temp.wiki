@@ -5,7 +5,7 @@ Developer Setup for Windows (32-bit)
 -   The instructions below make use of the python distribution from
     python.org. We are in the process of assessing a move to anaconda as
     the preferred developer distribution. If you want to try that out,
-    see \[[AnacondaSetup?](#)\].
+    see \[ [AnacondaSetup?](AnacondaSetup.html) \].
 
 Install Python
 --------------
@@ -38,7 +38,8 @@ Install other external packages
 -------------------------------
 
 -   There are several external packages that need to be installed. A
-    complete up to date list can be found [here](#)
+    complete up to date list can be found
+    [here](WinBuildDependencies.html)
 -   Some packages don\'t come in a friendly .exe file. To install these
     you will have to use the command terminal. There are two examples
     below of how to install. (The example installs periodictable using
@@ -62,13 +63,13 @@ Get the source code
 
 -   To obtain the source code you need to have git running. if you
     haven\'t already got it, it can be obtained from
-    [​github](https://github.com/msysgit/msysgit/releases/).
+    [​github](https://github.com/msysgit/msysgit/releases/) .
 -   Using git clone type the following onto the command line will allow
     you to checkout the code and put it into the directory
     \'c:/sasview\' c:\\\>git clone
     https://github.com/SasView/sasview.git C:\\sasview
 -   Alternatively one can install git with a GUI. A good one can be
-    obtained from [​tortoise](https://code.google.com/p/tortoisegit/).
+    obtained from [​tortoise](https://code.google.com/p/tortoisegit/) .
 
 Build SasView
 -------------
@@ -107,10 +108,10 @@ c:\\sasview\\trunk\>python setup.py install \--user
 
 -   Note: If you get an error message saying it is Unable to find
     vcvarsall.bat then see the solution on
-    [​Stackoverflow](http://stackoverflow.com/questions/2817869/error-unable-to-find-vcvarsall-bat).
-    In particular, you may want to create or edit distutils.cfg located
-    at C:\\Python26\\Lib\\distutils\\distutils.cfg to contain: \[build\]
-    compiler=mingw32
+    [​Stackoverflow](http://stackoverflow.com/questions/2817869/error-unable-to-find-vcvarsall-bat)
+    . In particular, you may want to create or edit distutils.cfg
+    located at C:\\Python26\\Lib\\distutils\\distutils.cfg to contain:
+    \[build\] compiler=mingw32
 
 Run SasView
 -----------
@@ -134,4 +135,4 @@ Building the Help Docs
 ----------------------
 
 The process for building the help docs has been steadily evolving. The
-latest instructions might be found [here](#)
+latest instructions might be found [here](BuildDocs.html)

@@ -11,8 +11,8 @@ configuration section can also be used to change the order.
 
 ### \[mainnav\]
 
-\[mainnav\] corresponds to the **main navigation bar**, the one
-containing entries such as *Wiki*, *Timeline*, *Roadmap*, *Browse
+\[mainnav\] corresponds to the **main navigation bar** , the one
+containing entries such as *Wiki* , *Timeline* , *Roadmap* , *Browse
 Source* and so on. This navigation bar is meant to access the default
 page of the main modules enabled in Trac that are accessible for the
 current user.
@@ -23,15 +23,15 @@ In the following example, we rename the link to the Wiki start \"Home\",
 and make the \"View Tickets\" entry link to a specific report. The
 second example (below) also hides the \"Help/Guide\" link.
 
-Relevant excerpt from the [TracIni](#):
+Relevant excerpt from the [TracIni](TracIni.html) :
 
 \[mainnav\] wiki.label = Home tickets.href = /report/24
 
 ### \[metanav\]
 
-\[metanav\] corresponds to the **meta navigation bar**, by default
+\[metanav\] corresponds to the **meta navigation bar** , by default
 positioned above the main navigation bar and below the *Search* box. It
-contains the *Log in*, *Logout*, *Help/Guide* etc. entries. This
+contains the *Log in* , *Logout* , *Help/Guide* etc. entries. This
 navigation bar is meant to access some global information about the Trac
 project and the current user.
 
@@ -60,23 +60,24 @@ right). This can be useful with plugins that add navigation items.
 In the following example, we change the order to prioritise the ticket
 related items further left.
 
-Relevant excerpt from the [TracIni](#):
+Relevant excerpt from the [TracIni](TracIni.html) :
 
 \[trac\] mainnav =
 wiki,tickets,newticket,timeline,roadmap,browser,search,admin
 
 The default order and item names can be viewed in the [trac section of
-TracIni](http://trac.sasview.org/wiki/TracIni#trac-section).
+TracIni](http://trac.sasview.org/wiki/TracIni#trac-section) .
 
 ### Context Navigation
 
 Note that it is still not possible to customize the **contextual
-navigation bar**, i.e. the one usually placed below the main navigation
+navigation bar** , i.e. the one usually placed below the main navigation
 bar.
 
 ------------------------------------------------------------------------
 
-See also: [TracInterfaceCustomization](#), and the
+See also: [TracInterfaceCustomization](TracInterfaceCustomization.html)
+, and the
 [​TracHacks:NavAddPlugin](http://trac-hacks.org/wiki/NavAddPlugin) or
 [​TracHacks:MenusPlugin](http://trac-hacks.org/wiki/MenusPlugin) (still
 needed for adding entries)

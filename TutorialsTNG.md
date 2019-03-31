@@ -104,7 +104,7 @@ The Tool For The Job
 
 If we agree that we shall provide some Tutorial *documents* then, to
 ease production, maximise buy-in, and encourage Community contributions
-where applicable, we need a production platform that is *free*,
+where applicable, we need a production platform that is *free* ,
 intuitive (ie, WYSIWYG), and suitable for version control using TRAC.
 (The current Tutorial is written in Microsoft Powerpoint which only
 meets one of these criteria).
@@ -128,5 +128,5 @@ documents saved in .fodt format*
 Getting Started
 ---------------
 
-Click [here](#) for the current list of Tutorials and instructions on
-how to write and contribute them.
+Click [here](TutorialsTNGForAuthors.html) for the current list of
+Tutorials and instructions on how to write and contribute them.

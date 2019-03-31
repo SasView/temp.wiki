@@ -34,26 +34,28 @@ A great diversity of permission policies can be implemented, and Trac
 comes with a few examples.
 
 Which policies are currently active is determined by a configuration
-setting in [TracIni](#): e.g.
+setting in [TracIni](TracIni.html) : e.g.
 
 \[trac\] permission\_policies = AuthzSourcePolicy,
 DefaultPermissionPolicy, LegacyAttachmentPolicy
 
-This lists the [\#AuthzSourcePolicy](#) described below as the first
-policy, followed by the DefaultPermissionPolicy which checks for the
-traditional coarse grained style permissions described in
-[TracPermissions](#), and the LegacyAttachmentPolicy which knows how to
-use the coarse grained permissions for checking the permissions
-available on attachments.
+This lists the [\#AuthzSourcePolicy](TracFineGrainedPermissions.html)
+described below as the first policy, followed by the
+DefaultPermissionPolicy which checks for the traditional coarse grained
+style permissions described in [TracPermissions](TracPermissions.html) ,
+and the LegacyAttachmentPolicy which knows how to use the coarse grained
+permissions for checking the permissions available on attachments.
 
-Among the possible optional choices, there is [\#AuthzPolicy](#), a very
-generic permission policy, based on an Authz-style system. See
+Among the possible optional choices, there is
+[\#AuthzPolicy](TracFineGrainedPermissions.html) , a very generic
+permission policy, based on an Authz-style system. See
 [​authz\_policy.py](http://trac.edgewall.org/intertrac/source%3Abranches/0.12-stable/tracopt/perm/authz_policy.py "source:branches/0.12-stable/tracopt/perm/authz_policy.py in Trac project trac")
 for details.
 
-Another popular permission policy [\#AuthzSourcePolicy](#),
-re-implements the pre-0.12 support for checking fine-grained permissions
-limited to Subversion repositories in terms of the new system.
+Another popular permission policy
+[\#AuthzSourcePolicy](TracFineGrainedPermissions.html) , re-implements
+the pre-0.12 support for checking fine-grained permissions limited to
+Subversion repositories in terms of the new system.
 
 See also
 [​sample-plugins/permissions](http://trac.edgewall.org/intertrac/source%3Abranches/0.12-stable/sample-plugins/permissions "source:branches/0.12-stable/sample-plugins/permissions in Trac project trac")
@@ -112,13 +114,13 @@ WIKI\_VIEW \* =
     component is inapplicable, \* is substituted. If the version pattern
     is not specified explicitely, all versions (@\*) is added implicitly
 
-Example: Match the [WikiStart](#) page
+Example: Match the [WikiStart](WikiStart.html) page
 
 \[wiki:\*\] \[wiki:WikiStart\*\] \[wiki:WikiStart@\*\]
 \[wiki:WikiStart\]
 
 Example: Match the attachment wiki:WikiStart\@117/attachment/FOO.JPG@\*
-on [WikiStart](#)
+on [WikiStart](WikiStart.html)
 
 \[wiki:\*\] \[wiki:WikiStart\*\] \[wiki:WikiStart@\*\]
 \[wiki:WikiStart@\*/attachment/\*\]
@@ -126,9 +128,9 @@ on [WikiStart](#)
 
 -   Sections are checked against the current Trac resource descriptor
     **IN ORDER** of appearance in the configuration file. **ORDER IS
-    CRITICAL**.
+    CRITICAL** .
 -   Once a section matches, the current username is matched against the
-    keys (usernames) of the section, **IN ORDER**.
+    keys (usernames) of the section, **IN ORDER** .
     -   If a key (username) is prefixed with a @, it is treated as a
         group.
     -   If a value (permission) is prefixed with a !, the permission is
@@ -137,7 +139,7 @@ on [WikiStart](#)
 The username will match any of \'anonymous\', \'authenticated\',
 \<username\> or \'\*\', using normal Trac permission rules. **Note:**
 Other groups which are created by user (e.g. by \'adding subjects to
-groups\' on web interface page *Admin / Permissions*) cannot be used.
+groups\' on web interface page *Admin / Permissions* ) cannot be used.
 See
 [​\#5648](http://trac.edgewall.org/intertrac/ticket%3A5648 "ticket:5648 in Trac project trac")
 for details about this missing feature
@@ -153,8 +155,8 @@ john WIKI\_VIEW jack WIKI\_VIEW \# anonymous has no WIKI\_VIEW
 
 Then:
 
--   All versions of [WikiStart](#) will be viewable by everybody
-    (including anonymous)
+-   All versions of [WikiStart](WikiStart.html) will be viewable by
+    everybody (including anonymous)
 -   PrivatePage will be viewable only by john
 -   other pages will be viewable only by john and jack
 
@@ -202,11 +204,13 @@ Missing Features
 
 Although possible with the DefaultPermissionPolicy handling (see Admin
 panel), fine-grained permissions still miss those grouping features (see
-[​\#9573](http://trac.edgewall.org/intertrac/ticket%3A9573 "ticket:9573 in Trac project trac"),
-[​\#5648](http://trac.edgewall.org/intertrac/ticket%3A5648 "ticket:5648 in Trac project trac")).
-Patches are partially available, see forgotten authz\_policy.2.patch
+[​\#9573](http://trac.edgewall.org/intertrac/ticket%3A9573 "ticket:9573 in Trac project trac")
+,
+[​\#5648](http://trac.edgewall.org/intertrac/ticket%3A5648 "ticket:5648 in Trac project trac")
+). Patches are partially available, see forgotten authz\_policy.2.patch
 part of
-[​\#6680](http://trac.edgewall.org/intertrac/ticket%3A6680 "ticket:6680 in Trac project trac")).
+[​\#6680](http://trac.edgewall.org/intertrac/ticket%3A6680 "ticket:6680 in Trac project trac")
+).
 
 You cannot do the following:
 
@@ -253,8 +257,8 @@ null or not specified the permissions will not be used.
 
 \[trac\] authz\_file = /path/to/svnaccessfile
 
-If you want to support the use of the \[*modulename*:/*some*/*path*\]
-syntax within the authz\_file, add
+If you want to support the use of the \[ *modulename* :/ *some* / *path*
+\] syntax within the authz\_file, add
 
 authz\_module\_name = modulename
 
@@ -306,6 +310,6 @@ documentation of the plugin for more info.
 
 ------------------------------------------------------------------------
 
-See also: [TracPermissions](#),
+See also: [TracPermissions](TracPermissions.html) ,
 [​TracHacks:FineGrainedPageAuthzEditorPlugin](http://trac-hacks.org/wiki/FineGrainedPageAuthzEditorPlugin)
 for a simple editor plugin.
