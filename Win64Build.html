@@ -1,0 +1,49 @@
+<html><body><h1 id="DeveloperSetupforWindows64-bit">Developer Setup for Windows (64-bit)</h1>
+<p>
+Make sure to download 64 bit packages!
+</p>
+<h2 id="InstallMSVisualCRedistributable">Install MS Visual C Redistributable</h2>
+<p>
+Install MSVC++ for Python from <a class="ext-link" href="https://www.microsoft.com/en-us/download/details.aspx?id=44266"><span class="icon">​</span>https://www.microsoft.com/en-us/download/details.aspx?id=44266</a>
+</p>
+<h2 id="InstallAnaconda">Install Anaconda</h2>
+<p>
+Install Anaconda 64-bit Python 2.7 from <a class="ext-link" href="https://www.continuum.io/downloads"><span class="icon">​</span>https://www.continuum.io/downloads</a>
+</p>
+<h2 id="GetSasView">Get SasView</h2>
+<p>
+Install Git from <a class="ext-link" href="https://git-scm.com/download/win"><span class="icon">​</span>https://git-scm.com/download/win</a>
+</p>
+<pre class="wiki"> git clone https://github.com/SasView/sasview.git
+ git clone https://github.com/SasView/sasmodels.git
+</pre><h2 id="InstallPackageDependencies">Install Package Dependencies</h2>
+<pre class="wiki"> conda install numpy scipy wxpython matplotlib pil lxml pillow pylint pyparsing sphinx reportlab pytest cffi decorator py
+ pip install pyopencl xmlrunner unittest-xml-reporting xhtml2pdf html5lib
+ pip install tinycc
+</pre><p>
+The sphinx, bumps and periodictable Anaconda packages are not up to date. To install the latest versions, use pip as below:
+</p>
+<pre class="wiki"> pip install sphinx==1.3.6
+ pip install bumps==0.7.5.9
+ pip install periodictable==1.3.0
+</pre><p>
+Notes:
+</p>
+<ul><li>If attempting to upgrade older versions of bumps and/or periodictable, first <em>uninstall</em> any versions already installed.
+<pre class="wiki"> pip uninstall bumps
+ pip uninstall periodictable
+</pre></li></ul><p>
+You <em>may</em> need to issue these commands more than once to ensure that all previous versions are cleaned out.
+</p>
+<ul><li>The above does not install the latex environment needed to build PDF docs.
+</li><li>To build the windows installer you also need innosetup and py2exe.
+</li></ul><h2 id="BuildSasView">Build SasView</h2>
+<pre class="wiki"> cd sasview
+ python setup.py build
+</pre><h2 id="TrytheBuild">Try the Build!</h2>
+<pre class="wiki"> python run.py
+</pre><h2 id="BuildingtheHelpDocs">Building the Help Docs</h2>
+<p>
+The process for building the help docs has been steadily evolving. The latest instructions might be found <a href="BuildDocs.html">here</a>
+</p>
+</body></html>

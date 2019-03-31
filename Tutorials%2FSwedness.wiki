@@ -1,9 +1,0 @@
-= Analysis of Small Angle Scattering Data using !SasView =
-
-* [wiki:Swedness/InstallSasView Install SasView]
-
-* [wiki:Swedness/Lab1A Data Analysis I: Familiarisation with SasView and Data Handling]
-
-* [wiki:Swedness/Lab1B Data Analysis II: Rapid Evaluation]
-
-* [wiki:Swedness/Lab1C Data Analysis III & IV: SLD Calculation & Data Fitting]

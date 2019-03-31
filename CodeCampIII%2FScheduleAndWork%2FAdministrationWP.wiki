@@ -1,8 +1,0 @@
-== Administrative Tasks ==
-
-[[TicketQuery(workpackage=SasView Admin)]]
-
-
-== Developers ==
-- Andrew Jackson
-- Paul Butler

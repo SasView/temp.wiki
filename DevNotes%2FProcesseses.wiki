@@ -1,8 +1,0 @@
-= Current Processes and Procedures for the !SasView Project =
- * [wiki:DevNotes/Processeses/DeploymentProcess Release deployment process]
- * [wiki:DevNotes/Processeses/MarketplaceDeployment Sasmodel Marketplace deployment process]
- * [wiki:DevNotes/Processeses/OnBoarding Onboarding checklist for new developers]
- * [wiki:DevNotes/Processeses/MailmanConfig UTK Server mailman and postfix configuration]
- * [wiki:DevNotes/Processeses/WebPageInstructions Instruction for updating the webpages]
- * [wiki:DevNotes/Processeses/UTKServerAdminNotes UTK Server Admin notes and history]
- * download statistics (via external web site) [http://www.somsubhra.com/github-release-stats/?username=sasview&repository=sasview]

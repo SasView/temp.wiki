@@ -1,0 +1,4684 @@
+<html><body><h1 id="CodeCampIX">Code Camp IX</h1>
+<p>
+The ninth SasView Code Camp was be held in Grenoble, France starting March 25th 2019.  
+</p>
+<p>
+Planning details are on the <a class="wiki" href="CodeCampIX_Planning.html">Planning Page</a>
+</p>
+<h2 id="Photos">Photos</h2>
+<p>
+All the photos from the code camp can be found on Flickr here: <a class="ext-link" href="https://www.flickr.com/photos/andrewjjackson/albums/72157707782093654"><span class="icon">​</span>SasView Code Camp IX</a>
+</p>
+<h2 id="WorkgroupsWorktopics">Workgroups/Work topics</h2>
+<p>
+The following is a list of proposed areas pulled from current tickets, work packages, and recent discussions and feedback on major areas of interest. Should you have requests please let the management team know!  These can serve as a starting point for organizing the workflow at Code Camp but the participants ultimately will decide what they can/desire to contribute. In that vein, here there is a list of suggestions and you should look at the work and decide where your talents are best employed if you don't already have a specific project you came to work on.
+</p>
+<table class="wiki">
+<tr><th> Topic </th><th> Owner </th><th> Participants </th><th> Relevant Tickets etc 
+</th></tr><tr><td> Sasview 5.0 Package (check and close tickets, fix bugs, etc) </td><td> Piotr Rozyczko  </td><td> Piotr, Miguel, Washington, Breßler, Heenan, Ford </td><td> <a href="http://trac.sasview.org/query?status=accepted&amp;status=assigned&amp;status=new&amp;status=reopened&amp;milestone=SasView+5.0.0&amp;col=id&amp;group=milestone&amp;col=summary&amp;col=status&amp;col=type&amp;col=priority&amp;col=owner&amp;order=priority">5.0 Ticket</a> 
+</td></tr><tr><td> Models Package (new, check, fix, docs etc) </td><td> Paul Butler </td><td> Paul, Miguel, Honecker, Dresen, Liu, Li, Cheng, Ford </td><td> <a href="http://trac.sasview.org/query?status=accepted&amp;status=assigned&amp;status=new&amp;status=reopened&amp;workpackage=SasModels+New+Model&amp;workpackage=SasModels+Model+Issues&amp;group=workpackage&amp;col=id&amp;col=summary&amp;col=status&amp;col=type&amp;col=priority&amp;col=milestone&amp;col=owner&amp;report=12&amp;order=milestone">Model Tickets</a> 
+</td></tr><tr><td> Beta Approximation Package </td><td> Richard Heenan </td><td> Liu, Heenan, Ford </td><td> <a href="http://trac.sasview.org/query?status=accepted&amp;status=assigned&amp;status=new&amp;status=reopened&amp;workpackage=Beta+Approximation+Project&amp;group=workpackage&amp;col=id&amp;col=summary&amp;col=status&amp;col=type&amp;col=priority&amp;col=milestone&amp;col=owner&amp;report=12&amp;order=milestone">Beta Approximation Project Tickets</a> 
+</td></tr><tr><td> Tutorials &amp; Documentation Package </td><td> Steve King </td><td> Steve, Paul B. </td><td> <a href="http://trac.sasview.org/query?status=accepted&amp;status=assigned&amp;status=new&amp;status=reopened&amp;workpackage=SasView+Documentation&amp;group=workpackage&amp;col=id&amp;col=summary&amp;col=status&amp;col=type&amp;col=priority&amp;col=milestone&amp;col=owner&amp;report=12&amp;order=milestone">Documentation Tickets</a> 
+</td></tr><tr><td> McSAS integration package </td><td> Ingo Breßler </td><td> Breßler, (Pauw) </td><td> <a href="http://trac.sasview.org/query?status=accepted&amp;status=assigned&amp;status=new&amp;status=reopened&amp;workpackage=McSAS+Integration+Project&amp;group=workpackage&amp;col=id&amp;col=summary&amp;col=status&amp;col=type&amp;col=priority&amp;col=milestone&amp;col=owner&amp;report=12&amp;order=milestone">McSAS tickets</a> 
+</td></tr><tr><td> SasView Publication Database Package </td><td> Jeff Krzywon </td><td> Krzywon(remotely) </td><td> <a class="assigned ticket" href="http://trac.sasview.org/ticket/483" title="task: Create web page / section with list of publications using SasView. (assigned)">#483</a> 
+</td></tr><tr><td> Magnetic Scattering/pol beam Package </td><td>  </td><td> Honecker, Dresen, (Maranville) </td><td> <a class="wiki" href="CodeCampIX_MagenticSANS.html">Magnetic SANS</a> 
+</td></tr><tr><td> SysAdmin Package (FIX mail archive, move to new DANSE machine, fix twitter and slack feeds, Trac&rarr;GitHub migration, etc) </td><td> Andrew Jackson </td><td> Jackson, Wojciech, Snow </td><td> <a href="http://trac.sasview.org/query?status=accepted&amp;status=assigned&amp;status=new&amp;status=reopened&amp;workpackage=Support+Infrastructure&amp;group=workpackage&amp;col=id&amp;col=summary&amp;col=status&amp;col=type&amp;col=priority&amp;col=milestone&amp;col=owner&amp;report=12&amp;order=priority">Support Infrastructure Tickets</a> 
+</td></tr><tr><td> Bug Fixing SPRINT? </td><td>  </td><td> EVERYONE? </td><td> <a href="http://trac.sasview.org/query?status=accepted&amp;status=assigned&amp;status=new&amp;status=reopened&amp;workpackage=SasView+Bug+Fixing&amp;group=workpackage&amp;col=id&amp;col=summary&amp;col=status&amp;col=type&amp;col=priority&amp;col=milestone&amp;col=owner&amp;report=12&amp;order=priority">Bug Tickets</a> 
+</td></tr></table>
+<h2 id="WorkDone">Work Done</h2>
+<p>
+<strong>Tickets Created and Addressed During the Code Camp</strong>
+</p><div xmlns="http://www.w3.org/1999/xhtml">
+  
+  
+  
+  
+  
+    <h2 class="report-result">Milestone: SasView 5.0.0 <span class="numrows">(5 matches)</span></h2>
+  
+  <table class="listing tickets">
+    <thead>
+      
+    <tr class="trac-columns">
+      <th class="id desc">
+        
+        <a title="Sort by Ticket (ascending)" href="http://trac.sasview.org/query?time=2019-03-23..2019-04-01&amp;or&amp;changetime=2019-03-23..2019-04-01&amp;group=milestone&amp;max=0&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=id">Ticket</a>
+      </th><th class="resolution">
+        
+        <a title="Sort by Resolution (ascending)" href="http://trac.sasview.org/query?time=2019-03-23..2019-04-01&amp;or&amp;changetime=2019-03-23..2019-04-01&amp;group=milestone&amp;max=0&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=resolution">Resolution</a>
+      </th><th class="summary">
+        
+        <a title="Sort by Summary (ascending)" href="http://trac.sasview.org/query?time=2019-03-23..2019-04-01&amp;or&amp;changetime=2019-03-23..2019-04-01&amp;group=milestone&amp;max=0&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=summary">Summary</a>
+      </th><th class="owner">
+        
+        <a title="Sort by Owner (ascending)" href="http://trac.sasview.org/query?time=2019-03-23..2019-04-01&amp;or&amp;changetime=2019-03-23..2019-04-01&amp;group=milestone&amp;max=0&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=owner">Owner</a>
+      </th><th class="reporter">
+        
+        <a title="Sort by Reporter (ascending)" href="http://trac.sasview.org/query?time=2019-03-23..2019-04-01&amp;or&amp;changetime=2019-03-23..2019-04-01&amp;group=milestone&amp;max=0&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=reporter">Reporter</a>
+      </th>
+    </tr>
+  
+    </thead>
+    
+      
+      <tbody>
+        
+        
+          
+            
+
+              <tr class="even prio4">
+                
+                  
+                    <td class="id"><a href="/ticket/1259" title="View ticket">#1259</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/1259" title="View ticket">Prefactor calculation when there are both P(Q) and S(Q)</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      yunliu
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      yunliu
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="odd prio1">
+                
+                  
+                    <td class="id"><a href="/ticket/1248" title="View ticket">#1248</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/1248" title="View ticket">Problem with non latin characters in username</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      piotr
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      butler
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="even prio3">
+                
+                  
+                    <td class="id"><a href="/ticket/1067" title="View ticket">#1067</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/1067" title="View ticket">multiple scattering</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      pkienzle
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="odd prio4">
+                
+                  
+                    <td class="id"><a href="/ticket/660" title="View ticket">#660</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/660" title="View ticket">Add GUI triggers for compare, docview and user tests from the plugin editor.</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      pkienzle
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="even prio2">
+                
+                  
+                    <td class="id"><a href="/ticket/13" title="View ticket">#13</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/13" title="View ticket">Plots should be linked to fits.</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      ajjackson
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+        
+      </tbody>
+    
+      <tbody>
+        <tr class="trac-group">
+          <th colspan="5">
+            
+    <h2 class="report-result">Milestone: SasView 4.2.2 <span class="numrows">(2 matches)</span></h2>
+  
+          </th>
+        </tr>
+        
+    <tr class="trac-columns">
+      <th class="id desc">
+        
+        <a title="Sort by Ticket (ascending)" href="http://trac.sasview.org/query?time=2019-03-23..2019-04-01&amp;or&amp;changetime=2019-03-23..2019-04-01&amp;group=milestone&amp;max=0&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=id">Ticket</a>
+      </th><th class="resolution">
+        
+        <a title="Sort by Resolution (ascending)" href="http://trac.sasview.org/query?time=2019-03-23..2019-04-01&amp;or&amp;changetime=2019-03-23..2019-04-01&amp;group=milestone&amp;max=0&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=resolution">Resolution</a>
+      </th><th class="summary">
+        
+        <a title="Sort by Summary (ascending)" href="http://trac.sasview.org/query?time=2019-03-23..2019-04-01&amp;or&amp;changetime=2019-03-23..2019-04-01&amp;group=milestone&amp;max=0&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=summary">Summary</a>
+      </th><th class="owner">
+        
+        <a title="Sort by Owner (ascending)" href="http://trac.sasview.org/query?time=2019-03-23..2019-04-01&amp;or&amp;changetime=2019-03-23..2019-04-01&amp;group=milestone&amp;max=0&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=owner">Owner</a>
+      </th><th class="reporter">
+        
+        <a title="Sort by Reporter (ascending)" href="http://trac.sasview.org/query?time=2019-03-23..2019-04-01&amp;or&amp;changetime=2019-03-23..2019-04-01&amp;group=milestone&amp;max=0&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=reporter">Reporter</a>
+      </th>
+    </tr>
+  
+      </tbody>
+      <tbody>
+        
+        
+          
+            
+
+              <tr class="even prio1">
+                
+                  
+                    <td class="id"><a href="/ticket/1261" title="View ticket" class="closed">#1261</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      duplicate
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/1261" title="View ticket">Default parameters for RPA model are generating an invalid example plot</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      smk78
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="odd prio2">
+                
+                  
+                    <td class="id"><a href="/ticket/1253" title="View ticket" class="closed">#1253</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      fixed
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/1253" title="View ticket">Clarify no longer any pure python orientation/magnetism plugin support in docs</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      smk78
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      smk78
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+        
+      </tbody>
+    
+      <tbody>
+        <tr class="trac-group">
+          <th colspan="5">
+            
+    <h2 class="report-result">Milestone: Admin Tasks <span class="numrows">(8 matches)</span></h2>
+  
+          </th>
+        </tr>
+        
+    <tr class="trac-columns">
+      <th class="id desc">
+        
+        <a title="Sort by Ticket (ascending)" href="http://trac.sasview.org/query?time=2019-03-23..2019-04-01&amp;or&amp;changetime=2019-03-23..2019-04-01&amp;group=milestone&amp;max=0&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=id">Ticket</a>
+      </th><th class="resolution">
+        
+        <a title="Sort by Resolution (ascending)" href="http://trac.sasview.org/query?time=2019-03-23..2019-04-01&amp;or&amp;changetime=2019-03-23..2019-04-01&amp;group=milestone&amp;max=0&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=resolution">Resolution</a>
+      </th><th class="summary">
+        
+        <a title="Sort by Summary (ascending)" href="http://trac.sasview.org/query?time=2019-03-23..2019-04-01&amp;or&amp;changetime=2019-03-23..2019-04-01&amp;group=milestone&amp;max=0&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=summary">Summary</a>
+      </th><th class="owner">
+        
+        <a title="Sort by Owner (ascending)" href="http://trac.sasview.org/query?time=2019-03-23..2019-04-01&amp;or&amp;changetime=2019-03-23..2019-04-01&amp;group=milestone&amp;max=0&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=owner">Owner</a>
+      </th><th class="reporter">
+        
+        <a title="Sort by Reporter (ascending)" href="http://trac.sasview.org/query?time=2019-03-23..2019-04-01&amp;or&amp;changetime=2019-03-23..2019-04-01&amp;group=milestone&amp;max=0&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=reporter">Reporter</a>
+      </th>
+    </tr>
+  
+      </tbody>
+      <tbody>
+        
+        
+          
+            
+
+              <tr class="even prio3">
+                
+                  
+                    <td class="id"><a href="/ticket/1262" title="View ticket" class="closed">#1262</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      fixed
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/1262" title="View ticket">Recreate missing mailing list archives from personal mailbox</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      ajj
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      ajj
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="odd prio3">
+                
+                  
+                    <td class="id"><a href="/ticket/1256" title="View ticket">#1256</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/1256" title="View ticket">Migration from trac wiki to GitHub wiki</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      ricardo
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      ajj
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="even prio3">
+                
+                  
+                    <td class="id"><a href="/ticket/1255" title="View ticket">#1255</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/1255" title="View ticket">Migration from Trac to GitHub issues</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      ricardo
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      ajj
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="odd prio2">
+                
+                  
+                    <td class="id"><a href="/ticket/1023" title="View ticket" class="closed">#1023</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      fixed
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/1023" title="View ticket">Finalise user mailing list move and close old mailing lists</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      ajj
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="even prio2">
+                
+                  
+                    <td class="id"><a href="/ticket/681" title="View ticket">#681</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/681" title="View ticket">Move All Package Dependencies to a Single Place</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      piotr
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      ajj
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="odd prio2">
+                
+                  
+                    <td class="id"><a href="/ticket/565" title="View ticket">#565</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/565" title="View ticket">Update check_packages to flag required package versions</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      tim
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      smk78
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="even prio2">
+                
+                  
+                    <td class="id"><a href="/ticket/483" title="View ticket">#483</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/483" title="View ticket">Create web page / section with list of publications using SasView.</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      krzywon
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      ajj
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="odd prio2">
+                
+                  
+                    <td class="id"><a href="/ticket/246" title="View ticket">#246</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/246" title="View ticket">Fix problem with with dire install warnings from OS</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      piotr
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      butler
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+        
+      </tbody>
+    
+      <tbody>
+        <tr class="trac-group">
+          <th colspan="5">
+            
+    <h2 class="report-result">Milestone: SasView 4.3.0 <span class="numrows">(24 matches)</span></h2>
+  
+          </th>
+        </tr>
+        
+    <tr class="trac-columns">
+      <th class="id desc">
+        
+        <a title="Sort by Ticket (ascending)" href="http://trac.sasview.org/query?time=2019-03-23..2019-04-01&amp;or&amp;changetime=2019-03-23..2019-04-01&amp;group=milestone&amp;max=0&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=id">Ticket</a>
+      </th><th class="resolution">
+        
+        <a title="Sort by Resolution (ascending)" href="http://trac.sasview.org/query?time=2019-03-23..2019-04-01&amp;or&amp;changetime=2019-03-23..2019-04-01&amp;group=milestone&amp;max=0&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=resolution">Resolution</a>
+      </th><th class="summary">
+        
+        <a title="Sort by Summary (ascending)" href="http://trac.sasview.org/query?time=2019-03-23..2019-04-01&amp;or&amp;changetime=2019-03-23..2019-04-01&amp;group=milestone&amp;max=0&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=summary">Summary</a>
+      </th><th class="owner">
+        
+        <a title="Sort by Owner (ascending)" href="http://trac.sasview.org/query?time=2019-03-23..2019-04-01&amp;or&amp;changetime=2019-03-23..2019-04-01&amp;group=milestone&amp;max=0&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=owner">Owner</a>
+      </th><th class="reporter">
+        
+        <a title="Sort by Reporter (ascending)" href="http://trac.sasview.org/query?time=2019-03-23..2019-04-01&amp;or&amp;changetime=2019-03-23..2019-04-01&amp;group=milestone&amp;max=0&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=reporter">Reporter</a>
+      </th>
+    </tr>
+  
+      </tbody>
+      <tbody>
+        
+        
+          
+            
+
+              <tr class="even prio3">
+                
+                  
+                    <td class="id"><a href="/ticket/1266" title="View ticket">#1266</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/1266" title="View ticket">matplotlib has remove hold() method</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      pkienzle
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="odd prio3">
+                
+                  
+                    <td class="id"><a href="/ticket/1264" title="View ticket">#1264</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/1264" title="View ticket">Form factor for two correlated spherical particles</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      Tianfu
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      Tianfu
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="even prio1">
+                
+                  
+                    <td class="id"><a href="/ticket/1263" title="View ticket">#1263</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/1263" title="View ticket">Change source links in model docs to local paths</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      smk78
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="odd prio4">
+                
+                  
+                    <td class="id"><a href="/ticket/1258" title="View ticket">#1258</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/1258" title="View ticket">In 4.2 polydisperse hollow_cylinder @S(Q) fails</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      pkienzle
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      richardh
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="even prio3">
+                
+                  
+                    <td class="id"><a href="/ticket/1257" title="View ticket">#1257</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/1257" title="View ticket">vesicle @ structure_factor incorrect</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      pkienzle
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="odd prio2">
+                
+                  
+                    <td class="id"><a href="/ticket/1254" title="View ticket">#1254</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/1254" title="View ticket">Windows does not pull in build number</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      butler
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="even prio2">
+                
+                  
+                    <td class="id"><a href="/ticket/1240" title="View ticket" class="closed">#1240</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      wontfix
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/1240" title="View ticket">Many models do not have their equation in the documentation</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      butler
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="odd prio2">
+                
+                  
+                    <td class="id"><a href="/ticket/1187" title="View ticket" class="closed">#1187</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      wontfix
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/1187" title="View ticket">S(Q) models need function descriptions in documentation</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      butler
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="even prio5">
+                
+                  
+                    <td class="id"><a href="/ticket/1152" title="View ticket" class="closed">#1152</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      fixed
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/1152" title="View ticket">document limits on parameter ranges for Hayter-Penfold structure factor</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      pkienzle
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="odd prio4">
+                
+                  
+                    <td class="id"><a href="/ticket/1108" title="View ticket" class="closed">#1108</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      fixed
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/1108" title="View ticket">"Writing a Plugin Model" does not explain function "random"</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      Joachim Wuttke
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="even prio4">
+                
+                  
+                    <td class="id"><a href="/ticket/1107" title="View ticket">#1107</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/1107" title="View ticket">Doubts about Onion Doc</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      Joachim Wuttke
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="odd prio3">
+                
+                  
+                    <td class="id"><a href="/ticket/1086" title="View ticket">#1086</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/1086" title="View ticket">verify and document up_frac_i and up_frac_f calculations for magnetic models</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      pkienzle
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="even prio1">
+                
+                  
+                    <td class="id"><a href="/ticket/1084" title="View ticket">#1084</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/1084" title="View ticket">Reproducible thread error in bumps on Mac OS</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      wojciech
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      smk78
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="odd prio4">
+                
+                  
+                    <td class="id"><a href="/ticket/1059" title="View ticket">#1059</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/1059" title="View ticket">Remove camel case from unified_power_Rg</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      butler
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      smk78
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="even prio3">
+                
+                  
+                    <td class="id"><a href="/ticket/1015" title="View ticket">#1015</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/1015" title="View ticket">opencl memory errors during fits</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      pkienzle
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="odd prio3">
+                
+                  
+                    <td class="id"><a href="/ticket/1003" title="View ticket" class="closed">#1003</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      wontfix
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/1003" title="View ticket">Should we use Dispersity instead of Polydispersity/Monodispersity?</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      smk78
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="even prio2">
+                
+                  
+                    <td class="id"><a href="/ticket/928" title="View ticket">#928</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/928" title="View ticket">Provide new tutorial materials</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      smk78
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="odd prio4">
+                
+                  
+                    <td class="id"><a href="/ticket/883" title="View ticket" class="closed">#883</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      fixed
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/883" title="View ticket">Add link to source code of each model to model documentation</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      smk78
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      ajj
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="even prio3">
+                
+                  
+                    <td class="id"><a href="/ticket/882" title="View ticket" class="closed">#882</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      fixed
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/882" title="View ticket">Add notes to doc about fitting integer parameters</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      smk78
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      pkienzle
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="odd prio3">
+                
+                  
+                    <td class="id"><a href="/ticket/871" title="View ticket">#871</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/871" title="View ticket">autogenerated plot in doc for rpa is not helpful</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      butler
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="even prio4">
+                
+                  
+                    <td class="id"><a href="/ticket/859" title="View ticket">#859</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/859" title="View ticket">hayter_msa S(Q) -  possible limitations or numerical instabilities</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      richardh
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="odd prio3">
+                
+                  
+                    <td class="id"><a href="/ticket/833" title="View ticket" class="closed">#833</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      fixed
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/833" title="View ticket">Improve smearing help</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      smk78
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      smk78
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="even prio3">
+                
+                  
+                    <td class="id"><a href="/ticket/822" title="View ticket">#822</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/822" title="View ticket">Create proper Unit Testing directory structure for SasModels</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      richardh
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      piotr
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="odd prio3">
+                
+                  
+                    <td class="id"><a href="/ticket/646" title="View ticket" class="closed">#646</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      fixed
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/646" title="View ticket">Check all model documentation for standardization</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      butler
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      butler
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+        
+      </tbody>
+    
+      <tbody>
+        <tr class="trac-group">
+          <th colspan="5">
+            
+    <h2 class="report-result">Milestone: SasView 5.1.0 <span class="numrows">(5 matches)</span></h2>
+  
+          </th>
+        </tr>
+        
+    <tr class="trac-columns">
+      <th class="id desc">
+        
+        <a title="Sort by Ticket (ascending)" href="http://trac.sasview.org/query?time=2019-03-23..2019-04-01&amp;or&amp;changetime=2019-03-23..2019-04-01&amp;group=milestone&amp;max=0&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=id">Ticket</a>
+      </th><th class="resolution">
+        
+        <a title="Sort by Resolution (ascending)" href="http://trac.sasview.org/query?time=2019-03-23..2019-04-01&amp;or&amp;changetime=2019-03-23..2019-04-01&amp;group=milestone&amp;max=0&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=resolution">Resolution</a>
+      </th><th class="summary">
+        
+        <a title="Sort by Summary (ascending)" href="http://trac.sasview.org/query?time=2019-03-23..2019-04-01&amp;or&amp;changetime=2019-03-23..2019-04-01&amp;group=milestone&amp;max=0&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=summary">Summary</a>
+      </th><th class="owner">
+        
+        <a title="Sort by Owner (ascending)" href="http://trac.sasview.org/query?time=2019-03-23..2019-04-01&amp;or&amp;changetime=2019-03-23..2019-04-01&amp;group=milestone&amp;max=0&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=owner">Owner</a>
+      </th><th class="reporter">
+        
+        <a title="Sort by Reporter (ascending)" href="http://trac.sasview.org/query?time=2019-03-23..2019-04-01&amp;or&amp;changetime=2019-03-23..2019-04-01&amp;group=milestone&amp;max=0&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=reporter">Reporter</a>
+      </th>
+    </tr>
+  
+      </tbody>
+      <tbody>
+        
+        
+          
+            
+
+              <tr class="even prio3">
+                
+                  
+                    <td class="id"><a href="/ticket/1271" title="View ticket">#1271</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/1271" title="View ticket">Use resolution calculator to define dqx/dqy for fit page</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      pkienzle
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="odd prio3">
+                
+                  
+                    <td class="id"><a href="/ticket/1270" title="View ticket">#1270</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/1270" title="View ticket">Add McSAS as optimizer</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      ibressler
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      ibressler
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="even prio3">
+                
+                  
+                    <td class="id"><a href="/ticket/1269" title="View ticket">#1269</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/1269" title="View ticket">build fitting options from optimizer defaults automatically</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      ibressler
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      ibressler
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="odd prio3">
+                
+                  
+                    <td class="id"><a href="/ticket/1268" title="View ticket">#1268</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/1268" title="View ticket">abstract optimizer handling</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      ibressler
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      ibressler
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="even prio3">
+                
+                  
+                    <td class="id"><a href="/ticket/17" title="View ticket" class="closed">#17</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      fixed
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/17" title="View ticket">Ability to plot the distribution functions from polydispersity</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      ajjackson
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+        
+      </tbody>
+    
+      <tbody>
+        <tr class="trac-group">
+          <th colspan="5">
+            
+    <h2 class="report-result">Milestone: SasView Next Release +1 <span class="numrows">(8 matches)</span></h2>
+  
+          </th>
+        </tr>
+        
+    <tr class="trac-columns">
+      <th class="id desc">
+        
+        <a title="Sort by Ticket (ascending)" href="http://trac.sasview.org/query?time=2019-03-23..2019-04-01&amp;or&amp;changetime=2019-03-23..2019-04-01&amp;group=milestone&amp;max=0&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=id">Ticket</a>
+      </th><th class="resolution">
+        
+        <a title="Sort by Resolution (ascending)" href="http://trac.sasview.org/query?time=2019-03-23..2019-04-01&amp;or&amp;changetime=2019-03-23..2019-04-01&amp;group=milestone&amp;max=0&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=resolution">Resolution</a>
+      </th><th class="summary">
+        
+        <a title="Sort by Summary (ascending)" href="http://trac.sasview.org/query?time=2019-03-23..2019-04-01&amp;or&amp;changetime=2019-03-23..2019-04-01&amp;group=milestone&amp;max=0&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=summary">Summary</a>
+      </th><th class="owner">
+        
+        <a title="Sort by Owner (ascending)" href="http://trac.sasview.org/query?time=2019-03-23..2019-04-01&amp;or&amp;changetime=2019-03-23..2019-04-01&amp;group=milestone&amp;max=0&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=owner">Owner</a>
+      </th><th class="reporter">
+        
+        <a title="Sort by Reporter (ascending)" href="http://trac.sasview.org/query?time=2019-03-23..2019-04-01&amp;or&amp;changetime=2019-03-23..2019-04-01&amp;group=milestone&amp;max=0&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=reporter">Reporter</a>
+      </th>
+    </tr>
+  
+      </tbody>
+      <tbody>
+        
+        
+          
+            
+
+              <tr class="even prio3">
+                
+                  
+                    <td class="id"><a href="/ticket/1260" title="View ticket" class="closed">#1260</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      duplicate
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/1260" title="View ticket">Provide enhanced plugin testing in GUI</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      smk78
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="odd prio3">
+                
+                  
+                    <td class="id"><a href="/ticket/1122" title="View ticket">#1122</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/1122" title="View ticket">General documentation for beta(Q) modification of S(Q)</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      richardh
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      richardh
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="even prio4">
+                
+                  
+                    <td class="id"><a href="/ticket/947" title="View ticket" class="closed">#947</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      fixed
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/947" title="View ticket">Include sasmodels api docs in sasview developer documentation</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      ajj
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      ajj
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="odd prio3">
+                
+                  
+                    <td class="id"><a href="/ticket/668" title="View ticket" class="closed">#668</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      fixed
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/668" title="View ticket">Update plugin model documentation and testing</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      smk78
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      smk78
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="even prio3">
+                
+                  
+                    <td class="id"><a href="/ticket/528" title="View ticket">#528</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/528" title="View ticket">What should we do with the (short) model description?</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      butler
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="odd prio3">
+                
+                  
+                    <td class="id"><a href="/ticket/514" title="View ticket" class="closed">#514</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      obsolete
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/514" title="View ticket">Review User Documentation</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      butler
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="even prio3">
+                
+                  
+                    <td class="id"><a href="/ticket/378" title="View ticket" class="closed">#378</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      fixed
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/378" title="View ticket">Add documentation for BUMPS usage and integrate rst files to SasView from BUMPS repo</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      pkienzle
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      butler
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="odd prio4">
+                
+                  
+                    <td class="id"><a href="/ticket/289" title="View ticket">#289</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/289" title="View ticket">Add model for cubic sponge phase</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      none
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      ajj
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+        
+      </tbody>
+    
+      <tbody>
+        <tr class="trac-group">
+          <th colspan="5">
+            
+    <h2 class="report-result">Milestone: sasmodels 1.0 <span class="numrows">(3 matches)</span></h2>
+  
+          </th>
+        </tr>
+        
+    <tr class="trac-columns">
+      <th class="id desc">
+        
+        <a title="Sort by Ticket (ascending)" href="http://trac.sasview.org/query?time=2019-03-23..2019-04-01&amp;or&amp;changetime=2019-03-23..2019-04-01&amp;group=milestone&amp;max=0&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=id">Ticket</a>
+      </th><th class="resolution">
+        
+        <a title="Sort by Resolution (ascending)" href="http://trac.sasview.org/query?time=2019-03-23..2019-04-01&amp;or&amp;changetime=2019-03-23..2019-04-01&amp;group=milestone&amp;max=0&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=resolution">Resolution</a>
+      </th><th class="summary">
+        
+        <a title="Sort by Summary (ascending)" href="http://trac.sasview.org/query?time=2019-03-23..2019-04-01&amp;or&amp;changetime=2019-03-23..2019-04-01&amp;group=milestone&amp;max=0&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=summary">Summary</a>
+      </th><th class="owner">
+        
+        <a title="Sort by Owner (ascending)" href="http://trac.sasview.org/query?time=2019-03-23..2019-04-01&amp;or&amp;changetime=2019-03-23..2019-04-01&amp;group=milestone&amp;max=0&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=owner">Owner</a>
+      </th><th class="reporter">
+        
+        <a title="Sort by Reporter (ascending)" href="http://trac.sasview.org/query?time=2019-03-23..2019-04-01&amp;or&amp;changetime=2019-03-23..2019-04-01&amp;group=milestone&amp;max=0&amp;col=id&amp;col=resolution&amp;col=summary&amp;col=owner&amp;col=reporter&amp;order=reporter">Reporter</a>
+      </th>
+    </tr>
+  
+      </tbody>
+      <tbody>
+        
+        
+          
+            
+
+              <tr class="even prio3">
+                
+                  
+                    <td class="id"><a href="/ticket/1267" title="View ticket">#1267</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/1267" title="View ticket">OpenCL driver null when running GPU test</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      wojciech
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      wojciech
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="odd prio4">
+                
+                  
+                    <td class="id"><a href="/ticket/1265" title="View ticket">#1265</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/1265" title="View ticket">Add superball form factor</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      DomiDre
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      DomiDre
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+          
+            
+
+              <tr class="even prio5">
+                
+                  
+                    <td class="id"><a href="/ticket/952" title="View ticket" class="closed">#952</a></td>
+                    
+                  
+                
+                  
+                    
+                    <td class="resolution">
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                      fixed
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="summary">
+                      <a href="/ticket/952" title="View ticket">pearl_necklace  -  check equation in documentation</a>
+                      
+                      
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="owner">
+                      
+                      
+                      
+                      
+                      ajj
+                      
+                      
+                      
+                    </td>
+                  
+                
+                  
+                    
+                    <td class="reporter">
+                      
+                      
+                      richardh
+                      
+                      
+                      
+                      
+                      
+                    </td>
+                  
+                
+              </tr>
+
+              
+                
+                  
+                  
+                
+              
+            
+          
+        
+        
+      </tbody>
+    
+  </table>
+  
+</div><p>
+</p>
+<h2 id="SasView5.0DeveloperToolsLinks">SasView 5.0 Developer Tools Links</h2>
+<p>
+FOR 5.0 GUI work ONLY:
+</p>
+<ul><li>JIRA : <a class="ext-link" href="https://jira.esss.lu.se/secure/RapidBoard.jspa?rapidView=692&amp;quickFilter=2252"><span class="icon">​</span>https://jira.esss.lu.se/secure/RapidBoard.jspa?rapidView=692&amp;quickFilter=2252</a>
+</li><li>Conda setup for 5.0: <a href="http://trac.sasview.org/wiki/DevNotes/DevGuide/CondaDevSetup5.0">http://trac.sasview.org/wiki/DevNotes/DevGuide/CondaDevSetup5.0</a>]
+</li></ul><p>
+OTHERWISE:
+</p>
+<ul><li>Conda setup 4.0 <a href="http://trac.sasview.org/wiki/DevNotes/DevGuide/CondaDevSetup4.x">http://trac.sasview.org/wiki/DevNotes/DevGuide/CondaDevSetup4.x</a>
+</li></ul><p>
+AND:
+</p>
+<ul><li>Jenkins: <a class="ext-link" href="https://jenkins.esss.dk/sasview-beta/"><span class="icon">​</span>https://jenkins.esss.dk/sasview-beta/</a>
+</li><li>Github: <a class="ext-link" href="https://github.com/sasview"><span class="icon">​</span>https://github.com/sasview</a>
+</li><li>Trac: <a class="ext-link" href="http://trac.sasview.org"><span class="icon">​</span>http://trac.sasview.org</a>
+</li></ul><h2 id="Agendatentative">Agenda (tentative)</h2>
+<table class="wiki">
+<tr><td colspan="2" align="center"><h3 id="MondayMarch25th">Monday March 25th</h3>
+</td></tr><tr>
+<td><ul><li>09:00 Arrival at ESRF/ILL site
+</li><li>09:15 Introduction to the site and computer setup
+</li><li>10:00 Code Camp Plan Discussion
+</li><li>11:00 Split
+<ul><li>New developer orientation
+</li><li>Regulars - start working
+</li></ul></li><li>12:15 Lunch
+</li><li>13:30 Split
+<ul><li>New developer orientation
+</li><li>Regulars - work
+</li></ul></li><li>15:30 work
+</li></ul></td><td><ul><li>Site entrance
+</li><li>MD-1-21 (ESRF ring)
+</li><li>MD-1-21 (ESRF ring)
+</li><li>Room/building split
+</li><li>SB-401 (Science Building)
+</li><li>MD-1-21 (ESRF ring)
+</li><li>Cafeteria
+</li><li>Room/building split
+</li><li>SB-401 (Science Building)
+</li><li>MD-1-21 (ESRF ring)
+</li><li>MD-1-21 (ESRF ring)
+</li></ul></td></tr><tr>
+<td colspan="2" align="center"><h3 id="TuesdayMarch26th">Tuesday March 26th</h3>
+</td></tr><tr>
+<td><ul><li>9:00 Arrival at ESRF/ILL site
+</li><li>9:05 Daily issues discussion
+</li><li>9:15 start work
+</li><li>12:00 Lunch
+</li><li>13:00 Work
+</li><li>15:00 Split
+<ul><li>Work
+</li><li><a class="wiki" href="CodeCampIX_BreakOut1.html">Discussion I:</a> From Roadmap - Next sasmodels enhancements discussion (reparametrize models, other structure factors, scatter 2D modeling, 1D oriented data, etc); New item - computational speeds - benchmarking, exploring integration options, etc
+</li></ul></li><li>17:30 Work?
+</li></ul></td><td><ul><li>MD-1-21 (ESRF ring)
+</li><li>MD-1-21 (ESRF ring)
+</li><li>MD-1-21 (ESRF ring)
+</li><li>Cafeteria
+</li><li>MD-1-21 (ESRF ring)
+</li><li>Room/building split
+<ul><li>MD-1-21 (ESRF ring)
+</li><li>SB-31 (Science Building) - TENTATIVE &mdash; WATCH FOR CHANGES
+</li></ul></li><li>MD-1-21 (ESRF ring)
+</li></ul></td></tr><tr>
+<td colspan="2" align="center"><h3 id="WednesdayMarch27th">Wednesday March 27th</h3>
+</td></tr><tr>
+<td><ul><li>9:00 Arrival at ESRF/ILL site - start Work
+</li><li>9:05 Daily issues discussion
+</li><li>9:15 start work
+</li><li>12:15 Lunch
+</li><li>13:30 Split
+<ul><li>Work
+</li><li><a class="missing wiki" href="CodeCampIX_TOFResolution.html" rel="nofollow">TOF resolution?</a> : How to calculate/represent TOF resolution
+</li></ul></li><li>15:30 Work
+</li></ul></td><td><ul><li>MD-1-21 (ESRF ring)
+</li><li>MD-1-21 (ESRF ring)
+</li><li>MD-1-21 (ESRF ring)
+</li><li>Cafeteria
+</li><li>Room/building split
+</li><li>MD-1-21 (ESRF ring)
+</li><li>SB-401 (Science Building)
+</li><li>MD-1-21 (ESRF ring)
+</li></ul></td></tr><tr>
+<td colspan="2" align="center"><h3 id="ThursdayMarch28th">Thursday March 28th</h3>
+</td></tr><tr>
+<td><ul><li>09:00 Arrival at ESRF/ILL site
+</li><li>9:05 Daily issues discussion
+</li><li>9:15 start work
+</li><li>12:15 Lunch
+</li><li>13:30 <strong><span class="wikiextras phrase fixme">BUG</span> FIXING SPRINT</strong>
+</li><li>20:00 Steak Night (tenative)
+</li></ul></td><td><ul><li>MD-1-21 (ESRF ring)
+</li><li>MD-1-21 (ESRF ring)
+</li><li>MD-1-21 (ESRF ring)
+</li><li>Cafeteria
+</li><li>MD-1-21 (ESRF ring)
+</li><li>TBA
+</li></ul></td></tr><tr>
+<td colspan="2" align="center"><h3 id="FridayMarch29th">Friday March 29th</h3>
+</td></tr><tr>
+<td><ul><li>9:00 Arrival at ESRF/ILL site - start Work
+</li><li>9:05 Daily issues discussion
+</li><li>9:15 start work
+</li><li>12:15 Lunch
+</li><li>13:30 <a class="wiki" href="CodeCampIX_RoadmapDiscuss.html">**General Discussion**</a>
+<ul><li>From Roadmap: expanding and engaging a broader community
+</li><li>Roadmap assessment and updates
+</li></ul></li><li>15:30 work
+</li></ul></td><td><ul><li>MD-1-21 (ESRF ring)
+</li><li>MD-1-21 (ESRF ring)
+</li><li>MD-1-21 (ESRF ring)
+</li><li>Cafeteria
+</li><li>MD-1-21 (ESRF ring)
+</li><li>MD-1-21 (ESRF ring)
+</li><li>MD-1-21 (ESRF ring)
+</li><li>MD-1-21 (ESRF ring)
+</li></ul></td></tr><tr>
+<td colspan="2" align="center"><h3 id="SaturdayMarch30th">Saturday March 30th</h3>
+</td></tr><tr>
+<td><ul><li>9:00 Arrival at ESRF/ILL site - start Work
+</li><li>9:05 Daily issues discussion
+</li><li>9:15 start work
+</li><li>12:15 Lunch
+</li><li>13:30 <strong><span class="wikiextras phrase fixme">BUG</span> FIXING SPRINT</strong>
+</li><li>20:00 Pizza night(tentative)
+</li></ul></td><td><ul><li>MD-1-21 (ESRF ring)
+</li><li>MD-1-21 (ESRF ring)
+</li><li>MD-1-21 (ESRF ring)
+</li><li>TBA
+</li><li>MD-1-21 (ESRF ring)
+</li><li>Pizzeria
+</li></ul></td></tr><tr>
+<td colspan="2" align="center"><h3 id="SundayMarch31st">Sunday March 31st</h3>
+</td></tr><tr>
+<td><ul><li>9:00 Arrival at ESRF/ILL site - start Work
+</li><li>9:05 Daily issues discussion
+</li><li>9:15 start work
+</li><li>12:15 TBA
+</li><li>13:30 FINAL SPRINT
+</li></ul></td><td><ul><li>MD-1-21 (ESRF ring)
+</li><li>MD-1-21 (ESRF ring)
+</li><li>MD-1-21 (ESRF ring)
+</li><li>Cafeteria if open
+</li><li>MD-1-21 (ESRF ring)
+</li></ul></td></tr></table>
+<h2 id="Participantscurrentlist">Participants (current list)</h2>
+<table class="wiki">
+<tr><th> Participant </th><td> Affiliation </td><td> Arrival </td><td> Departure </td><td> Hotel </td><td> Notes 
+</td></tr><tr><td> Paul Butler </td><td> NIST </td><td> 2019-03-23 </td><td> 2019-04-01 </td><td> Europole booked </td><td> Arrive Geneva (GVA) Sat morning return from GVA Monday noon.  Will return for simSAS but NOT staying for Mantid 
+</td></tr><tr><td> Andrew Jackson </td><td> ESS </td><td> 2019-03-23 </td><td>  </td><td> AirBnB booked </td><td> Staying for Mantid and simSAS 
+</td></tr><tr><td> Wojtek Potrzebowski </td><td> ESS </td><td> 2019-03-24 </td><td> 2019-03-31 </td><td> Europole booked </td><td> coming late on 24th 
+</td></tr><tr><td> Piotr Rozyczko </td><td> ESS </td><td> 2019-03-24 </td><td> 2019-03-31 </td><td> Europole booked </td><td> 
+</td></tr><tr><td> Ricardo Ferraz Leal </td><td> ORNL </td><td> 2019-03-24 </td><td> 2019-04-08 </td><td> Airbnb </td><td> Staying for Mantid. Traveling to Paris then TGV to Grenoble. 
+</td></tr><tr><td> Steve King </td><td> ISIS </td><td> 2019-03-24 </td><td> 2019-04-05 </td><td> Europole to Apr 1, then Le Grand </td><td> Arrive BA358 16:00 LYS. Depart 17:35 Fri 5; staying for Mantid but <em>not</em> simSAS 
+</td></tr><tr><td> Richard Heenan </td><td> ISIS </td><td> 2019-03-24 </td><td> 2019-03-31 </td><td> Europole </td><td> Arrive BA358 16:00 LYS. Depart 17:35 Sun 31 
+</td></tr><tr><td> Adam Washington </td><td> ISIS </td><td> 2019-03-24 </td><td> 2019-04-05 </td><td> Europole </td><td> Arrive BA358 16:00 LYS. Depart 17:35 Sun 31 
+</td></tr><tr><td> Tianfu Li </td><td> CARR </td><td> 2019-03-24 </td><td> 2019-04-06 </td><td> Europole booked </td><td> awaiting VISA 
+</td></tr><tr><td> Dongfeng Chen </td><td> CARR </td><td> 2019-03-24 </td><td> 2019-04-06 </td><td> Europole booked </td><td> awaiting VISA 
+</td></tr><tr><td> Yun Liu </td><td> NIST </td><td> 2019-03-24 </td><td> 2019-03-28 </td><td> Europole booked </td><td> 
+</td></tr><tr><td> Miguel A. Gonzalez </td><td> ILL </td><td> 2019-03-25 </td><td> 2019-03-31  </td><td> Local </td><td>  
+</td></tr><tr><td> Ingo Breßler </td><td> BAM </td><td> 2019-03-24 </td><td> 2019-03-30 </td><td> Europole </td><td> all booked 
+</td></tr><tr><td> Dirk Honecker </td><td> ILL </td><td> 2019-03-25 </td><td> 2019-03-31  </td><td> Local </td><td>  
+</td></tr><tr><td> Dominique Dresen </td><td> U. Cologne </td><td> 2019-03-27 </td><td> 2019-03-31 </td><td> </td><td> 
+</td></tr><tr><td> Rachel Ford </td><td> Caltech </td><td> </td><td> </td><td> Europole </td><td> 
+</td></tr></table>
+</body></html>

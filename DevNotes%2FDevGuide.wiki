@@ -1,9 +1,0 @@
-= Developer Guides and !SasView API =
-
- * [wiki:DevNotes/DevGuide/CondaDevSetup4.x Easy Developer Setup Using Anaconda for SasView 4.x]
- * [wiki:DevNotes/DevGuide/CondaDevSetup5.0 Easy Developer Setup Using Anaconda for SasView 5.x]
- * [wiki:DevNotes/DevGuide/BuildDocs How to build the model docs from the command line]
- * [wiki:DevNotes/DevGuide/CodingRules SasView Coding Rules]
- * [wiki:DevNotes/DevGuide/BuildPullRequest How to create an installer for a Pull Request]
- * [wiki:DevNotes/DevGuide/CommitMessage How to write Commit messages to integrate with Trac]
- 

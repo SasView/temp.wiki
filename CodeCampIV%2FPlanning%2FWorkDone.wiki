@@ -1,4 +1,0 @@
-= Code Camp IV Work Done =
-
-'''Tickets Created and Addressed During the Code Camp'''
-[[TicketQuery(time=2016-03-12..2016-03-24&or&changetime=2016-03-12..2016-03-24&group=milestone,desc=1,format=table,col=resolution|summary|owner|reporter)]]

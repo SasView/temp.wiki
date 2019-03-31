@@ -1,0 +1,408 @@
+<html><body><h1 id="Exercise9-SANSDataAnalysisusingSasView">Exercise 9 - SANS Data Analysis using SasView</h1>
+<table class="wiki">
+<tr><th> <strong>Table of Contents</strong> 
+</th></tr><tr><td> <a class="wiki" href="Tutorials_KU_SAS.html#intro">Introduction</a> 
+</td></tr><tr><td> <a class="wiki" href="Tutorials_KU_SAS.html#section1">1. Familiarisation with SasView</a> 
+</td></tr><tr><td> <a class="wiki" href="Tutorials_KU_SAS.html#section2">2. Exploring geometrical models</a> 
+</td></tr><tr><td>   <a class="wiki" href="Tutorials_KU_SAS.html#section21">2.1 Spheres</a> 
+</td></tr><tr><td>   <a class="wiki" href="Tutorials_KU_SAS.html#section22">2.2 Cylinders</a> 
+</td></tr><tr><td>   <a class="wiki" href="Tutorials_KU_SAS.html#section23">2.3 Polydispersity</a> 
+</td></tr><tr><td>   <a class="wiki" href="Tutorials_KU_SAS.html#section24">2.4 Resolution</a> 
+</td></tr><tr><td> <a class="wiki" href="Tutorials_KU_SAS.html#section3">3. Fitting SANS data</a> 
+</td></tr><tr><td>   <a class="wiki" href="Tutorials_KU_SAS.html#section31">3.1 Background Information</a> 
+</td></tr><tr><td>   <a class="wiki" href="Tutorials_KU_SAS.html#section32">3.2 Calculating Scattering Length Density</a> 
+</td></tr><tr><td>   <a class="wiki" href="Tutorials_KU_SAS.html#section33">3.3 Loading and Plotting the data</a> 
+</td></tr><tr><td>   <a class="wiki" href="Tutorials_KU_SAS.html#section34">3.4 Fitting the data</a> 
+</td></tr><tr><td> <a class="wiki" href="Tutorials_KU_SAS.html#resources">Resources</a> 
+</td></tr></table>
+<h2 id="Introduction"><span class="wikianchor" id="intro">Introduction</span></h2>
+<p>
+This exercise will introduce you to analysing SANS data using geometrical models in SasView. In the firstly you will look at how different shapes produce different scattering patterns, and how the model parameters affect the scattering pattern. You will then load some real SANS data and attempt to fit models to the data in SasView.
+</p>
+<p>
+This first exercise is divided into 2 sections:
+</p>
+<ol><li><a class="wiki" href="Tutorials_KU_SAS.html#section1">Familiarisation with SasView</a>
+</li><li><a class="wiki" href="Tutorials_KU_SAS.html#section2">Exploring geometrical models</a>
+</li></ol><p>
+Before beginning the exercise, you must first ensure that SasView is installed. If you have not done so already, follow <a class="wiki" href="KEMM37_InstallSasView.html">these installation instructions</a>.
+</p>
+<p>
+Tasks you should perform are shown thus:
+</p>
+<div style="background: lightblue" class="wikipage"><p>
+<strong>TASK 0:</strong> Install SasView. Installation instructions can be found here: <a class="wiki" href="KEMM37_InstallSasView.html">KEMM37/InstallSasView</a>
+</p>
+</div><h2 id="a1.FamiliarisationwithSasView"><span class="wikianchor" id="section1">1.</span> Familiarisation with SasView</h2>
+<div style="background: lightblue" class="wikipage"><p>
+<span class="wikianchor" id="task1"><strong>TASK 1:</strong></span> Start SasView. The application should open and look something like the images below.
+</p>
+</div><table class="wiki">
+<tr><td> <a style="padding:0; border:none" href="http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_sasviewmac.png"><img width="500px" src="http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/kemm37_sasviewmac.png" /></a> </td><td> <a style="padding:0; border:none" href="http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_sasviewwin.png"><img width="500px" src="http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/kemm37_sasviewwin.png" /></a> 
+</td></tr><tr><td> SasView 4.1.2 on Mac OS </td><td> SasView 4.1.2 on Windows 10 
+</td></tr></table>
+<p>
+The SasView user interface contains 4 main areas:
+</p>
+<ul><li>The Data Explorer
+<ul><li>This is where data is loaded and can then be plotted or sent to the various types of analysis.
+</li><li>Models not associated with data (called "Theories" in SasView) can be plotted and converted to datasets.
+</li></ul></li><li>The Analysis Panel (which defaults to showing Fitting)
+<ul><li>This is where you do the work of analysing data or generating theories
+</li><li>SasView currently supports four analysis tools:
+<ul><li>Fitting - for theory generation or model fitting to 1D and 2D SANS, SAXS, or SESANS data
+</li><li>P(r) Inversion - for converting I(Q) to P(r)
+</li><li>Invariant - for calculating the scattering invariant from a 1D data set
+</li><li>Correlation Function - for performing a correlation function analysis of a 1D data set
+</li></ul></li></ul></li><li>The plot windows (which appear when something is plotted)
+</li><li>The menus, toolbar, and status area.
+</li></ul><p>
+The capabilities of SasView are described in more detail in the <a class="ext-link" href="http://www.sasview.org/docs/user/user.html"><span class="icon">​</span>application documentation</a> with links to the relevant parts of the documentation available as "Help" buttons in each part of the GUI.
+</p>
+<div style="background: lightblue" class="wikipage"><p>
+<span class="wikianchor" id="task2"><strong>TASK 2:</strong></span> Briefly familiarise yourself with SasView panels, menus and documentation. Try changing to different analysis tools. 
+</p>
+</div><h2 id="a2.Exploringgeometricalmodels"><span class="wikianchor" id="section2">2.  Exploring geometrical models</span></h2>
+<p>
+In this part of the exercise, you will plot the scattering patterns calculated using different geometrical models and explore the effect that the model parameters have on the scattering.
+</p>
+<div style="background: lightblue" class="wikipage"><p>
+<span class="wikianchor" id="task3"><strong>TASK 3:</strong></span> Restart SasView
+</p>
+<p>
+Before starting this part of the exercise, you should have a clean SasView instance. Quit SasView and restart it.
+</p>
+</div><h3 id="a2.1Spheres"><span class="wikianchor" id="section21">2.1 Spheres</span></h3>
+<div style="background: lightblue" class="wikipage"><p>
+<span class="wikianchor" id="task4"><strong>TASK 4:</strong></span> Plot the scattering from a collection of spherical particles
+</p>
+<p>
+In the Fit Panel, there should be a single tab labelled "Fitpage1". In that tab, choose the model category "Sphere" and the model "sphere".
+</p>
+</div><p>
+The fit panel and a plot panel that appears should look like the following:
+</p>
+<p>
+<a style="padding:0; border:none" href="http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_fitpage1_1.png"><img width="500px" src="http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/kemm37_fitpage1_1.png" /></a> <a style="padding:0; border:none" href="http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_sphere.png"><img width="500px" src="http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/kemm37_sphere.png" /></a>
+</p>
+<div style="background: lightblue" class="wikipage"><p>
+<span class="wikianchor" id="task5"><strong>TASK 5:</strong></span> Change the parameters and note the changes in the scattering pattern.
+</p>
+<p>
+In the "Fitpage1" tab, scroll down to the bottom and:
+</p>
+<ul><li>Increase "Npts" to 200
+</li><li>Check the "Log" box
+</li></ul><p>
+Next, click "Compute"
+</p>
+<p>
+This will improve the fidelity of the modelled curve.
+</p>
+<p>
+Now scroll back up and try adjusting the various model parameters one at a time. Pressing enter after changing a value should recalculate the scattering. If not, use the Compute button.
+</p>
+<p>
+What effect do the each of the parameters have on the scattering curve?
+</p>
+<ul><li>scale
+</li><li>background
+</li><li>sld and sld_solvent
+</li><li>radius
+</li></ul></div><h3 id="a2.2Cylinders"><span class="wikianchor" id="section22">2.2 Cylinders</span></h3>
+<div style="background: lightblue" class="wikipage"><p>
+<span class="wikianchor" id="task6"><strong>TASK 6:</strong></span> Plot the scattering from a collection of cylindrical particles
+</p>
+<p>
+From the "Fitting" menu, select "New Fit Page".
+</p>
+<p>
+In the Fit panel, a new tab labelled "Fitpage2" should appear. In that tab, choose the model category "Cylinder" and the model "cylinder".
+</p>
+</div><p>
+The fit panel and a plot panel that appears should look like the following:
+</p>
+<p>
+<a style="padding:0; border:none" href="http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_fitpage2_1.png"><img width="500px" src="http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/kemm37_fitpage2_1.png" /></a><a style="padding:0; border:none" href="http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_cylinder.png"><img width="500px" src="http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/kemm37_cylinder.png" /></a>
+</p>
+<div style="background: lightblue" class="wikipage"><p>
+<span class="wikianchor" id="task7"><strong>TASK 7:</strong></span> Change the parameters and note the changes in the scattering pattern.
+</p>
+<p>
+In the "Fitpage2" tab, scroll down to the bottom and:
+</p>
+<ul><li>Increase "Npts" to 200
+</li><li>Check the "Log" box
+</li></ul><p>
+Next, click "Compute"
+</p>
+<p>
+This will improve the fidelity of the modelled curve.
+</p>
+<p>
+Now scroll back up and try adjusting the various model parameters one at a time. Pressing enter after changing a value should recalculate the scattering. If not, use the Compute button.
+</p>
+<p>
+What effect do the each of the parameters have on the scattering curve?
+</p>
+<ul><li>scale
+</li><li>background
+</li><li>sld and sld_solvent
+</li><li>radius
+</li><li>length
+</li></ul></div><h3 id="a2.3Polydispersity"><span class="wikianchor" id="section23">2.3 Polydispersity</span></h3>
+<div style="background: lightblue" class="wikipage"><p>
+<span class="wikianchor" id="task8"><strong>TASK 8:</strong></span> Apply polydispersity to model parameters
+</p>
+<p>
+Select the "Fitpage1" tab that contains the sphere model.
+</p>
+<p>
+Find the section labelled "Polydispersity and Orientational Distribution"
+</p>
+<ul><li>Click the "On" radio button and a new section should appear labelled "Distribution of radius".
+</li></ul><ul><li>Enter a value for "PD[ratio]" between 0.0 and 1.0 - this is the polydispersity defined as sigma_r/r.
+</li></ul><p>
+What effect does varying the polydispersity have on the scattering curve?
+</p>
+<p>
+Repeat the exercise for the cylinder model in "Fitpage2"
+</p>
+</div><h3 id="a2.4Resolution"><span class="wikianchor" id="section24">2.4 Resolution</span></h3>
+<div style="background: lightblue" class="wikipage"><p>
+<span class="wikianchor" id="task9"><strong>TASK 9:</strong></span> Apply resolution functions to your model
+</p>
+<p>
+Select the "Fitpage1" tab that contains the sphere model.
+</p>
+<p>
+Find the section labelled "Polydispersity and Orientational Distribution"
+</p>
+<ul><li>Click the "Off" radio button and the polydispersity section should disappear
+</li></ul><p>
+Find the section labelled "Set Instrumental Smearing"
+</p>
+<ul><li>Click on the "Custom Pinhole Smear" radio button and a data entry box should appear.
+</li></ul><ul><li>Enter a value for the percentage dQ/Q that is applied to the model - start with a value of 10. 
+</li></ul><ul><li>Try various values of dQ/Q ranging from 1% to 50%.
+</li></ul><p>
+What effect does this have on the scattering curve?
+</p>
+</div><h2 id="a3.FittingSANSdata"><span class="wikianchor" id="section3">3. Fitting SANS data</span></h2>
+<p>
+This part of the exercise will use real SANS data taken from a study of surfactant self assembly in deep eutectic solvents (DES). 
+</p>
+<div style="background: lightblue" class="wikipage"><p>
+<span class="wikianchor" id="task10"><strong>TASK 10:</strong></span> Restart SasView
+</p>
+<p>
+Before starting this part of the exercise, you should have a clean SasView instance. Quit SasView and restart it.
+</p>
+</div><h3 id="a3.1BackgroundInformation"><span class="wikianchor" id="section31">3.1 Background Information</span></h3>
+<p>
+Deep eutectic solvents are a class of ionic liquids formed from a hydrogen bond donor and a halide salt. At a certain mixture ratio, the eutectic mixture, the melting point is significantly depressed to values below room temperature.
+</p>
+<p>
+Here we will examine the self-assembly of a <a class="ext-link" href="https://en.wikipedia.org/wiki/Surfactant"><span class="icon">​</span>surfactant</a>, <a class="ext-link" href="https://en.wikipedia.org/wiki/Sodium_dodecyl_sulfate"><span class="icon">​</span>sodium dodecyl sulfate (SDS)</a> in the deep eutectic solvent formed from a 1:2 molar ratio mixture of <a class="ext-link" href="https://en.wikipedia.org/wiki/Choline_chloride"><span class="icon">​</span>choline chloride</a> and <a class="ext-link" href="https://en.wikipedia.org/wiki/Urea"><span class="icon">​</span>urea</a>.
+</p>
+<table class="wiki">
+<tr><td>Sodium Dodecyl Sulfate</td><td>Choline Chloride</td><td>Urea
+</td></tr><tr><td><a style="padding:0; border:none" href="http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_sds.png"><img src="http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/kemm37_sds.png" /></a></td><td><a style="padding:0; border:none" href="http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_choline.png"><img src="http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/kemm37_choline.png" /></a></td><td><a style="padding:0; border:none" href="http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_urea.png"><img src="http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/kemm37_urea.png" /></a>
+</td></tr></table>
+<div style="background: lightblue" class="wikipage"><p>
+<span class="wikianchor" id="task11"><strong>TASK 11:</strong></span> Download the SANS data :  <a class="attachment" href="http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/KUSasViewTutorialData.zip" title="Attachment 'KUSasViewTutorialData.zip' in Tutorials/KU/SAS">KUSasViewTutorialData.zip</a><a class="trac-rawlink" href="http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/KUSasViewTutorialData.zip" title="Download">​</a> and unzip the file in a known location on your filesystem. Note where you have placed the data.
+</p>
+</div><p>
+You should now have a folder called "Subtracted" containing a set of files named as follows:
+</p>
+<p>
+<a style="padding:0; border:none" href="http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_datafileslist.png"><img src="http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/kemm37_datafileslist.png" /></a>
+</p>
+<p>
+The data are SANS curves collected on SANS2D at ISIS and D22 at ILL for samples of protonated (normal) SDS in 1:2 d9-choline chloride:d4-urea. This sample was chosen to give maximum contrast and minimum background signal from incoherent scattering. There were 7 samples with 0.2 wt%, 0.5 wt%, 1.0 wt%, 2.0 wt%, 5.0 wt%, 7.5 wt% and 10 wt% of SDS in the DES with the filenames corresponding to each sample given below:
+</p>
+<table class="wiki">
+<tr><td> Surfactant Concentration (wt%) </td><td> Data File 
+</td></tr><tr><td> 0.2 </td><td> 0p2hSDS_dChCldUrea_sub.txt 
+</td></tr><tr><td> 0.5 </td><td> 0p5hSDS_dChCldUrea_sub.txt 
+</td></tr><tr><td> 1.0 </td><td> 1hSDS_dChCldUrea_sub.txt 
+</td></tr><tr><td> 2.0 </td><td> 2hSDS_dChCldUrea_sub.txt 
+</td></tr><tr><td> 5.0 </td><td> 5hSDS_dChCldUrea_sub.txt 
+</td></tr><tr><td> 7.5 </td><td> 7p5hSDS_dChCldUrea_sub.txt 
+</td></tr><tr><td> 10.0 </td><td> 10hSDS_dChCldUrea_sub.txt 
+</td></tr></table>
+<p>
+All the data files have been processed to 1D scattering curves with the solvent background subtracted to leave only the coherent scattering signal on absolute scale.
+</p>
+<p>
+Additionally there is a folder called "Not subtracted" containing the data for task 14.
+</p>
+<h3 id="a3.2CalculatingScatteringLengthDensity"><span class="wikianchor" id="section32">3.2 Calculating Scattering Length Density</span></h3>
+<p>
+The scattering length density is given by 
+</p>
+<p>
+<a style="padding:0; border:none" href="http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_sld.png"><img width="100px" src="http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/kemm37_sld.png" /></a>
+</p>
+<p>
+Scattering lengths of relevant elements:
+</p>
+<table class="wiki">
+<tr><th> <strong>Element</strong> </th><th> <strong>Scattering Length (fm)</strong> 
+</th></tr><tr><td style="text-align: left">C        </td><td>6.646
+</td></tr><tr><td style="text-align: left">H        </td><td>-3.739
+</td></tr><tr><td style="text-align: left">D        </td><td>6.671
+</td></tr><tr><td style="text-align: left">N        </td><td>9.36
+</td></tr><tr><td style="text-align: left">O        </td><td>5.803
+</td></tr><tr><td style="text-align: left">Cl        </td><td>9.577
+</td></tr></table>
+<p>
+Physical properties of the DES components:
+</p>
+<table class="wiki">
+<tr><th> <strong>Component</strong>        </th><th> <strong>Chemical Formula</strong> </th><th style="text-align: center">        <strong>Molecular Volume (Å3)</strong>        </th><th> <strong>Density (g/cm3)</strong> 
+</th></tr><tr><td>d9-Choline Chloride</td><td style="text-align: center">        C5H5D9NOCl        </td><td style="text-align: right">  210.77</td><td style="text-align: right">  1.17
+</td></tr><tr><td>d4-Urea</td><td style="text-align: center">        CD4N2O        </td><td style="text-align: right">   75.55</td><td style="text-align: right">        1.41
+</td></tr></table>
+<div style="background: lightblue" class="wikipage"><p>
+<span class="wikianchor" id="task12"><strong>TASK 12:</strong></span> Calculate the scattering length density (SLD) of a 1:2 mole ratio mixture of choline chloride and urea.
+</p>
+<p>
+Use the information in the table above to calculate the SLD. There are multiple ways to do so, including:
+</p>
+<ul><li>Calculating by hand
+</li><li>Using a spreadsheet
+</li><li>Using the SLD calculator built in to SasView (in the Tools menu).
+</li><li>Using online calculators e.g. <a class="ext-link" href="https://www.ncnr.nist.gov/resources/activation/"><span class="icon">​</span>https://www.ncnr.nist.gov/resources/activation/</a>
+</li></ul><p>
+Try calculating by hand and one or more of the other ways and see if you get the same answer!
+</p>
+</div><p>
+Remember that in mixtures, we use the volume fraction of each component to calculate the overall scattering length density:
+</p>
+<p>
+<a style="padding:0; border:none" href="http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_volumefraction_sld.png"><img width="200px" src="http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/kemm37_volumefraction_sld.png" /></a>
+</p>
+<h3 id="a3.5LoadingdataandSubtractingaSolventBackground"><span class="wikianchor" id="section33">3.5 Loading data and Subtracting a Solvent Background</span></h3>
+<p>
+You will now load in the original reduced data for the 0.5 wt% concentration of SDS and subtract the solvent background from it.
+</p>
+<div style="background: lightblue" class="wikipage"><p>
+<span class="wikianchor" id="task13"><strong>TASK 13:</strong></span> Click on the "Load Data" button in the Data Explorer
+</p>
+<p>
+Locate the folder where you placed the data, select all the files in the "Not subtracted" folder and click "Open" in the dialog.
+</p>
+</div><div style="background: lightblue" class="wikipage"><p>
+<span class="wikianchor" id="task14"><strong>TASK 14:</strong></span> Subtract the solvent background using the "Data Operation" Tool
+</p>
+<p>
+From the "Tools" menu, select "Data Operation".
+</p>
+</div><p>
+You should have a window that looks something like this:
+</p>
+<p>
+<a style="padding:0; border:none" href="http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_dataoperation.png"><img width="500px" src="http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/kemm37_dataoperation.png" /></a>
+</p>
+<div style="background: lightblue" class="wikipage"><p>
+Give your output data set a name of your choosing in the "Output Data Name" box
+</p>
+<p>
+In the "Data 1" drop down, select the sample data set "0p5hSDS_dChCldUrea.txt".
+</p>
+<p>
+In the "Operator" drop down, choose "-" (minus)
+</p>
+<p>
+In the "Data 2" drop down, select the solvent data set "dChCldUrea.txt".
+</p>
+<p>
+Click "Apply", then "Close"
+</p>
+<p>
+In the data explorer, there should now be a data set with the name you chose above.
+</p>
+<p>
+Make a plot of the original data sets and your subtracted one to compare them and check you did the subtraction correctly. Make sure that there are check marks next to "0p5hSDS_dChCldUrea.txt", "dChCldUrea.txt", and the dataset with the name you chose. Click on "New Plot" at the bottom of the Data Explorer.
+</p>
+<p>
+Does the result look reasonable? What effects have subtracting the solvent scattering from the sample scattering had on the scattering curve? What are possible sources of the background signal that you are removing?
+</p>
+</div><h3 id="a3.4LoadingandPlottingthesubtracteddata"><span class="wikianchor" id="section34">3.4 Loading and Plotting the subtracted data</span></h3>
+<p>
+You will now load the background subtracted data into SasView and make a plot in order to visually inspect the scattering curves. 
+</p>
+<div style="background: lightblue" class="wikipage"><p>
+<span class="wikianchor" id="task15"><strong>TASK 15:</strong></span> Restart SasView
+</p>
+<p>
+Before starting this part of the exercise, you should have a clean SasView instance. Quit SasView and restart it.
+</p>
+</div><div style="background: lightblue" class="wikipage"><p>
+<span class="wikianchor" id="task16"><strong>TASK 16:</strong></span> Click on the "Load Data" button in the Data Explorer
+</p>
+<p>
+Locate the folder where you placed the data, select all the files in the "subtracted" folder and click "Open" in the dialog.
+</p>
+</div><p>
+The Available Data section of the Data Explorer should look something like:
+</p>
+<p>
+<a style="padding:0; border:none" href="http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_loaddata.png"><img src="http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/kemm37_loaddata.png" /></a>
+</p>
+<div style="background: lightblue" class="wikipage"><p>
+<span class="wikianchor" id="task17"><strong>TASK 17:</strong></span> Plot the loaded data
+</p>
+<p>
+Make sure that all the datasets have check marks next to them in the Available Data section of the Data Explorer, as shown above.
+</p>
+<p>
+Click the "New Plot" button in the Data Explorer.
+</p>
+</div><p>
+A new window should appear with a plot of the data that looks something like:
+</p>
+<p>
+<a style="padding:0; border:none" href="http://trac.sasview.org/attachment/wiki/Tutorials/KU/SAS/kemm37_dataplot.png"><img src="http://trac.sasview.org/raw-attachment/wiki/Tutorials/KU/SAS/kemm37_dataplot.png" /></a>
+</p>
+<div style="background: lightblue" class="wikipage"><p>
+<span class="wikianchor" id="task18"><strong>TASK 18:</strong></span> Examining the Data.
+</p>
+<p>
+Visually inspect the data, zooming in and making additional plots as needed.
+</p>
+<ul><li>What trends do you notice?
+</li><li>What can you say about the possible solution structure from looking at the data?
+</li></ul></div><h3 id="a3.5Fittingthedata"><span class="wikianchor" id="section35">3.5 Fitting the data</span></h3>
+<div style="background: lightblue" class="wikipage"><p>
+<span class="wikianchor" id="task19"><strong>TASK 19:</strong></span> Fitting the lowest concentration data.
+</p>
+<p>
+Select the lowest concentration data only in the data explorer by ensuring only 0p2hSDS_dChCldUrea_sub.txt has a check mark next to it and click “Send to" fitting.
+</p>
+<ul><li>Select the model for the structure you predicted for this dataset. 
+<ul><li>How does it compare to the data?
+</li></ul></li><li>Fill in parameters you know and adjust the others to see how close you get to the data.
+<ul><li>You calculated the solvent SLD earlier, and the SLD of protonated SDS is 0.33x10<sup>-6</sup> A<sup>-2</sup>
+</li></ul></li><li>Select parameters to fit and run the fit by clicking "Fit" at the bottom of the fitting panel.
+<ul><li>Do you get a good fit?
+</li><li>Are the parameters you get physically reasonable?
+</li></ul></li></ul></div><div style="background: lightblue" class="wikipage"><p>
+<span class="wikianchor" id="task20"><strong>TASK 20:</strong></span> Fitting the other data, starting with the 7.5 wt% data set.
+</p>
+<p>
+Repeat for other concentrations
+</p>
+<ul><li>Does the same model fit all data?
+</li><li>What is consistent between datasets? What is different? 
+</li></ul></div><div style="background: lightblue" class="wikipage"><p>
+<span class="wikianchor" id="task21"><strong>TASK 21:</strong></span> Summarising the results
+</p>
+<p>
+Having fitted all the data sets you can now summarise the results and comment on the trends you observe.
+</p>
+</div><h2 id="Resources"><span class="wikianchor" id="resources">Resources</span></h2>
+<ul><li>NIST SLD calculator <a class="ext-link" href="https://www.ncnr.nist.gov/resources/activation/"><span class="icon">​</span>https://www.ncnr.nist.gov/resources/activation/</a>
+</li><li>NIST Scattering Length and Scattering Cross Section Database <a class="ext-link" href="https://www.ncnr.nist.gov/resources/n-lengths/"><span class="icon">​</span>https://www.ncnr.nist.gov/resources/n-lengths/</a>
+</li></ul></body></html>

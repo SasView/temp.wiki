@@ -1,0 +1,86 @@
+<html><body><h3 id="GOALS:">GOALS:</h3>
+<p>
+Become aware of and familiar with all aspects of contributing and developing to the SasView project
+</p>
+<ul><li>Lower the “fear of the unknown” barrier to getting started (by knowing rather than guessing at what is involved)
+</li><li>A basic understanding of “what/how I might be able to contribute”
+</li><li>Where to go to get started. Where to find information, who to talk to etc.
+</li></ul><h3 id="OUTLINE">OUTLINE</h3>
+<p>
+2h 45 min + 15 min of final question and discussion
+</p>
+<p>
+Paul Butler - 25 min + 5 min questions
+</p>
+<ul><li>Welcome and intro = All the areas are important (hard core coding, documentation, checking math, testing that we get the right answers, testing usability and against crashes, responding to help requests)&hellip;
+</li><li>goals and outline
+</li><li>Demo of existing functionality - going through all the menu items and buttons
+</li><li>Questions/discussion
+</li></ul><p>
+Andrew Jackson - 20 min + 5 min questions
+</p>
+<ul><li>Getting Help and Bug reporting &mdash; tickets (user list, help@) - <strong>Needs:</strong> <em>reporting bugs and responders to queries (from “how do i” to “why does my model not fit my data”)</em>
+</li><li>How to write and distribute a model and the model marketplace. <strong>Needs:</strong> <em>contributing models</em>
+</li><li>Questions/discussion
+</li></ul><p>
+<a href="http://trac.sasview.org/attachment/wiki/CodeCampIVPlanning/CodeStructure.pdf">Wojciech Potrzebowski</a> - 35 min + 5 min questions
+</p>
+<ul><li>Code structure (where bits live) - <strong>Needs:</strong> <em>contributing non model code and testing and validation</em>
+<ul><li>Overview - SasView, sasmodels, bumps
+</li><li>SasView
+<ul><li>sasGUI
+</li><li>sasCalc
+</li></ul></li><li>sasmodels
+</li></ul></li><li>Questions/discussion
+</li></ul><p>
+Stephen King and Paul Butler - 20 min + 5 min questions
+</p>
+<ul><li>Documentation - <strong>Needs:</strong> <em>contributing documentation</em>
+<ul><li>Overview 
+<ul><li>Use Sphinx to build both dev and user
+</li><li>Uses RST and Latex - currently builds html but plan for a pdf also
+</li></ul></li><li> Dev - <strong>Needs:</strong> <em>lots of doc strings still missing</em>
+<ul><li>docstrings at the start of “each” class and method
+</li></ul></li><li>User - <strong>Needs:</strong> <em>never finished</em> 
+<ul><li>Each section has an RST file (and images as appropriate)
+</li><li>Models = the first doc string in the file is scraped to go into model documentation
+</li><li>1 min - Tutorial …. Need a new one - <strong>Needs:</strong> <em>help developing tutorial materials</em>
+</li></ul></li></ul></li><li>Questions/discussion
+</li></ul><p>
+Andrew Jackson and Wojciech Potrzebowski - 40 min  + 5 min questions
+</p>
+<ul><li>“Dev ops”
+<ul><li>Basic concepts in version control - <strong>EVERYTHING</strong> is under version control!!
+</li><li>Git code hosting
+<ul><li>Concepts in version control (repos, cloning, branching (vs. forking - baaaad), committing (with comments),pull requests, code review
+</li><li>Setting notifications etc 
+</li></ul></li><li>“show me the code”- <strong>Needs:</strong> <em>developers of all stripes = architecture, GPU, math whiz, sysadmins, &hellip;</em>
+<ul><li>Git code repos (all of them), branches, stats… and CODE
+</li><li>Compiling/run.py and local environment
+</li><li>Py2exe and Ino &rarr; installer
+</li><li>CI - eventually NOT local environment - real test is final build
+<ul><li>Travis
+</li><li>Jenkins
+</li></ul></li><li>Progress  &mdash;&gt;trac → ticket &rarr; work
+<ul><li>Trac wiki
+</li><li>Trac tickets, milestones, workpackages, roadmap (trac version)
+</li></ul></li></ul></li></ul></li><li>Questions/discussion
+</li></ul><p>
+GENERAL QUESTIONS/DISCUSSION
+</p>
+<p>
+FEEDBACK FROM AUDIENCE
+</p>
+<ul><li>Scripting language for fit constraints <strong>- SUPPORTED (MOSTLY .. still a bit of WIP) using python</strong>
+</li><li>Checkpoints for fitting results <strong>- TICKET EXISTS - should it be a higher priority? Who can do it?</strong>
+</li><li>Subtraction of the parameter as Sylvian suggested <strong>- NOT CURRENTLY CONSIDERED EXACTLY (full decomposition is being considered currently)</strong>
+</li><li>Generic scattering calculation - where does sld come from? Does it include all Hs? Does it account for exchange of H? <strong>- CURRENTLY JUST AS IS PDB</strong>
+</li><li>Allow step files (cad format) as input to Generic scattering calculation <strong>- NOT CURRENTLY CONSIDERED, but would be a very good idea if we put effort on G. scatterring.</strong>
+</li><li>Chain fitting does not all sorting the order of the files making it not very useful <strong>- <span class="wikiextras phrase fixme">BUG</span></strong>
+</li><li>Generate PDF file from sasmodels docs <strong>- WIP</strong>
+</li><li>For some applications one needs to use the complex contrast <strong>- NOT CURRENTLY SUPPORTED - in discussion</strong>
+</li><li>q vector out of detector plane (out of Ewald sphere): is this treated correctly? <strong>- NOT CURRENTLY SUPPORTED</strong>
+</li><li>Perform all operations where the value is independent of the q values before going into the loop computing Iqs - <strong>A LOT IS <span class="wikiextras phrase done">DONE</span> &mdash; more could be</strong>
+</li><li>Simulation code to be removed <strong>- TO BE <span class="wikiextras phrase done">DONE</span> .. not top priority</strong>
+</li><li>Supply ascii file of test date used in the sasmodel documentation png file as part of model documentation.  <strong>- SHOULD BE LOW HANGING FRUIT?</strong>
+</li></ul></body></html>
