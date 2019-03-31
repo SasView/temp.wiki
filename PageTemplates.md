@@ -7,16 +7,15 @@ The default content for a new wiki page can be chosen from a list of
 page templates.
 
 That list is generated from all the wiki pages having a name starting
-with *[PageTemplates/](PageTemplates.html)* . The initial content of a
-new page will simply be the content of the chosen template page, or a
-blank page if the special *(blank page)* entry is selected. When there
-are no wiki pages with the *[PageTemplates/](PageTemplates.html)*
-prefix, the initial content will always be the blank page and the list
-selector will not be shown (i.e. this matches the behavior we had up to
-now).
+with *[PageTemplates/](PageTemplates.md)* . The initial content of a new
+page will simply be the content of the chosen template page, or a blank
+page if the special *(blank page)* entry is selected. When there are no
+wiki pages with the *[PageTemplates/](PageTemplates.md)* prefix, the
+initial content will always be the blank page and the list selector will
+not be shown (i.e. this matches the behavior we had up to now).
 
 To create a new template, simply create a new page having a name
-starting with *[PageTemplates/](PageTemplates.html)* .
+starting with *[PageTemplates/](PageTemplates.md)* .
 
 (Hint: one could even create a *PageTemplates/Template* for facilitating
 the creation of new templates!)
@@ -31,4 +30,4 @@ Available templates:
 
 ------------------------------------------------------------------------
 
-See also: [TracWiki](TracWiki.html)
+See also: [TracWiki](TracWiki.md)

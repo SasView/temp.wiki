@@ -3,30 +3,30 @@ Email Notification of Ticket Changes
 
 Table of Contents
 
--   [Index](TracGuide.html)
--   [Installation](TracInstall.html)
--   [Customization](TracInterfaceCustomization.html)
--   [Plugins](TracPlugins.html)
--   [Upgrading](TracUpgrade.html)
--   [Configuration](TracIni.html)
--   [Administration](TracAdmin.html)
--   [Backup](TracBackup.html)
--   [Logging](TracLogging.html)
--   [Permissions](TracPermissions.html)
--   [The Wiki](TracWiki.html)
--   [Wiki Formatting](WikiFormatting.html)
--   [Timeline](TracTimeline.html)
--   [Repository Browser](TracBrowser.html)
--   [Revision Log](TracRevisionLog.html)
--   [Changesets](TracChangeset.html)
--   [Tickets](TracTickets.html)
--   [Workflow](TracWorkflow.html)
--   [Roadmap](TracRoadmap.html)
--   [Ticket Queries](TracQuery.html)
--   [Batch Modify](TracBatchModify.html)
--   [Reports](TracReports.html)
--   [RSS Support](TracRss.html)
--   [Notification](TracNotification.html)
+-   [Index](TracGuide.md)
+-   [Installation](TracInstall.md)
+-   [Customization](TracInterfaceCustomization.md)
+-   [Plugins](TracPlugins.md)
+-   [Upgrading](TracUpgrade.md)
+-   [Configuration](TracIni.md)
+-   [Administration](TracAdmin.md)
+-   [Backup](TracBackup.md)
+-   [Logging](TracLogging.md)
+-   [Permissions](TracPermissions.md)
+-   [The Wiki](TracWiki.md)
+-   [Wiki Formatting](WikiFormatting.md)
+-   [Timeline](TracTimeline.md)
+-   [Repository Browser](TracBrowser.md)
+-   [Revision Log](TracRevisionLog.md)
+-   [Changesets](TracChangeset.md)
+-   [Tickets](TracTickets.md)
+-   [Workflow](TracWorkflow.md)
+-   [Roadmap](TracRoadmap.md)
+-   [Ticket Queries](TracQuery.md)
+-   [Batch Modify](TracBatchModify.md)
+-   [Reports](TracReports.md)
+-   [RSS Support](TracRss.md)
+-   [Notification](TracNotification.md)
 
 Trac supports notification of ticket changes via email.
 
@@ -37,7 +37,7 @@ changes to a dedicated mailing list. For example, this is how the
 list is set up.
 
 Disabled by default, notification can be activated and configured in
-[trac.ini](TracIni.html) .
+[trac.ini](TracIni.md) .
 
 Receiving Notification Mails
 ----------------------------
@@ -57,8 +57,8 @@ or your username. To get notified with a simple username or login, you
 need to specify a valid email address in the *Preferences* page.
 
 Alternatively, a default domain name ( **smtp\_default\_domain** ) can
-be set in the [TracIni](TracIni.html) file (see [Configuration
-Options](TracNotification.html) below). In this case, the default domain
+be set in the [TracIni](TracIni.md) file (see [Configuration
+Options](TracNotification.md) below). In this case, the default domain
 will be appended to the username, which can be useful for an
 \"Intranet\" kind of installation.
 
@@ -70,9 +70,9 @@ domain to ( **ignore\_domains** ).
 Configuring SMTP Notification
 -----------------------------
 
-**Important:** For [TracNotification](TracNotification.html) to work
+**Important:** For [TracNotification](TracNotification.md) to work
 correctly, the \[trac\] base\_url option must be set in
-[trac.ini](TracIni.html) .
+[trac.ini](TracIni.md) .
 
 ### Configuration Options
 
@@ -348,7 +348,7 @@ Troubleshooting
 
 If you cannot get the notification working, first make sure the log is
 activated and have a look at the log to find if an error message has
-been logged. See [TracLogging](TracLogging.html) for help about the log
+been logged. See [TracLogging](TracLogging.md) for help about the log
 feature.
 
 Notification errors are not reported through the web interface, so the
@@ -420,5 +420,5 @@ resolving it.
 
 ------------------------------------------------------------------------
 
-See also: [TracTickets](TracTickets.html) , [TracIni](TracIni.html) ,
-[TracGuide](TracGuide.html)
+See also: [TracTickets](TracTickets.md) , [TracIni](TracIni.md) ,
+[TracGuide](TracGuide.md)

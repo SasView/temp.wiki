@@ -3,40 +3,40 @@ The Trac Roadmap
 
 Table of Contents
 
--   [Index](TracGuide.html)
--   [Installation](TracInstall.html)
--   [Customization](TracInterfaceCustomization.html)
--   [Plugins](TracPlugins.html)
--   [Upgrading](TracUpgrade.html)
--   [Configuration](TracIni.html)
--   [Administration](TracAdmin.html)
--   [Backup](TracBackup.html)
--   [Logging](TracLogging.html)
--   [Permissions](TracPermissions.html)
--   [The Wiki](TracWiki.html)
--   [Wiki Formatting](WikiFormatting.html)
--   [Timeline](TracTimeline.html)
--   [Repository Browser](TracBrowser.html)
--   [Revision Log](TracRevisionLog.html)
--   [Changesets](TracChangeset.html)
--   [Tickets](TracTickets.html)
--   [Workflow](TracWorkflow.html)
--   [Roadmap](TracRoadmap.html)
--   [Ticket Queries](TracQuery.html)
--   [Batch Modify](TracBatchModify.html)
--   [Reports](TracReports.html)
--   [RSS Support](TracRss.html)
--   [Notification](TracNotification.html)
+-   [Index](TracGuide.md)
+-   [Installation](TracInstall.md)
+-   [Customization](TracInterfaceCustomization.md)
+-   [Plugins](TracPlugins.md)
+-   [Upgrading](TracUpgrade.md)
+-   [Configuration](TracIni.md)
+-   [Administration](TracAdmin.md)
+-   [Backup](TracBackup.md)
+-   [Logging](TracLogging.md)
+-   [Permissions](TracPermissions.md)
+-   [The Wiki](TracWiki.md)
+-   [Wiki Formatting](WikiFormatting.md)
+-   [Timeline](TracTimeline.md)
+-   [Repository Browser](TracBrowser.md)
+-   [Revision Log](TracRevisionLog.md)
+-   [Changesets](TracChangeset.md)
+-   [Tickets](TracTickets.md)
+-   [Workflow](TracWorkflow.md)
+-   [Roadmap](TracRoadmap.md)
+-   [Ticket Queries](TracQuery.md)
+-   [Batch Modify](TracBatchModify.md)
+-   [Reports](TracReports.md)
+-   [RSS Support](TracRss.md)
+-   [Notification](TracNotification.md)
 
-The roadmap provides a view on the [ticket system](TracTickets.html)
-that helps planning and managing the future development of a project.
+The roadmap provides a view on the [ticket system](TracTickets.md) that
+helps planning and managing the future development of a project.
 
 The Roadmap View
 ----------------
 
 Basically, the roadmap is just a list of future milestones. You can add
-a description to milestones (using [WikiFormatting](WikiFormatting.html)
-) describing main objectives, for example. In addition, tickets targeted
+a description to milestones (using [WikiFormatting](WikiFormatting.md) )
+describing main objectives, for example. In addition, tickets targeted
 for a milestone are aggregated, and the ratio between active and
 resolved tickets is displayed as a milestone progress bar. It is
 possible to further [​customise the ticket
@@ -52,7 +52,7 @@ The Milestone View
 ------------------
 
 You can add a description for each milestone (using
-[WikiFormatting](WikiFormatting.html) ) describing main objectives, for
+[WikiFormatting](WikiFormatting.md) ) describing main objectives, for
 example. In addition, tickets targeted for a milestone are aggregated,
 and the ratio between active and resolved tickets is displayed as a
 milestone progress bar. It is possible to further [​customise the ticket
@@ -63,8 +63,7 @@ It is possible to drill down into this simple statistic by viewing the
 individual milestone pages. By default, the active/resolved ratio will
 be grouped and displayed by component. You can also regroup the status
 by other criteria, such as ticket owner or severity. Ticket numbers are
-linked to [custom queries](TracQuery.html) listing corresponding
-tickets.
+linked to [custom queries](TracQuery.md) listing corresponding tickets.
 
 Roadmap Administration
 ----------------------
@@ -118,6 +117,6 @@ More information about iCalendar can be found at
 
 ------------------------------------------------------------------------
 
-See also: [TracTickets](TracTickets.html) ,
-[TracReports](TracReports.html) , [TracQuery](TracQuery.html) ,
+See also: [TracTickets](TracTickets.md) , [TracReports](TracReports.md)
+, [TracQuery](TracQuery.md) ,
 [​TracRoadmapCustomGroups](http://trac.edgewall.org/intertrac/TracRoadmapCustomGroups "TracRoadmapCustomGroups in Trac project trac")

@@ -14,8 +14,8 @@ it, as to not frustrate the visitor with broken links when coming to the
 site from a search engine.
 
 In this situation, chances are that you actually wanted to
-[rename](WikiNewPage.html) the page instead of doing a copy + delete.
-The *Rename* operation also offers you the possibility to create a
+[rename](WikiNewPage.md) the page instead of doing a copy + delete. The
+*Rename* operation also offers you the possibility to create a
 redirection page. A redirection page is a short page that contains a
 link such as "See SomeOtherPage".
 
@@ -24,5 +24,5 @@ sense to remove spam or other abusive submissions.
 
 ------------------------------------------------------------------------
 
-See also: [TracWiki](TracWiki.html) ,
-[TracPermissions](TracPermissions.html)
+See also: [TracWiki](TracWiki.md) ,
+[TracPermissions](TracPermissions.md)

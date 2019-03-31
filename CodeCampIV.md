@@ -12,7 +12,7 @@ Delft](http://www.tnw.tudelft.nl/en/cooperation/facilities/reactor-instituut-del
 at [​TU Delft](http://tudelft.nl) in The Netherlands.
 
 Local arrangements were made by Wim Bouwman with details on the
-[planning page](CodeCampIV_Planning.html) .
+[planning page](CodeCampIV_Planning.md) .
 
 Initial Goals
 -------------
@@ -100,7 +100,7 @@ code to a point where it is available for users of the instruments in
 Delft and ISIS was another key goal.
 
 To achieve this, the development team was broken into [working
-groups](CodeCampIV_Planning_WorkingGroups.html) focusing on:
+groups](CodeCampIV_Planning_WorkingGroups.md) focusing on:
 
 -   Implementation of SESANS fitting
 -   Development of the sasmodels package

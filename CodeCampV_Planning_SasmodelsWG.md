@@ -22,7 +22,7 @@ Dirk: SasFit models (magnetism)
 [\#665](http://trac.sasview.org/ticket/665)
 
 Richard: link here:
-[http://trac.sasview.org/wiki/CodeCampVWorkingGroups/Richard](CodeCampVWorkingGroups_Richard.html)
+[http://trac.sasview.org/wiki/CodeCampVWorkingGroups/Richard](CodeCampVWorkingGroups_Richard.md)
 
 [\#675](http://trac.sasview.org/ticket/675) - intend to try it as a
 custom model

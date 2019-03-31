@@ -1,3 +1,3 @@
 See
-[DevNotes/Obsolete/WebsiteUpgrade](DevNotes_Obsolete_WebsiteUpgrade.html)
+[DevNotes/Obsolete/WebsiteUpgrade](DevNotes_Obsolete_WebsiteUpgrade.md)
 .

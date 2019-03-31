@@ -99,7 +99,7 @@ and wireless network access.** Please email the Local Organiser your
 arrival and departure dates.
 
 A Site Pass is not necessary to access the Visitor
-[Guesthouse](CodeCampII_Proposal.html) , but is necessary to access the
+[Guesthouse](CodeCampII_Proposal.md) , but is necessary to access the
 RAL Restaurant!
 
 **The registration deadline is March 1 2014.**

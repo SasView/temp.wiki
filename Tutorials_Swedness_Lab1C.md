@@ -2,11 +2,11 @@ KEMM37 Lab 1B - SANS Data Analysis using SasView
 ================================================
 
 **Table of Contents** [5. Fitting SANS
-data](Tutorials_Swedness_Lab1C.html) [5.1 Background
-Information](Tutorials_Swedness_Lab1C.html) [5.2 Calculating Scattering
-Length Density](Tutorials_Swedness_Lab1C.html) [5.3 Fitting the
-data](Tutorials_Swedness_Lab1C.html)
-[Resources](Tutorials_Swedness_Lab1C.html)
+data](Tutorials_Swedness_Lab1C.md) [5.1 Background
+Information](Tutorials_Swedness_Lab1C.md) [5.2 Calculating Scattering
+Length Density](Tutorials_Swedness_Lab1C.md) [5.3 Fitting the
+data](Tutorials_Swedness_Lab1C.md)
+[Resources](Tutorials_Swedness_Lab1C.md)
 
 5. Fitting SANS data
 --------------------

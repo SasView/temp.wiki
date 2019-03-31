@@ -431,11 +431,10 @@ explorer doesn\'t seem to support mathjax from a local file.*
 
 Once compare and the unit test(s) pass properly and everything is done,
 commit your new model to the repo and then edit the models table at
-[http://trac.sasview.org/wiki/ListofModels](ListofModels.html) to
-indicate that the conversion is complete.
+[http://trac.sasview.org/wiki/ListofModels](ListofModels.md) to indicate
+that the conversion is complete.
 
-Also complete the documentation check table [Checks](Documentation.html)
-.
+Also complete the documentation check table [Checks](Documentation.md) .
 
 **OPENCL ISSUES** If the compare.sh modelname -1d test only generates
 one plot instead of three, or the compare.sh modelname -2d test

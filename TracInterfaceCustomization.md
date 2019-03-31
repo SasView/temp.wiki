@@ -3,30 +3,30 @@ Customizing the Trac Interface
 
 Table of Contents
 
--   [Index](TracGuide.html)
--   [Installation](TracInstall.html)
--   [Customization](TracInterfaceCustomization.html)
--   [Plugins](TracPlugins.html)
--   [Upgrading](TracUpgrade.html)
--   [Configuration](TracIni.html)
--   [Administration](TracAdmin.html)
--   [Backup](TracBackup.html)
--   [Logging](TracLogging.html)
--   [Permissions](TracPermissions.html)
--   [The Wiki](TracWiki.html)
--   [Wiki Formatting](WikiFormatting.html)
--   [Timeline](TracTimeline.html)
--   [Repository Browser](TracBrowser.html)
--   [Revision Log](TracRevisionLog.html)
--   [Changesets](TracChangeset.html)
--   [Tickets](TracTickets.html)
--   [Workflow](TracWorkflow.html)
--   [Roadmap](TracRoadmap.html)
--   [Ticket Queries](TracQuery.html)
--   [Batch Modify](TracBatchModify.html)
--   [Reports](TracReports.html)
--   [RSS Support](TracRss.html)
--   [Notification](TracNotification.html)
+-   [Index](TracGuide.md)
+-   [Installation](TracInstall.md)
+-   [Customization](TracInterfaceCustomization.md)
+-   [Plugins](TracPlugins.md)
+-   [Upgrading](TracUpgrade.md)
+-   [Configuration](TracIni.md)
+-   [Administration](TracAdmin.md)
+-   [Backup](TracBackup.md)
+-   [Logging](TracLogging.md)
+-   [Permissions](TracPermissions.md)
+-   [The Wiki](TracWiki.md)
+-   [Wiki Formatting](WikiFormatting.md)
+-   [Timeline](TracTimeline.md)
+-   [Repository Browser](TracBrowser.md)
+-   [Revision Log](TracRevisionLog.md)
+-   [Changesets](TracChangeset.md)
+-   [Tickets](TracTickets.md)
+-   [Workflow](TracWorkflow.md)
+-   [Roadmap](TracRoadmap.md)
+-   [Ticket Queries](TracQuery.md)
+-   [Batch Modify](TracBatchModify.md)
+-   [Reports](TracReports.md)
+-   [RSS Support](TracRss.md)
+-   [Notification](TracNotification.md)
 
 1.  [Customizing the Trac Interface](#CustomizingtheTracInterface)
     1.  [Introduction](#Introduction)
@@ -53,7 +53,7 @@ Project Logo and Icon
 
 The easiest parts of the Trac interface to customize are the logo and
 the site icon. Both of these can be configured with settings in
-[trac.ini](TracIni.html) .
+[trac.ini](TracIni.md) .
 
 The logo or icon image should be put in a folder named \"htdocs\" in
 your project\'s environment folder. ( *Note: in projects created with a
@@ -63,7 +63,7 @@ Trac version prior to 0.9 you will need to create this folder* )
 (as long as it\'s accessible through the web server), and use their
 absolute or server-relative URLs in the configuration.*
 
-Now configure the appropriate section of your [trac.ini](TracIni.html) :
+Now configure the appropriate section of your [trac.ini](TracIni.md) :
 
 ### Logo
 
@@ -117,7 +117,7 @@ link to a specific report .
 \[mainnav\] wiki.label = Home tickets.href = /report/24 \[metanav\] help
 = disabled
 
-See also [TracNavigation](TracNavigation.html) for a more detailed
+See also [TracNavigation](TracNavigation.md) for a more detailed
 explanation of the mainnav and metanav terms.
 
 Site Appearance
@@ -191,7 +191,7 @@ Example snippets for style.css can be found at
 
 If the environment is upgraded from 0.10 and a site\_newticket.cs file
 already exists, it can actually be loaded by using a workaround -
-providing it contains no [ClearSilver?](ClearSilver.html) processing. In
+providing it contains no [ClearSilver?](ClearSilver.md) processing. In
 addition, as only one element can be imported, the content needs some
 sort of wrapper such as a \<div\> block or other similar parent
 container. The XInclude namespace must be specified to allow includes,
@@ -240,27 +240,27 @@ Once you\'ve created your custom template you will need to configure the
 webserver to tell Trac where the template is located (pls verify \...
 not yet changed to 0.11):
 
-For [mod\_wsgi](TracModWSGI.html) :
+For [mod\_wsgi](TracModWSGI.md) :
 
 os.environ\[\'TRAC\_ENV\_INDEX\_TEMPLATE\'\] =
 \'/path/to/template.html\'
 
-For [FastCGI](TracFastCgi.html) :
+For [FastCGI](TracFastCgi.md) :
 
 FastCgiConfig -initial-env
 TRAC\_ENV\_PARENT\_DIR=/parent/dir/of/projects \\ -initial-env
 TRAC\_ENV\_INDEX\_TEMPLATE=/path/to/template
 
-For [mod\_python](TracModPython.html) :
+For [mod\_python](TracModPython.md) :
 
 PythonOption TracEnvParentDir /parent/dir/of/projects PythonOption
 TracEnvIndexTemplate /path/to/template
 
-For [CGI](TracCgi.html) :
+For [CGI](TracCgi.md) :
 
 SetEnv TRAC\_ENV\_INDEX\_TEMPLATE /path/to/template
 
-For [TracStandalone](TracStandalone.html) , you\'ll need to set up the
+For [TracStandalone](TracStandalone.md) , you\'ll need to set up the
 TRAC\_ENV\_INDEX\_TEMPLATE environment variable in the shell used to
 launch tracd:
 
@@ -273,7 +273,7 @@ Project Templates
 The appearance of each individual Trac environment (that is, instance of
 a project) can be customized independently of other projects, even those
 hosted by the same server. The recommended way is to use a site.html
-template (see [\#SiteAppearance](TracInterfaceCustomization.html) )
+template (see [\#SiteAppearance](TracInterfaceCustomization.md) )
 whenever possible. Using site.html means changes are made to the
 original templates as they are rendered, and you should not normally
 need to redo modifications whenever Trac is upgraded. If you do make a
@@ -286,7 +286,7 @@ customized. The default Trac templates are located inside the installed
 Trac egg
 (/usr/lib/pythonVERSION/site-packages/Trac-VERSION.egg/trac/templates,
 \.../trac/ticket/templates, \.../trac/wiki/templates, ++). The
-[\#ProjectList](TracInterfaceCustomization.html) template file is called
+[\#ProjectList](TracInterfaceCustomization.md) template file is called
 index.html, while the template responsible for main layout is called
 theme.html. Page assets such as images and CSS style sheets are located
 in the egg\'s trac/htdocs directory.
@@ -310,4 +310,4 @@ apply a template you need to restart the server.
 
 ------------------------------------------------------------------------
 
-See also [TracGuide](TracGuide.html) , [TracIni](TracIni.html)
+See also [TracGuide](TracGuide.md) , [TracIni](TracIni.md)

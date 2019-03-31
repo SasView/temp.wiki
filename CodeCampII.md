@@ -13,7 +13,7 @@ Monday 31 March until lunchtime on Sunday 6 April 2014 with a
 \'meet-and-greet\' over dinner on the evening of Sunday 30 March.
 
 The local arrangements were kindly made by Steve King (ISIS) with
-details on the [planning page](CodeCampII_Proposal.html)
+details on the [planning page](CodeCampII_Proposal.md)
 
 **Purpose of the Code Camp**
 

@@ -14,7 +14,7 @@ Centre](http://europeanspallationsource.se/data-management-and-software)
 in Copenhagen.
 
 Local arrangements were made by Torben Nielsen and Thomas Larsen with
-details on the [planning page](CodeCampIII_Planning.html) .
+details on the [planning page](CodeCampIII_Planning.md) .
 
 Initial goals set for the Code Camp
 -----------------------------------
@@ -83,8 +83,8 @@ critical to the long term viability of SasView as a collaborative,
 community project: good and well maintained documentation, both user and
 developer, low barrier to entry for new developers, and ease of
 including new models both for developers and users. A [schedule and
-series of work packages](CodeCampIII_ScheduleAndWork.html) were
-formulated to guide the work.
+series of work packages](CodeCampIII_ScheduleAndWork.md) were formulated
+to guide the work.
 
 Besides addressing feature requests and bug fixes, the first task was to
 migrate the SasView code repository from SourceForge, which has been

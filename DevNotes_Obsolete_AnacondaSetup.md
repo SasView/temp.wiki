@@ -205,4 +205,4 @@ Step 10 - Building the Help Docs
 
 The process for building the help docs has been steadily evolving. The
 latest instructions might be found
-[here](DevNotes_DevGuide_BuildDocs.html)
+[here](DevNotes_DevGuide_BuildDocs.md)

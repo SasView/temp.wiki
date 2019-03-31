@@ -1,11 +1,11 @@
 Exercise 9 - SANS Data Analysis using SasView
 =============================================
 
-**Table of Contents** [Introduction](KEMM37_Lab1A.html) [1.
-Familiarisation with SasView](KEMM37_Lab1A.html) [2. Exploring
-geometrical models](KEMM37_Lab1A.html) [2.1 Spheres](KEMM37_Lab1A.html)
-[2.2 Cylinders](KEMM37_Lab1A.html) [2.3
-Polydispersity](KEMM37_Lab1A.html) [2.4 Resolution](KEMM37_Lab1A.html)
+**Table of Contents** [Introduction](KEMM37_Lab1A.md) [1.
+Familiarisation with SasView](KEMM37_Lab1A.md) [2. Exploring geometrical
+models](KEMM37_Lab1A.md) [2.1 Spheres](KEMM37_Lab1A.md) [2.2
+Cylinders](KEMM37_Lab1A.md) [2.3 Polydispersity](KEMM37_Lab1A.md) [2.4
+Resolution](KEMM37_Lab1A.md)
 
 Introduction
 ------------
@@ -19,17 +19,17 @@ to the data in SasView.
 
 This first exercise is divided into 2 sections:
 
-1.  [Familiarisation with SasView](KEMM37_Lab1A.html)
-2.  [Exploring geometrical models](KEMM37_Lab1A.html)
+1.  [Familiarisation with SasView](KEMM37_Lab1A.md)
+2.  [Exploring geometrical models](KEMM37_Lab1A.md)
 
 Before beginning the exercise, you must first ensure that SasView is
 installed. If you have not done so already, follow [these installation
-instructions](KEMM37_InstallSasView.html) .
+instructions](KEMM37_InstallSasView.md) .
 
 Tasks you should perform are shown thus:
 
 **TASK 0:** Install SasView. Installation instructions can be found
-here: [KEMM37/InstallSasView](KEMM37_InstallSasView.html)
+here: [KEMM37/InstallSasView](KEMM37_InstallSasView.md)
 
 1. Familiarisation with SasView
 -------------------------------
@@ -203,4 +203,4 @@ What\'s Next?
 -------------
 
 You can now move on to the second lab session looking at fitting of data
-: [Lab 1B Data Fitting](KEMM37_Lab1B.html)
+: [Lab 1B Data Fitting](KEMM37_Lab1B.md)

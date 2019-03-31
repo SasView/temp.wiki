@@ -23,7 +23,7 @@ In the following example, we rename the link to the Wiki start \"Home\",
 and make the \"View Tickets\" entry link to a specific report. The
 second example (below) also hides the \"Help/Guide\" link.
 
-Relevant excerpt from the [TracIni](TracIni.html) :
+Relevant excerpt from the [TracIni](TracIni.md) :
 
 \[mainnav\] wiki.label = Home tickets.href = /report/24
 
@@ -60,7 +60,7 @@ right). This can be useful with plugins that add navigation items.
 In the following example, we change the order to prioritise the ticket
 related items further left.
 
-Relevant excerpt from the [TracIni](TracIni.html) :
+Relevant excerpt from the [TracIni](TracIni.md) :
 
 \[trac\] mainnav =
 wiki,tickets,newticket,timeline,roadmap,browser,search,admin
@@ -76,8 +76,8 @@ bar.
 
 ------------------------------------------------------------------------
 
-See also: [TracInterfaceCustomization](TracInterfaceCustomization.html)
-, and the
+See also: [TracInterfaceCustomization](TracInterfaceCustomization.md) ,
+and the
 [​TracHacks:NavAddPlugin](http://trac-hacks.org/wiki/NavAddPlugin) or
 [​TracHacks:MenusPlugin](http://trac-hacks.org/wiki/MenusPlugin) (still
 needed for adding entries)

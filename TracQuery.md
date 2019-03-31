@@ -3,32 +3,32 @@ Trac Ticket Queries
 
 Table of Contents
 
--   [Index](TracGuide.html)
--   [Installation](TracInstall.html)
--   [Customization](TracInterfaceCustomization.html)
--   [Plugins](TracPlugins.html)
--   [Upgrading](TracUpgrade.html)
--   [Configuration](TracIni.html)
--   [Administration](TracAdmin.html)
--   [Backup](TracBackup.html)
--   [Logging](TracLogging.html)
--   [Permissions](TracPermissions.html)
--   [The Wiki](TracWiki.html)
--   [Wiki Formatting](WikiFormatting.html)
--   [Timeline](TracTimeline.html)
--   [Repository Browser](TracBrowser.html)
--   [Revision Log](TracRevisionLog.html)
--   [Changesets](TracChangeset.html)
--   [Tickets](TracTickets.html)
--   [Workflow](TracWorkflow.html)
--   [Roadmap](TracRoadmap.html)
--   [Ticket Queries](TracQuery.html)
--   [Batch Modify](TracBatchModify.html)
--   [Reports](TracReports.html)
--   [RSS Support](TracRss.html)
--   [Notification](TracNotification.html)
+-   [Index](TracGuide.md)
+-   [Installation](TracInstall.md)
+-   [Customization](TracInterfaceCustomization.md)
+-   [Plugins](TracPlugins.md)
+-   [Upgrading](TracUpgrade.md)
+-   [Configuration](TracIni.md)
+-   [Administration](TracAdmin.md)
+-   [Backup](TracBackup.md)
+-   [Logging](TracLogging.md)
+-   [Permissions](TracPermissions.md)
+-   [The Wiki](TracWiki.md)
+-   [Wiki Formatting](WikiFormatting.md)
+-   [Timeline](TracTimeline.md)
+-   [Repository Browser](TracBrowser.md)
+-   [Revision Log](TracRevisionLog.md)
+-   [Changesets](TracChangeset.md)
+-   [Tickets](TracTickets.md)
+-   [Workflow](TracWorkflow.md)
+-   [Roadmap](TracRoadmap.md)
+-   [Ticket Queries](TracQuery.md)
+-   [Batch Modify](TracBatchModify.md)
+-   [Reports](TracReports.md)
+-   [RSS Support](TracRss.md)
+-   [Notification](TracNotification.md)
 
-In addition to [reports](TracReports.html) , Trac provides support for
+In addition to [reports](TracReports.md) , Trac provides support for
 *custom ticket queries* , used to display lists of tickets meeting a
 specified set of criteria.
 
@@ -101,7 +101,7 @@ only appear if you are logged in as a user that has been granted this
 permission. If your account does not have permission to create reports,
 you can still use the methods below to save a query.
 
-### Using [TracLinks](TracLinks.html)
+### Using [TracLinks](TracLinks.md)
 
 You may want to save some queries so that you can come back to them
 later. You can do this by making a link to the query from any Wiki page.
@@ -115,7 +115,7 @@ Which is displayed as:
 1.0](http://trac.sasview.org/query?status=new&status=assigned&status=reopened&order=priority)
 
 This uses a very simple query language to specify the criteria (see
-[Query Language](TracQuery.html) ).
+[Query Language](TracQuery.md) ).
 
 Alternatively, you can copy the query string of a query and paste that
 into the Wiki link, including the leading ? character:
@@ -133,7 +133,7 @@ owner](http://trac.sasview.org/query?status=new&status=assigned&status=reopened&
 The
 [​TicketQuery](http://trac.edgewall.org/intertrac/TicketQuery "TicketQuery in Trac project trac")
 macro lets you display lists of tickets matching certain criteria
-anywhere you can use [WikiFormatting](WikiFormatting.html) .
+anywhere you can use [WikiFormatting](WikiFormatting.md) .
 
 Example:
 
@@ -202,9 +202,9 @@ enhanced plugin testing in GUI
 [\#1261](/ticket/1261 "Default parameters for RPA model are generating an invalid example plot")
 Default parameters for RPA model are generating an invalid example plot
 
-Just like the [query: wiki links](TracQuery.html) , the parameter of
-this macro expects a query string formatted according to the rules of
-the simple [ticket query language](TracQuery.html) . This also allows
+Just like the [query: wiki links](TracQuery.md) , the parameter of this
+macro expects a query string formatted according to the rules of the
+simple [ticket query language](TracQuery.md) . This also allows
 displaying the link and description of a single ticket:
 
 \[\[TicketQuery(id=123)\]\]
@@ -389,13 +389,13 @@ augment the complicated command line usage described in the docs.
 
 ### Query Language
 
-query: [TracLinks](TracLinks.html) and the \[\[TicketQuery\]\] macro
-both use a mini "query language" for specifying query filters.
-Basically, the filters are separated by ampersands (&). Each filter then
-consists of the ticket field name, an operator, and one or more values.
-More than one value are separated by a pipe (\|), meaning that the
-filter matches any of the values. To include a literal & or \| in a
-value, escape the character with a backslash (\\).
+query: [TracLinks](TracLinks.md) and the \[\[TicketQuery\]\] macro both
+use a mini "query language" for specifying query filters. Basically, the
+filters are separated by ampersands (&). Each filter then consists of
+the ticket field name, an operator, and one or more values. More than
+one value are separated by a pipe (\|), meaning that the filter matches
+any of the values. To include a literal & or \| in a value, escape the
+character with a backslash (\\).
 
 The available operators are:
 
@@ -429,5 +429,5 @@ have been inactive for the last 30 days
 
 ------------------------------------------------------------------------
 
-See also: [TracTickets](TracTickets.html) ,
-[TracReports](TracReports.html) , [TracGuide](TracGuide.html)
+See also: [TracTickets](TracTickets.md) , [TracReports](TracReports.md)
+, [TracGuide](TracGuide.md)

@@ -100,12 +100,12 @@ Practicalities
 The list of (non)overlapping SasView-SASfit models can be viewed at:
 [​https://ess-ics.atlassian.net/wiki/display/SAS/SasView-SasFit+Overlapping+Models](https://ess-ics.atlassian.net/wiki/display/SAS/SasView-SasFit+Overlapping+Models)
 
-[OpenCL test results](OpenClTest.html) for various OS-GPU combinations.
+[OpenCL test results](OpenClTest.md) for various OS-GPU combinations.
 
-[Instructions](ModelConvInst.html) for converting models from old
-SasView to sasmodels
+[Instructions](ModelConvInst.md) for converting models from old SasView
+to sasmodels
 
-[List of models](ListofModels.html) for conversion
+[List of models](ListofModels.md) for conversion
 
 SasModels package code is here:
 [​http://github.com/SasView/sasmodels](http://github.com/SasView/sasmodels)
@@ -142,7 +142,7 @@ Work Plan/Tasks/Ideas
 -   Packaging of sasmodels (build scripts etc) - Andrew -
     [\#317](http://trac.sasview.org/ticket/317 "defect: Packaging of sasmodels (build scripts etc) (closed: fixed)")
     -   Integration of sasmodels documentation with
-        [SasView?](CodeCampIII_ScheduleAndWork_SasView.html) - Peter? -
+        [SasView?](CodeCampIII_ScheduleAndWork_SasView.md) - Peter? -
         [\#318](http://trac.sasview.org/ticket/318 "task: Integration of sasmodels documentation with SasView (closed: fixed)")
     -   Build scripts for sasmodels package
 -   sasmodels unittest - Paul K? or Peter? -
@@ -154,7 +154,7 @@ Work Plan/Tasks/Ideas
     -   **Magnetic models**
     -   Make \"template\" for a model
     -   Make \"standard\" list of parameter names
-    -   Define [attributes on model](SasmodelsAttributes.html) (form
+    -   Define [attributes on model](SasmodelsAttributes.md) (form
         factor, structure factor, multiplicity etc)
     -   Move model details to python part (parameters, docs)
     -   Move scattering kernel to c part

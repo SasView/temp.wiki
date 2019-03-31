@@ -5,7 +5,7 @@ Developer Setup for Windows (32-bit)
 -   The instructions below make use of the python distribution from
     python.org. We are in the process of assessing a move to anaconda as
     the preferred developer distribution. If you want to try that out,
-    see \[ [AnacondaSetup?](AnacondaSetup.html) \].
+    see \[ [AnacondaSetup?](AnacondaSetup.md) \].
 
 Install Python
 --------------
@@ -39,7 +39,7 @@ Install other external packages
 
 -   There are several external packages that need to be installed. A
     complete up to date list can be found
-    [here](WinBuildDependencies.html)
+    [here](WinBuildDependencies.md)
 -   Some packages don\'t come in a friendly .exe file. To install these
     you will have to use the command terminal. There are two examples
     below of how to install. (The example installs periodictable using
@@ -135,4 +135,4 @@ Building the Help Docs
 ----------------------
 
 The process for building the help docs has been steadily evolving. The
-latest instructions might be found [here](BuildDocs.html)
+latest instructions might be found [here](BuildDocs.md)

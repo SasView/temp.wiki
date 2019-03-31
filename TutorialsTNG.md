@@ -128,5 +128,5 @@ documents saved in .fodt format*
 Getting Started
 ---------------
 
-Click [here](TutorialsTNGForAuthors.html) for the current list of
+Click [here](TutorialsTNGForAuthors.md) for the current list of
 Tutorials and instructions on how to write and contribute them.

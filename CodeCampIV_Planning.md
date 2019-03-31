@@ -103,11 +103,11 @@ Confirmed participants
 Schedule
 --------
 
-[Tickets to be addressed at code camp](CodeCampIV_Planning_Tickets.html)
+[Tickets to be addressed at code camp](CodeCampIV_Planning_Tickets.md)
 
-[Work done at the code camp](CodeCampIV_Planning_WorkDone.html)
+[Work done at the code camp](CodeCampIV_Planning_WorkDone.md)
 
-[Code Camp Working Groups](CodeCampIV_Planning_WorkingGroups.html)
+[Code Camp Working Groups](CodeCampIV_Planning_WorkingGroups.md)
 
 Tuesday 15
 

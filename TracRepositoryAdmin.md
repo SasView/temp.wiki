@@ -40,8 +40,8 @@ Specifying repositories
 Starting with 0.12, Trac can handle more than one repository per
 environment. The pre-0.12 way of specifying the repository with the
 repository\_dir and repository\_type options in the \[trac\] section of
-[trac.ini](TracIni.html) is still supported, but two new mechanisms
-allow including additional repositories into an environment.
+[trac.ini](TracIni.md) is still supported, but two new mechanisms allow
+including additional repositories into an environment.
 
 It is also possible to define aliases of repositories, that act as
 \"pointers\" to real repositories. This can be useful when renaming a
@@ -53,12 +53,12 @@ the source browser. The following attributes are supported:
 
 **Attribute** **Description** alias A repository having an alias
 attribute is an alias to a real repository. All
-[TracLinks](TracLinks.html) referencing the alias resolve to the aliased
+[TracLinks](TracLinks.md) referencing the alias resolve to the aliased
 repository. Note that multiple indirection is not supported, so an alias
 must always point to a real repository. The alias and dir attributes are
 mutually exclusive. description The text specified in the description
 attribute is displayed below the top-level entry for the repository in
-the source browser. It supports [WikiFormatting](WikiFormatting.html) .
+the source browser. It supports [WikiFormatting](WikiFormatting.md) .
 dir The dir attribute specifies the location of the repository in the
 filesystem. It corresponds to the value previously specified in the
 option \[trac\] repository\_dir. The alias and dir attributes are
@@ -95,7 +95,7 @@ the default repository is empty.
 
 The main advantage of specifying repositories in trac.ini is that they
 can be inherited from a global configuration (see the [global
-configuration](TracIni.html) section of [TracIni](TracIni.html) ). One
+configuration](TracIni.md) section of [TracIni](TracIni.md) ). One
 drawback is that, due to limitations in the ConfigParser class used to
 parse trac.ini, the repository name is always all-lowercase.
 
@@ -127,8 +127,8 @@ environment. It allows adding repositories and aliases, editing
 repository attributes and removing repositories. Note that repositories
 defined in trac.ini are displayed but cannot be edited.
 
-The following [trac-admin](TracAdmin.html) commands can be used to
-perform repository operations from the command line.
+The following [trac-admin](TracAdmin.md) commands can be used to perform
+repository operations from the command line.
 
 repository add \<repos\> \<dir\> \[type\] Add a repository \<repos\>
 located at \<dir\>, and optionally specify its type. repository alias
@@ -183,7 +183,7 @@ The \<repos\> argument can be either a repository name (use
 Note that you may have to set the environment variable
 PYTHON\_EGG\_CACHE to the same value as was used for the web server
 configuration before calling trac-admin, if you changed it from its
-default location. See [Trac Plugins](TracPlugins.html) for more
+default location. See [Trac Plugins](TracPlugins.md) for more
 information.
 
 The following examples are complete post-commit and post-revprop-change
@@ -299,7 +299,7 @@ necessary for Mercurial repositories - see
 for more information.
 
 1.  Upgrade to the latest version of the
-    [TracMercurial?](TracMercurial.html) plugin.
+    [TracMercurial?](TracMercurial.md) plugin.
 2.  Remove the default repository specification from the \[trac\]
     repository\_dir option.
 3.  Add the main repository as a named repository.
@@ -319,4 +319,4 @@ Plugins panel in the Administrative part of the web interface, or by
 directly modifying the
 [\[components\]](http://trac.sasview.org/wiki/TracIni#components-section)
 section in the trac.ini. Be sure to use [explicit
-synchronization](TracRepositoryAdmin.html) as explained above.
+synchronization](TracRepositoryAdmin.md) as explained above.

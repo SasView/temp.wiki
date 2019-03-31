@@ -9,10 +9,10 @@ installing the required Python packages or by using Anaconda. The
 following options use MinGW32 to provide the GNU C compiler (gcc).
 
 -   Early setup instructions using Python/MinGW32 can be found at
-    [Win32Build](Win32Build.html)
+    [Win32Build](Win32Build.md)
 -   Setup instructions using Anaconda/MinGW32 and the new
     [​github](https://github.com/SasView/sasview) repository can be
-    found at [AnacondaSetup?](AnacondaSetup.html)
+    found at [AnacondaSetup?](AnacondaSetup.md)
 
 64-bit
 ------
@@ -22,12 +22,12 @@ MinGW. The following option uses the [​TinyCC](http://bellard.org/tcc/)
 C compiler instead.
 
 -   Setup instructions using Anaconda/TinyCC can be found at
-    [Win64Build](Win64Build.html)
+    [Win64Build](Win64Build.md)
 
 Other Guides
 ============
 
--   [Setting up a Windows IDE in Eclipse](SettingUpEclipse.html)
+-   [Setting up a Windows IDE in Eclipse](SettingUpEclipse.md)
 -   [​How to add C models to the SasView source
     code](http://danse.chem.utk.edu/lecture_html/model_les1.html) (NB:
     Applies to SasView versions \<4.x)

@@ -40,7 +40,7 @@ This latter being more suitable for focusing on the core development
 while the former is helpful to promote the dual purpose of advancing the
 development with developing and engaging the broader community.
 
--   Pasadena (Caltech was the birthplace of [SasView?](SasView.html) \'s
+-   Pasadena (Caltech was the birthplace of [SasView?](SasView.md) \'s
     precursor .. maybe nice for the Xth code camp anniversary?)
 -   Munich (or Freisling?)
 -   Cologne (magnetic focus?)
@@ -63,4 +63,4 @@ development with developing and engaging the broader community.
 
 ### Boot camps
 
-[http://trac.sasview.org/wiki/BootCamp](BootCamp.html)
+[http://trac.sasview.org/wiki/BootCamp](BootCamp.md)

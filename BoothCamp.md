@@ -6,8 +6,8 @@ tools, write up a simple plugin model. This training will be recommended
 before joining a code camp. Booth camps are supposed to be held
 regularly and both in Europe and US. The boot camp will most likely take
 two days. First day will be mostly introduction to python. Day 2
-dedicated to specifically to [SasView?](SasView.html) . Experienced
-python programmers will skip Day 1.
+dedicated to specifically to [SasView?](SasView.md) . Experienced python
+programmers will skip Day 1.
 
 ### AGENDA (tentative)
 

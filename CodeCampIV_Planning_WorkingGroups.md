@@ -11,7 +11,7 @@ SESANS
 -   Jeff Krzywon
 -   Andrew Jackson
 
-[SESANSAnalysis](SESANSAnalysis.html)
+[SESANSAnalysis](SESANSAnalysis.md)
 
 Sasmodels
 ---------
@@ -23,9 +23,9 @@ Sasmodels
 -   Richard Heenan
 
 [Sasmodel
-minutes](CodeCampIV_Planning_WorkingGroups_SasmodelsMinutes.html)
+minutes](CodeCampIV_Planning_WorkingGroups_SasmodelsMinutes.md)
 
-[ListofModels](ListofModels.html) for conversion (& status)
+[ListofModels](ListofModels.md) for conversion (& status)
 
 Sasmodels integration / build
 -----------------------------

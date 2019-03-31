@@ -3,30 +3,30 @@ Trac Changeset Module
 
 Table of Contents
 
--   [Index](TracGuide.html)
--   [Installation](TracInstall.html)
--   [Customization](TracInterfaceCustomization.html)
--   [Plugins](TracPlugins.html)
--   [Upgrading](TracUpgrade.html)
--   [Configuration](TracIni.html)
--   [Administration](TracAdmin.html)
--   [Backup](TracBackup.html)
--   [Logging](TracLogging.html)
--   [Permissions](TracPermissions.html)
--   [The Wiki](TracWiki.html)
--   [Wiki Formatting](WikiFormatting.html)
--   [Timeline](TracTimeline.html)
--   [Repository Browser](TracBrowser.html)
--   [Revision Log](TracRevisionLog.html)
--   [Changesets](TracChangeset.html)
--   [Tickets](TracTickets.html)
--   [Workflow](TracWorkflow.html)
--   [Roadmap](TracRoadmap.html)
--   [Ticket Queries](TracQuery.html)
--   [Batch Modify](TracBatchModify.html)
--   [Reports](TracReports.html)
--   [RSS Support](TracRss.html)
--   [Notification](TracNotification.html)
+-   [Index](TracGuide.md)
+-   [Installation](TracInstall.md)
+-   [Customization](TracInterfaceCustomization.md)
+-   [Plugins](TracPlugins.md)
+-   [Upgrading](TracUpgrade.md)
+-   [Configuration](TracIni.md)
+-   [Administration](TracAdmin.md)
+-   [Backup](TracBackup.md)
+-   [Logging](TracLogging.md)
+-   [Permissions](TracPermissions.md)
+-   [The Wiki](TracWiki.md)
+-   [Wiki Formatting](WikiFormatting.md)
+-   [Timeline](TracTimeline.md)
+-   [Repository Browser](TracBrowser.md)
+-   [Revision Log](TracRevisionLog.md)
+-   [Changesets](TracChangeset.md)
+-   [Tickets](TracTickets.md)
+-   [Workflow](TracWorkflow.md)
+-   [Roadmap](TracRoadmap.md)
+-   [Ticket Queries](TracQuery.md)
+-   [Batch Modify](TracBatchModify.md)
+-   [Reports](TracReports.md)
+-   [RSS Support](TracRss.md)
+-   [Notification](TracNotification.md)
 
 Trac has a built-in functionality for visualizing "diffs" - changes to
 files.
@@ -104,8 +104,8 @@ The Different Ways to Get a Diff
 ### Examining a Changeset
 
 When viewing a repository check-in, such as when following a changeset
-[link](TracLinks.html) or a changeset event in the
-[timeline](TracTimeline.html) , Trac will display the exact changes made
+[link](TracLinks.md) or a changeset event in the
+[timeline](TracTimeline.md) , Trac will display the exact changes made
 by the check-in.
 
 There will be also navigation links to the *Previous Changeset* to and
@@ -115,7 +115,7 @@ There will be also navigation links to the *Previous Changeset* to and
 
 Often you\'ll want to look at changes made on a file or on a directory
 spanning multiple revisions. The easiest way to get there is from the
-[TracRevisionLog](TracRevisionLog.html) , where you can select the *old*
+[TracRevisionLog](TracRevisionLog.md) , where you can select the *old*
 and the *new* revisions of the file or directory, and then click the
 *View changes* button.
 
@@ -127,7 +127,7 @@ called "branches". Trac enables you to examine the exact differences
 between such branches.
 
 Using the **View changes \...** button in the
-[TracBrowser](TracBrowser.html) allows you to enter *From:* and *To:*
+[TracBrowser](TracBrowser.md) allows you to enter *From:* and *To:*
 path/revision pairs. The resulting set of differences consist of the
 changes that should be applied to the *From:* content in order to get to
 the *To:* content.
@@ -139,7 +139,7 @@ changeset page.
 ### Checking the Last Change
 
 The last possibility for examining changes is to use the *Last Change*
-link provided by the [TracBrowser](TracBrowser.html) .
+link provided by the [TracBrowser](TracBrowser.md) .
 
 This link will take you to the last change that was made on that path.
 From there, you can use the *Previous Change* and *Next Change* links to
@@ -147,4 +147,4 @@ traverse the change history of the file or directory.
 
 ------------------------------------------------------------------------
 
-See also: [TracGuide](TracGuide.html) , [TracBrowser](TracBrowser.html)
+See also: [TracGuide](TracGuide.md) , [TracBrowser](TracBrowser.md)

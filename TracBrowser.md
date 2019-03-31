@@ -3,30 +3,30 @@ The Trac Repository Browser
 
 Table of Contents
 
--   [Index](TracGuide.html)
--   [Installation](TracInstall.html)
--   [Customization](TracInterfaceCustomization.html)
--   [Plugins](TracPlugins.html)
--   [Upgrading](TracUpgrade.html)
--   [Configuration](TracIni.html)
--   [Administration](TracAdmin.html)
--   [Backup](TracBackup.html)
--   [Logging](TracLogging.html)
--   [Permissions](TracPermissions.html)
--   [The Wiki](TracWiki.html)
--   [Wiki Formatting](WikiFormatting.html)
--   [Timeline](TracTimeline.html)
--   [Repository Browser](TracBrowser.html)
--   [Revision Log](TracRevisionLog.html)
--   [Changesets](TracChangeset.html)
--   [Tickets](TracTickets.html)
--   [Workflow](TracWorkflow.html)
--   [Roadmap](TracRoadmap.html)
--   [Ticket Queries](TracQuery.html)
--   [Batch Modify](TracBatchModify.html)
--   [Reports](TracReports.html)
--   [RSS Support](TracRss.html)
--   [Notification](TracNotification.html)
+-   [Index](TracGuide.md)
+-   [Installation](TracInstall.md)
+-   [Customization](TracInterfaceCustomization.md)
+-   [Plugins](TracPlugins.md)
+-   [Upgrading](TracUpgrade.md)
+-   [Configuration](TracIni.md)
+-   [Administration](TracAdmin.md)
+-   [Backup](TracBackup.md)
+-   [Logging](TracLogging.md)
+-   [Permissions](TracPermissions.md)
+-   [The Wiki](TracWiki.md)
+-   [Wiki Formatting](WikiFormatting.md)
+-   [Timeline](TracTimeline.md)
+-   [Repository Browser](TracBrowser.md)
+-   [Revision Log](TracRevisionLog.md)
+-   [Changesets](TracChangeset.md)
+-   [Tickets](TracTickets.md)
+-   [Workflow](TracWorkflow.md)
+-   [Roadmap](TracRoadmap.md)
+-   [Ticket Queries](TracQuery.md)
+-   [Batch Modify](TracBatchModify.md)
+-   [Reports](TracReports.md)
+-   [RSS Support](TracRss.md)
+-   [Notification](TracNotification.md)
 
 The Trac repository browser can be used to browse specific revisions of
 directories and files stored in the repositories associated with the
@@ -52,11 +52,11 @@ clicking on a given column header again.
 The browser can be used to navigate through the directory structure by
 clicking on the directory names. Clicking on a file name will show the
 contents of the file. Clicking on the revision number of a file or
-directory will take you to the [TracRevisionLog](TracRevisionLog.html)
-for that file. Note that there\'s also a *Revision Log* navigation link
-that will do the same for the path currently being examined. Clicking on
-the *diff* icon after revision number will display the changes made to
-the files modified in that revision. Clicking on the *Age* of the file -
+directory will take you to the [TracRevisionLog](TracRevisionLog.md) for
+that file. Note that there\'s also a *Revision Log* navigation link that
+will do the same for the path currently being examined. Clicking on the
+*diff* icon after revision number will display the changes made to the
+files modified in that revision. Clicking on the *Age* of the file -
 will take you to that changeset in the timeline.
 
 It\'s also possible to browse directories or files as they were in
@@ -125,6 +125,5 @@ available:
 browser will look and feel the same, that single repository becoming
 automatically the \"default\" repository.
 
-See also: [TracGuide](TracGuide.html) ,
-[TracChangeset](TracChangeset.html) ,
-[TracFineGrainedPermissions](TracFineGrainedPermissions.html)
+See also: [TracGuide](TracGuide.md) , [TracChangeset](TracChangeset.md)
+, [TracFineGrainedPermissions](TracFineGrainedPermissions.md)

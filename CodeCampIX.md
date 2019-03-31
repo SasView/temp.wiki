@@ -4,7 +4,7 @@ Code Camp IX
 The ninth SasView Code Camp was be held in Grenoble, France starting
 March 25th 2019.
 
-Planning details are on the [Planning Page](CodeCampIX_Planning.html)
+Planning details are on the [Planning Page](CodeCampIX_Planning.md)
 
 Photos
 ------
@@ -43,7 +43,7 @@ tickets](http://trac.sasview.org/query?status=accepted&status=assigned&status=ne
 SasView Publication Database Package Jeff Krzywon Krzywon(remotely)
 [\#483](http://trac.sasview.org/ticket/483 "task: Create web page / section with list of publications using SasView. (assigned)")
 Magnetic Scattering/pol beam Package Honecker, Dresen, (Maranville)
-[Magnetic SANS](CodeCampIX_MagenticSANS.html) SysAdmin Package (FIX mail
+[Magnetic SANS](CodeCampIX_MagenticSANS.md) SysAdmin Package (FIX mail
 archive, move to new DANSE machine, fix twitter and slack feeds,
 Trac→GitHub migration, etc) Andrew Jackson Jackson, Wojciech, Snow
 [Support Infrastructure
@@ -296,7 +296,7 @@ Agenda (tentative)
 -   13:00 Work
 -   15:00 Split
     -   Work
-    -   [Discussion I:](CodeCampIX_BreakOut1.html) From Roadmap - Next
+    -   [Discussion I:](CodeCampIX_BreakOut1.md) From Roadmap - Next
         sasmodels enhancements discussion (reparametrize models, other
         structure factors, scatter 2D modeling, 1D oriented data, etc);
         New item - computational speeds - benchmarking, exploring
@@ -327,7 +327,7 @@ Agenda (tentative)
 -   13:30 Split
     -   New developer orientation
     -   Work
-    -   [TOF resolution](CodeCampIX_TOFResolutionBreakout.html) : How to
+    -   [TOF resolution](CodeCampIX_TOFResolutionBreakout.md) : How to
         calculate/represent TOF resolution
 -   15:30 Work
 -   20:00 Dinner
@@ -368,7 +368,7 @@ Agenda (tentative)
 -   9:00 Arrival at ESRF/ILL site - start Work
 -   9:15 start work
 -   12:15 Lunch
--   13:30 [\*\*General Discussion\*\*](CodeCampIX_RoadmapDiscuss.html)
+-   13:30 [\*\*General Discussion\*\*](CodeCampIX_RoadmapDiscuss.md)
     -   From Roadmap: expanding and engaging a broader community
     -   Roadmap assessment and updates
 -   15:30 work

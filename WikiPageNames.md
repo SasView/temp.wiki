@@ -3,36 +3,36 @@ Wiki Page Names
 
 Table of Contents
 
--   [Index](TracGuide.html)
--   [Installation](TracInstall.html)
--   [Customization](TracInterfaceCustomization.html)
--   [Plugins](TracPlugins.html)
--   [Upgrading](TracUpgrade.html)
--   [Configuration](TracIni.html)
--   [Administration](TracAdmin.html)
--   [Backup](TracBackup.html)
--   [Logging](TracLogging.html)
--   [Permissions](TracPermissions.html)
--   [The Wiki](TracWiki.html)
--   [Wiki Formatting](WikiFormatting.html)
--   [Timeline](TracTimeline.html)
--   [Repository Browser](TracBrowser.html)
--   [Revision Log](TracRevisionLog.html)
--   [Changesets](TracChangeset.html)
--   [Tickets](TracTickets.html)
--   [Workflow](TracWorkflow.html)
--   [Roadmap](TracRoadmap.html)
--   [Ticket Queries](TracQuery.html)
--   [Batch Modify](TracBatchModify.html)
--   [Reports](TracReports.html)
--   [RSS Support](TracRss.html)
--   [Notification](TracNotification.html)
+-   [Index](TracGuide.md)
+-   [Installation](TracInstall.md)
+-   [Customization](TracInterfaceCustomization.md)
+-   [Plugins](TracPlugins.md)
+-   [Upgrading](TracUpgrade.md)
+-   [Configuration](TracIni.md)
+-   [Administration](TracAdmin.md)
+-   [Backup](TracBackup.md)
+-   [Logging](TracLogging.md)
+-   [Permissions](TracPermissions.md)
+-   [The Wiki](TracWiki.md)
+-   [Wiki Formatting](WikiFormatting.md)
+-   [Timeline](TracTimeline.md)
+-   [Repository Browser](TracBrowser.md)
+-   [Revision Log](TracRevisionLog.md)
+-   [Changesets](TracChangeset.md)
+-   [Tickets](TracTickets.md)
+-   [Workflow](TracWorkflow.md)
+-   [Roadmap](TracRoadmap.md)
+-   [Ticket Queries](TracQuery.md)
+-   [Batch Modify](TracBatchModify.md)
+-   [Reports](TracReports.md)
+-   [RSS Support](TracRss.md)
+-   [Notification](TracNotification.md)
 
-Wiki page names commonly use the [CamelCase](CamelCase.html) convention.
-Within wiki text, any word in [CamelCase](CamelCase.html) automatically
+Wiki page names commonly use the [CamelCase](CamelCase.md) convention.
+Within wiki text, any word in [CamelCase](CamelCase.md) automatically
 becomes a hyperlink to the wiki page with that name.
 
-[CamelCase](CamelCase.html) page names must follow these rules:
+[CamelCase](CamelCase.md) page names must follow these rules:
 
 1.  The name must consist of **alphabetic characters only** . No digits,
     spaces, punctuation, or underscores are allowed.
@@ -44,7 +44,7 @@ becomes a hyperlink to the wiki page with that name.
     representing a hierarchy).
 
 If you want to create a wiki page that doesn\'t follow
-[CamelCase](CamelCase.html) rules you can use the following syntax:
+[CamelCase](CamelCase.md) rules you can use the following syntax:
 
 \* \[wiki:Wiki\_page\], \[wiki:ISO9000\], and with a label:
 \[wiki:ISO9000 ISO 9000 standard\] \* \[wiki:\"Space Matters\"\] and
@@ -56,12 +56,12 @@ style links\]\]
 This will be rendered as:
 
 -   [Wiki\_page?](http://trac.sasview.org/wiki/Wiki_page) ,
-    [ISO9000?](ISO9000.html) , and with a label: [ISO 9000
-    standard?](ISO9000.html)
+    [ISO9000?](ISO9000.md) , and with a label: [ISO 9000
+    standard?](ISO9000.md)
 -   [Space Matters?](http://trac.sasview.org/wiki/Space%20Matters)
     *(that page name embeds space characters)* and with a label: [all
     about white space?](http://trac.sasview.org/wiki/Space%20Matters)
--   or simply: [WikiPageName?](WikiPageName.html) s *(old MoinMoin\'s
+-   or simply: [WikiPageName?](WikiPageName.md) s *(old MoinMoin\'s
     internal free links style)*
 -   even better, the new [WikiCreole link
     style?](http://trac.sasview.org/wiki/WikiCreole%20link%20style) and
@@ -74,9 +74,9 @@ Starting with Trac 0.11, it\'s also possible to link to a specific
 file, for example:
 [WikiStart\@1](http://trac.sasview.org/wiki/WikiStart?version=1) .
 
-You can also prevent a [CamelCase](CamelCase.html) name to be
-interpreted as a [TracLinks](TracLinks.html) , by quoting it. See
-[TracLinks\#EscapingLinks](TracLinks.html) .
+You can also prevent a [CamelCase](CamelCase.md) name to be interpreted
+as a [TracLinks](TracLinks.md) , by quoting it. See
+[TracLinks\#EscapingLinks](TracLinks.md) .
 
 As visible in the example above, one can also append an anchor to a Wiki
 page name, in order to link to a specific section within that page. The
@@ -89,6 +89,6 @@ explicitly: see
 
 ------------------------------------------------------------------------
 
-See also: [WikiNewPage](WikiNewPage.html) ,
-[WikiFormatting](WikiFormatting.html) , [TracWiki](TracWiki.html) ,
-[TracLinks](TracLinks.html)
+See also: [WikiNewPage](WikiNewPage.md) ,
+[WikiFormatting](WikiFormatting.md) , [TracWiki](TracWiki.md) ,
+[TracLinks](TracLinks.md)

@@ -3,49 +3,49 @@ The Trac Wiki System
 
 Table of Contents
 
--   [Index](TracGuide.html)
--   [Installation](TracInstall.html)
--   [Customization](TracInterfaceCustomization.html)
--   [Plugins](TracPlugins.html)
--   [Upgrading](TracUpgrade.html)
--   [Configuration](TracIni.html)
--   [Administration](TracAdmin.html)
--   [Backup](TracBackup.html)
--   [Logging](TracLogging.html)
--   [Permissions](TracPermissions.html)
--   [The Wiki](TracWiki.html)
--   [Wiki Formatting](WikiFormatting.html)
--   [Timeline](TracTimeline.html)
--   [Repository Browser](TracBrowser.html)
--   [Revision Log](TracRevisionLog.html)
--   [Changesets](TracChangeset.html)
--   [Tickets](TracTickets.html)
--   [Workflow](TracWorkflow.html)
--   [Roadmap](TracRoadmap.html)
--   [Ticket Queries](TracQuery.html)
--   [Batch Modify](TracBatchModify.html)
--   [Reports](TracReports.html)
--   [RSS Support](TracRss.html)
--   [Notification](TracNotification.html)
+-   [Index](TracGuide.md)
+-   [Installation](TracInstall.md)
+-   [Customization](TracInterfaceCustomization.md)
+-   [Plugins](TracPlugins.md)
+-   [Upgrading](TracUpgrade.md)
+-   [Configuration](TracIni.md)
+-   [Administration](TracAdmin.md)
+-   [Backup](TracBackup.md)
+-   [Logging](TracLogging.md)
+-   [Permissions](TracPermissions.md)
+-   [The Wiki](TracWiki.md)
+-   [Wiki Formatting](WikiFormatting.md)
+-   [Timeline](TracTimeline.md)
+-   [Repository Browser](TracBrowser.md)
+-   [Revision Log](TracRevisionLog.md)
+-   [Changesets](TracChangeset.md)
+-   [Tickets](TracTickets.md)
+-   [Workflow](TracWorkflow.md)
+-   [Roadmap](TracRoadmap.md)
+-   [Ticket Queries](TracQuery.md)
+-   [Batch Modify](TracBatchModify.md)
+-   [Reports](TracReports.md)
+-   [RSS Support](TracRss.md)
+-   [Notification](TracNotification.md)
 
 Trac has a built-in wiki system which you can use for organizing
 knowledge and information in a very flexible way by [creating
-pages](WikiNewPage.html) containing an intuitive and easy to learn
-textual markup. This text markup is also used in all other parts of the
-system, not only in [wiki pages](TitleIndex.html) , but also in
-[ticket](TracTickets.html) description and comments, [check-in log
-messages](TracChangeset.html) , [milestone](TracRoadmap.html)
-descriptions and [report](TracReports.html) descriptions, even in
-third-party extensions. It allows for formatted text and hyperlinks in
-and between all Trac modules.
+pages](WikiNewPage.md) containing an intuitive and easy to learn textual
+markup. This text markup is also used in all other parts of the system,
+not only in [wiki pages](TitleIndex.md) , but also in
+[ticket](TracTickets.md) description and comments, [check-in log
+messages](TracChangeset.md) , [milestone](TracRoadmap.md) descriptions
+and [report](TracReports.md) descriptions, even in third-party
+extensions. It allows for formatted text and hyperlinks in and between
+all Trac modules.
 
 Editing wiki text is easy, using any web browser and a simple
-[formatting system](WikiFormatting.html) , rather than more complex
-markup languages like HTML. The reasoning behind its design is that
-HTML, with its large collection of nestable tags, is too complicated to
-allow fast-paced editing, and distracts from the actual content of the
-pages. Note though that Trac also supports [HTML](WikiHtml.html) ,
-[reStructuredText](WikiRestructuredText.html) and
+[formatting system](WikiFormatting.md) , rather than more complex markup
+languages like HTML. The reasoning behind its design is that HTML, with
+its large collection of nestable tags, is too complicated to allow
+fast-paced editing, and distracts from the actual content of the pages.
+Note though that Trac also supports [HTML](WikiHtml.md) ,
+[reStructuredText](WikiRestructuredText.md) and
 [​Textile](http://www.textism.com/tools/textile/) as alternative markup
 formats, which can eventually be used in parts of a page (so called wiki
 "blocks").
@@ -72,16 +72,16 @@ even if you don\'t follow any links."
 
 Learn more about:
 
--   [WikiFormatting](WikiFormatting.html) rules, including advanced
-    topics like [WikiMacros](WikiMacros.html) and
-    [WikiProcessors](WikiProcessors.html)
--   How to use [WikiPageNames](WikiPageNames.html) and other forms of
-    [TracLinks](TracLinks.html) which are used to refer in a precise way
+-   [WikiFormatting](WikiFormatting.md) rules, including advanced topics
+    like [WikiMacros](WikiMacros.md) and
+    [WikiProcessors](WikiProcessors.md)
+-   How to use [WikiPageNames](WikiPageNames.md) and other forms of
+    [TracLinks](TracLinks.md) which are used to refer in a precise way
     to any resource within Trac
 
-If you want to practice editing, please use the [SandBox](SandBox.html)
-. Note that not all Trac wikis are editable by anyone, this depends on
-the local policy; check with your Trac administrators.
+If you want to practice editing, please use the [SandBox](SandBox.md) .
+Note that not all Trac wikis are editable by anyone, this depends on the
+local policy; check with your Trac administrators.
 
 Before saving your changes, you can *Preview* the page or *Review the
 Changes* you\'ve made. You can get an automatic preview of the
@@ -102,4 +102,4 @@ Some more information about wikis on the web:
 
 ------------------------------------------------------------------------
 
-See also: [TracGuide](TracGuide.html)
+See also: [TracGuide](TracGuide.md)

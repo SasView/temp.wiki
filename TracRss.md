@@ -3,30 +3,30 @@ Using RSS with Trac
 
 Table of Contents
 
--   [Index](TracGuide.html)
--   [Installation](TracInstall.html)
--   [Customization](TracInterfaceCustomization.html)
--   [Plugins](TracPlugins.html)
--   [Upgrading](TracUpgrade.html)
--   [Configuration](TracIni.html)
--   [Administration](TracAdmin.html)
--   [Backup](TracBackup.html)
--   [Logging](TracLogging.html)
--   [Permissions](TracPermissions.html)
--   [The Wiki](TracWiki.html)
--   [Wiki Formatting](WikiFormatting.html)
--   [Timeline](TracTimeline.html)
--   [Repository Browser](TracBrowser.html)
--   [Revision Log](TracRevisionLog.html)
--   [Changesets](TracChangeset.html)
--   [Tickets](TracTickets.html)
--   [Workflow](TracWorkflow.html)
--   [Roadmap](TracRoadmap.html)
--   [Ticket Queries](TracQuery.html)
--   [Batch Modify](TracBatchModify.html)
--   [Reports](TracReports.html)
--   [RSS Support](TracRss.html)
--   [Notification](TracNotification.html)
+-   [Index](TracGuide.md)
+-   [Installation](TracInstall.md)
+-   [Customization](TracInterfaceCustomization.md)
+-   [Plugins](TracPlugins.md)
+-   [Upgrading](TracUpgrade.md)
+-   [Configuration](TracIni.md)
+-   [Administration](TracAdmin.md)
+-   [Backup](TracBackup.md)
+-   [Logging](TracLogging.md)
+-   [Permissions](TracPermissions.md)
+-   [The Wiki](TracWiki.md)
+-   [Wiki Formatting](WikiFormatting.md)
+-   [Timeline](TracTimeline.md)
+-   [Repository Browser](TracBrowser.md)
+-   [Revision Log](TracRevisionLog.md)
+-   [Changesets](TracChangeset.md)
+-   [Tickets](TracTickets.md)
+-   [Workflow](TracWorkflow.md)
+-   [Roadmap](TracRoadmap.md)
+-   [Ticket Queries](TracQuery.md)
+-   [Batch Modify](TracBatchModify.md)
+-   [Reports](TracReports.md)
+-   [RSS Support](TracRss.md)
+-   [Notification](TracNotification.md)
 
 Several of the Trac modules support content syndication using the RSS
 (Really Simple Syndication) XML format. Using the RSS subscription
@@ -35,15 +35,15 @@ of issues or even changes to a single file.
 
 Trac supports RSS feeds in:
 
--   [TracTimeline](TracTimeline.html) --- Use the RSS feed to
-    **subscribe to project events** .\
+-   [TracTimeline](TracTimeline.md) --- Use the RSS feed to **subscribe
+    to project events** .\
     Monitor overall project progress in your favorite RSS reader.
--   [TracTickets](TracTickets.html) , [TracReports](TracReports.html) ,
-    and [TracQuery](TracQuery.html) --- Allows syndication of report and
+-   [TracTickets](TracTickets.md) , [TracReports](TracReports.md) , and
+    [TracQuery](TracQuery.md) --- Allows syndication of report and
     ticket query results.\
     Be notified about important and relevant issue tickets.
--   [TracBrowser](TracBrowser.html) and
-    [TracRevisionLog](TracRevisionLog.html) --- Syndication of file
+-   [TracBrowser](TracBrowser.md) and
+    [TracRevisionLog](TracRevisionLog.md) --- Syndication of file
     changes.\
     Stay up to date with changes to a specific file or directory.
 
@@ -100,6 +100,5 @@ Links
 
 ------------------------------------------------------------------------
 
-See also: [TracGuide](TracGuide.html) ,
-[TracTimeline](TracTimeline.html) , [TracReports](TracReports.html) ,
-[TracBrowser](TracBrowser.html)
+See also: [TracGuide](TracGuide.md) , [TracTimeline](TracTimeline.md) ,
+[TracReports](TracReports.md) , [TracBrowser](TracBrowser.md)

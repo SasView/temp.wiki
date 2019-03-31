@@ -34,7 +34,7 @@ Step 2 - Download SasView and sasmodels from github
 ---------------------------------------------------
 
 If you don\'t have git installed, go to the GIT section below ( [Step
-7](DevNotes_DevGuide_CondaDevSetup.html) ) for instructions, otherwise
+7](DevNotes_DevGuide_CondaDevSetup.md) ) for instructions, otherwise
 simply run
 
 git clone https://github.com/SasView/sasview.git sasview git clone

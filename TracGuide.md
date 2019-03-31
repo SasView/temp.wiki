@@ -3,34 +3,34 @@ The Trac User and Administration Guide
 
 Table of Contents
 
--   [Index](TracGuide.html)
--   [Installation](TracInstall.html)
--   [Customization](TracInterfaceCustomization.html)
--   [Plugins](TracPlugins.html)
--   [Upgrading](TracUpgrade.html)
--   [Configuration](TracIni.html)
--   [Administration](TracAdmin.html)
--   [Backup](TracBackup.html)
--   [Logging](TracLogging.html)
--   [Permissions](TracPermissions.html)
--   [The Wiki](TracWiki.html)
--   [Wiki Formatting](WikiFormatting.html)
--   [Timeline](TracTimeline.html)
--   [Repository Browser](TracBrowser.html)
--   [Revision Log](TracRevisionLog.html)
--   [Changesets](TracChangeset.html)
--   [Tickets](TracTickets.html)
--   [Workflow](TracWorkflow.html)
--   [Roadmap](TracRoadmap.html)
--   [Ticket Queries](TracQuery.html)
--   [Batch Modify](TracBatchModify.html)
--   [Reports](TracReports.html)
--   [RSS Support](TracRss.html)
--   [Notification](TracNotification.html)
+-   [Index](TracGuide.md)
+-   [Installation](TracInstall.md)
+-   [Customization](TracInterfaceCustomization.md)
+-   [Plugins](TracPlugins.md)
+-   [Upgrading](TracUpgrade.md)
+-   [Configuration](TracIni.md)
+-   [Administration](TracAdmin.md)
+-   [Backup](TracBackup.md)
+-   [Logging](TracLogging.md)
+-   [Permissions](TracPermissions.md)
+-   [The Wiki](TracWiki.md)
+-   [Wiki Formatting](WikiFormatting.md)
+-   [Timeline](TracTimeline.md)
+-   [Repository Browser](TracBrowser.md)
+-   [Revision Log](TracRevisionLog.md)
+-   [Changesets](TracChangeset.md)
+-   [Tickets](TracTickets.md)
+-   [Workflow](TracWorkflow.md)
+-   [Roadmap](TracRoadmap.md)
+-   [Ticket Queries](TracQuery.md)
+-   [Batch Modify](TracBatchModify.md)
+-   [Reports](TracReports.md)
+-   [RSS Support](TracRss.md)
+-   [Notification](TracNotification.md)
 
-*The [TracGuide](TracGuide.html) is meant to serve as a starting point
-for all documentation regarding Trac usage and development. The guide is
-a free document, a collaborative effort, and a part of the [​Trac
+*The [TracGuide](TracGuide.md) is meant to serve as a starting point for
+all documentation regarding Trac usage and development. The guide is a
+free document, a collaborative effort, and a part of the [​Trac
 Project](http://trac.edgewall.org) itself.*
 
 Introduction
@@ -56,67 +56,65 @@ User Guide
 ----------
 
 -   Using the Wiki subsystem
-    -   [TracWiki](TracWiki.html) --- How to use the built-in Wiki.
-    -   [WikiFormatting](WikiFormatting.html) --- Reference to the wiki
+    -   [TracWiki](TracWiki.md) --- How to use the built-in Wiki.
+    -   [WikiFormatting](WikiFormatting.md) --- Reference to the wiki
         syntax used throughout.
 -   Using the Version Control subsystem
-    -   [TracBrowser](TracBrowser.html) --- Browsing source code with
+    -   [TracBrowser](TracBrowser.md) --- Browsing source code with
         Trac.
-    -   [TracChangeset](TracChangeset.html) --- Viewing changes to
-        source code.
-    -   [TracRevisionLog](TracRevisionLog.html) --- Viewing change
+    -   [TracChangeset](TracChangeset.md) --- Viewing changes to source
+        code.
+    -   [TracRevisionLog](TracRevisionLog.md) --- Viewing change
         history.
 -   Using the Ticket subsystem
-    -   [TracTickets](TracTickets.html) --- Using the issue tracker.
-    -   [TracRoadmap](TracRoadmap.html) --- The roadmap helps tracking
+    -   [TracTickets](TracTickets.md) --- Using the issue tracker.
+    -   [TracRoadmap](TracRoadmap.md) --- The roadmap helps tracking
         project progress.
-    -   [TracReports](TracReports.html) --- Writing and using reports.
-    -   [TracQuery](TracQuery.html) --- Executing custom ticket queries.
-    -   [TracBatchModify](TracBatchModify.html) - Modifying a batch of
+    -   [TracReports](TracReports.md) --- Writing and using reports.
+    -   [TracQuery](TracQuery.md) --- Executing custom ticket queries.
+    -   [TracBatchModify](TracBatchModify.md) - Modifying a batch of
         tickets in one request.
 -   Other modules and general topics
-    -   [TracSearch](TracSearch.html) --- Full text search in all
-        content.
-    -   [TracTimeline](TracTimeline.html) --- The timeline provides a
+    -   [TracSearch](TracSearch.md) --- Full text search in all content.
+    -   [TracTimeline](TracTimeline.md) --- The timeline provides a
         historic perspective on a project.
-    -   [TracRss](TracRss.html) --- RSS content syndication in Trac.
-    -   [TracAccessibility](TracAccessibility.html) --- Accessibility
-        keys support
+    -   [TracRss](TracRss.md) --- RSS content syndication in Trac.
+    -   [TracAccessibility](TracAccessibility.md) --- Accessibility keys
+        support
 
 Administrator Guide
 -------------------
 
 -   Installation and upgrade
-    -   [TracInstall](TracInstall.html) --- How to install and run Trac.
-    -   [TracUpgrade](TracUpgrade.html) --- How to upgrade existing
+    -   [TracInstall](TracInstall.md) --- How to install and run Trac.
+    -   [TracUpgrade](TracUpgrade.md) --- How to upgrade existing
         installations.
-    -   [TracImport](TracImport.html) --- Importing tickets from other
-        bug databases.
-    -   [TracPlugins](TracPlugins.html) --- Installing and managing Trac
+    -   [TracImport](TracImport.md) --- Importing tickets from other bug
+        databases.
+    -   [TracPlugins](TracPlugins.md) --- Installing and managing Trac
         extensions.
 -   Configuration and customization
-    -   [TracIni](TracIni.html) --- Trac configuration file reference.
-    -   [TracPermissions](TracPermissions.html) --- Access control and
+    -   [TracIni](TracIni.md) --- Trac configuration file reference.
+    -   [TracPermissions](TracPermissions.md) --- Access control and
         permissions.
-    -   [TracNavigation](TracNavigation.html) --- Customize main
+    -   [TracNavigation](TracNavigation.md) --- Customize main
         navigation menus.
-    -   [TracInterfaceCustomization](TracInterfaceCustomization.html)
-        --- Customizing the Trac interface.
-    -   [TracLogging](TracLogging.html) --- The Trac logging facility.
+    -   [TracInterfaceCustomization](TracInterfaceCustomization.md) ---
+        Customizing the Trac interface.
+    -   [TracLogging](TracLogging.md) --- The Trac logging facility.
 -   Administering the Version Control subsystem
-    -   [TracRepositoryAdmin](TracRepositoryAdmin.html) --- Management
-        of Source Code Repositories.
+    -   [TracRepositoryAdmin](TracRepositoryAdmin.md) --- Management of
+        Source Code Repositories.
 -   Administering the Ticket subsystem
-    -   [TracTicketsCustomFields](TracTicketsCustomFields.html) ---
+    -   [TracTicketsCustomFields](TracTicketsCustomFields.md) ---
         Expanding tickets with customized fields.
-    -   [TracNotification](TracNotification.html) --- Email
-        notification.
-    -   [TracWorkflow](TracWorkflow.html) --- Configurable Ticket
+    -   [TracNotification](TracNotification.md) --- Email notification.
+    -   [TracWorkflow](TracWorkflow.md) --- Configurable Ticket
         Workflow.
 -   Reference
-    -   [TracEnvironment](TracEnvironment.html) --- All you need to know
+    -   [TracEnvironment](TracEnvironment.md) --- All you need to know
         about Trac environments
-    -   [TracAdmin](TracAdmin.html) --- Administering a Trac project via
+    -   [TracAdmin](TracAdmin.md) --- Administering a Trac project via
         the command-line.
 
 Support and Other Sources of Information
@@ -130,7 +128,7 @@ Support and Other Sources of Information
     and [​API
     docs](http://trac.edgewall.org/intertrac/TracDev/ApiDocs "TracDev/ApiDocs in Trac project trac")
     --- Trac Developer documentation
--   [TracSupport](TracSupport.html) --- How to get more information
+-   [TracSupport](TracSupport.md) --- How to get more information
 
 If you are looking for a good place to ask a question about Trac, look
 no further than the

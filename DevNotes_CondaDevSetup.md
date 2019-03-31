@@ -1,3 +1,2 @@
 See
-[DevNotes/DevGuide/CondaDevSetup](DevNotes_DevGuide_CondaDevSetup.html)
-.
+[DevNotes/DevGuide/CondaDevSetup](DevNotes_DevGuide_CondaDevSetup.md) .

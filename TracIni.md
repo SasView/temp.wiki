@@ -2,37 +2,37 @@ The Trac Configuration File
 ===========================
 
 *\[Note To Editors\] Please discuss documentation changes in the
-[\#Discussion](TracIni.html) section. Even better, send us
-[documentation patches?](TracDev_SubmittingPatches.html) against the*
-code *(i.e. where the configuration entries are documented), either on
-Trac-dev or on new tickets.*
+[\#Discussion](TracIni.md) section. Even better, send us [documentation
+patches?](TracDev_SubmittingPatches.md) against the* code *(i.e. where
+the configuration entries are documented), either on Trac-dev or on new
+tickets.*
 
 Table of Contents
 
--   [Index](TracGuide.html)
--   [Installation](TracInstall.html)
--   [Customization](TracInterfaceCustomization.html)
--   [Plugins](TracPlugins.html)
--   [Upgrading](TracUpgrade.html)
--   [Configuration](TracIni.html)
--   [Administration](TracAdmin.html)
--   [Backup](TracBackup.html)
--   [Logging](TracLogging.html)
--   [Permissions](TracPermissions.html)
--   [The Wiki](TracWiki.html)
--   [Wiki Formatting](WikiFormatting.html)
--   [Timeline](TracTimeline.html)
--   [Repository Browser](TracBrowser.html)
--   [Revision Log](TracRevisionLog.html)
--   [Changesets](TracChangeset.html)
--   [Tickets](TracTickets.html)
--   [Workflow](TracWorkflow.html)
--   [Roadmap](TracRoadmap.html)
--   [Ticket Queries](TracQuery.html)
--   [Batch Modify](TracBatchModify.html)
--   [Reports](TracReports.html)
--   [RSS Support](TracRss.html)
--   [Notification](TracNotification.html)
+-   [Index](TracGuide.md)
+-   [Installation](TracInstall.md)
+-   [Customization](TracInterfaceCustomization.md)
+-   [Plugins](TracPlugins.md)
+-   [Upgrading](TracUpgrade.md)
+-   [Configuration](TracIni.md)
+-   [Administration](TracAdmin.md)
+-   [Backup](TracBackup.md)
+-   [Logging](TracLogging.md)
+-   [Permissions](TracPermissions.md)
+-   [The Wiki](TracWiki.md)
+-   [Wiki Formatting](WikiFormatting.md)
+-   [Timeline](TracTimeline.md)
+-   [Repository Browser](TracBrowser.md)
+-   [Revision Log](TracRevisionLog.md)
+-   [Changesets](TracChangeset.md)
+-   [Tickets](TracTickets.md)
+-   [Workflow](TracWorkflow.md)
+-   [Roadmap](TracRoadmap.md)
+-   [Ticket Queries](TracQuery.md)
+-   [Batch Modify](TracBatchModify.md)
+-   [Reports](TracReports.md)
+-   [RSS Support](TracRss.md)
+-   [Notification](TracNotification.md)
 
 1.  [The Trac Configuration File](#TheTracConfigurationFile)
     1.  [Global Configuration](#GlobalConfiguration)
@@ -70,7 +70,7 @@ Multiple files can be specified using a comma-separated list.
 
 Note that you can also specify a global option file when creating a new
 project, by adding the option \--inherit=/path/to/global/trac.ini to
-[trac-admin](TracAdmin.html) \'s initenv command. If you do not do this
+[trac-admin](TracAdmin.md) \'s initenv command. If you do not do this
 but nevertheless intend to use a global option file with your new
 environment, you will have to go through the newly generated
 conf/trac.ini file and delete the entries that will otherwise override
@@ -84,14 +84,14 @@ shared configuration file, and in fact, configuration files can even be
 chained if you specify another \[inherit\] file there.
 
 Note that the templates found in the templates/ directory of the
-[TracEnvironment](TracEnvironment.html) have precedence over those found
+[TracEnvironment](TracEnvironment.md) have precedence over those found
 in \[inherit\] templates\_dir. In turn, the latter have precedence over
 the installed templates, so be careful about what you put there, notably
 if you override a default template be sure to refresh your modifications
 when you upgrade to a new version of Trac (the preferred way to perform
-[TracInterfaceCustomization](TracInterfaceCustomization.html) being
-still to write a custom plugin doing an appropriate
-ITemplateStreamFilter transformation).
+[TracInterfaceCustomization](TracInterfaceCustomization.md) being still
+to write a custom plugin doing an appropriate ITemplateStreamFilter
+transformation).
 
 Reference for settings
 ----------------------
@@ -207,12 +207,12 @@ recreatable Message-IDs based on the resources in the realm. The
 resources must have a unique and immutable id, name or str()
 representation in it\'s realmticket,wikiemail\_toDefault To:
 fieldundisclosed-recipients: ;filter\_exception\_realmsThe
-[PermissionFilter?](PermissionFilter.html) will filter announcements,
-for which the user doesn\'t have \${REALM}\_VIEW permission. If there is
+[PermissionFilter?](PermissionFilter.md) will filter announcements, for
+which the user doesn\'t have \${REALM}\_VIEW permission. If there is
 some realm that doesn\'t use a permission called \${REALM}\_VIEW, then
 you should add it to this list and create a custom filter to enforce
 it\'s permissions. Be careful, or permissions could be bypassed using
-the [AnnouncerPlugin?](AnnouncerPlugin.html) .acct\_mgrgpg\_binaryGnuPG
+the [AnnouncerPlugin?](AnnouncerPlugin.md) .acct\_mgrgpg\_binaryGnuPG
 binary name, allows for full path too. Value \'gpg\' is same default as
 in python-gnupg itself. For usual installations location of the gpg
 binary is auto-detected.gpggpg\_homeDirectory containing keyring files.
@@ -354,15 +354,14 @@ Consider the following configuration snippet:
 enabled
 
 The first option tells Trac to disable the [report
-module](TracReports.html) . The second option instructs Trac to enable
-all components in the webadmin package. Note that the trailing wildcard
-is required for module/package matching.
+module](TracReports.md) . The second option instructs Trac to enable all
+components in the webadmin package. Note that the trailing wildcard is
+required for module/package matching.
 
 To view the list of active components, go to the *Plugins* page on
-*About Trac* (requires CONFIG\_VIEW [permissions](TracPermissions.html)
-).
+*About Trac* (requires CONFIG\_VIEW [permissions](TracPermissions.md) ).
 
-See also: [TracPlugins](TracPlugins.html)
+See also: [TracPlugins](TracPlugins.md)
 
 ### \[fullblog\]
 
@@ -410,7 +409,7 @@ image in pixels.-1linkURL to link to, from the header logo.(no
 default)srcURL of the image to use as header logo. It can be absolute,
 server relative or relative. If relative, it is relative to one of the
 /chrome locations: site/your-logo.png if your-logo.png is located in the
-htdocs folder within your [TracEnvironment](TracEnvironment.html) ;
+htdocs folder within your [TracEnvironment](TracEnvironment.md) ;
 common/your-logo.png if your-logo.png is located in the folder mapped to
 the
 [htdocs\_location](http://trac.sasview.org/wiki/TracIni#trac-section)
@@ -434,17 +433,17 @@ latter take precedence. ( *since 0.11* )(no default)
 
 ### \[intertrac\]
 
-This section configures [InterTrac](InterTrac.html) prefixes. Options in
+This section configures [InterTrac](InterTrac.md) prefixes. Options in
 this section whose name contain a \".\" define aspects of the
-[InterTrac](InterTrac.html) prefix corresponding to the option name up
-to the \".\". Options whose name don\'t contain a \".\" define an alias.
+[InterTrac](InterTrac.md) prefix corresponding to the option name up to
+the \".\". Options whose name don\'t contain a \".\" define an alias.
 
 The .url is mandatory and is used for locating the other Trac. This can
 be a relative URL in case that Trac environment is located on the same
 server.
 
 The .title information is used for providing a useful tooltip when
-moving the cursor over an [InterTrac](InterTrac.html) link.
+moving the cursor over an [InterTrac](InterTrac.md) link.
 
 The .compat option can be used to activate or disable a *compatibility*
 mode:
@@ -454,14 +453,14 @@ mode:
     (
     [​r3526](http://trac.edgewall.org/intertrac/r3526 "r3526 in Trac project trac")
     to be precise), then it doesn\'t know how to dispatch an
-    [InterTrac](InterTrac.html) link, and it\'s up to the local Trac to
+    [InterTrac](InterTrac.md) link, and it\'s up to the local Trac to
     prepare the correct link. Not all links will work that way, but the
     most common do. This is called the compatibility mode, and is true
     by default.
 -   If you know that the remote Trac knows how to dispatch
-    [InterTrac](InterTrac.html) links, you can explicitly disable this
-    compatibility mode and then *any* [TracLinks](TracLinks.html) can
-    become [InterTrac](InterTrac.html) links.
+    [InterTrac](InterTrac.md) links, you can explicitly disable this
+    compatibility mode and then *any* [TracLinks](TracLinks.md) can
+    become [InterTrac](InterTrac.md) links.
 
 Example configuration:
 
@@ -472,7 +471,7 @@ trac.url = http://trac.edgewall.org
 ### \[interwiki\]
 
 Every option in the \[interwiki\] section defines one
-[InterWiki](InterWiki.html) prefix. The option name defines the prefix.
+[InterWiki](InterWiki.md) prefix. The option name defines the prefix.
 The option value defines the URL, optionally followed by a description
 separated from the URL by whitespace. Parametric URLs are supported as
 well.
@@ -496,7 +495,7 @@ logger library (see
 \$(basename)s the last path component of the current environment -
 \$(project)s the project name Note the usage of \$(\...)s instead of
 %(\...)s as the latter form would be interpreted by the
-[ConfigParser?](ConfigParser.html) itself. Example: (\$(thread)d)
+[ConfigParser?](ConfigParser.md) itself. Example: (\$(thread)d)
 Trac\[\$(basename)s:\$(module)s\] \$(levelname)s: \$(message)s *(since
 0.10.5)* (no default)log\_levelLevel of verbosity in log. Should be one
 of (CRITICAL, ERROR, WARN, INFO, DEBUG).DEBUGlog\_typeLogging facility
@@ -545,7 +544,7 @@ remaining states to one catch-all group.
 The CSS class can be one of: new (yellow), open (no color) or closed
 (green). Other styles can easily be added using custom CSS rule:
 table.progress td.\<class\> { background: \<color\> } to a
-[site/style.css](TracInterfaceCustomization.html) file for example.
+[site/style.css](TracInterfaceCustomization.md) file for example.
 
 ( *since 0.11* )
 
@@ -612,18 +611,17 @@ the base\_url resides. This is used in notification e-mails.(no default)
 ### \[query\]
 
 default\_anonymous\_queryThe default query for anonymous users. The
-query is either in [query language](TracQuery.html) syntax, or a URL
-query string starting with ? as used in query: [Trac
-links](TracQuery.html) . ( *since 0.11.2*
-)status!=closed&cc\~=\$USERdefault\_queryThe default query for
-authenticated users. The query is either in [query
-language](TracQuery.html) syntax, or a URL query string starting with ?
-as used in query: [Trac links](TracQuery.html) . ( *since 0.11.2*
+query is either in [query language](TracQuery.md) syntax, or a URL query
+string starting with ? as used in query: [Trac links](TracQuery.md) . (
+*since 0.11.2* )status!=closed&cc\~=\$USERdefault\_queryThe default
+query for authenticated users. The query is either in [query
+language](TracQuery.md) syntax, or a URL query string starting with ? as
+used in query: [Trac links](TracQuery.md) . ( *since 0.11.2*
 )status!=closed&owner=\$USERitems\_per\_pageNumber of tickets displayed
 per page in ticket queries, by default ( *since 0.11*
 )100ticketlink\_queryThe base query to be used when linkifying values of
 ticket fields. The query is a URL query string starting with ? as used
-in query: [Trac links](TracQuery.html) . ( *since 0.12* )?status=!closed
+in query: [Trac links](TracQuery.md) . ( *since 0.12* )?status=!closed
 
 ### \[report\]
 
@@ -650,9 +648,9 @@ that page for the other alternatives.
 ### \[revisionlog\]
 
 default\_log\_limitDefault value for the limit argument in the
-[TracRevisionLog](TracRevisionLog.html) . ( *since 0.11*
+[TracRevisionLog](TracRevisionLog.md) . ( *since 0.11*
 )100graph\_colorsComma-separated list of colors to use for the
-[TracRevisionLog](TracRevisionLog.html) graph display. ( *since 1.0*
+[TracRevisionLog](TracRevisionLog.md) graph display. ( *since 1.0*
 )\#cc0, \#0c0, \#0cc, \#00c, \#c0c, \#c00
 
 ### \[roadmap\]
@@ -720,7 +718,7 @@ entries found below that path will be included. Example: /tags/\*,
 
 ### \[svn:externals\]
 
-The [TracBrowser](TracBrowser.html) for Subversion can interpret the
+The [TracBrowser](TracBrowser.md) for Subversion can interpret the
 svn:externals property of folders. By default, it only turns the URLs
 into links as Trac can\'t browse remote repositories.
 
@@ -728,7 +726,7 @@ However, if you have another Trac instance (or an other repository
 browser like [​ViewVC](http://www.viewvc.org/) ) configured to browse
 the target repository, then you can instruct Trac which other repository
 browser to use for which external URL. This mapping is done in the
-\[svn:externals\] section of the [TracIni](TracIni.html) .
+\[svn:externals\] section of the [TracIni](TracIni.md) .
 
 Example:
 
@@ -847,15 +845,14 @@ list of workflow controllers to use for ticket actions ( *since 0.11*
 ### \[ticket-custom\]
 
 In this section, you can define additional fields for tickets. See
-[TracTicketsCustomFields](TracTicketsCustomFields.html) for more
-details.
+[TracTicketsCustomFields](TracTicketsCustomFields.md) for more details.
 
 ### \[ticket-workflow\]
 
 The workflow for tickets is controlled by plugins. By default, there\'s
 only a ConfigurableTicketWorkflow component in charge. That component
 allows the workflow to be configured via this section in the trac.ini
-file. See [TracWorkflow](TracWorkflow.html) for more details.
+file. See [TracWorkflow](TracWorkflow.md) for more details.
 
 ( *since 0.11* )
 
@@ -912,7 +909,7 @@ outside of the web browsing context, like for example when inserting
 URLs pointing to Trac resources in notification e-mails.(no
 default)check\_auth\_ipWhether the IP address of the user should be
 checked for authentication ( *since 0.9* ).falsedatabaseDatabase
-connection [string](TracEnvironment.html) for this
+connection [string](TracEnvironment.md) for this
 projectsqlite:db/trac.dbdebug\_sqlShow the SQL queries in the Trac log,
 at DEBUG level. *(Since 0.11.5)* falsedefault\_charsetCharset to be used
 when in doubt.utf-8default\_date\_formatThe date format. Valid options
@@ -935,7 +932,7 @@ templates, and you have enough memory to spare, or you can reduce it if
 you are short on memory.128htdocs\_locationBase URL for serving the core
 static resources below /chrome/common/. It can be left empty, and Trac
 will simply serve those resources itself. Advanced users can use this
-together with [trac-admin \... deploy \<deploydir\>](TracAdmin.html) to
+together with [trac-admin \... deploy \<deploydir\>](TracAdmin.md) to
 allow serving the static resources for Trac directly from the web
 server. Note however that this only applies to the
 \<deploydir\>/htdocs/common directory, the other deployed resources
@@ -968,10 +965,10 @@ or
 [​http://ajax.aspnetcdn.com/ajax/jquery.ui/1.8.21/themes/start/jquery-ui.css](http://ajax.aspnetcdn.com/ajax/jquery.ui/1.8.21/themes/start/jquery-ui.css)
 . ( *since 1.0* )(no default)mainnavOrder of the items to display in the
 mainnav navigation bar, listed by IDs. See also
-[TracNavigation](TracNavigation.html) .wiki, timeline, roadmap, browser,
+[TracNavigation](TracNavigation.md) .wiki, timeline, roadmap, browser,
 tickets, newticket, searchmetanavOrder of the items to display in the
 metanav navigation bar, listed by IDs. See also
-[TracNavigation](TracNavigation.html) .login, logout, prefs, help,
+[TracNavigation](TracNavigation.md) .login, logout, prefs, help,
 aboutmysqldump\_pathLocation of mysqldump for MySQL database
 backupsmysqldumpnever\_obfuscate\_mailtoNever obfuscate mailto: links
 explicitly written in the wiki, even if show\_email\_addresses is false
@@ -979,11 +976,10 @@ or the user has not the EMAIL\_VIEW permission ( *since 0.11.6*
 ).falsepermission\_policiesList of components implementing
 IPermissionPolicy, in the order in which they will be applied. These
 components manage fine-grained access control to Trac resources.
-Defaults to the [DefaultPermissionPolicy?](DefaultPermissionPolicy.html)
+Defaults to the [DefaultPermissionPolicy?](DefaultPermissionPolicy.md)
 (pre-0.11 behavior) and
-[LegacyAttachmentPolicy?](LegacyAttachmentPolicy.html) (map
-ATTACHMENT\_\* permissions to realm specific
-ones)DefaultPermissionPolicy,
+[LegacyAttachmentPolicy?](LegacyAttachmentPolicy.md) (map ATTACHMENT\_\*
+permissions to realm specific ones)DefaultPermissionPolicy,
 LegacyAttachmentPolicypermission\_storeName of the component
 implementing IPermissionStore, which is used for managing user and group
 permissions.DefaultPermissionStorepg\_dump\_pathLocation of pg\_dump for
@@ -1048,9 +1044,9 @@ enabled.false
 ### \[tracwysiwyg\]
 
 templatesList of template names that the plugin will show a WYSIWYG
-editor on each [TracWiki](TracWiki.html) textarea. The plugin shows on
-all pages by default.(no default)wysiwyg\_stylesheetsAdd stylesheets to
-the WYSIWYG editor(no default)
+editor on each [TracWiki](TracWiki.md) textarea. The plugin shows on all
+pages by default.(no default)wysiwyg\_stylesheetsAdd stylesheets to the
+WYSIWYG editor(no default)
 
 ### \[versioncontrol\]
 
@@ -1062,18 +1058,18 @@ directories are allowed. ( *since 0.12.1* )(no default)
 ### \[wiki\]
 
 ignore\_missing\_pagesEnable/disable highlighting
-[CamelCase](CamelCase.html) links to missing pages ( *since 0.9*
+[CamelCase](CamelCase.md) links to missing pages ( *since 0.9*
 ).falsemax\_sizeMaximum allowed wiki page size in bytes. ( *since
 0.11.2* )262144render\_unsafe\_contentEnable/disable the use of unsafe
 HTML tags such as \<script\> or \<embed\> with the HTML
-[WikiProcessor](WikiProcessors.html) ( *since 0.10.4* ). For public
-sites where anonymous users can edit the wiki it is recommended to leave
-this option disabled (which is the default).falsesafe\_schemesList of
-URI schemes considered \"safe\", that will be rendered as external links
+[WikiProcessor](WikiProcessors.md) ( *since 0.10.4* ). For public sites
+where anonymous users can edit the wiki it is recommended to leave this
+option disabled (which is the default).falsesafe\_schemesList of URI
+schemes considered \"safe\", that will be rendered as external links
 even if \[wiki\] render\_unsafe\_content is false. ( *since 0.11.8*
 )cvs, file, ftp, git, irc, http, https, news, sftp, smb, ssh, svn,
 svn+sshsplit\_page\_namesEnable/disable splitting the
-[WikiPageNames](WikiPageNames.html) with space characters ( *since 0.10*
+[WikiPageNames](WikiPageNames.md) with space characters ( *since 0.10*
 ).false
 
 ### \[wikiextras\]
@@ -1167,5 +1163,5 @@ symbols.false
 
 ------------------------------------------------------------------------
 
-See also: [TracGuide](TracGuide.html) , [TracAdmin](TracAdmin.html) ,
-[TracEnvironment](TracEnvironment.html)
+See also: [TracGuide](TracGuide.md) , [TracAdmin](TracAdmin.md) ,
+[TracEnvironment](TracEnvironment.md)

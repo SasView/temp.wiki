@@ -34,27 +34,27 @@ A great diversity of permission policies can be implemented, and Trac
 comes with a few examples.
 
 Which policies are currently active is determined by a configuration
-setting in [TracIni](TracIni.html) : e.g.
+setting in [TracIni](TracIni.md) : e.g.
 
 \[trac\] permission\_policies = AuthzSourcePolicy,
 DefaultPermissionPolicy, LegacyAttachmentPolicy
 
-This lists the [\#AuthzSourcePolicy](TracFineGrainedPermissions.html)
+This lists the [\#AuthzSourcePolicy](TracFineGrainedPermissions.md)
 described below as the first policy, followed by the
 DefaultPermissionPolicy which checks for the traditional coarse grained
-style permissions described in [TracPermissions](TracPermissions.html) ,
+style permissions described in [TracPermissions](TracPermissions.md) ,
 and the LegacyAttachmentPolicy which knows how to use the coarse grained
 permissions for checking the permissions available on attachments.
 
 Among the possible optional choices, there is
-[\#AuthzPolicy](TracFineGrainedPermissions.html) , a very generic
+[\#AuthzPolicy](TracFineGrainedPermissions.md) , a very generic
 permission policy, based on an Authz-style system. See
 [​authz\_policy.py](http://trac.edgewall.org/intertrac/source%3Abranches/0.12-stable/tracopt/perm/authz_policy.py "source:branches/0.12-stable/tracopt/perm/authz_policy.py in Trac project trac")
 for details.
 
 Another popular permission policy
-[\#AuthzSourcePolicy](TracFineGrainedPermissions.html) , re-implements
-the pre-0.12 support for checking fine-grained permissions limited to
+[\#AuthzSourcePolicy](TracFineGrainedPermissions.md) , re-implements the
+pre-0.12 support for checking fine-grained permissions limited to
 Subversion repositories in terms of the new system.
 
 See also
@@ -114,13 +114,13 @@ WIKI\_VIEW \* =
     component is inapplicable, \* is substituted. If the version pattern
     is not specified explicitely, all versions (@\*) is added implicitly
 
-Example: Match the [WikiStart](WikiStart.html) page
+Example: Match the [WikiStart](WikiStart.md) page
 
 \[wiki:\*\] \[wiki:WikiStart\*\] \[wiki:WikiStart@\*\]
 \[wiki:WikiStart\]
 
 Example: Match the attachment wiki:WikiStart\@117/attachment/FOO.JPG@\*
-on [WikiStart](WikiStart.html)
+on [WikiStart](WikiStart.md)
 
 \[wiki:\*\] \[wiki:WikiStart\*\] \[wiki:WikiStart@\*\]
 \[wiki:WikiStart@\*/attachment/\*\]
@@ -155,7 +155,7 @@ john WIKI\_VIEW jack WIKI\_VIEW \# anonymous has no WIKI\_VIEW
 
 Then:
 
--   All versions of [WikiStart](WikiStart.html) will be viewable by
+-   All versions of [WikiStart](WikiStart.md) will be viewable by
     everybody (including anonymous)
 -   PrivatePage will be viewable only by john
 -   other pages will be viewable only by john and jack
@@ -310,6 +310,6 @@ documentation of the plugin for more info.
 
 ------------------------------------------------------------------------
 
-See also: [TracPermissions](TracPermissions.html) ,
+See also: [TracPermissions](TracPermissions.md) ,
 [​TracHacks:FineGrainedPageAuthzEditorPlugin](http://trac-hacks.org/wiki/FineGrainedPageAuthzEditorPlugin)
 for a simple editor plugin.

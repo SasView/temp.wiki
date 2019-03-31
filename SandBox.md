@@ -2,6 +2,6 @@ The Sandbox
 ===========
 
 This is just a page to practice and learn
-[WikiFormatting](WikiFormatting.html) .
+[WikiFormatting](WikiFormatting.md) .
 
 Go ahead, edit it freely.

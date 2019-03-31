@@ -2,7 +2,7 @@ reStructuredText Support in Trac
 ================================
 
 Trac supports using *reStructuredText* (RST) as an alternative to wiki
-markup in any context [WikiFormatting](WikiFormatting.html) is used.
+markup in any context [WikiFormatting](WikiFormatting.md) is used.
 
 From the reStucturedText webpage:
 
@@ -44,33 +44,33 @@ Using RST in Trac
 To specify that a block of text should be parsed using RST, use the
 *rst* processor.
 
-### [TracLinks](TracLinks.html) in reStructuredText
+### [TracLinks](TracLinks.md) in reStructuredText
 
 -   Trac provides a custom RST directive trac:: to allow
-    [TracLinks](TracLinks.html) from within RST text.
+    [TracLinks](TracLinks.md) from within RST text.
 
 Wiki Markup Display {{{ \#!rst This is a reference to \|a ticket\| ..
 \|a ticket\| trac:: \#42 }}}
 
 This is a reference to [\#42](http://trac.sasview.org/ticket/42)
 
--   Trac allows an even easier way of creating
-    [TracLinks](TracLinks.html) in RST, using the custom :trac: role.
+-   Trac allows an even easier way of creating [TracLinks](TracLinks.md)
+    in RST, using the custom :trac: role.
 
 Wiki Markup Display {{{ \#!rst This is a reference to ticket
 \`\#12\`:trac: To learn how to use Trac, see \`TracGuide\`:trac: }}}
 
 This is a reference to ticket [\#12](http://trac.sasview.org/ticket/12)
 
-To learn how to use Trac, see [TracGuide](TracGuide.html)
+To learn how to use Trac, see [TracGuide](TracGuide.md)
 
 For a complete example of all uses of the :trac: role, please see
-[WikiRestructuredTextLinks](WikiRestructuredTextLinks.html) .
+[WikiRestructuredTextLinks](WikiRestructuredTextLinks.md) .
 
 ### Syntax highlighting in reStructuredText
 
 There is a directive for doing
-[TracSyntaxColoring](TracSyntaxColoring.html) in RST as well. The
+[TracSyntaxColoring](TracSyntaxColoring.md) in RST as well. The
 directive is called code-block
 
 Wiki Markup Display {{{ \#!rst .. code-block:: python class Test: def
@@ -81,19 +81,19 @@ code-block directive.
 
 ### Wiki Macros in reStructuredText
 
-For doing [Wiki Macros](WikiMacros.html) in RST you use the same
-directive as for syntax highlighting i.e code-block.
+For doing [Wiki Macros](WikiMacros.md) in RST you use the same directive
+as for syntax highlighting i.e code-block.
 
 Wiki Markup Display {{{ \#!rst .. code-block:: RecentChanges Trac,3 }}}
 
 ### Oct 5, 2016
 
--   [TracNavigation](TracNavigation.html) (
+-   [TracNavigation](TracNavigation.md) (
     [diff](http://trac.sasview.org/wiki/TracNavigation?action=diff&version=4)
     )
--   [TracIni](TracIni.html) (
+-   [TracIni](TracIni.md) (
     [diff](http://trac.sasview.org/wiki/TracIni?action=diff&version=4) )
--   [TracModPython](TracModPython.html) (
+-   [TracModPython](TracModPython.md) (
     [diff](http://trac.sasview.org/wiki/TracModPython?action=diff&version=3)
     )
 
@@ -104,12 +104,12 @@ Wiki Markup Display {{{ \#!rst :code-block:\`RecentChanges:Trac,3\` }}}
 
 ### Oct 5, 2016
 
--   [TracNavigation](TracNavigation.html) (
+-   [TracNavigation](TracNavigation.md) (
     [diff](http://trac.sasview.org/wiki/TracNavigation?action=diff&version=4)
     )
--   [TracIni](TracIni.html) (
+-   [TracIni](TracIni.md) (
     [diff](http://trac.sasview.org/wiki/TracIni?action=diff&version=4) )
--   [TracModPython](TracModPython.html) (
+-   [TracModPython](TracModPython.md) (
     [diff](http://trac.sasview.org/wiki/TracModPython?action=diff&version=3)
     )
 
@@ -143,6 +143,6 @@ See also ticket [\#42](http://trac.sasview.org/ticket/42) .
 
 ------------------------------------------------------------------------
 
-See also: [WikiRestructuredTextLinks](WikiRestructuredTextLinks.html) ,
-[WikiProcessors](WikiProcessors.html) ,
-[WikiFormatting](WikiFormatting.html)
+See also: [WikiRestructuredTextLinks](WikiRestructuredTextLinks.md) ,
+[WikiProcessors](WikiProcessors.md) ,
+[WikiFormatting](WikiFormatting.md)
