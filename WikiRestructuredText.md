@@ -1,6 +1,7 @@
-\<html\>\<body\>\<h1
-id=\"reStructuredTextSupportinTrac\"\>reStructuredText Support in
-Trac\</h1\>
+\<html\>\<body\>
+
+reStructuredText Support in Trac
+================================
 
 Trac supports using *reStructuredText* (RST) as an alternative to wiki
 markup in any context [WikiFormatting](WikiFormatting) is used.
@@ -21,7 +22,7 @@ as value for the Subversion property \<tt\>svn:mime-type\</tt\>. See
 example](http://trac.edgewall.org/intertrac/source%3A/trunk/INSTALL "source:/trunk/INSTALL in Trac project trac")
 .
 
-\<h3 id=\"Requirements\"\>Requirements\</h3\>
+### Requirements
 
 Note that to activate RST support in Trac, the python docutils package
 must be installed. If not already available on your operating system,
@@ -32,20 +33,22 @@ Install docutils using \<tt\>easy\_install docutils\</tt\>. Do not use
 the package manager of your OS (e.g. \<tt\>apt-get install
 python-docutils\</tt\>), because Trac will not find docutils then.
 
-\<h3 id=\"MoreinformationonRST\"\>More information on RST\</h3\>
+### More information on RST
 
 -   reStructuredText Website --- [\<span
     class=\"icon\"\>​\</span\>http://docutils.sourceforge.net/rst.html](http://docutils.sourceforge.net/rst.html)
 -   RST Quick Reference --- [\<span
     class=\"icon\"\>​\</span\>http://docutils.sourceforge.net/docs/rst/quickref.html](http://docutils.sourceforge.net/docs/rst/quickref.html)
 
-\<hr /\> \<h2 id=\"UsingRSTinTrac\"\>Using RST in Trac\</h2\>
+------------------------------------------------------------------------
+
+Using RST in Trac
+-----------------
 
 To specify that a block of text should be parsed using RST, use the
 *rst* processor.
 
-\<h3 id=\"TracLinksinreStructuredText\"\> [TracLinks](TracLinks) in
-reStructuredText\</h3\>
+### [TracLinks](TracLinks) in reStructuredText
 
 -   Trac provides a custom RST directive \<tt\>trac::\</tt\> to allow
     [TracLinks](TracLinks) from within RST text.
@@ -100,8 +103,7 @@ To learn how to use Trac, see [TracGuide](TracGuide)
 > For a complete example of all uses of the \<tt\>:trac:\</tt\> role,
 > please see [WikiRestructuredTextLinks](WikiRestructuredTextLinks) .
 
-\<h3 id=\"SyntaxhighlightinginreStructuredText\"\>Syntax highlighting in
-reStructuredText\</h3\>
+### Syntax highlighting in reStructuredText
 
 There is a directive for doing [TracSyntaxColoring](TracSyntaxColoring)
 in RST as well. The directive is called code-block
@@ -137,8 +139,7 @@ Display
 Note the need to indent the code at least one character after the
 \<tt\>.. code-block\</tt\> directive.
 
-\<h3 id=\"WikiMacrosinreStructuredText\"\>Wiki Macros in
-reStructuredText\</h3\>
+### Wiki Macros in reStructuredText
 
 For doing [Wiki Macros](WikiMacros) in RST you use the same directive as
 for syntax highlighting i.e code-block.
@@ -158,7 +159,9 @@ Display
 
     }}}
 
-\<div class=\"document\"\> \<div\>\<h3\>Oct 5, 2016\</h3\>
+\<div class=\"document\"\> \<div\>
+
+### Oct 5, 2016
 
 -   [TracNavigation](TracNavigation) \<small\> (
     [diff](http://trac.sasview.org/wiki/TracNavigation?action=diff&version=4)
@@ -191,7 +194,9 @@ Display
 
 \<div class=\"document\"\>
 
-\<div\>\<h3\>Oct 5, 2016\</h3\>
+\<div\>
+
+### Oct 5, 2016
 
 -   [TracNavigation](TracNavigation) \<small\> (
     [diff](http://trac.sasview.org/wiki/TracNavigation?action=diff&version=4)
@@ -209,7 +214,7 @@ Display
 
 \</tbody\>
 
-\<h3 id=\"BiggerRSTExample\"\>Bigger RST Example\</h3\>
+### Bigger RST Example
 
 The example below should be mostly self-explanatory:
 
@@ -246,8 +251,10 @@ Display
     .. _webpage: http://docutils.sourceforge.net/rst.html
     }}}
 
-\<div class=\"document\" id=\"foobar-header\"\> \<h1
-class=\"title\"\>FooBar Header\</h1\>
+\<div class=\"document\" id=\"foobar-header\"\>
+
+FooBar Header
+=============
 
 reStructuredText is **nice** . It has its own
 [webpage](http://docutils.sourceforge.net/rst.html) .
@@ -296,8 +303,10 @@ True
 
 \</tbody\>
 
-\<div class=\"section\" id=\"rst-traclinks\"\> \<h1\>RST
-TracLinks\</h1\>
+\<div class=\"section\" id=\"rst-traclinks\"\>
+
+RST TracLinks
+=============
 
 See also ticket [\#42](http://trac.sasview.org/ticket/42) .
 
@@ -305,7 +314,7 @@ See also ticket [\#42](http://trac.sasview.org/ticket/42) .
 
 \</tbody\>
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [WikiRestructuredTextLinks](WikiRestructuredTextLinks) ,
 [WikiProcessors](WikiProcessors) , [WikiFormatting](WikiFormatting)

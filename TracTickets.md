@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h1 id=\"TheTracTicketSystem\"\>The Trac Ticket
-System\</h1\>
+\<html\>\<body\>
+
+The Trac Ticket System
+======================
 
 \<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
 
@@ -54,7 +56,8 @@ to comment on an issue, for obvious spam prevention reasons. Check the
 local contributing policy, which you can usually find on the front page
 [WikiStart](WikiStart) , or contact your local Trac administrator.
 
-\<h2 id=\"TicketFields\"\>Ticket Fields\</h2\>
+Ticket Fields
+-------------
 
 A ticket contains the following information attributes:
 
@@ -115,8 +118,8 @@ A ticket contains the following information attributes:
 -   Description of the builtin *priority* values is available at [\<span
     class=\"icon\"\>​\</span\>TicketTypes](http://trac.edgewall.org/intertrac/TicketTypes%23Whyistheseverityfieldgone "TicketTypes#Whyistheseverityfieldgone in Trac project trac")
 
-\<h2 id=\"ChangingandCommentingTickets\"\>Changing and Commenting
-Tickets\</h2\>
+Changing and Commenting Tickets
+-------------------------------
 
 With appropriate permissions, as already mentioned
 [above](http://trac.sasview.org/wiki/TracTickets#edit-permissions) , a
@@ -156,8 +159,8 @@ changed\" time of the ticket.
     transitions (ticket lifecycle), and how this workflow can be
     customized.
 
-\<h2 id=\"DefaultValuesforDrop-DownFields\"\>Default Values for
-Drop-Down Fields\</h2\>
+Default Values for Drop-Down Fields
+-----------------------------------
 
 The option selected by default for the various drop-down fields can be
 set in [trac.ini](TracIni) , in the \<tt\>\[ticket\]\</tt\> section:
@@ -182,8 +185,8 @@ plugin in the \"Ticket System\" section (others in the
 [\[ticket\]](http://trac.sasview.org/wiki/TracIni#ticket-section)
 section in \<tt\>trac.ini\</tt\>).
 
-\<h2 id=\"HidingFieldsandAddingCustomFields\"\>Hiding Fields and Adding
-Custom Fields\</h2\>
+Hiding Fields and Adding Custom Fields
+--------------------------------------
 
 Many of the default ticket fields can be hidden from the ticket web
 interface simply by removing all the possible values through
@@ -194,7 +197,8 @@ fields, such as *type* , *priority* , *severity* , *component* ,
 Trac also lets you add your own custom ticket fields. See
 [TracTicketsCustomFields](TracTicketsCustomFields) for more information.
 
-\<h2 id=\"Assign-toasDrop-DownList\"\>Assign-to as Drop-Down List\</h2\>
+Assign-to as Drop-Down List
+---------------------------
 
 If the list of possible ticket owners is finite, you can change the
 *assign-to* ticket field from a text input to a drop-down list. This is
@@ -231,8 +235,8 @@ has a login. Also, the user must have \<tt\>TICKET\_MODIFY\</tt\>
     performance](http://trac.edgewall.org/intertrac/TracPerformance%23Configuration "TracPerformance#Configuration in Trac project trac")
     page.
 
-\<h2 id=\"PresetValuesforNewTickets\"\>Preset Values for New
-Tickets\</h2\>
+Preset Values for New Tickets
+-----------------------------
 
 To create a link to the new-ticket form filled with preset values, you
 need to call the \<tt\>/newticket?\</tt\> URL with
@@ -254,10 +258,9 @@ Possible variables are :
 -   **cc** --- The list of emails for notifying about the ticket change
 
 Example:
-*\<tt\>\[/newticket?summary=Compile%20Error&version=1.0&component=gui\]\</tt\>*
-\<br /\>
+*\<tt\>\[/newticket?summary=Compile%20Error&version=1.0&component=gui\]\</tt\>*\
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [TracGuide](TracGuide) , [TracWiki](TracWiki) ,
 [TracTicketsCustomFields](TracTicketsCustomFields) ,

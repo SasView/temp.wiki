@@ -1,4 +1,6 @@
-\<html\>\<body\>\<h3 id=\"GOALS:\"\>GOALS:\</h3\>
+\<html\>\<body\>
+
+### GOALS:
 
 Become aware of and familiar with all aspects of contributing and
 developing to the SasView project
@@ -9,7 +11,7 @@ developing to the SasView project
 -   Where to go to get started. Where to find information, who to talk
     to etc.
 
-\<h3 id=\"OUTLINE\"\>OUTLINE\</h3\>
+### OUTLINE
 
 2h 45 min + 15 min of final question and discussion
 

@@ -1,6 +1,10 @@
-\<html\>\<body\>\<h1 id=\"EasyDeveloperSetupUsingAnaconda\"\>Easy
-Developer Setup Using Anaconda\</h1\> \<h2
-id=\"Step1-InstallAnaconda\"\>Step 1 - Install Anaconda\</h2\>
+\<html\>\<body\>
+
+Easy Developer Setup Using Anaconda
+===================================
+
+Step 1 - Install Anaconda
+-------------------------
 
 Download the latest **64-Bit** Python **2.7** Installer from [\<span
 class=\"icon\"\>​\</span\>https://repo.continuum.io/archive/](https://repo.continuum.io/archive/)
@@ -27,15 +31,15 @@ and run it.
     installation, you need to open Anaconda Prompt from Menu Start.
     Otherwise you can install anaconda for everyone, which requires root
     privileges. If \"conda\" is not a recognised command then add the
-    install directory to your Windows user Path variable.\<br /\>
+    install directory to your Windows user Path variable.\
 -   If you have a failing reference to a
     \"conda.binstar.org/PeterParker/win-64/repodata.json\" file, then
     edit this out of the anaconda start up file at
     users/username/.condarc as you may still have left it there from an
     older sasview installation system.
 
-\<h2 id=\"Step2-DownloadSasViewandsasmodelsfromgithub\"\>Step 2 -
-Download SasView and sasmodels from github\</h2\>
+Step 2 - Download SasView and sasmodels from github
+---------------------------------------------------
 
 If you don\'t have git installed, go to the GIT section below ( [Step
 7](DevNotes_DevGuide_CondaDevSetup#anchor1) ) for instructions,
@@ -44,8 +48,8 @@ otherwise simply run
     git clone https://github.com/SasView/sasview.git sasview
     git clone https://github.com/SasView/sasmodels.git sasmodels
 
-\<h2 id=\"Step3-Installdependencies\"\>Step 3 - Install
-dependencies\</h2\>
+Step 3 - Install dependencies
+-----------------------------
 
 Go to folder:
 
@@ -63,7 +67,7 @@ to be run from top-level not within a conda virtual environment)
     #Linux
     conda env create -f sasview-env-build_linux.yml
 
-\<h3 id=\"Otherdependencies\"\>Other dependencies\</h3\>
+### Other dependencies
 
 Note that in order to build the documentation, you will require a
 version of GNU Make (the \<tt\>make\</tt\> command). On Linux, you can
@@ -94,8 +98,8 @@ Also see Step 5 below.
 ***\<span class=\"wikiextras phrase todo\"\>TODO\</span\> Mac
 instructions?***
 
-\<h2 id=\"Step4-activatecondaenviroment\"\>Step 4 - activate conda
-enviroment\</h2\>
+Step 4 - activate conda enviroment
+----------------------------------
 
     #Windows
     activate sasview
@@ -106,7 +110,8 @@ enviroment\</h2\>
     #Mac OSX and Linux
     source activate sasview
 
-\<h2 id=\"Step5-runSasView\"\>Step 5 - run SasView\</h2\>
+Step 5 - run SasView
+--------------------
 
 You should be ready to run sasview. Go to sasview directory and run
 
@@ -135,9 +140,8 @@ If, when the docs build, you get an error like this:
 
 Also install the dependencies *mock* and *nose* .
 
-\<h2 id=\"Step6-trythenewsasview5withqtgui\"\>\<span
-class=\"wikianchor\" id=\"anchor1\"\>Step 6 - try the new sasview 5 with
-qt gui\</span\>\</h2\>
+\<span class=\"wikianchor\" id=\"anchor1\"\>Step 6 - try the new sasview 5 with qt gui\</span\>
+-----------------------------------------------------------------------------------------------
 
 Sasview is being reworked, in the ESS\_GUI git branch, to use PyQT 5.0
 for the GUI. Please note that this branch uses **exclusively Python 3**
@@ -200,19 +204,19 @@ repeat the steps above once more (trust me it may then work!). Else,
 perhaps even better, force a complete rebuild by deleting the*
 sasview\\build *directory*
 
-\<h3 id=\"Otherusefulcondacommands\"\>Other useful conda commands\</h3\>
+### Other useful conda commands
 
 \<tt\>conda info \--envs\</tt\> This will show that you now have both
 sasview and qt5 environments.
 
-\<hr /\>
+------------------------------------------------------------------------
 
 \<tt\>conda env remove \--name qt5\</tt\> This will remove the qt5
 environment, though the files involved seem to stay on your hard drive
 so a new \<tt\>conda env create\</tt\> is much faster than the first
 time.
 
-\<hr /\>
+------------------------------------------------------------------------
 
 If something fails part way through creating an environment, such as not
 removing the pip install for sasview & sasmodels, then \"update\" will
@@ -222,9 +226,10 @@ e.g.
 \<tt\>conda env update -f=/path to file/conda\_py3\_qt5\_env.yml \--name
 qt5\</tt\>
 
-\<hr /\> \<h2 id=\"Step7-InstallGitOptional\"\>\<span
-class=\"wikianchor\" id=\"anchor1\"\>Step 7 - Install Git
-(Optional)\</span\>\</h2\>
+------------------------------------------------------------------------
+
+\<span class=\"wikianchor\" id=\"anchor1\"\>Step 7 - Install Git (Optional)\</span\>
+------------------------------------------------------------------------------------
 
 Install Git for your platform by following instructions:
 

@@ -1,5 +1,10 @@
-\<html\>\<body\>\<h1 id=\"BuildInstructionsforWindows\"\>Build
-Instructions for Windows\</h1\> \<h2 id=\"a32-bit\"\>32-bit\</h2\>
+\<html\>\<body\>
+
+Build Instructions for Windows
+==============================
+
+32-bit
+------
 
 A 32-bit build environment can be created by either specifically
 installing the required Python packages or by using Anaconda. The
@@ -14,7 +19,8 @@ following options use MinGW32 to provide the GNU C compiler (gcc).
     class=\"icon\"\>​\</span\>github](https://github.com/SasView/sasview)
     repository can be found at [AnacondaSetup?](AnacondaSetup)
 
-\<h2 id=\"a64-bit\"\>64-bit\</h2\>
+64-bit
+------
 
 We have experienced problems generating a 64-bit build environment using
 MinGW. The following option uses the [\<span
@@ -24,7 +30,8 @@ instead.
 -   Setup instructions using Anaconda/TinyCC can be found at
     [Win64Build](Win64Build)
 
-\<h1 id=\"OtherGuides\"\>Other Guides\</h1\>
+Other Guides
+============
 
 -   [Setting up a Windows IDE in Eclipse](SettingUpEclipse)
 

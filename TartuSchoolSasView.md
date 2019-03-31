@@ -1,6 +1,7 @@
-\<html\>\<body\>\<h1
-id=\"Exercise9-SANSDataAnalysisusingSasView\"\>Exercise 9 - SANS Data
-Analysis using SasView\</h1\>
+\<html\>\<body\>
+
+Exercise 9 - SANS Data Analysis using SasView
+=============================================
 
 \<tbody\>
 
@@ -36,8 +37,8 @@ data](TartuSchoolSasView#section33)
 
 \</tbody\>
 
-\<h2 id=\"Introduction\"\>\<span class=\"wikianchor\"
-id=\"intro\"\>Introduction\</span\>\</h2\>
+\<span class=\"wikianchor\" id=\"intro\"\>Introduction\</span\>
+---------------------------------------------------------------
 
 This exercise will introduce you to analysing SANS data using
 geometrical models in SasView. You will first look at how different
@@ -62,10 +63,12 @@ Tasks you should perform are shown thus:
 **TASK 0:** Install SasView. Installation instructions can be found
 here: [TartuSchoolSasViewInstall](TartuSchoolSasViewInstall)
 
-\</div\>\<h2 id=\"a1.FamiliarisationwithSasView\"\>\<span
-class=\"wikianchor\" id=\"section1\"\>1.\</span\> Familiarisation with
-SasView\</h2\> \<div style=\"background: lightblue\"
-class=\"wikipage\"\>
+\</div\>
+
+\<span class=\"wikianchor\" id=\"section1\"\>1.\</span\> Familiarisation with SasView
+-------------------------------------------------------------------------------------
+
+\<div style=\"background: lightblue\" class=\"wikipage\"\>
 
 \<span class=\"wikianchor\" id=\"task1\"\> **TASK 1:** \</span\> Start
 SasView. The application should open and look something like the images
@@ -122,9 +125,10 @@ each part of the GUI.
 familiarise yourself with SasView panels, menus and documentation. Try
 changing to different analysis tools.
 
-\</div\>\<h2 id=\"a2.Exploringgeometricalmodels\"\>\<span
-class=\"wikianchor\" id=\"section2\"\>2. Exploring geometrical
-models\</span\>\</h2\>
+\</div\>
+
+\<span class=\"wikianchor\" id=\"section2\"\>2. Exploring geometrical models\</span\>
+-------------------------------------------------------------------------------------
 
 In this part of the exercise, you will plot the scattering patterns
 calculated using different geometrical models and explore the effect
@@ -138,9 +142,11 @@ SasView
 Before starting this part of the exercise, you should have a clean
 SasView instance. Quit SasView and restart it.
 
-\</div\>\<h3 id=\"a2.1Spheres\"\>\<span class=\"wikianchor\"
-id=\"section21\"\>2.1 Spheres\</span\>\</h3\> \<div style=\"background:
-lightblue\" class=\"wikipage\"\>
+\</div\>
+
+### \<span class=\"wikianchor\" id=\"section21\"\>2.1 Spheres\</span\>
+
+\<div style=\"background: lightblue\" class=\"wikipage\"\>
 
 \<span class=\"wikianchor\" id=\"task4\"\> **TASK 4:** \</span\> Plot
 the scattering from a collection of spherical particles
@@ -185,9 +191,11 @@ What effect do the each of the parameters have on the scattering curve?
 -   sld and sld\_solvent
 -   radius
 
-\</div\>\<h3 id=\"a2.2Cylinders\"\>\<span class=\"wikianchor\"
-id=\"section22\"\>2.2 Cylinders\</span\>\</h3\> \<div
-style=\"background: lightblue\" class=\"wikipage\"\>
+\</div\>
+
+### \<span class=\"wikianchor\" id=\"section22\"\>2.2 Cylinders\</span\>
+
+\<div style=\"background: lightblue\" class=\"wikipage\"\>
 
 \<span class=\"wikianchor\" id=\"task6\"\> **TASK 6:** \</span\> Plot
 the scattering from a collection of cylindrical particles
@@ -235,9 +243,11 @@ What effect do the each of the parameters have on the scattering curve?
 -   radius
 -   length
 
-\</div\>\<h3 id=\"a2.3Polydispersity\"\>\<span class=\"wikianchor\"
-id=\"section23\"\>2.3 Polydispersity\</span\>\</h3\> \<div
-style=\"background: lightblue\" class=\"wikipage\"\>
+\</div\>
+
+### \<span class=\"wikianchor\" id=\"section23\"\>2.3 Polydispersity\</span\>
+
+\<div style=\"background: lightblue\" class=\"wikipage\"\>
 
 \<span class=\"wikianchor\" id=\"task8\"\> **TASK 8:** \</span\> Apply
 polydispersity to model parameters
@@ -258,8 +268,10 @@ curve?
 
 Repeat the exercise for the cylinder model in \"Fitpage2\"
 
-\</div\>\<h2 id=\"a3.FittingSANSdata\"\>\<span class=\"wikianchor\"
-id=\"section3\"\>3. Fitting SANS data\</span\>\</h2\>
+\</div\>
+
+\<span class=\"wikianchor\" id=\"section3\"\>3. Fitting SANS data\</span\>
+--------------------------------------------------------------------------
 
 This part of the exercise will use real SANS data taken from a study of
 surfactant self assembly in deep eutectic solvents (DES).
@@ -272,9 +284,9 @@ SasView
 Before starting this part of the exercise, you should have a clean
 SasView instance. Quit SasView and restart it.
 
-\</div\>\<h3 id=\"a3.1BackgroundInformation\"\>\<span
-class=\"wikianchor\" id=\"section31\"\>3.1 Background
-Information\</span\>\</h3\>
+\</div\>
+
+### \<span class=\"wikianchor\" id=\"section31\"\>3.1 Background Information\</span\>
 
 Deep eutectic solvents are a class of ionic liquids formed from a
 hydrogen bond donor and a halide salt. At a certain mixture ratio, the
@@ -380,9 +392,7 @@ All the data files have been processed to 1D scattering curves with the
 solvent background subtracted to leave only the coherent scattering
 signal on absolute scale.
 
-\<h3 id=\"a3.2CalculatingScatteringLengthDensity\"\>\<span
-class=\"wikianchor\" id=\"section32\"\>3.2 Calculating Scattering Length
-Density\</span\>\</h3\>
+### \<span class=\"wikianchor\" id=\"section32\"\>3.2 Calculating Scattering Length Density\</span\>
 
 The scattering length density is given by
 
@@ -478,13 +488,12 @@ to calculate the overall scattering length density:
 src=\"http://trac.sasview.org/raw-attachment/wiki/TartuSchoolSasView/kemm37\_volumefraction\_sld.png\"
 /\>](http://trac.sasview.org/attachment/wiki/TartuSchoolSasView/kemm37_volumefraction_sld.png)
 
--   The scattering length density of SDS is 0.3x10\<sup\>-6\</sup\>
-    Å\<sup\>-2\</sup\>. If you have time, convince yourself that this is
-    the correct value.
+-   The scattering length density of SDS is 0.3x10 ^-6^ Å ^-2^ . If you
+    have time, convince yourself that this is the correct value.
 
-\</div\>\<h3 id=\"a3.3LoadingPlottingandExaminingthedata\"\>\<span
-class=\"wikianchor\" id=\"section33\"\>3.3 Loading, Plotting, and
-Examining the data\</span\>\</h3\>
+\</div\>
+
+### \<span class=\"wikianchor\" id=\"section33\"\>3.3 Loading, Plotting, and Examining the data\</span\>
 
 You will now load the data into SasView and make a plot in order to
 visually inspect the scattering curves.
@@ -537,10 +546,11 @@ needed.
 -   What can you say about the possible solution structure from looking
     at the data?
 
-\</div\>\<h3 id=\"a3.4GuinerandKratkyPlots\"\>\<span
-class=\"wikianchor\" id=\"section34\"\>3.4 Guiner and Kratky
-Plots\</span\>\</h3\> \<div style=\"background: lightblue\"
-class=\"wikipage\"\>
+\</div\>
+
+### \<span class=\"wikianchor\" id=\"section34\"\>3.4 Guiner and Kratky Plots\</span\>
+
+\<div style=\"background: lightblue\" class=\"wikipage\"\>
 
 \<span class=\"wikianchor\" id=\"task15\"\> **TASK 15:** \</span\>
 Guiner Analysis
@@ -575,9 +585,11 @@ Repeat for the 7p5hSDS\_dChCldUrea\_sub.txt dataset.
 
 -   What do these plots tell you about your data and initial evaluation?
 
-\</div\>\<h3 id=\"a3.5Fittingthedata\"\>\<span class=\"wikianchor\"
-id=\"section35\"\>3.5 Fitting the data\</span\>\</h3\> \<div
-style=\"background: lightblue\" class=\"wikipage\"\>
+\</div\>
+
+### \<span class=\"wikianchor\" id=\"section35\"\>3.5 Fitting the data\</span\>
+
+\<div style=\"background: lightblue\" class=\"wikipage\"\>
 
 \<span class=\"wikianchor\" id=\"task17\"\> **TASK 17:** \</span\>
 Fitting the lowest concentration data.
@@ -605,8 +617,10 @@ Repeat for other concentrations
 -   Does the same model fit all data?
 -   What is consistent between datasets? What is different?
 
-\</div\>\<h2 id=\"Resources\"\>\<span class=\"wikianchor\"
-id=\"resources\"\>Resources\</span\>\</h2\>
+\</div\>
+
+\<span class=\"wikianchor\" id=\"resources\"\>Resources\</span\>
+----------------------------------------------------------------
 
 -   The original
     [paper](http://trac.sasview.org/attachment/wiki/TartuSchoolSasView/MicelleStructureinDeepEutecticSolvents.pdf "Attachment 'MicelleStructureinDeepEutecticSolvents.pdf' in TartuSchoolSasView")

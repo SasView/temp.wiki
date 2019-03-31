@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h1 id=\"DeveloperSetupforWindows32-bit\"\>Developer
-Setup for Windows (32-bit)\</h1\>
+\<html\>\<body\>
+
+Developer Setup for Windows (32-bit)
+====================================
 
 -   Make sure to download 32 bit packages!
 
@@ -10,11 +12,11 @@ Setup for Windows (32-bit)\</h1\>
     the preferred developer distribution. If you want to try that out,
     see \[ [AnacondaSetup?](AnacondaSetup) \].
 
-\<h2 id=\"InstallPython\"\>Install Python\</h2\>
+Install Python
+--------------
 
 -   Install python 2.7 from [\<span
-    class=\"icon\"\>​\</span\>http://www.python.org/download/releases/](http://www.python.org/download/releases/)
-    \<br /\>
+    class=\"icon\"\>​\</span\>http://www.python.org/download/releases/](http://www.python.org/download/releases/)\
 
 <!-- -->
 
@@ -40,13 +42,14 @@ Setup for Windows (32-bit)\</h1\>
 
         PATH c:/Python25; %PATH%
 
-\<h2 id=\"InstallwxPython3.0\"\>Install wxPython 3.0\</h2\>
+Install wxPython 3.0
+--------------------
 
 -   Get wxPython 3.0 from [\<span
     class=\"icon\"\>​\</span\>http://www.wxpython.org/download.php\#stable](http://www.wxpython.org/download.php#stable)
 
-\<h2 id=\"Installotherexternalpackages\"\>Install other external
-packages\</h2\>
+Install other external packages
+-------------------------------
 
 -   There are several external packages that need to be installed. A
     complete up to date list can be found [here](WinBuildDependencies)
@@ -73,7 +76,8 @@ packages\</h2\>
 >
 >     C:\Users\rqh12525\Desktop\Periodic table\periodictable-1.3.0>c:/Python27/python.exe setup.py install
 
-\<h2 id=\"Getthesourcecode\"\>Get the source code\</h2\>
+Get the source code
+-------------------
 
 -   To obtain the source code you need to have git running. if you
     haven\'t already got it, it can be obtained from [\<span
@@ -95,7 +99,8 @@ packages\</h2\>
     class=\"icon\"\>​\</span\>tortoise](https://code.google.com/p/tortoisegit/)
     .
 
-\<h2 id=\"BuildSasView\"\>Build SasView\</h2\>
+Build SasView
+-------------
 
 -   Now that the files are downloaded it\'s time to build. Go to where
     you downloaded SasView and look for a file called \'run.py\' which
@@ -126,7 +131,8 @@ packages\</h2\>
 
     c:\sasview>python setup.py build -c mingw32
 
-\<h2 id=\"InstallSasView\"\>Install SasView\</h2\>
+Install SasView
+---------------
 
 -   Installing is straight forward. Use a similar approach to building
     SasView by using the code below.
@@ -144,7 +150,8 @@ packages\</h2\>
         [build]
         compiler=mingw32
 
-\<h2 id=\"RunSasView\"\>Run SasView\</h2\>
+Run SasView
+-----------
 
 -   Use the following command to run SasView. (Make sure you are in the
     directory where sasview.py is located).
@@ -166,7 +173,8 @@ packages\</h2\>
 
 -   Done!
 
-\<h2 id=\"BuildingtheHelpDocs\"\>Building the Help Docs\</h2\>
+Building the Help Docs
+----------------------
 
 The process for building the help docs has been steadily evolving. The
 latest instructions might be found [here](BuildDocs)

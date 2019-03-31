@@ -1,4 +1,7 @@
-\<html\>\<body\>\<h2 id=\"BuildServers\"\>Build Servers\</h2\>
+\<html\>\<body\>
+
+Build Servers
+-------------
 
 Builds of [SasView?](DevNotes_Obsolete_SasView) , both release and
 trunk, are automated using Jenkins [\<span
@@ -23,7 +26,10 @@ on a number of servers:
     class=\"icon\"\>​\</span\>http://build.sasview.org](http://build.sasview.org)
     )
 
-\<h2 id=\"Access\"\>Access\</h2\> \<h3 id=\"Jenkins\"\>Jenkins\</h3\>
+Access
+------
+
+### Jenkins
 
 -   UTK hosted - talk to Andrew, Mathieu, Tobias or Peter. You can have
     a Jenkins account if you need one for setting up jobs, configuring
@@ -31,7 +37,7 @@ on a number of servers:
 -   SNS hosted - talk to Mathieu
 -   ISIS hosted - talk to Peter
 
-\<h3 id=\"WindowsBuilds\"\>Windows Builds\</h3\>
+### Windows Builds
 
 The windows builds are done on a virtualbox VM running on
 danse2.chem.utk.edu.
@@ -49,7 +55,8 @@ and \<tt\>username\</tt\> is your username.
 Then connect your RDP client (Remote Desktop) to \<tt\>localhost\</tt\>
 on the port you chose (e.g. 3389).
 
-\<h2 id=\"FuturePlans\"\>Future Plans\</h2\>
+Future Plans
+------------
 
 Move all builds to servers at ESS data centre in Denmark.
 

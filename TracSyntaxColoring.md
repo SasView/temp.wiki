@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h1 id=\"SyntaxColoringofSourceCode\"\>Syntax Coloring
-of Source Code\</h1\>
+\<html\>\<body\>
+
+Syntax Coloring of Source Code
+==============================
 
 Trac supports language-specific syntax highlighting of source code
 within wiki formatted text in [wiki
@@ -29,7 +31,7 @@ these packages (see [\#ExtraSoftware](TracSyntaxColoring#ExtraSoftware)
 section below). If none of these packages is available, Trac will
 display the data as plain text.
 
-\<h3 id=\"AboutPygments\"\>About Pygments\</h3\>
+### About Pygments
 
 Starting with trac 0.11 [\<span
 class=\"icon\"\>​\</span\>pygments](http://pygments.org/) will be the
@@ -48,8 +50,10 @@ supported pygments lexers is growing weekly. Just have a look at the
 page of [\<span class=\"icon\"\>​\</span\>supported
 lexers](http://pygments.org/docs/lexers/) on the pygments webpage.
 
-\<h2 id=\"SyntaxColoringSupport\"\>Syntax Coloring Support\</h2\> \<h3
-id=\"KnownMIMETypes\"\>Known MIME Types\</h3\>
+Syntax Coloring Support
+-----------------------
+
+### Known MIME Types
 
 \<div class=\"mimetypes\"\>\<thead\>\</thead\>\<tbody\>\</tbody\>
 
@@ -1138,8 +1142,7 @@ highlighted and not rendered, use the \<tt\>text/xml\</tt\> mimetype.
 If mimetype such as \'svn:mime-type\' is set to \'text/plain\', there is
 no coloring even if file is known type like \'java\'.
 
-\<h3 id=\"language-supported\"\>List of Languages Supported, by
-Highlighter\</h3\>
+### List of Languages Supported, by Highlighter
 
 This list is only indicative.
 
@@ -1179,7 +1182,7 @@ C
 
 C\#
 
-✓ \<sup\> [(1)](TracSyntaxColoring#a1) \</sup\>
+✓ ^[(1)](TracSyntaxColoring#a1)^
 
 ✓
 
@@ -1201,7 +1204,7 @@ CMake
 
 Java
 
-✓ \<sup\> [(2)](TracSyntaxColoring#a2) \</sup\>
+✓ ^[(2)](TracSyntaxColoring#a2)^
 
 ✓
 
@@ -1241,7 +1244,7 @@ Elisp
 
 Fortran
 
-✓ \<sup\> [(1)](TracSyntaxColoring#a1) \</sup\>
+✓ ^[(1)](TracSyntaxColoring#a1)^
 
 ✓
 
@@ -1297,7 +1300,7 @@ Mako
 
 ✓
 
-Matlab \<sup\> [(3)](TracSyntaxColoring#a3) \</sup\>
+Matlab ^[(3)](TracSyntaxColoring#a3)^
 
 ✓
 
@@ -1357,7 +1360,7 @@ Ruby
 
 ✓
 
-✓ \<sup\> [(1)](TracSyntaxColoring#a1) \</sup\>
+✓ ^[(1)](TracSyntaxColoring#a1)^
 
 ✓
 
@@ -1403,7 +1406,7 @@ Tex
 
 Verilog
 
-✓ \<sup\> [(2)](TracSyntaxColoring#a2) \</sup\>
+✓ ^[(2)](TracSyntaxColoring#a2)^
 
 ✓
 
@@ -1447,7 +1450,8 @@ treat \<tt\>.m\</tt\> files as MATLAB files, add \"text/matlab:m\" to
 the \"mime\_map\" setting in the [\[mimeviewer\] section of
 trac.ini](http://trac.sasview.org/wiki/TracIni#mimeviewer-section) .*
 
-\<h2 id=\"ExtraSoftware\"\>Extra Software\</h2\>
+Extra Software
+--------------
 
 -   GNU Enscript --- [\<span
     class=\"icon\"\>​\</span\>http://directory.fsf.org/GNU/enscript.html](http://directory.fsf.org/GNU/enscript.html)
@@ -1458,7 +1462,7 @@ trac.ini](http://trac.sasview.org/wiki/TracIni#mimeviewer-section) .*
 -   **Pygments --- [\<span
     class=\"icon\"\>​\</span\>http://pygments.org/](http://pygments.org/)**
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [WikiProcessors](WikiProcessors) ,
 [WikiFormatting](WikiFormatting) , [TracWiki](TracWiki) ,

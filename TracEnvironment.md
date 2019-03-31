@@ -1,10 +1,13 @@
-\<html\>\<body\>\<h1 id=\"TheTracEnvironment\"\>The Trac
-Environment\</h1\>
+\<html\>\<body\>
+
+The Trac Environment
+====================
 
 Trac uses a directory structure and a database for storing project data.
 The directory is referred to as the "environment".
 
-\<h2 id=\"CreatinganEnvironment\"\>Creating an Environment\</h2\>
+Creating an Environment
+-----------------------
 
 A new Trac environment is created using [trac-admin\'s
 initenv](TracAdmin#initenv) :
@@ -14,7 +17,7 @@ initenv](TracAdmin#initenv) :
 \<tt\>trac-admin\</tt\> will ask you for the name of the project and the
 database connection string (explained below).
 
-\<h3 id=\"SomeUsefulTips\"\>Some Useful Tips\</h3\>
+### Some Useful Tips
 
 -   The user under which the web server runs will require file system
     write permission to the environment directory and all the files
@@ -56,8 +59,8 @@ database connection string (explained below).
     environment](TracUpgrade#UpgradetheTracEnvironment) before being
     able to use it.
 
-\<h2 id=\"DatabaseConnectionStrings\"\>Database Connection
-Strings\</h2\>
+Database Connection Strings
+---------------------------
 
 Since version 0.9, Trac supports both [\<span
 class=\"icon\"\>​\</span\>SQLite](http://sqlite.org/) and [\<span
@@ -69,7 +72,7 @@ projects. The database file is then stored in the environment directory,
 and can easily be [backed up](TracBackup) together with the rest of the
 environment.
 
-\<h3 id=\"SQLiteConnectionString\"\>SQLite Connection String\</h3\>
+### SQLite Connection String
 
 The connection string for an SQLite database is:
 
@@ -78,8 +81,7 @@ The connection string for an SQLite database is:
 where \<tt\>db/trac.db\</tt\> is the path to the database file within
 the Trac environment.
 
-\<h3 id=\"PostgreSQLConnectionString\"\>PostgreSQL Connection
-String\</h3\>
+### PostgreSQL Connection String
 
 If you want to use PostgreSQL or MySQL instead, you\'ll have to use a
 different connection string. For example, to connect to a PostgreSQL
@@ -140,7 +142,7 @@ a different schema in the connection string:
 
     postgres://user:pass@server/database?schema=yourschemaname
 
-\<h3 id=\"MySQLConnectionString\"\>MySQL Connection String\</h3\>
+### MySQL Connection String
 
 If you want to use MySQL instead, you\'ll have to use a different
 connection string. For example, to connect to a MySQL database on the
@@ -150,7 +152,8 @@ connection string is:
 
     mysql://johndoe:letmein@localhost:3306/trac
 
-\<h2 id=\"SourceCodeRepository\"\>Source Code Repository\</h2\>
+Source Code Repository
+----------------------
 
 Since version 0.12, a single Trac environment can be connected to more
 than one repository. There are many different ways to connect
@@ -188,7 +191,8 @@ The configuration for a scoped Subversion repository would be:
     repository_type = svn
     repository_dir = /path/to/your/repository/scope/within/repos
 
-\<h2 id=\"DirectoryStructure\"\>Directory Structure\</h2\>
+Directory Structure
+-------------------
 
 An environment directory will usually consist of the following files and
 directories:
@@ -218,15 +222,14 @@ directories:
         style, described in
         [TracInterfaceCustomization\#SiteAppearance](TracInterfaceCustomization#SiteAppearance)
 
-\<h3 id=\"Caveat\"\>Caveat: don\'t confuse a *Trac environment
-directory* with the *source code repository directory* \</h3\>
+### Caveat: don\'t confuse a *Trac environment directory* with the *source code repository directory*
 
 This is a common beginners\' mistake. It happens that the structure for
 a Trac environment is loosely modelled after the Subversion repository
 directory structure, but those are two disjoint entities and they are
 not and *must not* be located at the same place.
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [TracAdmin](TracAdmin) , [TracBackup](TracBackup) ,
 [TracIni](TracIni) , [TracGuide](TracGuide)

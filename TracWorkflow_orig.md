@@ -46,7 +46,7 @@ will behave like they did in 0.10.
 
 Graphically, that looks like this:
 
-::: {#trac-workflow-graph-7fc411a2ac58 .trac-workflow-graph .system-message}
+::: {#trac-workflow-graph-7fc40c7dae88 .trac-workflow-graph .system-message}
 Enable JavaScript to display the workflow graph.
 :::
 
@@ -66,7 +66,7 @@ the 0.10 releases.
 
 Graphically, it looks like this:
 
-::: {#trac-workflow-graph-7fc413821c58 .trac-workflow-graph .system-message}
+::: {#trac-workflow-graph-7fc40c7daa28 .trac-workflow-graph .system-message}
 Enable JavaScript to display the workflow graph.
 :::
 

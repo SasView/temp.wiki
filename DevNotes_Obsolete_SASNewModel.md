@@ -15,8 +15,8 @@ models](https://github.com/SasView/sasmodels%20) github repo. These
 instructions will remain valid for anyone wishing to download and work
 on an older revision of the code.
 
-\<h1 id=\"CreatingNewModelsinSasView\"\>Creating New Models in
-SasView\</h1\>
+Creating New Models in SasView
+==============================
 
 This document provides an introduction for creating new scattering
 models in the software SasView (originallyl known as SansView). For the
@@ -30,7 +30,8 @@ class=\"icon\"\>​\</span\>http://danse.chem.utk.edu/lecture\_html/model\_les1.
 . The developer\'s corner page [Developing SasView with
 Eclipse](DevNotes_Obsolete_Development) may also be of interest.
 
-\<h2 id=\"Architecture\"\>Architecture\</h2\>
+Architecture
+------------
 
 Most of Sansview including the GUI, plotting and fitting functions is
 written in python. Due to well known performance issues it makes sense
@@ -39,7 +40,8 @@ here both C and C++. In sansview the interface between the Python and
 C++ is done with the ctypes library, though in practice we hardly need
 to deal with this.
 
-\<h2 id=\"WritingyourCModel\"\>Writing your C++ Model\</h2\>
+Writing your C++ Model
+----------------------
 
 Here we discuss only the basics of getting a model to work; for a more
 detailed tutorial on computation of form factors see the sans toolbox at
@@ -148,8 +150,8 @@ most trivial way possible.
 Now we have all the code we need to create a flat line across our screen
 at 1.0 in the model plot.
 
-\<h2 id=\"IncorporatingyourModelinSasView\"\>Incorporating your Model in
-SasView\</h2\>
+Incorporating your Model in SasView
+-----------------------------------
 
 The wrapper for python will create 3 separate chunks of code --
 *CtestModel.cpp, CtestModel.py and testModel.py* -- this being what is

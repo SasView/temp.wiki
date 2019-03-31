@@ -1,5 +1,10 @@
-\<html\>\<body\>\<h1 id=\"CategoriesinSansview\"\>Categories in
-Sansview\</h1\> \<h2 id=\"Description\"\>Description\</h2\>
+\<html\>\<body\>
+
+Categories in Sansview
+======================
+
+Description
+-----------
 
 Categories in Sansview is a new project to categorise the SANS models
 for easy selection from the GUI. In the fitpanel brought up are two
@@ -11,7 +16,8 @@ from the UI using the Category Manager. This can be accessed via View ⇒
 [CategoryManager?](DevNotes_Projects_CategoryManager) . A model can also
 belong to multiple categories.
 
-\<h2 id=\"Architecture\"\>Architecture\</h2\>
+Architecture
+------------
 
 Categories are stored in a dictionary that links categories to model
 names. The setup script was modified to scan the Sansview installation
@@ -48,7 +54,8 @@ place to start is with the methods and docs in
 implemented in basepage.py and
 [CategoryInstaller?](DevNotes_Projects_CategoryInstaller) .
 
-\<h2 id=\"Contact\"\>Contact\</h2\>
+Contact
+-------
 
 kieranrcampbell {AT} gmail.com for details
 

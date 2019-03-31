@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h1 id=\"TracInstallationGuidefor1.0\"\>Trac
-Installation Guide for 1.0\</h1\>
+\<html\>\<body\>
+
+Trac Installation Guide for 1.0
+===============================
 
 \<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
 
@@ -82,8 +84,10 @@ involved.
         tickets](#AutomaticreferencetotheSVNchangesetsinTractickets)
     2.  [Using Trac](#UsingTrac)
 
-\<h2 id=\"Dependencies\"\>Dependencies\</h2\> \<h3
-id=\"MandatoryDependencies\"\>Mandatory Dependencies\</h3\>
+Dependencies
+------------
+
+### Mandatory Dependencies
 
 To install Trac, the following software packages must be installed:
 
@@ -160,8 +164,9 @@ It is **very** important to read carefully the [\<span
 class=\"icon\"\>​\</span\>MySqlDb](http://trac.edgewall.org/intertrac/MySqlDb "MySqlDb in Trac project trac")
 page before creating the database.
 
-\<h3 id=\"OptionalDependencies\"\>Optional Dependencies\</h3\> \<h4
-id=\"VersionControlSystem\"\>Version Control System\</h4\> \<h5
+### Optional Dependencies
+
+\<h4 id=\"VersionControlSystem\"\>Version Control System\</h4\> \<h5
 id=\"Subversion\"\>Subversion\</h5\>
 
 -   [\<span
@@ -267,8 +272,10 @@ that the information there *probably concern older versions of Trac than
 the one you\'re installing* (there are even some pages that are still
 talking about Trac 0.8!).
 
-\<h2 id=\"InstallingTrac\"\>Installing Trac\</h2\> \<h3
-id=\"Usingeasy\_install\"\>Using \<tt\>easy\_install\</tt\>\</h3\>
+Installing Trac
+---------------
+
+### Using \<tt\>easy\_install\</tt\>
 
 One way to install Trac is using [\<span
 class=\"icon\"\>​\</span\>setuptools](http://pypi.python.org/pypi/setuptools)
@@ -290,7 +297,7 @@ A few examples:
     localized version of Trac; either use a released version or install
     from source
 
-\<h3 id=\"Usingpip\"\>Using \<tt\>pip\</tt\>\</h3\>
+### Using \<tt\>pip\</tt\>
 
 \'pip\' is an easy\_install replacement that is very useful to quickly
 install python packages. To get a trac installation up and running in
@@ -323,7 +330,7 @@ Additionally, you can install several trac plugins (listed [\<span
 class=\"icon\"\>​\</span\>here](http://pypi.python.org/pypi?:action=search&term=trac&submit=search)
 ) through pip.
 
-\<h3 id=\"Fromsource\"\>From source\</h3\>
+### From source
 
 Of course, using the python-typical setup at the top of the source
 directory also works.
@@ -357,7 +364,7 @@ Alternatively, you can do a \<tt\>bdist\_egg\</tt\> and copy the .egg
 from dist/ to the place of your choice, or you can create a Windows
 installer (\<tt\>bdist\_wininst\</tt\>).
 
-\<h3 id=\"AdvancedOptions\"\>Advanced Options\</h3\>
+### Advanced Options
 
 To install Trac to a custom location, or find out about other advanced
 installation options, run:
@@ -387,8 +394,8 @@ libraries and dependencies into
 \<tt\>/Library/Python/2.5/site-packages\</tt\>, which is Apple\'s
 preferred location for third-party Python application installations.
 
-\<h2 id=\"CreatingaProjectEnvironment\"\>Creating a Project
-Environment\</h2\>
+Creating a Project Environment
+------------------------------
 
 A [Trac environment](TracEnvironment) is the backend storage where Trac
 stores information like wiki pages, tickets, reports, settings, etc. An
@@ -433,8 +440,12 @@ afterwards. For example on Linux, with the web server running as user
 **Warning:** Please only use ASCII-characters for account name and
 project path, unicode characters are not supported there.
 
-\</div\>\<h2 id=\"DeployingTrac\"\>Deploying Trac\</h2\> \<h3
-id=\"RunningtheStandaloneServer\"\>Running the Standalone Server\</h3\>
+\</div\>
+
+Deploying Trac
+--------------
+
+### Running the Standalone Server
 
 After having created a Trac environment, you can easily try the web
 interface by running the standalone server [tracd](TracStandalone) :
@@ -450,7 +461,7 @@ skip the environment list by starting it like this:
 
     $ tracd -s --port 8000 /path/to/myproject
 
-\<h3 id=\"RunningTraconaWebServer\"\>Running Trac on a Web Server\</h3\>
+### Running Trac on a Web Server
 
 Trac provides various options for connecting to a \"real\" web server:
 
@@ -608,7 +619,8 @@ PYTHON\_EGG\_CACHE environment variable. Refer to your server
 documentation for detailed instructions on how to set environment
 variables.
 
-\<h2 id=\"ConfiguringAuthentication\"\>Configuring Authentication\</h2\>
+Configuring Authentication
+--------------------------
 
 Trac uses HTTP authentication. You\'ll need to configure your webserver
 to request authentication when the \<tt\>\.../login\</tt\> URL is hit
@@ -633,8 +645,8 @@ Please refer to one of the following sections:
 -   [TracFastCgi](TracFastCgi) if you\'re using another web server with
     FCGI support (Cherokee, Lighttpd, LiteSpeed, nginx)
 
-\<h2 id=\"Grantingadminrightstotheadminuser\"\>Granting admin rights to
-the admin user\</h2\>
+Granting admin rights to the admin user
+---------------------------------------
 
 Grant admin rights to user admin:
 
@@ -643,9 +655,10 @@ Grant admin rights to user admin:
 This user will have an \"Admin\" entry menu that will allow you to admin
 your trac project.
 
-\<h2 id=\"Finishingtheinstall\"\>Finishing the install\</h2\> \<h3
-id=\"AutomaticreferencetotheSVNchangesetsinTractickets\"\>Automatic
-reference to the SVN changesets in Trac tickets\</h3\>
+Finishing the install
+---------------------
+
+### Automatic reference to the SVN changesets in Trac tickets
 
 You can configure SVN to automatically add a reference to the changeset
 into the ticket comments, whenever changes are committed to the
@@ -670,7 +683,7 @@ For more information, see the documentation of the
 \<tt\>CommitTicketUpdater\</tt\> component in the \"Plugins\" admin
 panel.
 
-\<h3 id=\"UsingTrac\"\>Using Trac\</h3\>
+### Using Trac
 
 Once you have your Trac site up and running, you should be able to
 create tickets, view the timeline, browse your version control
@@ -687,7 +700,7 @@ authenticated users to see the full set of features.
 [\<span class=\"icon\"\>​\</span\>The Trac
 Team](http://trac.edgewall.org/intertrac/TracTeam "TracTeam in Trac project trac")
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [\<span
 class=\"icon\"\>​\</span\>TracInstallPlatforms](http://trac.edgewall.org/intertrac/TracInstallPlatforms "TracInstallPlatforms in Trac project trac")

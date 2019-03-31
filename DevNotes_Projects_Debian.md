@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h2 id=\"DebianWorkPackage\"\>Debian Work
-Package\</h2\>
+\<html\>\<body\>
+
+Debian Work Package
+-------------------
 
 There is no \'official\' distribution of SasView on Linux/Unix.
 

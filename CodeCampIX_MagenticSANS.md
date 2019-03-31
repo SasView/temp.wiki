@@ -1,4 +1,7 @@
-\<html\>\<body\>\<h1 id=\"MagneticSANS\"\>Magnetic SANS\</h1\>
+\<html\>\<body\>
+
+Magnetic SANS
+=============
 
 Working group page for efforts on magnetic SANS.
 

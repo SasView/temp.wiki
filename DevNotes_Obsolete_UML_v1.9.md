@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h1 id=\"UMLdiagramsforSansViewversion1.9.1\"\>UML
-diagrams for SansView version 1.9.1\</h1\>
+\<html\>\<body\>
+
+UML diagrams for SansView version 1.9.1
+=======================================
 
 [\<span class=\"icon\"\>​\</span\>Old UML Diagrams showing external and
 internal class dependencies](http://danse.chem.utk.edu/diagrams.html) -

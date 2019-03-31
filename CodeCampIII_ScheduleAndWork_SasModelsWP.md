@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h2 id=\"SasModelsRedesignTasks\"\>SasModels Redesign
-Tasks\</h2\>
+\<html\>\<body\>
+
+SasModels Redesign Tasks
+------------------------
 
 \<div\>\<dl class=\"wiki compact\"\>\<dt\>
 [\#90](/ticket/90 "Provide a way for plugin models to use the built-in polydispersity ...")
@@ -119,7 +121,8 @@ code\</dd\>\<dt\>
 \</dt\>\<dd\>convert non builtin models in the marketplace to new
 API\</dd\>\</dl\>\</div\>
 
-\<h2 id=\"Practicalities\"\>Practicalities\</h2\>
+Practicalities
+--------------
 
 The list of (non)overlapping SasView-SASfit models can be viewed at:
 [\<span
@@ -151,8 +154,10 @@ Options for Angstrom symbol:
 -   {\\buildrel {\\circ} \\over {\\text{A}}}\\vphantom{A}
 -   \\text{nm}/10
 
-\<h2 id=\"WorkPlanTasksIdeas\"\>Work Plan/Tasks/Ideas\</h2\> \<h3
-id=\"Level1\"\>Level 1\</h3\>
+Work Plan/Tasks/Ideas
+---------------------
+
+### Level 1
 
 -   Python Polydispersity - Paul -
     [\#313](http://trac.sasview.org/ticket/313 "task: Python polydispersity (closed: wontfix)")
@@ -171,7 +176,7 @@ id=\"Level1\"\>Level 1\</h3\>
 -   sasmodels unittest - Paul K? or Peter? -
     [\#319](http://trac.sasview.org/ticket/319 "task: sasmodels unit testing (closed: fixed)")
 
-\<h3 id=\"Level2\"\>Level 2\</h3\>
+### Level 2
 
 -   Migrate models - need a checklist and progress tracking for this
     -   **Magnetic models **
@@ -186,7 +191,7 @@ id=\"Level1\"\>Level 1\</h3\>
 -   Model discovery in sasview
 -   Move dataloader
 
-\<h3 id=\"Level3\"\>Level 3\</h3\>
+### Level 3
 
 -   Refactor models interface
     -   Attributes
@@ -197,7 +202,7 @@ id=\"Level1\"\>Level 1\</h3\>
 -   Complex scattering lengths
 -   Make \"simple model\" system in sasview add a model in the new style
 
-\<hr /\>
+------------------------------------------------------------------------
 
 -   Start from P Kienzle sasmodels work - fork sasmodels
 -   Refactor of sasview to use new package
@@ -205,17 +210,18 @@ id=\"Level1\"\>Level 1\</h3\>
 -   Cross validate against existing sas.models
 -   Polydispersity for python models
 
-\<h2 id=\"Issues\"\>Issues\</h2\>
+Issues
+------
 
 -   Normalization
 -   PqSq
 -   Single vs double
 -   Make sure model is rebuilt if c changes
 
-\<h2 id=\"WorkPackageDescriptionFromGoogleDocs\"\>Work Package
-Description (From Google Docs)\</h2\> \<h3
-id=\"Simplifyadditionofnewmodels\"\>Simplify addition of new
-models\</h3\>
+Work Package Description (From Google Docs)
+-------------------------------------------
+
+### Simplify addition of new models
 
 **Statement of Problem to address:**
 

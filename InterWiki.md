@@ -1,11 +1,14 @@
-\<html\>\<body\>\<h1 id=\"SupportforInterWikilinks\"\>Support for
-[InterWiki](InterWiki) links\</h1\>
+\<html\>\<body\>
+
+Support for [InterWiki](InterWiki) links
+========================================
 
 *(since [\<span
 class=\"icon\"\>​\</span\>0.10](http://trac.edgewall.org/intertrac/milestone%3A0.10 "milestone:0.10 in Trac project trac")
 )*
 
-\<h2 id=\"Definition\"\>Definition\</h2\>
+Definition
+----------
 
 An [InterWiki](InterWiki) link can be used for referring to a Wiki page
 located in another Wiki system, and by extension, to any object located
@@ -17,7 +20,8 @@ by [\<span
 class=\"icon\"\>​\</span\>TortoiseSvn](http://trac.edgewall.org/intertrac/TortoiseSvn "TortoiseSvn in Trac project trac")
 .
 
-\<h2 id=\"LinkSyntax\"\>Link Syntax\</h2\>
+Link Syntax
+-----------
 
     <target_wiki>(:<identifier>)+
 
@@ -41,7 +45,7 @@ target is simply *appended* to the URL, Trac supports parametric
 arguments. The argument list is formed by splitting the page identifier
 using the \":\" separator.
 
-\<h3 id=\"interwiki\"\>\[interwiki\]\</h3\>
+### \[interwiki\]
 
 Every option in the \<tt\>\[interwiki\]\</tt\> section in
 [TracIni](TracIni) defines one [InterWiki](InterWiki) prefix. The option
@@ -56,7 +60,8 @@ Parametric URLs are supported as well.
     PEP = http://www.python.org/peps/pep-$1.html Python Enhancement Proposal $1
     tsvn = tsvn: Interact with TortoiseSvn
 
-\<h2 id=\"Examples\"\>Examples\</h2\>
+Examples
+--------
 
 If the following is an excerpt of the [InterMapTxt](InterMapTxt) page:
 
@@ -91,7 +96,7 @@ Then,
     and the *title* for that link would be \"Message 4346 in Trac
     Mailing List\"
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [InterTrac](InterTrac) , [InterMapTxt](InterMapTxt)
 

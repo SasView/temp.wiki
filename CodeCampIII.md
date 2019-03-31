@@ -1,9 +1,12 @@
-\<html\>\<body\>\<h1 id=\"SasViewCodeCamp-III\"\>SasView Code
-Camp-III\</h1\>
+\<html\>\<body\>
+
+SasView Code Camp-III
+=====================
 
 *(Last edited: 13-Jan-2015)*
 
-\<h2 id=\"Introduction\"\>Introduction\</h2\>
+Introduction
+------------
 
 The third [\<span
 class=\"icon\"\>​\</span\>SasView](http://www.sasview.org/) Code Camp
@@ -17,8 +20,8 @@ in Copenhagen.
 Local arrangements were made by Torben Nielsen and Thomas Larsen with
 details on the [planning page](CodeCampIII_Planning) .
 
-\<h2 id=\"InitialgoalssetfortheCodeCamp\"\>Initial goals set for the
-Code Camp\</h2\>
+Initial goals set for the Code Camp
+-----------------------------------
 
 -   Release 3.1 preparation with the minimum requirements:
     -   New Models interface
@@ -54,7 +57,8 @@ Code Camp\</h2\>
         -   Advances on other projects which could involve providing a
             design or a report on options etc.
 
-\<h2 id=\"Participants\"\>Participants\</h2\>
+Participants
+------------
 
 \<tbody\>
 
@@ -84,11 +88,13 @@ Wim Bouwman (DUT)
 
 \</tbody\>
 
-\<h2 id=\"Photos\"\>Photos\</h2\>
+Photos
+------
 
 Check back soon
 
-\<h2 id=\"ProgressandOutcomes\"\>Progress and Outcomes\</h2\>
+Progress and Outcomes
+---------------------
 
 The Code Camp gathered 10 developers working full time for over a week
 on the SasView code base. Further, the team was joined in the latter
@@ -188,7 +194,8 @@ of large calculations to clusters. Priorities were also touched upon.
 The goal is to use that discussion to develop the first roadmap document
 for the project, an exercise currently underway.
 
-\<h2 id=\"NextSteps\"\>Next Steps\</h2\>
+Next Steps
+----------
 
 At the end of the camp, the progress on all of the work packages was
 assessed and it was decided that the migration of models to the new,
@@ -207,19 +214,21 @@ The developers will continue to migrate models to the new sasmodels
 package and the necessary work to integrate it with the building of
 SasView will be performed.
 
-\<h2 id=\"TicketsCreatedandAddressedDuringtheCodeCamp\"\>Tickets Created
-and Addressed During the Code Camp\</h2\>
+Tickets Created and Addressed During the Code Camp
+--------------------------------------------------
 
-\<div xmlns=\"http://www.w3.org/1999/xhtml\"\> \<h2
-class=\"report-result\"\>Work Package: Reporting Enhancements \<span
-class=\"numrows\"\>(1 match)\</span\>\</h2\> \<thead\> \</thead\>
-\<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
+\<div xmlns=\"http://www.w3.org/1999/xhtml\"\>
+
+Work Package: Reporting Enhancements \<span class=\"numrows\"\>(1 match)\</span\>
+---------------------------------------------------------------------------------
+
+\<thead\> \</thead\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
 \</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
 \</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
 \</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
 \</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
 \</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
-\</tbody\>
+\</tbody\> \<tbody\> \</tbody\>
 
 \<tbody\>
 
@@ -242,8 +251,8 @@ messages](/ticket/331 "View ticket")
 
 smk78
 
-\<h2 class=\"report-result\"\>Work Package: SESANS Integration \<span
-class=\"numrows\"\>(10 matches)\</span\>\</h2\>
+Work Package: SESANS Integration \<span class=\"numrows\"\>(10 matches)\</span\>
+--------------------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?time=2015-02-11..2015-02-21&or&changetime=2015-02-11..2015-02-21&group=workpackage&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -327,8 +336,8 @@ fixed
 
 pkienzle
 
-\<h2 class=\"report-result\"\>Work Package: SasModels Redesign \<span
-class=\"numrows\"\>(11 matches)\</span\>\</h2\>
+Work Package: SasModels Redesign \<span class=\"numrows\"\>(11 matches)\</span\>
+--------------------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?time=2015-02-11..2015-02-21&or&changetime=2015-02-11..2015-02-21&group=workpackage&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -437,8 +446,8 @@ functions](/ticket/90 "View ticket")
 
 stephen.king\@stfc.ac.uk
 
-\<h2 class=\"report-result\"\>Work Package: SasView Admin \<span
-class=\"numrows\"\>(12 matches)\</span\>\</h2\>
+Work Package: SasView Admin \<span class=\"numrows\"\>(12 matches)\</span\>
+---------------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?time=2015-02-11..2015-02-21&or&changetime=2015-02-11..2015-02-21&group=workpackage&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -555,8 +564,8 @@ fixed
 
 smk78
 
-\<h2 class=\"report-result\"\>Work Package: SasView Bug Fixing \<span
-class=\"numrows\"\>(17 matches)\</span\>\</h2\>
+Work Package: SasView Bug Fixing \<span class=\"numrows\"\>(17 matches)\</span\>
+--------------------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?time=2015-02-11..2015-02-21&or&changetime=2015-02-11..2015-02-21&group=workpackage&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -729,8 +738,8 @@ page](/ticket/234 "View ticket")
 
 smk78
 
-\<h2 class=\"report-result\"\>Work Package: SasView Documentation \<span
-class=\"numrows\"\>(11 matches)\</span\>\</h2\>
+Work Package: SasView Documentation \<span class=\"numrows\"\>(11 matches)\</span\>
+-----------------------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?time=2015-02-11..2015-02-21&or&changetime=2015-02-11..2015-02-21&group=workpackage&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -850,8 +859,8 @@ ReST](/ticket/297 "View ticket")
 
 butler
 
-\<h2 class=\"report-result\"\>Work Package: SasView Framework
-Enhancements \<span class=\"numrows\"\>(2 matches)\</span\>\</h2\>
+Work Package: SasView Framework Enhancements \<span class=\"numrows\"\>(2 matches)\</span\>
+-------------------------------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?time=2015-02-11..2015-02-21&or&changetime=2015-02-11..2015-02-21&group=workpackage&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -881,8 +890,8 @@ krzywon
 
 butler
 
-\<h2 class=\"report-result\"\>Work Package: SasView GUI Enhancements
-\<span class=\"numrows\"\>(1 match)\</span\>\</h2\>
+Work Package: SasView GUI Enhancements \<span class=\"numrows\"\>(1 match)\</span\>
+-----------------------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?time=2015-02-11..2015-02-21&or&changetime=2015-02-11..2015-02-21&group=workpackage&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -905,8 +914,8 @@ richardh
 
 richardh
 
-\<h2 class=\"report-result\"\>Work Package: SasView GUI Redesign \<span
-class=\"numrows\"\>(1 match)\</span\>\</h2\>
+Work Package: SasView GUI Redesign \<span class=\"numrows\"\>(1 match)\</span\>
+-------------------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?time=2015-02-11..2015-02-21&or&changetime=2015-02-11..2015-02-21&group=workpackage&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -926,8 +935,8 @@ fixed
 
 butler
 
-\<h2 class=\"report-result\"\>Work Package: SasView QA and testing
-\<span class=\"numrows\"\>(4 matches)\</span\>\</h2\>
+Work Package: SasView QA and testing \<span class=\"numrows\"\>(4 matches)\</span\>
+-----------------------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?time=2015-02-11..2015-02-21&or&changetime=2015-02-11..2015-02-21&group=workpackage&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 

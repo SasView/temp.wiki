@@ -1,6 +1,10 @@
-\<html\>\<body\>\<h1 id=\"SasmodelMarketplaceDeployment\"\>Sasmodel
-Marketplace Deployment\</h1\> \<h2 id=\"ModelfileMimetypes\"\>!! Model
-file Mimetypes !!\</h2\>
+\<html\>\<body\>
+
+Sasmodel Marketplace Deployment
+===============================
+
+!! Model file Mimetypes !!
+--------------------------
 
 At Code Camp 8 (September 2018, Lund) it was deduced that it is not the
 Apache web server but rather some combination of methods called on the
@@ -14,7 +18,8 @@ that it would make sense to renew the disks in the danse2 server and
 slowly migrate active web services from danse to danse2. At which point
 this issue should be probed further as part of the transition.
 
-\<h2 id=\"WebsiteDeployment\"\>Website Deployment\</h2\>
+Website Deployment
+------------------
 
 Deployment for the Sasmodel Marketplace is mostly automatic:
 
@@ -37,7 +42,8 @@ the changes don\'t need to be deployed immediately, you don\'t need to
 manually reload the server; the changes will take effect after the daily
 restart.
 
-\<h2 id=\"AutomaticModelUpdating\"\>Automatic Model Updating\</h2\>
+Automatic Model Updating
+------------------------
 
 The entries on the marketplace for the models included with sasmodels
 will update automatically.
@@ -54,12 +60,13 @@ run the \<tt\>upload\_sasmodels.py\</tt\> script in that directory.
 The \<tt\>upload\_sasmodels.py\</tt\> script will check to see if any of
 the model files have changed, and if so, update their entries on the
 marketplace. If any new models have been added, they will be uploaded to
-the marketplace.\<br /\> This script does come with a caveat: if any
-model files are renamed, a new entry will be created for them on the
-marketplace, instead of updating the existing one.
+the marketplace.\
+This script does come with a caveat: if any model files are renamed, a
+new entry will be created for them on the marketplace, instead of
+updating the existing one.
 
-\<h2 id=\"UserPermissionsontheServer\"\>User Permissions on the
-Server\</h2\>
+User Permissions on the Server
+------------------------------
 
 Ideally, all files in the \<tt\>/var/www/marketplace.sasview.org\</tt\>
 directory should belong to the user/group \'www-data\'. However, the
@@ -76,8 +83,9 @@ If you need to make any manual changes in the
 \<tt\>/var/www/marketplace.sasview.org\</tt\> directory, make sure your
 user is a member of both the \'www-data\' and \'git\' groups. You can
 add a user to a group by running \<tt\>sudo adduser \[username\]
-\[group\]\</tt\>.\<br /\> Avoid using \<tt\>sudo\</tt\> when running
-commands that write to files (eg \<tt\>git pull\</tt\>), as this will
-set the owner of the files to \'root\'.
+\[group\]\</tt\>.\
+Avoid using \<tt\>sudo\</tt\> when running commands that write to files
+(eg \<tt\>git pull\</tt\>), as this will set the owner of the files to
+\'root\'.
 
 \</body\>\</html\>

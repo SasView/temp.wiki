@@ -1,11 +1,14 @@
-\<html\>\<body\>\<h1 id=\"CodeCampPlanningPage\"\>Code Camp Planning
-Page\</h1\>
+\<html\>\<body\>
+
+Code Camp Planning Page
+=======================
 
 In order to be more productive we need to commit to at least one of not
 two code camp locations and dates ahead. This page serves as a
 repository of information for the planning thereof.
 
-\<h2 id=\"Requirements\"\>Requirements\</h2\>
+Requirements
+------------
 
 Basic Requirements (as workshop gets larger will need to grow the number
 of rooms/seats):
@@ -30,7 +33,8 @@ Other considerations
 -   Interesting location to visit
 -   Costs should be kept as low as reasonably achievable with above
 
-\<h2 id=\"PotentialSites\"\>Potential Sites\</h2\>
+Potential Sites
+---------------
 
 Potential sites can be locations where there is an existing or potential
 SasView community or some other connections or it could be more remote.
@@ -59,7 +63,7 @@ development with developing and engaging the broader community.
 -   Brookhaven
 -   Berkeley
 
-\<h3 id=\"Bootcamps\"\>Boot camps\</h3\>
+### Boot camps
 
 [http://trac.sasview.org/wiki/BootCamp](BootCamp)
 

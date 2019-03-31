@@ -1,6 +1,10 @@
-\<html\>\<body\>\<h1
-id=\"SettingupPostfixandMailmanonUTKserver\"\>Setting up Postfix and
-Mailman on UTK server\</h1\> \<h2 id=\"Postfix\"\>Postfix\</h2\>
+\<html\>\<body\>
+
+Setting up Postfix and Mailman on UTK server
+============================================
+
+Postfix
+-------
 
 -   Some grimness here
 
@@ -45,7 +49,8 @@ class=\"icon\"\>​\</span\>https://www.mind-it.info/2014/02/22/forward-postfix-
 
     $ sudo service postfix reload
 
-\<h2 id=\"Mailman\"\>Mailman\</h2\>
+Mailman
+-------
 
 The default mailman does not properly support multiple domains. On the
 UTK server we need to have separate instances of mailman for each domain

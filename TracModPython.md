@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h1 id=\"Tracandmod\_python\"\>Trac and
-mod\_python\</h1\>
+\<html\>\<body\>
+
+Trac and mod\_python
+====================
 
 \<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
 
@@ -40,12 +42,11 @@ with [tracd](TracStandalone) /mod\_proxy.
 
 **A Word of Warning**
 
-As of 16\<sup\>th\</sup\> June 2010, the mod\_python project is
-officially dead. If you are considering using mod\_python for a new
-installation, **please don\'t** ! There are known issues which will not
-be fixed and there are now better alternatives. Check out the main
-[TracInstall](TracInstall) pages for your target version for more
-information.
+As of 16 ^th^ June 2010, the mod\_python project is officially dead. If
+you are considering using mod\_python for a new installation, **please
+don\'t** ! There are known issues which will not be fixed and there are
+now better alternatives. Check out the main [TracInstall](TracInstall)
+pages for your target version for more information.
 
 \</div\>
 
@@ -80,8 +81,8 @@ class=\"icon\"\>​\</span\>TracModPython2.7](http://trac.edgewall.org/intertrac
     12. [Segmentation fault with php5-mhash or other php5
         modules](#Segmentationfaultwithphp5-mhashorotherphp5modules)
 
-\<h2 id=\"Simpleconfiguration\"\>Simple configuration: single
-project\</h2\>
+Simple configuration: single project
+------------------------------------
 
 If you just installed mod\_python, you may have to add a line to load
 the module in the Apache configuration:
@@ -165,7 +166,7 @@ The options available are
         # See description above        
         PythonOption TracUriRoot /projects/myproject
 
-\<h3 id=\"PythonEggCache\"\>Python Egg Cache\</h3\>
+### Python Egg Cache
 
 Compressed python eggs like Genshi are normally extracted into a
 directory named \<tt\>.python-eggs\</tt\> in the users home directory.
@@ -177,13 +178,15 @@ directory can be specified like this:
 or you can uncompress the Genshi egg to resolve problems extracting from
 it.
 
-\<h3 id=\"ConfiguringAuthentication\"\>Configuring Authentication\</h3\>
+### Configuring Authentication
 
 See corresponding section in the
 [TracModWSGI](TracModWSGI#ConfiguringAuthentication) page.
 
-\<h2 id=\"AdvancedConfiguration\"\>Advanced Configuration\</h2\> \<h3
-id=\"SettingthePythonEggCache\"\>Setting the Python Egg Cache\</h3\>
+Advanced Configuration
+----------------------
+
+### Setting the Python Egg Cache
 
 If the Egg Cache isn\'t writeable by your Web server, you\'ll either
 have to change the permissions, or point Python to a location where
@@ -198,7 +201,9 @@ error* and/or a complaint in the syslog.
       ...
     <span class="nt"></Location></span>
 
-\</div\>\<h3 id=\"SettingthePythonPath\"\>Setting the PythonPath\</h3\>
+\</div\>
+
+### Setting the PythonPath
 
 If the Trac installation isn\'t installed in your Python path, you\'ll
 have to tell Apache where to find the Trac mod\_python handler using the
@@ -217,8 +222,7 @@ have to tell Apache where to find the Trac mod\_python handler using the
 Be careful about using the PythonPath directive, and *not* \<tt\>SetEnv
 PYTHONPATH\</tt\>, as the latter won\'t work.
 
-\<h3 id=\"Settingupmultipleprojects\"\>Setting up multiple
-projects\</h3\>
+### Setting up multiple projects
 
 The Trac mod\_python handler supports a configuration option similar to
 Subversion\'s \<tt\>SvnParentPath\</tt\>, called
@@ -267,8 +271,9 @@ using a \<tt\>\<LocationMatch\>\</tt\> directive:
       Require valid-user
     <span class="nt"></LocationMatch></span>
 
-\</div\>\<h3 id=\"VirtualHostConfiguration\"\>Virtual Host
-Configuration\</h3\>
+\</div\>
+
+### Virtual Host Configuration
 
 Below is the sample configuration required to set up your trac as a
 virtual server (i.e. when you access it at the URLs like
@@ -320,7 +325,8 @@ wrote on \#trac: \"suppose there\'s a webserver bug that allows
 disclosure of DocumentRoot they could then leech the entire Trac
 environment\".
 
-\<h2 id=\"Troubleshooting\"\>Troubleshooting\</h2\>
+Troubleshooting
+---------------
 
 In general, if you get server error pages, you can either check the
 Apache error log, or enable the \<tt\>PythonDebug\</tt\> option:
@@ -336,7 +342,7 @@ Apache error log, or enable the \<tt\>PythonDebug\</tt\> option:
 
 For multiple projects, try restarting the server as well.
 
-\<h3 id=\"LoginNotWorking\"\>Login Not Working\</h3\>
+### Login Not Working
 
 If you\'ve used \<tt\>\<Location /\>\</tt\> directive, it will override
 any other directives, as well as \<tt\>\<Location /login\>\</tt\>. The
@@ -371,7 +377,9 @@ setups):
        Require valid-user
     <span class="nt"></Location></span>
 
-\</div\>\<h3 id=\"expat\"\>Expat-related segmentation faults\</h3\>
+\</div\>
+
+### Expat-related segmentation faults
 
 This problem will most certainly hit you on Unix when using Python 2.4.
 In Python 2.4, some version of Expat (an XML parser library written in
@@ -385,7 +393,7 @@ class=\"icon\"\>​\</span\>explanation and
 workarounds](http://www.dscpl.com.au/wiki/ModPython/Articles/ExpatCausingApacheCrash)
 for the issue.
 
-\<h3 id=\"Formsubmissionproblems\"\>Form submission problems\</h3\>
+### Form submission problems
 
 If you\'re experiencing problems submitting some of the forms in Trac (a
 common problem is that you get redirected to the start page after
@@ -394,8 +402,7 @@ folder or file with the same path that you mapped the mod\_python
 handler to. For some reason, mod\_python gets confused when it is mapped
 to a location that also matches a static resource.
 
-\<h3 id=\"Problemwithvirtualhostconfiguration\"\>Problem with virtual
-host configuration\</h3\>
+### Problem with virtual host configuration
 
 If the \<Location /\> directive is used, setting the
 \<tt\>DocumentRoot\</tt\> may result in a *403 (Forbidden)* error.
@@ -409,7 +416,7 @@ download any CSS or images/icons. I used \<Location /trac\>
 \<tt\>SetHandler None\</tt\> \</Location\> to circumvent the problem,
 though I do not know if this is the most elegant solution.
 
-\<h3 id=\"Problemwithzippedegg\"\>Problem with zipped egg\</h3\>
+### Problem with zipped egg
 
 It\'s possible that your version of mod\_python will not import modules
 from zipped eggs. If you encounter an \<tt\>ImportError: No module named
@@ -422,7 +429,7 @@ this:
 
     easy_install --always-unzip Trac-0.12b1.zip
 
-\<h3 id=\"Using.htaccess\"\>Using .htaccess\</h3\>
+### Using .htaccess
 
 Although it may seem trivial to rewrite the above configuration as a
 directory in your document root with a \<tt\>.htaccess\</tt\> file, this
@@ -456,7 +463,7 @@ config:
 The \<tt\>TracUriRoot\</tt\> is obviously the path you need to enter to
 the browser to get to the trac (e.g. domain.tld/projects/trac)
 
-\<h3 id=\"Additional.htaccesshelp\"\>Additional .htaccess help\</h3\>
+### Additional .htaccess help
 
 If you are using the .htaccess method you may have additional problems
 if your trac directory is inheriting .htaccess directives from another.
@@ -466,8 +473,9 @@ This may also help to add to your .htaccess file:
       RewriteEngine Off
     </IfModule>
 
-\<h3 id=\"Platformspecificissues\"\>Platform specific issues\</h3\> \<h4
-id=\"Win32Issues\"\>Win32 Issues\</h4\>
+### Platform specific issues
+
+\<h4 id=\"Win32Issues\"\>Win32 Issues\</h4\>
 
 If you run trac with mod\_python \< 3.2 on Windows, uploading
 attachments will **not** work. This problem is resolved in mod\_python
@@ -515,7 +523,7 @@ adding to /usr/local/apache2/bin/ennvars the line
 Make sure you install the \'python-sqlite2\' package as it seems to be
 required for [TracModPython](TracModPython) but not for tracd
 
-\<h3 id=\"Subversionissues\"\>Subversion issues\</h3\>
+### Subversion issues
 
 If you get the following Trac Error \<tt\>Unsupported version control
 system \"svn\"\</tt\> only under mod\_python, though it works well on
@@ -552,7 +560,7 @@ class=\"icon\"\>​\</span\>\#3455](http://trac.edgewall.org/intertrac/%233455 "
 class=\"icon\"\>​\</span\>\#3455](http://trac.edgewall.org/intertrac/comment%3A9%3Aticket%3A3455 "comment:9:ticket:3455 in Trac project trac")
 explaining the issue.
 
-\<h3 id=\"Pagelayoutissues\"\>Page layout issues\</h3\>
+### Page layout issues
 
 If the formatting of the Trac pages look weird chances are that the
 style sheets governing the page layout are not handled properly by the
@@ -576,7 +584,7 @@ headers and footers, in addition to hiding the documentation for macros
 and plugins (see \#Trac8956). Considering how little effect the option
 has, it is probably a good idea to leave it \<tt\>Off\</tt\>.
 
-\<h3 id=\"HTTPSissues\"\>HTTPS issues\</h3\>
+### HTTPS issues
 
 If you want to run Trac fully under https you might find that it tries
 to redirect to plain http. In this case just add the following line to
@@ -591,9 +599,9 @@ your apache configuration:
         ....
     <span class="nt"></VirtualHost></span>
 
-\</div\>\<h3
-id=\"Segmentationfaultwithphp5-mhashorotherphp5modules\"\>Segmentation
-fault with php5-mhash or other php5 modules\</h3\>
+\</div\>
+
+### Segmentation fault with php5-mhash or other php5 modules
 
 You may encounter segfaults (reported on debian etch) if php5-mhash
 module is installed. Try to remove it to see if this solves the problem.
@@ -604,7 +612,7 @@ Some people also have troubles when using php5 compiled with its own 3rd
 party libraries instead of system libraries. Check here [\<span
 class=\"icon\"\>​\</span\>http://www.djangoproject.com/documentation/modpython/\#if-you-get-a-segmentation-fault](http://www.djangoproject.com/documentation/modpython/#if-you-get-a-segmentation-fault)
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [TracGuide](TracGuide) , [TracInstall](TracInstall) ,
 [ModWSGI](TracModWSGI) , [FastCGI](TracFastCgi) , [\<span

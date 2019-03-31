@@ -1,9 +1,11 @@
-\<html\>\<body\>\<h1 id=\"SasViewCodeCamp-II\"\>SasView Code
-Camp-II\</h1\>
+\<html\>\<body\>
+
+SasView Code Camp-II
+====================
 
 *(Last edited: 06-Apr-2014)*
 
-\<br /\>
+\
 
 **Introduction**
 
@@ -19,7 +21,7 @@ Monday 31 March until lunchtime on Sunday 6 April 2014 with a
 The local arrangements were kindly made by Steve King (ISIS) with
 details on the [planning page](CodeCampII_Proposal)
 
-\<br /\>
+\
 
 **Purpose of the Code Camp**
 
@@ -42,7 +44,7 @@ In addition, on the first day, a series of specific objectives were set:
     institution and personal pet projects)
 -   Address tickets on the wish list as time/skill/interest allow
 
-\<br /\>
+\
 
 **Participants**
 
@@ -58,14 +60,14 @@ In addition, on the first day, a series of specific objectives were set:
 -   Steve King (ISIS)
 -   Peter Parker (ISIS)
 
-\<br /\>
+\
 
 **Photos**
 
 Photos from the code camp can be found at: [\<span
 class=\"icon\"\>​\</span\>https://flic.kr/s/aHsjWgHg7G](https://flic.kr/s/aHsjWgHg7G)
 
-\<br /\>
+\
 
 **Progress/Outcomes**
 
@@ -119,18 +121,21 @@ and look forward to the next Code Camp. It has been suggested that we
 might increase the frequency to every 6 months, but we should at least
 plan to meet next spring.
 
-\<br /\>
+\
 
 **Tickets Created and Addressed During the Code Camp**
 
-\<div xmlns=\"http://www.w3.org/1999/xhtml\"\> \<h2
-class=\"report-result\"\>Milestone: SasView 3.0.0 \<span
-class=\"numrows\"\>(13 matches)\</span\>\</h2\> \<thead\> \</thead\>
-\<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
+\<div xmlns=\"http://www.w3.org/1999/xhtml\"\>
+
+Milestone: SasView 3.0.0 \<span class=\"numrows\"\>(13 matches)\</span\>
+------------------------------------------------------------------------
+
+\<thead\> \</thead\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
 \</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
 \</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
 \</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
-\</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\>
+\</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
+\</tbody\>
 
 \<tbody\>
 
@@ -276,8 +281,8 @@ ajj
 
 ajj
 
-\<h2 class=\"report-result\"\>Milestone: SasView 3.1.0 \<span
-class=\"numrows\"\>(9 matches)\</span\>\</h2\>
+Milestone: SasView 3.1.0 \<span class=\"numrows\"\>(9 matches)\</span\>
+-----------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -381,8 +386,8 @@ kienzle
 
 butler
 
-\<h2 class=\"report-result\"\>Milestone: SasView 4.0.0 \<span
-class=\"numrows\"\>(1 match)\</span\>\</h2\>
+Milestone: SasView 4.0.0 \<span class=\"numrows\"\>(1 match)\</span\>
+---------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -404,8 +409,8 @@ krzywon
 
 Tobias Richter
 
-\<h2 class=\"report-result\"\>Milestone: SasView 4.1.0 \<span
-class=\"numrows\"\>(1 match)\</span\>\</h2\>
+Milestone: SasView 4.1.0 \<span class=\"numrows\"\>(1 match)\</span\>
+---------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -427,8 +432,8 @@ ajj
 
 butler
 
-\<h2 class=\"report-result\"\>Milestone: SasView 5.0.0 \<span
-class=\"numrows\"\>(1 match)\</span\>\</h2\>
+Milestone: SasView 5.0.0 \<span class=\"numrows\"\>(1 match)\</span\>
+---------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -446,8 +451,8 @@ class=\"numrows\"\>(1 match)\</span\>\</h2\>
 
 pkienzle
 
-\<h2 class=\"report-result\"\>Milestone: Admin Tasks \<span
-class=\"numrows\"\>(10 matches)\</span\>\</h2\>
+Milestone: Admin Tasks \<span class=\"numrows\"\>(10 matches)\</span\>
+----------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -560,8 +565,8 @@ butler
 
 ajj
 
-\<h2 class=\"report-result\"\>Milestone: SasView 5.1.0 \<span
-class=\"numrows\"\>(1 match)\</span\>\</h2\>
+Milestone: SasView 5.1.0 \<span class=\"numrows\"\>(1 match)\</span\>
+---------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -580,8 +585,8 @@ one](/ticket/231 "View ticket")
 
 ajj
 
-\<h2 class=\"report-result\"\>Milestone: SasView Next Release +1 \<span
-class=\"numrows\"\>(3 matches)\</span\>\</h2\>
+Milestone: SasView Next Release +1 \<span class=\"numrows\"\>(3 matches)\</span\>
+---------------------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?time=2014-03-30..2014-04-07&or&changetime=2014-03-30..2014-04-07&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 

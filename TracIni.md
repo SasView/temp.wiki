@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h1 id=\"TheTracConfigurationFile\"\>The Trac
-Configuration File\</h1\>
+\<html\>\<body\>
+
+The Trac Configuration File
+===========================
 
 > *\[Note To Editors\] Please discuss documentation changes in the
 > [\#Discussion](TracIni#Discussion) section. Even better, send us
@@ -57,7 +59,8 @@ should be writable by the web server, as Trac currently relies on the
 possibility to trigger a complete environment reload to flush its
 caches.
 
-\<h2 id=\"GlobalConfiguration\"\>Global Configuration\</h2\>
+Global Configuration
+--------------------
 
 In versions prior to 0.11, the global configuration was by default
 located in \<tt\>\$prefix/share/trac/conf/trac.ini\</tt\> or
@@ -105,13 +108,17 @@ refresh your modifications when you upgrade to a new version of Trac
 write a custom plugin doing an appropriate
 \<tt\>ITemplateStreamFilter\</tt\> transformation).
 
-\<h2 id=\"Referenceforsettings\"\>Reference for settings\</h2\>
+Reference for settings
+----------------------
 
 This is a brief reference of available configuration options, and their
 default settings.
 
-\<div class=\"tracini\"\>\<h3 id=\"account-manager-section\"\>
-`    [account-manager]   ` \</h3\>\<tbody\>\</tbody\>
+\<div class=\"tracini\"\>
+
+### `     [account-manager]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -270,8 +277,9 @@ Verify the email address of Trac users.
 
 \</tbody\>
 
-\<h3 id=\"announcer-section\"\> `    [announcer]   `
-\</h3\>\<tbody\>\</tbody\>
+### `     [announcer]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -631,8 +639,9 @@ and it is passed the page, event and action objects.
 
 \</tbody\>
 
-\<h3 id=\"attachment-section\"\> `    [attachment]   `
-\</h3\>\<tbody\>\</tbody\>
+### `     [attachment]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -663,8 +672,9 @@ create attachments it is recommended to leave this option disabled
 
 \</tbody\>
 
-\<h3 id=\"browser-section\"\> `    [browser]   `
-\</h3\>\<tbody\>\</tbody\>
+### `     [browser]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -757,8 +767,9 @@ content in the repository browser. ( *since 0.11* )
 
 \</tbody\>
 
-\<h3 id=\"changeset-section\"\> `    [changeset]   `
-\</h3\>\<tbody\>\</tbody\>
+### `     [changeset]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -787,7 +798,7 @@ text.
 
 \</tbody\>
 
-\<h3 id=\"components-section\"\> `    [components]   ` \</h3\>
+### `     [components]    `
 
 This section is used to enable or disable components provided by
 plugins, as well as by Trac itself. The component to enable/disable is
@@ -820,8 +831,9 @@ See also: [TracPlugins](TracPlugins)
 
 \<tbody\>\</tbody\>
 
-\<h3 id=\"fullblog-section\"\> `    [fullblog]   `
-\</h3\>\<tbody\>\</tbody\>
+### `     [fullblog]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -836,8 +848,9 @@ substitution markers for time (UTC) and user: %Y=year, %m=month, %d=day,
 
 \</tbody\>
 
-\<h3 id=\"fullblog-announcement-section\"\>
-`    [fullblog-announcement]   ` \</h3\>\<tbody\>\</tbody\>
+### `     [fullblog-announcement]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -857,7 +870,9 @@ and it is passed the blog\_post and action objects.
 
 \</tbody\>
 
-\<h3 id=\"git-section\"\> `    [git]   ` \</h3\>\<tbody\>\</tbody\>
+### `     [git]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -940,8 +955,9 @@ performed (must be ≥ 4 and ⇐ 40).
 
 \</tbody\>
 
-\<h3 id=\"github-section\"\> `    [github]   `
-\</h3\>\<tbody\>\</tbody\>
+### `     [github]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -953,8 +969,9 @@ Notify only commits on these branches to Trac
 
 \</tbody\>
 
-\<h3 id=\"header\_logo-section\"\> `    [header_logo]   `
-\</h3\>\<tbody\>\</tbody\>
+### `     [header_logo]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -999,8 +1016,9 @@ Width of the header logo image in pixels.
 
 \</tbody\>
 
-\<h3 id=\"inherit-section\"\> `    [inherit]   `
-\</h3\>\<tbody\>\</tbody\>
+### `     [inherit]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -1033,7 +1051,7 @@ are loaded in addition to those in the environments
 
 \</tbody\>
 
-\<h3 id=\"intertrac-section\"\> `    [intertrac]   ` \</h3\>
+### `     [intertrac]    `
 
 This section configures [InterTrac](InterTrac) prefixes. Options in this
 section whose name contain a \".\" define aspects of the
@@ -1076,7 +1094,7 @@ Example configuration:
 
 \<tbody\>\</tbody\>
 
-\<h3 id=\"interwiki-section\"\> `    [interwiki]   ` \</h3\>
+### `     [interwiki]    `
 
 Every option in the \<tt\>\[interwiki\]\</tt\> section defines one
 [InterWiki](InterWiki) prefix. The option name defines the prefix. The
@@ -1093,8 +1111,9 @@ well.
 
 \<tbody\>\</tbody\>
 
-\<h3 id=\"logging-section\"\> `    [logging]   `
-\</h3\>\<tbody\>\</tbody\>
+### `     [logging]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -1140,8 +1159,9 @@ Logging facility to use. Should be one of (\<tt\>none\</tt\>,
 
 \</tbody\>
 
-\<h3 id=\"milestone-section\"\> `    [milestone]   `
-\</h3\>\<tbody\>\</tbody\>
+### `     [milestone]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -1155,8 +1175,7 @@ statistics on groups of tickets for display in the milestone views.
 
 \</tbody\>
 
-\<h3 id=\"milestone-groups-section\"\> `    [milestone-groups]   `
-\</h3\>
+### `     [milestone-groups]    `
 
 As the workflow for tickets is now configurable, there can be many
 ticket states, and simply displaying closed tickets vs. all the others
@@ -1216,8 +1235,9 @@ example.
 
 \<tbody\>\</tbody\>
 
-\<h3 id=\"mimeviewer-section\"\> `    [mimeviewer]   `
-\</h3\>\<tbody\>\</tbody\>
+### `     [mimeviewer]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -1278,8 +1298,9 @@ data. ( *since 0.11.5* )
 
 \</tbody\>
 
-\<h3 id=\"notification-section\"\> `    [notification]   `
-\</h3\>\<tbody\>\</tbody\>
+### `     [notification]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -1331,8 +1352,9 @@ default, the subject template is \<tt\>\$prefix \#\$ticket.id:
 
 \</tbody\>
 
-\<h3 id=\"project-section\"\> `    [project]   `
-\</h3\>\<tbody\>\</tbody\>
+### `     [project]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -1384,7 +1406,9 @@ URL of the main project web site, usually the website in which the
 
 \</tbody\>
 
-\<h3 id=\"query-section\"\> `    [query]   ` \</h3\>\<tbody\>\</tbody\>
+### `     [query]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -1424,8 +1448,9 @@ query is a URL query string starting with \<tt\>?\</tt\> as used in
 
 \</tbody\>
 
-\<h3 id=\"report-section\"\> `    [report]   `
-\</h3\>\<tbody\>\</tbody\>
+### `     [report]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -1445,7 +1470,7 @@ Number of tickets displayed in the rss feeds for reports ( *since 0.11*
 
 \</tbody\>
 
-\<h3 id=\"repositories-section\"\> `    [repositories]   ` \</h3\>
+### `     [repositories]    `
 
 One of the alternatives for registering new repositories is to populate
 the \<tt\>\[repositories\]\</tt\> section of the \<tt\>trac.ini\</tt\>.
@@ -1463,8 +1488,9 @@ that page for the other alternatives.
 
 \<tbody\>\</tbody\>
 
-\<h3 id=\"revisionlog-section\"\> `    [revisionlog]   `
-\</h3\>\<tbody\>\</tbody\>
+### `     [revisionlog]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -1484,8 +1510,9 @@ Comma-separated list of colors to use for the
 
 \</tbody\>
 
-\<h3 id=\"roadmap-section\"\> `    [roadmap]   `
-\</h3\>\<tbody\>\</tbody\>
+### `     [roadmap]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -1499,8 +1526,9 @@ statistics on groups of tickets for display in the roadmap views.
 
 \</tbody\>
 
-\<h3 id=\"search-section\"\> `    [search]   `
-\</h3\>\<tbody\>\</tbody\>
+### `     [search]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -1526,8 +1554,9 @@ Minimum length of query string allowed when performing a search.
 
 \</tbody\>
 
-\<h3 id=\"sendmail-section\"\> `    [sendmail]   `
-\</h3\>\<tbody\>\</tbody\>
+### `     [sendmail]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -1540,7 +1569,9 @@ Path to the sendmail executable. The sendmail program must accept the
 
 \</tbody\>
 
-\<h3 id=\"slack-section\"\> `    [slack]   ` \</h3\>\<tbody\>\</tbody\>
+### `     [slack]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -1612,7 +1643,9 @@ Regex of wiki pages to notify on change of
 
 \</tbody\>
 
-\<h3 id=\"smtp-section\"\> `    [smtp]   ` \</h3\>\<tbody\>\</tbody\>
+### `     [smtp]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -1666,8 +1699,9 @@ Username for SMTP server.
 
 \</tbody\>
 
-\<h3 id=\"sqlite-section\"\> `    [sqlite]   `
-\</h3\>\<tbody\>\</tbody\>
+### `     [sqlite]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -1680,7 +1714,9 @@ absolute. ( *since 0.12* )
 
 \</tbody\>
 
-\<h3 id=\"svn-section\"\> `    [svn]   ` \</h3\>\<tbody\>\</tbody\>
+### `     [svn]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -1704,7 +1740,7 @@ included. Example: \<tt\>/tags/\*, /projectAlpha/tags/A-1.0,
 
 \</tbody\>
 
-\<h3 id=\"svn:externals-section\"\> `    [svn:externals]   ` \</h3\>
+### `     [svn:externals]    `
 
 The [TracBrowser](TracBrowser) for Subversion can interpret the
 \<tt\>svn:externals\</tt\> property of folders. By default, it only
@@ -1749,7 +1785,9 @@ are not yet supported.
 
 \<tbody\>\</tbody\>
 
-\<h3 id=\"tags-section\"\> `    [tags]   ` \</h3\>\<tbody\>\</tbody\>
+### `     [tags]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -1851,7 +1889,9 @@ Link a tag to the wiki page with same name, if it exists.
 
 \</tbody\>
 
-\<h3 id=\"theme-section\"\> `    [theme]   ` \</h3\>\<tbody\>\</tbody\>
+### `     [theme]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -1869,8 +1909,9 @@ The theme to use to style this Trac.
 
 \</tbody\>
 
-\<h3 id=\"ticket-section\"\> `    [ticket]   `
-\</h3\>\<tbody\>\</tbody\>
+### `     [ticket]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -2026,14 +2067,14 @@ Ordered list of workflow controllers to use for ticket actions ( *since
 
 \</tbody\>
 
-\<h3 id=\"ticket-custom-section\"\> `    [ticket-custom]   ` \</h3\>
+### `     [ticket-custom]    `
 
 In this section, you can define additional fields for tickets. See
 [TracTicketsCustomFields](TracTicketsCustomFields) for more details.
 
 \<tbody\>\</tbody\>
 
-\<h3 id=\"ticket-workflow-section\"\> `    [ticket-workflow]   ` \</h3\>
+### `     [ticket-workflow]    `
 
 The workflow for tickets is controlled by plugins. By default, there\'s
 only a \<tt\>ConfigurableTicketWorkflow\</tt\> component in charge. That
@@ -2045,8 +2086,9 @@ details.
 
 \<tbody\>\</tbody\>
 
-\<h3 id=\"timeline-section\"\> `    [timeline]   `
-\</h3\>\<tbody\>\</tbody\>
+### `     [timeline]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -2114,7 +2156,9 @@ Enable the display of all ticket changes in the timeline, not only open
 
 \</tbody\>
 
-\<h3 id=\"trac-section\"\> `    [trac]   ` \</h3\>\<tbody\>\</tbody\>
+### `     [trac]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -2471,8 +2515,9 @@ header, like Apache with \<tt\>mod\_xsendfile\</tt\> or lighttpd. (
 
 \</tbody\>
 
-\<h3 id=\"tracmath-section\"\> `    [tracmath]   `
-\</h3\>\<tbody\>\</tbody\>
+### `     [tracmath]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -2520,8 +2565,9 @@ Should support for dollar wiki syntax be enabled.
 
 \</tbody\>
 
-\<h3 id=\"tracwysiwyg-section\"\> `    [tracwysiwyg]   `
-\</h3\>\<tbody\>\</tbody\>
+### `     [tracwysiwyg]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -2541,8 +2587,9 @@ Add stylesheets to the WYSIWYG editor
 
 \</tbody\>
 
-\<h3 id=\"versioncontrol-section\"\> `    [versioncontrol]   `
-\</h3\>\<tbody\>\</tbody\>
+### `     [versioncontrol]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -2557,7 +2604,9 @@ list is empty, all repository directories are allowed. ( *since 0.12.1*
 
 \</tbody\>
 
-\<h3 id=\"wiki-section\"\> `    [wiki]   ` \</h3\>\<tbody\>\</tbody\>
+### `     [wiki]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -2601,8 +2650,9 @@ characters ( *since 0.10* ).
 
 \</tbody\>
 
-\<h3 id=\"wikiextras-section\"\> `    [wikiextras]   `
-\</h3\>\<tbody\>\</tbody\>
+### `     [wikiextras]    `
+
+\<tbody\>\</tbody\>
 
 \<tbody\>
 
@@ -2686,8 +2736,7 @@ aligned boxes (\<tt\>true\</tt\>) or narrow (\<tt\>false\</tt\>).
 
 \</tbody\>
 
-\<h3 id=\"wikiextras-custom-phrases-section\"\>
-`    [wikiextras-custom-phrases]   ` \</h3\>
+### `     [wikiextras-custom-phrases]    `
 
 Custom phrases are configurable by providing associations between a CSS
 class and the list of phrases separated by comma.
@@ -2701,8 +2750,7 @@ Example:
 
 \</div\>\<tbody\>\</tbody\>
 
-\<h3 id=\"wikiextras-smileys-section\"\> `    [wikiextras-smileys]   `
-\</h3\>
+### `     [wikiextras-smileys]    `
 
 The set of smileys is configurable by providing associations between
 icon names and wiki keywords. A default set of icons and keywords is
@@ -2753,8 +2801,7 @@ Set to true to remove all default smileys.
 
 \</tbody\>
 
-\<h3 id=\"wikiextras-symbols-section\"\> `    [wikiextras-symbols]   `
-\</h3\>
+### `     [wikiextras-symbols]    `
 
 The set of symbols is configurable by providing associations between
 symbols and wiki keywords. A default set of symbols and keywords is
@@ -2801,7 +2848,7 @@ Set to true to remove all default symbols.
 
 \</div\>
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [TracGuide](TracGuide) , [TracAdmin](TracAdmin) ,
 [TracEnvironment](TracEnvironment)

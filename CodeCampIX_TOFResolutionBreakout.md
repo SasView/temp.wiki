@@ -1,6 +1,7 @@
-\<html\>\<body\>\<h1
-id=\"DiscussiononImplementingTOFResolution\"\>Discussion on Implementing
-TOF Resolution\</h1\>
+\<html\>\<body\>
+
+Discussion on Implementing TOF Resolution
+=========================================
 
 Agreement on representing the resolution function numerically. Number of
 points etc is then up to data producer.

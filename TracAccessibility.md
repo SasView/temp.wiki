@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h1 id=\"AccessibilitySupportinTrac\"\>Accessibility
-Support in Trac\</h1\>
+\<html\>\<body\>
+
+Accessibility Support in Trac
+=============================
 
 Not every user has a graphic environment with a mouse or other pointing
 device. Some users rely on keyboard, alternative keyboard or voice input
@@ -19,7 +21,8 @@ Trac supports accessibility keys for the most common operations.
     \<Key\>\</tt\>. This works for most browsers (Firefox, Chrome,
     Safari and Internet Explorer)
 
-\<h2 id=\"GlobalAccessKeys\"\>Global Access Keys\</h2\>
+Global Access Keys
+------------------
 
 -   \<tt\>1\</tt\> - [WikiStart](WikiStart)
 -   \<tt\>2\</tt\> - [Timeline](TracTimeline)
@@ -32,7 +35,7 @@ Trac supports accessibility keys for the most common operations.
 -   \<tt\>e\</tt\> - Edit this page
 -   \<tt\>f\</tt\> - Search
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [TracGuide](TracGuide)
 

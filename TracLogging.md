@@ -1,4 +1,7 @@
-\<html\>\<body\>\<h1 id=\"TracLogging\"\>Trac Logging\</h1\>
+\<html\>\<body\>
+
+Trac Logging
+============
 
 \<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
 
@@ -37,7 +40,8 @@ Python.
 Logging is configured in the \<tt\>\[logging\]\</tt\> section in
 [trac.ini](http://trac.sasview.org/wiki/TracIni#logging-section) .
 
-\<h2 id=\"SupportedLoggingMethods\"\>Supported Logging Methods\</h2\>
+Supported Logging Methods
+-------------------------
 
 The log method is set using the \<tt\>log\_type\</tt\> option in
 [trac.ini](http://trac.sasview.org/wiki/TracIni#logging-section) , which
@@ -54,8 +58,10 @@ only). \</dd\>\<dt\> **syslog** \</dt\>\<dd\>(UNIX) Send all log
 messages to the local syslogd via named pipe \<tt\>/dev/log\</tt\>. By
 default, syslog will write them to the file /var/log/messages.
 \</dd\>\<dt\> **eventlog** \</dt\>\<dd\>(Windows) Use the system\'s NT
-Event Log for Trac logging. \</dd\>\</dl\> \<h2 id=\"LogLevels\"\>Log
-Levels\</h2\>
+Event Log for Trac logging. \</dd\>\</dl\>
+
+Log Levels
+----------
 
 The verbosity level of logged messages can be set using the
 \<tt\>log\_level\</tt\> option in
@@ -76,7 +82,8 @@ of SQL statements, at debug level. This is turned off by default, as
 it\'s very verbose (set \<tt\>\[trac\] debug\_sql = yes\</tt\> in
 [TracIni](TracIni) to activate).
 
-\<h2 id=\"LogFormat\"\>Log Format\</h2\>
+Log Format
+----------
 
 Starting with Trac 0.10.4 (see [\<span
 class=\"icon\"\>​\</span\>\#2844](http://trac.edgewall.org/intertrac/%232844 "#2844 in Trac project trac")
@@ -110,7 +117,7 @@ used to identify a project:
 
     log_format = Trac[$(basename)s:$(module)s] $(levelname)s: $(message)s
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [TracIni](TracIni) , [TracGuide](TracGuide) ,
 [TracEnvironment](TracEnvironment)

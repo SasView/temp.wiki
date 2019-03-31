@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h1 id=\"WorkPlanforCodeCampVI\"\>Work Plan for Code
-Camp VI\</h1\>
+\<html\>\<body\>
+
+Work Plan for Code Camp VI
+==========================
 
 The primary work plan consists of the tickets that the team have [marked
 as blocker or critical for
@@ -21,8 +23,8 @@ can be looked at.
 As tickets are closed or updated during the Code Camp they will appear
 on the [work done list](CodeCampVI_Planning_WorkDone) .
 
-\<h2 id=\"TicketsMarkedforRelease4.1.1\"\>Tickets Marked for Release
-4.1.1\</h2\>
+Tickets Marked for Release 4.1.1
+--------------------------------
 
 \<div xmlns=\"http://www.w3.org/1999/xhtml\"\> \<thead\> \</thead\>
 \<tbody\> \</tbody\>
@@ -46,8 +48,8 @@ No tickets found
 
 \</div\>
 
-\<h2 id=\"TicketsMarkedCriticalorBlockerforRelease4.2\"\>Tickets Marked
-Critical or Blocker for Release 4.2\</h2\>
+Tickets Marked Critical or Blocker for Release 4.2
+--------------------------------------------------
 
 \<div xmlns=\"http://www.w3.org/1999/xhtml\"\> \<thead\> \</thead\>
 \<tbody\> \</tbody\>
@@ -71,8 +73,8 @@ No tickets found
 
 \</div\>
 
-\<h2 id=\"SESANSIntegrationTicketsProgress:\"\>SESANS Integration
-Tickets Progress:\</h2\>
+SESANS Integration Tickets Progress:
+------------------------------------
 
 Progress: [SESANS
 Analysis?](http://trac.sasview.org/wiki/CodeCampVI/Planning/SESANS%20Analysis)
@@ -247,8 +249,8 @@ SESANS Integration
 
 \</div\>
 
-\<h2 id=\"OtherTicketsforRelease4.2\"\>Other Tickets for Release
-4.2\</h2\>
+Other Tickets for Release 4.2
+-----------------------------
 
 \<div xmlns=\"http://www.w3.org/1999/xhtml\"\> \<thead\> \</thead\>
 \<tbody\> \</tbody\>

@@ -1,8 +1,13 @@
-\<html\>\<body\>\<h1 id=\"Newdeveloperonboardingchecklist\"\>New
-developer onboarding checklist\</h1\> \<h2
-id=\"Instructionsfornewdevelopers\"\> [Instructions for new
-developers](NewDevInst) \</h2\> \<h2 id=\"accountstosetup\"\>accounts to
-set up\</h2\>
+\<html\>\<body\>
+
+New developer onboarding checklist
+==================================
+
+[Instructions for new developers](NewDevInst)
+---------------------------------------------
+
+accounts to set up
+------------------
 
 -   GitHub account - if developer does not have one should sign up. They
     can then be added as developers to the SasView project.
@@ -12,7 +17,8 @@ set up\</h2\>
     class=\"icon\"\>​\</span\>trac page](http://sasview.org/trac/) ) and
     registers
 
-\<h2 id=\"Resources\"\>Resources\</h2\>
+Resources
+---------
 
 -   Need build environment (current best is code camp package and
     instructions on developer\'s corner)

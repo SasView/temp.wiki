@@ -1,12 +1,17 @@
-\<html\>\<body\>\<h1 id=\"KEMM37lSasViewInstructions\"\>KEMM37l SasView
-Instructions\</h1\> \<h2 id=\"InstallingforWindowsorMac\"\>Installing
-for Windows or Mac\</h2\>
+\<html\>\<body\>
+
+KEMM37l SasView Instructions
+============================
+
+Installing for Windows or Mac
+-----------------------------
 
 Download and install the latest release of SasView for your platform
 (Windows 32bit / Windows 64bit / Mac) from: [\<span
 class=\"icon\"\>​\</span\>https://github.com/SasView/sasview/releases/tag/v4.1.2](https://github.com/SasView/sasview/releases/tag/v4.1.2)
 
-\<h2 id=\"RunningSasviewonLinux\"\>Running Sasview on Linux\</h2\>
+Running Sasview on Linux
+------------------------
 
 There are currently no packaged releases of SasView for Linux. Thus some
 familiarity with linux command line tools is required. The following
@@ -15,8 +20,7 @@ guidelines for any linux distribution. These instructions obviously
 reference the package manger on Debian based system (apt), so you should
 replace such commands with the correct ones for your distro.
 
-\<h3 id=\"DownloadsourcecodeforSasViewandSasModels\"\>Download source
-code for SasView and SasModels\</h3\>
+### Download source code for SasView and SasModels
 
 -   To obtain the source code you need to have git running. if you
     haven\'t already got it, it can be obtained from Ubuntu repository
@@ -44,15 +48,14 @@ code for SasView and SasModels\</h3\>
 -   Each of SasView and SasModels should now be checked out at the
     current release version.
 
-\<h3 id=\"Installdependenciesusingapt-get\"\>Install dependencies using
-apt-get\</h3\>
+### Install dependencies using apt-get
 
 -   Scientific python packages (numpy, scipy) together with matplotlib,
     pylint and wxgtk3.0 can be installed by running
 
         sudo apt-get install python-numpy python-scipy python-matplotlib pylint python-wxgtk3.0 python-pyopencl sphinx-common
 
-\<h3 id=\"Installpip\"\>Install pip\</h3\>
+### Install pip
 
 -   The remaining dependencies can be installed using pip, which if it
     is not already installed, can be obtained by running the following:
@@ -60,8 +63,7 @@ apt-get\</h3\>
         wget https://bootstrap.pypa.io/get-pip.py
         sudo python get-pip.py
 
-\<h3 id=\"Installdependenciesusingpip\"\>Install dependencies using
-pip\</h3\>
+### Install dependencies using pip
 
 -   Once pip is obtained the remaining dependencies are installed by:
 
@@ -69,7 +71,7 @@ pip\</h3\>
         sudo pip install bumps
         sudo pip install periodictable
 
-\<h3 id=\"RunSasView\"\>Run SasView\</h3\>
+### Run SasView
 
 -   Then one can navigate to a SasView source directory (most likely
     \"cd sasview\") and simply run
@@ -78,7 +80,7 @@ pip\</h3\>
 
 -   This should then build SasModels as needed and run SasView.
 
-\<h3 id=\"BuildingtheHelpDocs\"\>Building the Help Docs\</h3\>
+### Building the Help Docs
 
 The process for building the help docs has been steadily evolving. The
 latest instructions might be found [here](BuildDocs)

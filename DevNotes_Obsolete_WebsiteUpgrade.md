@@ -1,15 +1,20 @@
-\<html\>\<body\>\<h2 id=\"Goal\"\>Goal\</h2\>
+\<html\>\<body\>
+
+Goal
+----
 
 Upgrade the website to a more modern look and at the same time improve
 the ease of access to key information for new users
 
-\<h2 id=\"TechnicalImplementation\"\>Technical Implementation\</h2\>
+Technical Implementation
+------------------------
 
 The lowest barrier to entry is to use Jekyll ( [\<span
 class=\"icon\"\>​\</span\>https://jekyllrb.com](https://jekyllrb.com) )
 as this is supported on GitHub pages.
 
-\<h2 id=\"Theming\"\>Theming\</h2\>
+Theming
+-------
 
 There are a lot of Jekyll themes out there, but many are not suitable
 for a professional website. Please look at:

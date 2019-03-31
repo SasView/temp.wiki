@@ -1,4 +1,7 @@
-\<html\>\<body\>\<h1 id=\"WikiPageNames\"\>Wiki Page Names\</h1\>
+\<html\>\<body\>
+
+Wiki Page Names
+===============
 
 \<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
 
@@ -89,7 +92,7 @@ explicitly: see
 [WikiFormatting\#using-explicit-id-in-heading](http://trac.sasview.org/wiki/WikiFormatting#using-explicit-id-in-heading)
 .
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [WikiNewPage](WikiNewPage) , [WikiFormatting](WikiFormatting)
 , [TracWiki](TracWiki) , [TracLinks](TracLinks)

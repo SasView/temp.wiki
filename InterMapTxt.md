@@ -1,6 +1,10 @@
-\<html\>\<body\>\<h1 id=\"InterMapTxt\"\> [InterMapTxt](InterMapTxt)
-\</h1\> \<h2 id=\"ThisistheplacefordefiningInterWikiprefixes\"\>This is
-the place for defining [InterWiki](InterWiki) prefixes\</h2\>
+\<html\>\<body\>
+
+[InterMapTxt](InterMapTxt)
+==========================
+
+This is the place for defining [InterWiki](InterWiki) prefixes
+--------------------------------------------------------------
 
 This page was modelled after the [\<span
 class=\"icon\"\>​\</span\>MeatBall:InterMapTxt](http://www.usemod.com/cgi-bin/mb.pl?InterMapTxt "InterMapTxt in MeatBall")
@@ -26,7 +30,8 @@ so it may be better to use comments for disabling prefixes.
 
 Also note that InterWiki prefixes are case insensitive.
 
-\<h2 id=\"ListofActivePrefixes\"\>List of Active Prefixes\</h2\>
+List of Active Prefixes
+-----------------------
 
 \<tbody\>
 
@@ -167,7 +172,10 @@ List](http://thread.gmane.org/gmane.comp.version-control.subversion.trac.general
 
 \</tbody\>
 
-\<hr /\> \<h2 id=\"PrefixDefinitions\"\>Prefix Definitions\</h2\>
+------------------------------------------------------------------------
+
+Prefix Definitions
+------------------
 
     PEP     http://www.python.org/peps/pep-$1.html                                       # Python Enhancement Proposal 
     PythonBug http://bugs.python.org/issue$1                                             # Python Issue #$1

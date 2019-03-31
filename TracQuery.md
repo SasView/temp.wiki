@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h1 id=\"TracTicketQueries\"\>Trac Ticket
-Queries\</h1\>
+\<html\>\<body\>
+
+Trac Ticket Queries
+===================
 
 \<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
 
@@ -37,7 +39,8 @@ specified set of criteria.
 To configure and execute a custom query, switch to the *View Tickets*
 module from the navigation bar, and select the *Custom Query* link.
 
-\<h2 id=\"Filters\"\>Filters\</h2\>
+Filters
+-------
 
 When you first go to the query page the default filter will display
 tickets relevant to you:
@@ -63,7 +66,8 @@ based on a field, or display the full description for each ticket.
 Once you\'ve edited your filters click the *Update* button to refresh
 your results.
 
-\<h2 id=\"NavigatingTickets\"\>Navigating Tickets\</h2\>
+Navigating Tickets
+------------------
 
 Clicking on one of the query results will take you to that ticket. You
 can navigate through the results by clicking the *Next Ticket* or
@@ -82,7 +86,8 @@ be shown in bold.
 The query results can be refreshed and cleared of these status
 indicators by clicking the *Update* button again.
 
-\<h2 id=\"SavingQueries\"\>Saving Queries\</h2\>
+Saving Queries
+--------------
 
 Trac allows you to save the query as a named query accessible from the
 reports module. To save a query ensure that you have *Updated* the view
@@ -101,7 +106,7 @@ only appear if you are logged in as a user that has been granted this
 permission. If your account does not have permission to create reports,
 you can still use the methods below to save a query.
 
-\<h3 id=\"UsingTracLinks\"\>Using [TracLinks](TracLinks) \</h3\>
+### Using [TracLinks](TracLinks)
 
 You may want to save some queries so that you can come back to them
 later. You can do this by making a link to the query from any Wiki page.
@@ -126,8 +131,7 @@ Which is displayed as:
 > [Assigned tickets by
 > owner](http://trac.sasview.org/query?status=new&status=assigned&status=reopened&group=owner)
 
-\<h3 id=\"UsingtheTicketQueryMacro\"\>Using the
-\<tt\>\[\[TicketQuery\]\]\</tt\> Macro\</h3\>
+### Using the \<tt\>\[\[TicketQuery\]\]\</tt\> Macro
 
 The [\<span
 class=\"icon\"\>​\</span\>TicketQuery](http://trac.edgewall.org/intertrac/TicketQuery "TicketQuery in Trac project trac")
@@ -290,8 +294,7 @@ This is displayed as:
 > \<span class=\"query\_count\" title=\"33 tickets for which
 > version=0.6|0.7&resolution=duplicate&max=0&order=id\"\>33\</span\>
 
-\<h3 id=\"Customizingthetableformat\"\>Customizing the *table*
-format\</h3\>
+### Customizing the *table* format
 
 You can also customize the columns displayed in the table format (
 *format=table* ) by using *col≤field\>* - you can specify multiple
@@ -302,10 +305,13 @@ fields and what order they are displayed by placing pipes
 
 This is displayed as:
 
-\<div xmlns=\"http://www.w3.org/1999/xhtml\"\> \<h2
-class=\"report-result\"\> Results \<span class=\"numresults\"\>(1 - 3 of
-780)\</span\> \</h2\> \<div class=\"paging\"\> \<span\> \<span
-class=\"current\"\>1\</span\> \</span\> \<span\>
+\<div xmlns=\"http://www.w3.org/1999/xhtml\"\>
+
+Results \<span class=\"numresults\"\>(1 - 3 of 780)\</span\>
+------------------------------------------------------------
+
+\<div class=\"paging\"\> \<span\> \<span class=\"current\"\>1\</span\>
+\</span\> \<span\>
 [2](http://trac.sasview.org/query?status=closed&max=3&page=2&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Page 2")
 \</span\> \<span\>
 [3](http://trac.sasview.org/query?status=closed&max=3&page=3&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Page 3")
@@ -405,10 +411,13 @@ like below:
 
 This is displayed as:
 
-\<div xmlns=\"http://www.w3.org/1999/xhtml\"\> \<h2
-class=\"report-result\"\> Results \<span class=\"numresults\"\>(1 - 3 of
-780)\</span\> \</h2\> \<div class=\"paging\"\> \<span\> \<span
-class=\"current\"\>1\</span\> \</span\> \<span\>
+\<div xmlns=\"http://www.w3.org/1999/xhtml\"\>
+
+Results \<span class=\"numresults\"\>(1 - 3 of 780)\</span\>
+------------------------------------------------------------
+
+\<div class=\"paging\"\> \<span\> \<span class=\"current\"\>1\</span\>
+\</span\> \<span\>
 [2](http://trac.sasview.org/query?status=closed&max=3&page=2&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 2")
 \</span\> \<span\>
 [3](http://trac.sasview.org/query?status=closed&max=3&page=3&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 3")
@@ -524,7 +533,7 @@ augment the complicated command line usage described in the docs.
 [→](/query?status=closed&max=3&page=2&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Next Page")
 \</span\> \</div\> \</div\>
 
-\<h3 id=\"QueryLanguage\"\>Query Language\</h3\>
+### Query Language
 
 \<tt\>query:\</tt\> [TracLinks](TracLinks) and the
 \<tt\>\[\[TicketQuery\]\]\</tt\> macro both use a mini "query language"
@@ -610,7 +619,7 @@ query tickets that have been inactive for the last 30 days
 
 \</tbody\>
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [TracTickets](TracTickets) , [TracReports](TracReports) ,
 [TracGuide](TracGuide)

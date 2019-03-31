@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h2 id=\"ScheduleWorkPlan\"\>Schedule & Work
-Plan\</h2\>
+\<html\>\<body\>
+
+Schedule & Work Plan
+--------------------
 
 In addition to working on personal SasView projects, facility or user
 requests or working through open tickets, there are a number of Work
@@ -7,7 +9,7 @@ Packages for developers to work on. Developers should document their
 plans, work and progress with notes on the wiki before and during the
 Code Camp.
 
-\<h3 id=\"Schedule\"\>Schedule\</h3\>
+### Schedule
 
 The following schedule provides a framework for code camp activities but
 is meant to be flexible and responsive changing needs
@@ -82,7 +84,7 @@ is meant to be flexible and responsive changing needs
     -   12:30 - 13:30 Lunch
     -   13:30 - Departure
 
-\<h3 id=\"WorkPlans\"\>Work Plans\</h3\>
+### Work Plans
 
 Links to pages describing the work plans or tasks that will be worked on
 during the Code Camp.

@@ -1,4 +1,7 @@
-\<html\>\<body\>\<h1 id=\"CURRENTLY\"\>CURRENTLY\</h1\>
+\<html\>\<body\>
+
+CURRENTLY
+=========
 
 When SasView is launched all models are loaded and assigned to a variety
 of lists and dictionaries in models.py (mainly in the \_getmodellist
@@ -54,7 +57,8 @@ could cause issues. Basically there remains a fundamental coupling
 between the SasView specific GUI needs and the sasmodel computational
 code.
 
-\<h1 id=\"PROPOSAL\"\>PROPOSAL\</h1\>
+PROPOSAL
+========
 
 We should completely decouple categories (shape, gel, polymer,
 cylindrical etc) from model attributes (structure factor, contains

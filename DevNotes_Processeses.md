@@ -1,6 +1,7 @@
-\<html\>\<body\>\<h1
-id=\"CurrentProcessesandProceduresfortheSasViewProject\"\>Current
-Processes and Procedures for the SasView Project\</h1\>
+\<html\>\<body\>
+
+Current Processes and Procedures for the SasView Project
+========================================================
 
 -   [Release deployment process](DevNotes_Processeses_DeploymentProcess)
 -   [Sasmodel Marketplace deployment

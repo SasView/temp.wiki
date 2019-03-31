@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h1 id=\"TracTicketBatchModification\"\>Trac Ticket
-Batch Modification\</h1\>
+\<html\>\<body\>
+
+Trac Ticket Batch Modification
+==============================
 
 \<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
 
@@ -37,7 +39,8 @@ To perform a batch modification select the tickets you wish to modify
 and set the new field values using the section underneath the query
 results.
 
-\<h2 id=\"Listfields\"\>List fields\</h2\>
+List fields
+-----------
 
 The \<tt\>Keywords\</tt\> and \<tt\>Cc\</tt\> fields are treated as
 lists, where list items can be added and/or removed in addition of

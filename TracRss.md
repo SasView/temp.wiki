@@ -1,4 +1,7 @@
-\<html\>\<body\>\<h1 id=\"UsingRSSwithTrac\"\>Using RSS with Trac\</h1\>
+\<html\>\<body\>
+
+Using RSS with Trac
+===================
 
 \<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
 
@@ -37,17 +40,18 @@ of issues or even changes to a single file.
 Trac supports RSS feeds in:
 
 -   [TracTimeline](TracTimeline) --- Use the RSS feed to **subscribe to
-    project events** .\<br /\>Monitor overall project progress in your
-    favorite RSS reader.
+    project events** .\
+    Monitor overall project progress in your favorite RSS reader.
 -   [TracTickets](TracTickets) , [TracReports](TracReports) , and
     [TracQuery](TracQuery) --- Allows syndication of report and ticket
-    query results.\<br /\>Be notified about important and relevant issue
-    tickets.
+    query results.\
+    Be notified about important and relevant issue tickets.
 -   [TracBrowser](TracBrowser) and [TracRevisionLog](TracRevisionLog)
-    --- Syndication of file changes.\<br /\>Stay up to date with changes
-    to a specific file or directory.
+    --- Syndication of file changes.\
+    Stay up to date with changes to a specific file or directory.
 
-\<h2 id=\"HowtoaccessRSSdata\"\>How to access RSS data\</h2\>
+How to access RSS data
+----------------------
 
 Anywhere in Trac where RSS is available, you should find a small orange
 **XML** icon, typically placed at the bottom of the page. Clicking the
@@ -59,7 +63,8 @@ example, if you click the RSS link on a report page, the feed will be
 based on that report. It might be explained by thinking of the RSS feeds
 as an *alternate view of the data currently displayed* .
 
-\<h2 id=\"Links\"\>Links\</h2\>
+Links
+-----
 
 -   *Specifications:*
     -   [\<span
@@ -122,7 +127,7 @@ as an *alternate view of the data currently displayed* .
         class=\"icon\"\>​\</span\>add-ons](https://addons.mozilla.org/en-US/firefox/search/?q=rss&appver=&platform=)
         for supporting RSS
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [TracGuide](TracGuide) , [TracTimeline](TracTimeline) ,
 [TracReports](TracReports) , [TracBrowser](TracBrowser)

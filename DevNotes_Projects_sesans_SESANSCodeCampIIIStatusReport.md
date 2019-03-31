@@ -1,7 +1,7 @@
-\<html\>\<body\>\<h1
-id=\"StatusreportoninclusionofSESANSdataanalysisinSASVIEWduringSasviewCodeCampIIIFebruary2015\"\>Status
-report on inclusion of SESANS data analysis in SASVIEW during Sasview
-Code Camp III (February 2015)\</h1\>
+\<html\>\<body\>
+
+Status report on inclusion of SESANS data analysis in SASVIEW during Sasview Code Camp III (February 2015)
+==========================================================================================================
 
 > Jurrian Bakker ( [\<span
 > class=\"icon\"\>​\</span\>j.h.bakker\@tudelft.nl](mailto:j.h.bakker@tudelft.nl)
@@ -11,7 +11,8 @@ Code Camp III (February 2015)\</h1\>
 
 > April 10, 2015
 
-\<h2 id=\"a1.Theaimofthecodecamp\"\>1. The aim of the code camp\</h2\>
+1. The aim of the code camp
+---------------------------
 
 The aim of this work package is to add the ability to analyse SESANS
 data using SasView. SasView is a software package designed to analyze
@@ -53,7 +54,8 @@ available in sasmodels to analyse SESANS-measurements in the command
 line in a developers environment. It is good for the experts, but not
 yet for users.
 
-\<h2 id=\"a2.Dataformat\"\>2. Data format\</h2\>
+2. Data format
+--------------
 
 The current file extension is .ses or .sesans (not case sensitive). Our
 preliminary suggestion for the file format is to have a list of
@@ -76,16 +78,16 @@ The neutron wavelength appears in both scattering power (Σ) and spin
 echo length (δ), making data analysis more complicated for
 Time-of-Flight SESANS than for Monochromatic SESANS.
 
-> Σ = λ\<sup\>2\</sup\>t(∆ρ0)\<sup\>2\</sup\>φ(1 − φ)ξ (1)
+> Σ = λ ^2^ t(∆ρ0) ^2^ φ(1 − φ)ξ (1)
 
-> δ = cλ\<sup\>2\</sup\>BL/(2π tan (θ0)) (2)
+> δ = cλ ^2^ BL/(2π tan (θ0)) (2)
 
 After discussion with partners (DUT/ISIS/ESS/ORNL, etc.), we might add
 more items to the header. Extending the header will not be a problem,
 since the dataloader has been written to allow for a 2-column header of
 arbitrary length.
 
-\<h3 id=\"a2.1ExampleDataFile\"\>2.1 Example Data File\</h3\>
+### 2.1 Example Data File
 
 At the moment, the data file is a tab-separated text file. Using tab as
 a separator elegantly avoids problems with whitespaces and special
@@ -108,9 +110,9 @@ simple and flexible).
 
 > Thickness \[mm\] 2
 
-> Q\_zmax \[\\AA\<sup\>-1\] 0.05 \</sup\>
+> Q\_zmax \[\\AA ^-1\]\ 0.05^
 
-> Q\_ymax \[\\AA\<sup\>-1\] 0.05 \</sup\>
+> Q\_ymax \[\\AA ^-1\]\ 0.05^
 
 > spin echo length \[nm\] error SEL wavelength \[nm\] error wavelength
 > polarisation error pol
@@ -129,7 +131,8 @@ simple and flexible).
 
 > etc....
 
-\<h2 id=\"a3.Dataloader\"\>3. Dataloader\</h2\>
+3. Dataloader
+-------------
 
 The data loader uses the data file and parses it for use in Sasview
 (plotting only for now) and loading into BUMPS (for data fitting).
@@ -164,8 +167,8 @@ Three existing files of the source code were modified:
     :: added default file extension .ses to allow automatic detection of
     SESANS data files; this is not yet working as intended.
 
-\<h2 id=\"a4.WrapperfromSASmodeltoSESANSinabsoluteunits\"\>4. Wrapper
-from SAS model to SESANS in absolute units\</h2\>
+4. Wrapper from SAS model to SESANS in absolute units
+-----------------------------------------------------
 
 The conversion from SANS into SESANS in absolute units is a simple
 Hankel transformation when all the small-angle scattered neutrons are
@@ -187,7 +190,7 @@ which is an instrumental parameter that is read in from the measurement
 file. From 3 we can calculate the polarisation that we measure in a
 SESANS experiment:
 
-> P(δ) = e\<sup\>t(λπ )\</sup\>2\<sup\>(Ge(δ)−Ge(0)), (4) \</sup\>
+> P(δ) = e ^t(λπ\ )^ 2 ^(Ge(δ)−Ge(0)),\ (4)^
 
 in which t is the thickness of the sample and λ is the wavelength of the
 neutrons. For collimation by a supermirror analyser the Qmax will be
@@ -208,10 +211,8 @@ class=\"icon\"\>​\</span\>sesans.py](https://github.com/SasView/sasmodels/blob
 
 > The file containing the Hankel transform
 
-\<h2
-id=\"a5.Combinationofdataloaderwithwrappertofitincommandlinewithbumps\"\>5.
-Combination of dataloader with wrapper to fit in command line with
-bumps\</h2\>
+5. Combination of dataloader with wrapper to fit in command line with bumps
+---------------------------------------------------------------------------
 
 Install the sasview and sasmodels source code (description in Section 6
 Make sure you have a Git Bash prompt open and that your path is in the
@@ -238,8 +239,8 @@ give no guarantees that any of the options given by help, other than
 those listed above, will work though: BUMPS is still a work in progress.
 Best of luck with your SESANS fitting!
 
-\<h2 id=\"Appendix1:InstallationGuide\"\>Appendix 1: Installation
-Guide\</h2\>
+Appendix 1: Installation Guide
+------------------------------
 
 For the moment, Sasview, and with it, the SESANS fitting module can only
 be used on Windows operating systems. Firstly, follow the \[
@@ -292,7 +293,8 @@ Contents are:
 
     python -m bumps.cli $*
 
-\<h2 id=\"Acknowledgements\"\>Acknowledgements\</h2\>
+Acknowledgements
+----------------
 
 We would like to thank everybody of the SASVIEW team for their patient
 help with introducing us to this great project. This report is the

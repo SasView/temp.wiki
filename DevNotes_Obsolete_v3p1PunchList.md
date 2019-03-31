@@ -1,14 +1,15 @@
-\<html\>\<body\>\<h1 id=\"SasView3.1.0ReleasePunchList\"\>SasView 3.1.0
-Release Punch List\</h1\>
+\<html\>\<body\>
+
+SasView 3.1.0 Release Punch List
+================================
 
 This is a running list of things to address for release 3.1
 
-\<h3 id=\"Remainingtickets\"\>Remaining tickets\</h3\>
+### Remaining tickets
 
 [Tickets](http://trac.sasview.org/query?status=accepted&status=assigned&status=new&status=reopened&milestone=SasView+3.1&col=id&col=summary&col=status&col=type&col=priority&col=milestone&col=component&order=priority)
 
-\<h3 id=\"OutstandingQuestionsmostlyfromRichard\"\>Outstanding Questions
-(mostly from Richard)\</h3\>
+### Outstanding Questions (mostly from Richard)
 
 1.  "report" button does nothing (nor for Steve King on build 83)
 

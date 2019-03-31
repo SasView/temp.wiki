@@ -1,4 +1,7 @@
-\<html\>\<body\>\<h1 id=\"TracLinks\"\>Trac Links\</h1\>
+\<html\>\<body\>
+
+Trac Links
+==========
 
 \<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
 
@@ -39,8 +42,8 @@ used.
 represents the number, name or path of the item) though some frequently
 used kinds of items also have short-hand notations.
 
-\<h2 id=\"WheretouseTracLinks\"\>Where to use [TracLinks](TracLinks)
-\</h2\>
+Where to use [TracLinks](TracLinks)
+-----------------------------------
 
 You can use [TracLinks](TracLinks) in:
 
@@ -51,7 +54,8 @@ You can use [TracLinks](TracLinks) in:
 and any other text fields explicitly marked as supporting
 [WikiFormatting](WikiFormatting) .
 
-\<h2 id=\"Overview\"\>Overview\</h2\>
+Overview
+--------
 
 \<tbody\>
 
@@ -160,8 +164,9 @@ omitted:
 
 [the sandbox](SandBox) or [the sandbox](SandBox)
 
-The short form *realm:target* can also be wrapped within a \<...\> pair,
-\<br /\> which allow for arbitrary characters (i.e. anything but \>)
+The short form *realm:target* can also be wrapped within a \<...\>
+pair,\
+which allow for arbitrary characters (i.e. anything but \>)
 
     <wiki:Strange(page@!)>
 
@@ -177,9 +182,10 @@ simple to use, and we\'ve found the \"link trail\" extremely helpful to
 better understand what\'s happening in a project or why a particular
 change was made.
 
-\<h2 id=\"AdvanceduseofTracLinks\"\>Advanced use of
-[TracLinks](TracLinks) \</h2\> \<h3 id=\"Relativelinks\"\>Relative
-links\</h3\>
+Advanced use of [TracLinks](TracLinks)
+--------------------------------------
+
+### Relative links
 
 To create a link to a [\<span
 class=\"icon\"\>​\</span\>SubWiki](http://trac.edgewall.org/intertrac/SubWiki "SubWiki in Trac project trac")
@@ -229,7 +235,7 @@ stay in the wiki namespace and therefore link to a sibling page. See
 [\#Server-relativelinks](http://trac.sasview.org/wiki/TracLinks#Server-relativelinks)
 for the new syntax.
 
-\<h3 id=\"Linkanchors\"\>Link anchors\</h3\>
+### Link anchors
 
 To create a link to a specific anchor in a page, use \'\#\':
 
@@ -293,7 +299,7 @@ to link using a \'\#/\' pseudo anchor instead:
 > or [\<span
 > class=\"icon\"\>​\</span\>ISystemInfoProvider](http://trac.edgewall.org/intertrac/source%3Atrunk/trac/env.py%23/ISystemInfoProvider "source:trunk/trac/env.py#/ISystemInfoProvider in Trac project trac")
 
-\<h3 id=\"InterWikilinks\"\> [InterWiki](InterWiki) links\</h3\>
+### [InterWiki](InterWiki) links
 
 Other prefixes can be defined freely and made to point to resources in
 other Web applications. The definition of those prefixes as well as the
@@ -303,7 +309,7 @@ used to create links to other Trac environments, there\'s a more
 specialized way to register other Trac environments which offers greater
 flexibility.
 
-\<h3 id=\"InterTraclinks\"\> [InterTrac](InterTrac) links\</h3\>
+### [InterTrac](InterTrac) links
 
 This can be seen as a kind of [InterWiki](InterWiki) link specialized
 for targeting other Trac projects.
@@ -323,7 +329,7 @@ tickets can be written \#T234, links to Trac changesets can be written
 1508\]](http://trac.edgewall.org/intertrac/changeset%3A1508 "changeset:1508 in Trac project trac")
 . See [InterTrac](InterTrac) for the complete details.
 
-\<h3 id=\"Server-relativelinks\"\>Server-relative links\</h3\>
+### Server-relative links
 
 It is often useful to be able to link to objects in your project that
 have no built-in Trac linking mechanism, such as static resources,
@@ -349,8 +355,7 @@ but on the same host), use the \<tt\>//\</tt\> prefix ( *Changed in
 
 Display: [Register Here](/register) or [Register Here](/register)
 
-\<h3 id=\"QuotingspaceinTracLinks\"\>Quoting space in
-[TracLinks](TracLinks) \</h3\>
+### Quoting space in [TracLinks](TracLinks)
 
 Immediately after a [TracLinks](TracLinks) prefix, targets containing
 space characters should be enclosed in a pair of quotes or double
@@ -368,7 +373,7 @@ style links, it\'s quite natural to write links containing spaces:
 -   \[\[The whitespace convention\]\]
 -   \[\[attachment:the file.txt\]\]
 
-\<h3 id=\"EscapingLinks\"\>Escaping Links\</h3\>
+### Escaping Links
 
 To prevent parsing of a TracLink, you can escape it by preceding it with
 a \'!\' (exclamation mark).
@@ -380,7 +385,7 @@ Display:
 
 > NoLinkHere. \[42\] is not a link either.
 
-\<h3 id=\"ParameterizedTraclinks\"\>Parameterized Trac links\</h3\>
+### Parameterized Trac links
 
 Many Trac resources have more than one way to be rendered, depending on
 some extra parameters. For example, a Wiki page can accept a
@@ -397,12 +402,13 @@ same way as they would be for the corresponding URL. Some examples:
 -   \<tt\>\[/newticket?summary=Add+short+description+here create a
     ticket with URL with spaces\]\</tt\>
 
-\<h2 id=\"TracLinksReference\"\> [TracLinks](TracLinks) Reference\</h2\>
+[TracLinks](TracLinks) Reference
+--------------------------------
 
 The following sections describe the individual link types in detail, as
 well as notes on advanced usage of links.
 
-\<h3 id=\"attachment:links\"\>attachment: links\</h3\>
+### attachment: links
 
 The link syntax for attachments is as follows:
 
@@ -434,7 +440,7 @@ attacks.
 See also
 [\#export:links](http://trac.sasview.org/wiki/TracLinks#export:links) .
 
-\<h3 id=\"comment:links\"\>comment: links\</h3\>
+### comment: links
 
 When you\'re inside a given ticket, you can simply write e.g. comment:3
 to link to the third change comment. It is possible to link to a comment
@@ -451,22 +457,22 @@ the following syntax:
 -   \<tt\>comment:description:ticket:123\</tt\>
 -   \<tt\>ticket:123\#comment:description\</tt\>
 
-\<h3 id=\"htdocs:links\"\>htdocs: links\</h3\>
+### htdocs: links
 
 Use \<tt\>htdocs:path/to/file\</tt\> to reference files in the
 \<tt\>htdocs\</tt\> directory of the Trac environment, the [web resource
 directory](TracEnvironment#DirectoryStructure) .
 
-\<h3 id=\"query:links\"\>query: links\</h3\>
+### query: links
 
 See [TracQuery\#UsingTracLinks](TracQuery#UsingTracLinks) and
 [\#ticket:links](http://trac.sasview.org/wiki/TracLinks#ticket:links) .
 
-\<h3 id=\"search:links\"\>search: links\</h3\>
+### search: links
 
 See [TracSearch\#SearchLinks](TracSearch#SearchLinks)
 
-\<h3 id=\"ticket:links\"\>ticket: links\</h3\>
+### ticket: links
 
 > *alias:* \<tt\>bug:\</tt\>
 
@@ -482,7 +488,7 @@ Example:
 
 *(since Trac 0.11)*
 
-\<h3 id=\"timeline:links\"\>timeline: links\</h3\>
+### timeline: links
 
 Links to the timeline can be created by specifying a date in the [\<span
 class=\"icon\"\>​\</span\>ISO:8601](http://en.wikipedia.org/wiki/ISO_8601 "ISO Standard 8601 in Wikipedia")
@@ -500,15 +506,14 @@ Examples:
 
 *(since Trac 0.11)*
 
-\<h3 id=\"wiki:links\"\>wiki: links\</h3\>
+### wiki: links
 
 See [WikiPageNames](WikiPageNames) and [quoting space in
 TracLinks](TracLinks#QuotingspaceinTracLinks) above. It is possible to
 create a link to a specific page revision using the syntax
 [WikiStart\@1](http://trac.sasview.org/wiki/WikiStart?version=1) .
 
-\<h3 id=\"VersionControlrelatedlinks\"\>Version Control related
-links\</h3\>
+### Version Control related links
 
 It should be noted that multiple repository support works by creating a
 kind of virtual namespace for versioned files in which the toplevel
@@ -621,7 +626,7 @@ In the presence of multiple repositories, the name of the repository
 should be specified as the first part of the path, e.g.
 \<tt\>log:repos/branches\</tt\> or \<tt\>\[20-40/repos\]\</tt\>.
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [WikiFormatting](WikiFormatting) , [TracWiki](TracWiki) ,
 [WikiPageNames](WikiPageNames) , [InterTrac](InterTrac) ,

@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h1 id=\"SasViewCodingRulesandPractices\"\>SasView
-Coding Rules and Practices\</h1\>
+\<html\>\<body\>
+
+SasView Coding Rules and Practices
+==================================
 
 The coding rules are based on few already existing rules of SasView and
 other programs available from SINE2020 project (primarily Mantid [\<span
@@ -30,14 +32,16 @@ to be written)
 
 \<span class=\"wikianchor\" id=\"point1\"\>\</span\>
 
-\<h2 id=\"GoldenRule:\"\>Golden Rule:\</h2\>
+Golden Rule:
+------------
 
 > **The committed code should NEVER break the build.** **If you do break
 > the build - the no. 1 priority is to fix it IMMEDIATELY.**
 
 \<span class=\"wikianchor\" id=\"point2\"\>\</span\>
 
-\<h2 id=\"CodingStandards\"\>Coding Standards\</h2\>
+Coding Standards
+----------------
 
 \<span class=\"wikianchor\" id=\"point3\"\>\</span\> Docstring
 
@@ -233,7 +237,8 @@ Comments in the code
 
 \<span class=\"wikianchor\" id=\"point8\"\>\</span\>
 
-\<h2 id=\"Testing\"\>Testing\</h2\>
+Testing
+-------
 
 -   Unit tests should test one method only. This allows you to easily
     identify what failed if the test fails.
@@ -265,7 +270,8 @@ Comments in the code
 
 \<span class=\"wikianchor\" id=\"point9\"\>\</span\>
 
-\<h2 id=\"GIT\"\>GIT\</h2\>
+GIT
+---
 
 -   Remember to add files using git add before committing your changes.
 -   Have a self-explanatory commit message. \"Merged with master\" is
@@ -286,7 +292,8 @@ Comments in the code
 
 \<span class=\"wikianchor\" id=\"point10\"\>\</span\>
 
-\<h2 id=\"CodeReviews\"\>Code Reviews\</h2\>
+Code Reviews
+------------
 
 -   Code reviews by another developer are encouraged for minor
     functionality and required for major changes
@@ -316,7 +323,8 @@ Comments in the code
 
 \<span class=\"wikianchor\" id=\"point11\"\>\</span\>
 
-\<h2 id=\"CodeEditors\"\>Code Editors\</h2\>
+Code Editors
+------------
 
 -   Tips and tricks of how to make your life easier when developing code
     with your favorite editor.
@@ -333,7 +341,8 @@ Comments in the code
 
 \<span class=\"wikianchor\" id=\"point12\"\>\</span\>
 
-\<h2 id=\"API\"\>API\</h2\>
+API
+---
 
 The proposed access to the core functionality should be consistent for
 all perspectives and straightforward to use.

@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h1 id=\"TracChangesetModule\"\>Trac Changeset
-Module\</h1\>
+\<html\>\<body\>
+
+Trac Changeset Module
+=====================
 
 \<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
 
@@ -40,7 +42,8 @@ several revisions, but in the end, any kind of differences can be shown.
 The changeset view consists of two parts, the *header* and the *diff
 views* .
 
-\<h2 id=\"ChangesetHeader\"\>Changeset Header\</h2\>
+Changeset Header
+----------------
 
 The header shows an overview of the whole changeset. Here you will find
 information such as:
@@ -61,19 +64,20 @@ In front of each listed file, you\'ll find a colored rectangle. The
 color indicates how the file is affected by the changeset.
 
 > \<span style=\"background:\#bfb; border:1px solid \#999;
-> font-size:80%; margin-right:.5em\"\> \</span\> Green: Added \<br /\>
+> font-size:80%; margin-right:.5em\"\> \</span\> Green: Added\
 > \<span style=\"background:\#f88; border:1px solid \#999;
-> font-size:80%; margin-right:.5em\"\> \</span\> Red: Removed \<br /\>
+> font-size:80%; margin-right:.5em\"\> \</span\> Red: Removed\
 > \<span style=\"background:\#fd8; border:1px solid \#999;
-> font-size:80%; margin-right:.5em\"\> \</span\> Yellow: Modified \<br
-> /\> \<span style=\"background:\#88f; border:1px solid \#999;
-> font-size:80%; margin-right:.5em\"\> \</span\> Blue: Copied \<br /\>
+> font-size:80%; margin-right:.5em\"\> \</span\> Yellow: Modified\
+> \<span style=\"background:\#88f; border:1px solid \#999;
+> font-size:80%; margin-right:.5em\"\> \</span\> Blue: Copied\
 > \<span style=\"background:\#ccc; border:1px solid \#999;
-> font-size:80%; margin-right:.5em\"\> \</span\> Gray: Moved \<br /\>
+> font-size:80%; margin-right:.5em\"\> \</span\> Gray: Moved\
 
 The color legend is located below the header as a reminder.
 
-\<h2 id=\"DiffViews\"\>Diff Views\</h2\>
+Diff Views
+----------
 
 Below the header is the main part of the changeset, the diff view. Each
 file is shown in a separate section, each of which will contain only the
@@ -103,9 +107,10 @@ form for adjusting the display of the diffs:
     changes are ignored, thereby letting you find the functional changes
     more quickly
 
-\<h2 id=\"TheDifferentWaystoGetaDiff\"\>The Different Ways to Get a
-Diff\</h2\> \<h3 id=\"ExaminingaChangeset\"\>Examining a
-Changeset\</h3\>
+The Different Ways to Get a Diff
+--------------------------------
+
+### Examining a Changeset
 
 When viewing a repository check-in, such as when following a changeset
 [link](TracLinks) or a changeset event in the [timeline](TracTimeline) ,
@@ -114,8 +119,7 @@ Trac will display the exact changes made by the check-in.
 There will be also navigation links to the *Previous Changeset* to and
 *Next Changeset* .
 
-\<h3 id=\"ExaminingDifferencesBetweenRevisions\"\>Examining Differences
-Between Revisions\</h3\>
+### Examining Differences Between Revisions
 
 Often you\'ll want to look at changes made on a file or on a directory
 spanning multiple revisions. The easiest way to get there is from the
@@ -123,8 +127,7 @@ spanning multiple revisions. The easiest way to get there is from the
 the *new* revisions of the file or directory, and then click the *View
 changes* button.
 
-\<h3 id=\"ExaminingDifferencesBetweenBranches\"\>Examining Differences
-Between Branches\</h3\>
+### Examining Differences Between Branches
 
 One of the core features of version control systems is the possibility
 to work simultaneously on different *Lines of Developments* , commonly
@@ -140,7 +143,7 @@ For convenience, it is possible to invert the roles of the *old* and the
 *new* path/revision pairs by clicking the *Reverse Diff* link on the
 changeset page.
 
-\<h3 id=\"CheckingtheLastChange\"\>Checking the Last Change\</h3\>
+### Checking the Last Change
 
 The last possibility for examining changes is to use the *Last Change*
 link provided by the [TracBrowser](TracBrowser) .
@@ -149,7 +152,7 @@ This link will take you to the last change that was made on that path.
 From there, you can use the *Previous Change* and *Next Change* links to
 traverse the change history of the file or directory.
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [TracGuide](TracGuide) , [TracBrowser](TracBrowser)
 

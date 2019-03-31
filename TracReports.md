@@ -1,4 +1,7 @@
-\<html\>\<body\>\<h1 id=\"TracReports\"\>Trac Reports\</h1\>
+\<html\>\<body\>
+
+Trac Reports
+============
 
 \<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
 
@@ -68,7 +71,8 @@ A report consists of these basic parts:
 -   **Footer** --- Links to alternative download formats for this
     report.
 
-\<h2 id=\"ChangingSortOrder\"\>Changing Sort Order\</h2\>
+Changing Sort Order
+-------------------
 
 Simple reports - ungrouped reports to be specific - can be changed to be
 sorted by any column simply by clicking the column header.
@@ -76,7 +80,8 @@ sorted by any column simply by clicking the column header.
 If a column header is a hyperlink (red), click the column you would like
 to sort by. Clicking the same header again reverses the order.
 
-\<h2 id=\"ChangingReportNumbering\"\>Changing Report Numbering\</h2\>
+Changing Report Numbering
+-------------------------
 
 There may be instances where you need to change the ID of the report,
 perhaps to organize the reports better. At present this requires changes
@@ -102,7 +107,8 @@ SQLite someplace).
 You may also need to update or remove the report number stored in the
 report or query.
 
-\<h2 id=\"NavigatingTickets\"\>Navigating Tickets\</h2\>
+Navigating Tickets
+------------------
 
 Clicking on one of the report results will take you to that ticket. You
 can navigate through the results by clicking the *Next Ticket* or
@@ -117,35 +123,35 @@ tickets obtained from a query (see
 [TracQuery\#NavigatingTickets](TracQuery#NavigatingTickets) ). *(since
 0.11)*
 
-\<h2 id=\"AlternativeDownloadFormats\"\>Alternative Download
-Formats\</h2\>
+Alternative Download Formats
+----------------------------
 
 Aside from the default HTML view, reports can also be exported in a
 number of alternative formats. At the bottom of the report page, you
 will find a list of available data formats. Click the desired link to
 download the alternative report format.
 
-\<h3 id=\"Comma-delimited-CSVCommaSeparatedValues\"\>Comma-delimited -
-CSV (Comma Separated Values)\</h3\>
+### Comma-delimited - CSV (Comma Separated Values)
 
 Export the report as plain text, each row on its own line, columns
 separated by a single comma (\',\'). **Note:** The output is fully
 escaped so carriage returns, line feeds, and commas will be preserved in
 the output.
 
-\<h3 id=\"Tab-delimited\"\>Tab-delimited\</h3\>
+### Tab-delimited
 
 Like above, but uses tabs (\\t) instead of comma.
 
-\<h3 id=\"RSS-XMLContentSyndication\"\>RSS - XML Content
-Syndication\</h3\>
+### RSS - XML Content Syndication
 
 All reports support syndication using XML/RSS 2.0. To subscribe to an
 RSS feed, click the orange \'XML\' icon at the bottom of the page. See
 [TracRss](TracRss) for general information on RSS support in Trac.
 
-\<hr /\> \<h2 id=\"CreatingCustomReports\"\>Creating Custom
-Reports\</h2\>
+------------------------------------------------------------------------
+
+Creating Custom Reports
+-----------------------
 
 *Creating a custom report requires a comfortable knowledge of SQL.*
 
@@ -159,7 +165,8 @@ directly in the web interface.
 Typically, a report consists of a SELECT-expression from the \'ticket\'
 table, using the available columns and sorting the way you want it.
 
-\<h2 id=\"Ticketcolumns\"\>Ticket columns\</h2\>
+Ticket columns
+--------------
 
 The *ticket* table has the following columns:
 
@@ -191,14 +198,14 @@ Example: **All active tickets, sorted by priority and time**
       WHERE status IN ('new', 'assigned', 'reopened')
       ORDER BY priority, time
 
-\<h2 id=\"AdvancedReports:DynamicVariables\"\>Advanced Reports: Dynamic
-Variables\</h2\>
+Advanced Reports: Dynamic Variables
+-----------------------------------
 
 For more flexible reports, Trac supports the use of *dynamic variables*
 in report SQL statements. In short, dynamic variables are *special*
 strings that are replaced by custom data before query execution.
 
-\<h3 id=\"UsingVariablesinaQuery\"\>Using Variables in a Query\</h3\>
+### Using Variables in a Query
 
 The syntax for dynamic variables is simple, any upper case word
 beginning with \'\$\' is considered a variable.
@@ -223,7 +230,7 @@ Example:
 Dynamic variables can also be used in the report title and description
 (since 1.1.1).
 
-\<h3 id=\"SpecialConstantVariables\"\>Special/Constant Variables\</h3\>
+### Special/Constant Variables
 
 There is one dynamic variable whose value is set automatically (the URL
 does not have to be changed) to allow practical reports.
@@ -234,22 +241,21 @@ Example ( *List all tickets assigned to me* ):
 
     SELECT id AS ticket,summary FROM ticket WHERE owner=$USER
 
-\<h2 id=\"AdvancedReports:CustomFormatting\"\>Advanced Reports: Custom
-Formatting\</h2\>
+Advanced Reports: Custom Formatting
+-----------------------------------
 
 Trac is also capable of more advanced reports, including custom layouts,
 result grouping and user-defined CSS styles. To create such reports,
 we\'ll use specialized SQL statements to control the output of the Trac
 report engine.
 
-\<h3 id=\"SpecialColumns\"\>Special Columns\</h3\>
+### Special Columns
 
 To format reports, [TracReports](TracReports) looks for \'magic\' column
 names in the query result. These \'magic\' names are processed and
 affect the layout and style of the final report.
 
-\<h3 id=\"Automaticallyformattedcolumns\"\>Automatically formatted
-columns\</h3\>
+### Automatically formatted columns
 
 -   **ticket** --- Ticket ID number. Becomes a hyperlink to that ticket.
 -   **id** --- same as **ticket** above when **realm** is not set
@@ -272,7 +278,7 @@ See [\<span
 class=\"icon\"\>​\</span\>trac:wiki/CookBook/Configuration/Reports](http://trac.edgewall.org/intertrac/wiki/CookBook/Configuration/Reports "wiki/CookBook/Configuration/Reports in Trac project trac")
 for some example of creating reports for realms other than *ticket* .
 
-\<h3 id=\"Customformattingcolumns\"\>Custom formatting columns\</h3\>
+### Custom formatting columns
 
 Columns whose names begin and end with 2 underscores (Example:
 **\<tt\>\_\_color\_\_\</tt\>** ) are assumed to be *formatting hints* ,
@@ -322,7 +328,7 @@ linked to milestone page, colored by priority*
 **Note:** A table join is used to match *ticket* priorities with their
 numeric representation from the *enum* table.
 
-\<h3 id=\"column-syntax\"\>Changing layout of report rows\</h3\>
+### Changing layout of report rows
 
 By default, all columns on each row are display on a single row in the
 HTML report, possibly formatted according to the descriptions above.
@@ -366,7 +372,7 @@ priority, with description and multi-line layout*
         AND p.name=t.priority AND p.type='priority'
       ORDER BY t.milestone, p.value, t.severity, t.time
 
-\<h3 id=\"Reportingoncustomfields\"\>Reporting on custom fields\</h3\>
+### Reporting on custom fields
 
 If you have added custom fields to your tickets (a feature since v0.8,
 see [TracTicketsCustomFields](TracTicketsCustomFields) ), you can write
@@ -380,7 +386,7 @@ clauses. See [\<span
 class=\"icon\"\>​\</span\>TracIniReportCustomFieldSample](http://trac.edgewall.org/intertrac/TracIniReportCustomFieldSample "TracIniReportCustomFieldSample in Trac project trac")
 for some examples.
 
-\<h3 id=\"rewriting\"\>A note about SQL rewriting\</h3\>
+### A note about SQL rewriting
 
 Beyond the relatively trivial replacement of dynamic variables, the SQL
 query is also altered in order to support two features of the reports:
@@ -459,7 +465,7 @@ clause:
 
       ORDER BY __group__, p.value, @SORT_COLUMN@, severity, time
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [TracTickets](TracTickets) , [TracQuery](TracQuery) ,
 [TracGuide](TracGuide) , [\<span class=\"icon\"\>​\</span\>Query

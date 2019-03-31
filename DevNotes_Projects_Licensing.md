@@ -1,5 +1,10 @@
-\<html\>\<body\>\<h1 id=\"LicenseComplianceProject\"\>License Compliance
-Project\</h1\> \<h2 id=\"PackageLicenses\"\>Package Licenses\</h2\>
+\<html\>\<body\>
+
+License Compliance Project
+==========================
+
+Package Licenses
+----------------
 
 -   Python - PSF [\<span
     class=\"icon\"\>​\</span\>https://docs.python.org/2/license.html](https://docs.python.org/2/license.html)
@@ -67,7 +72,8 @@ Project\</h1\> \<h2 id=\"PackageLicenses\"\>Package Licenses\</h2\>
     -   BFGS - MIT © U. Maryland
     -   dill - MIT © CalTech
 
-\<h2 id=\"Licensesinsasviewcode\"\>Licenses in sasview code\</h2\>
+Licenses in sasview code
+------------------------
 
 -   Source Forge site: BSD
 -   setup.py = PSF (Python Softwre Foundation)
@@ -79,9 +85,8 @@ Project\</h1\> \<h2 id=\"PackageLicenses\"\>Package Licenses\</h2\>
     -   Add at beginning the DMR and use of danse code (see danse
         license above)
 
-\<h1
-id=\"unixmacgit-bashexpressionforfindingimports\"\>unix/mac/git-bash
-expression for finding imports\</h1\>
+unix/mac/git-bash expression for finding imports
+================================================
 
     grep import *.py | sed -e 's/^[^:]*: *from  *\([^.]*\)\([.].*\)\{0,1\} import.*$/\1/' | sed -e 's/^[^:]*: *import  *\([a-zA-Z0-9]*\)\([. ][^,]*\)\{0,1\}$/\1/' | sort | uniq
 

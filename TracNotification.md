@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h1 id=\"EmailNotificationofTicketChanges\"\>Email
-Notification of Ticket Changes\</h1\>
+\<html\>\<body\>
+
+Email Notification of Ticket Changes
+====================================
 
 \<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
 
@@ -42,8 +44,8 @@ mailing list is set up.
 Disabled by default, notification can be activated and configured in
 [trac.ini](TracIni) .
 
-\<h2 id=\"ReceivingNotificationMails\"\>Receiving Notification
-Mails\</h2\>
+Receiving Notification Mails
+----------------------------
 
 When reporting a new ticket or adding a comment, enter a valid email
 address or your username in the *reporter* , *assigned to/owner* or *cc*
@@ -53,8 +55,7 @@ to the ticket (depending on how notification is configured).
 This is useful to keep up-to-date on an issue or enhancement request
 that interests you.
 
-\<h3 id=\"Howtouseyourusernametoreceivenotificationmails\"\>How to use
-your username to receive notification mails\</h3\>
+### How to use your username to receive notification mails
 
 To receive notification mails, you can either enter a full email address
 or your username. To get notified with a simple username or login, you
@@ -73,14 +74,14 @@ Active Directory, usernames take the form (
 interpreted as an email address, add the Kerberos domain to (
 **\<tt\>ignore\_domains\</tt\>** ).
 
-\<h2 id=\"ConfiguringSMTPNotification\"\>Configuring SMTP
-Notification\</h2\>
+Configuring SMTP Notification
+-----------------------------
 
 **Important:** For [TracNotification](TracNotification) to work
 correctly, the \<tt\>\[trac\] base\_url\</tt\> option must be set in
 [trac.ini](TracIni) .
 
-\<h3 id=\"ConfigurationOptions\"\>Configuration Options\</h3\>
+### Configuration Options
 
 These are the available options for the \<tt\>\[notification\]\</tt\>
 section in trac.ini.
@@ -178,8 +179,7 @@ The following option is specific to email delivery through a
     sendmail executable. The sendmail program must accept the
     \<tt\>-i\</tt\> and \<tt\>-f\</tt\> options.
 
-\<h3 id=\"ExampleConfigurationSMTP\"\>Example Configuration
-(SMTP)\</h3\>
+### Example Configuration (SMTP)
 
     [notification]
     smtp_enabled = true
@@ -188,8 +188,7 @@ The following option is specific to email delivery through a
     smtp_replyto = myproj@projects.example.com
     smtp_always_cc = ticketmaster@example.com, theboss+myproj@example.com
 
-\<h3 id=\"ExampleConfigurationsendmail\"\>Example Configuration
-(\<tt\>sendmail\</tt\>)\</h3\>
+### Example Configuration (\<tt\>sendmail\</tt\>)
 
     [notification]
     smtp_enabled = true
@@ -199,8 +198,7 @@ The following option is specific to email delivery through a
     smtp_replyto = myproj@projects.example.com
     smtp_always_cc = ticketmaster@example.com, theboss+myproj@example.com
 
-\<h3 id=\"Customizingthee-mailsubject\"\>Customizing the e-mail
-subject\</h3\>
+### Customizing the e-mail subject
 
 The e-mail subject can be customized with the
 \<tt\>ticket\_subject\_template\</tt\> option, which contains a [\<span
@@ -224,8 +222,7 @@ The following variables are available in the template:
     ). Individual ticket fields can be addressed by appending the field
     name separated by a dot, e.g. \<tt\>\$ticket.milestone\</tt\>.
 
-\<h3 id=\"Customizingthee-mailcontent\"\>Customizing the e-mail
-content\</h3\>
+### Customizing the e-mail content
 
 The notification e-mail content is generated based on
 \<tt\>ticket\_notify\_email.txt\</tt\> in \<tt\>trac/templates\</tt\>.
@@ -266,7 +263,8 @@ your environment. The default looks like this:
     $project.name <${project.url or abs_href()}>
     $project.descr
 
-\<h2 id=\"SampleEmail\"\>Sample Email\</h2\>
+Sample Email
+------------
 
     #42: testing
     ---------------------------+------------------------------------------------
@@ -291,8 +289,8 @@ your environment. The default looks like this:
     Ticket URL: <http://example.com/trac/ticket/42>
     My Project <http://myproj.example.com/>
 
-\<h2 id=\"Customizinge-mailcontentforMSOutlook\"\>Customizing e-mail
-content for MS Outlook\</h2\>
+Customizing e-mail content for MS Outlook
+-----------------------------------------
 
 Out-of-the-box, MS Outlook normally presents plain text e-mails with a
 variable-width font; the ticket properties table will most certainly
@@ -324,9 +322,8 @@ way that most people should find this more pleasing than the default
 table, when using MS Outlook.
 
 \<div style=\"margin: 1em 1.75em; border:1px dotted\"
-class=\"wikipage\"\>\#42: testing\<br /\>
-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\--\<br
-/\>
+class=\"wikipage\"\>\#42: testing\
+\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\--\
 
 \<tbody\>
 
@@ -368,15 +365,23 @@ Keywords:
 
 \</tbody\>
 
-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\--\<br
-/\> Changes:\<br /\> \<br /\>   \* component:  changset view =\> search
-system\<br /\>   \* priority:  low =\> highest\<br /\>   \* owner:
- jonas =\> anonymous\<br /\>   \* cc:  daniel\@example.com =\>\<br /\>
-          daniel\@example.com, jonas\@example.com\<br /\>   \* status:
- new =\> assigned\<br /\> \<br /\> Comment:\<br /\> I\'m interested
-too!\<br /\> \<br /\> \--\<br /\> Ticket URL:
-\<http://example.com/trac/ticket/42\>\<br /\> My Project
-\<http://myproj.example.com/\>\<br /\> \</div\>
+\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\--\
+Changes:\
+\
+\* component:  changset view =\> search system\
+\* priority:  low =\> highest\
+\* owner:  jonas =\> anonymous\
+\* cc:  daniel\@example.com =\>\
+daniel\@example.com, jonas\@example.com\
+\* status:  new =\> assigned\
+\
+Comment:\
+I\'m interested too!\
+\
+\--\
+Ticket URL: \<http://example.com/trac/ticket/42\>\
+My Project \<http://myproj.example.com/\>\
+\</div\>
 
 **Important** : Only those ticket fields that are listed in
 \<tt\>sel\</tt\> are part of the HTML mail. If you have defined custom
@@ -389,8 +394,8 @@ However, it\'s not as perfect as an automatically HTML-formatted e-mail
 would be, but presented ticket properties are at least readable by
 default in MS Outlook...
 
-\<h2 id=\"UsingGMailastheSMTPrelayhost\"\>Using GMail as the SMTP relay
-host\</h2\>
+Using GMail as the SMTP relay host
+----------------------------------
 
 Use the following configuration snippet
 
@@ -407,15 +412,15 @@ where *user* and *password* match an existing GMail account, *i.e.* the
 ones you use to log in on [\<span
 class=\"icon\"\>​\</span\>http://gmail.com](http://gmail.com)
 
-Alternatively, you can use \<tt\>smtp\_port = 25\</tt\>.\<br /\> You
-should not use \<tt\>smtp\_port = 465\</tt\>. It will not work and your
-ticket submission may deadlock. Port 465 is reserved for the SMTPS
+Alternatively, you can use \<tt\>smtp\_port = 25\</tt\>.\
+You should not use \<tt\>smtp\_port = 465\</tt\>. It will not work and
+your ticket submission may deadlock. Port 465 is reserved for the SMTPS
 protocol, which is not supported by Trac. See
 [\#7107](http://trac.sasview.org/ticket/7107#comment:2 "Comment 2 for Ticket #7107")
 for details.
 
-\<h2 id=\"Filteringnotificationsforonesownchanges\"\>Filtering
-notifications for one\'s own changes\</h2\>
+Filtering notifications for one\'s own changes
+----------------------------------------------
 
 In Gmail, use the filter:
 
@@ -438,7 +443,8 @@ comment a ticket that you own or have reported.
 You can also add this plugin: [\<span
 class=\"icon\"\>​\</span\>http://trac-hacks.org/wiki/NeverNotifyUpdaterPlugin](http://trac-hacks.org/wiki/NeverNotifyUpdaterPlugin)
 
-\<h2 id=\"Troubleshooting\"\>Troubleshooting\</h2\>
+Troubleshooting
+---------------
 
 If you cannot get the notification working, first make sure the log is
 activated and have a look at the log to find if an error message has
@@ -450,7 +456,7 @@ user who submit a change or a new ticket never gets notified about a
 notification failure. The Trac administrator needs to look at the log to
 find the error trace.
 
-\<h3 id=\"Permissiondeniederror\"\> *Permission denied* error\</h3\>
+### *Permission denied* error
 
 Typical error message:
 
@@ -489,7 +495,7 @@ For SELinux in Fedora 10:
 
     $ setsebool -P httpd_can_sendmail 1
 
-\<h3 id=\"Suspectedspamerror\"\> *Suspected spam* error\</h3\>
+### *Suspected spam* error
 
 Some SMTP servers may reject the notification email sent by Trac.
 
@@ -503,8 +509,7 @@ Quoted printable encoding works better with languages that use one of
 the Latin charsets. For Asian charsets, it is recommended to stick with
 the Base64 encoding.
 
-\<h3 id=\"a5015.5.4InvalidAddresserror\"\> *501, 5.5.4 Invalid Address*
-error\</h3\>
+### *501, 5.5.4 Invalid Address* error
 
 On IIS 6.0 you could get a
 
@@ -514,7 +519,7 @@ in the trac log. Have a look [\<span
 class=\"icon\"\>​\</span\>here](http://support.microsoft.com/kb/291828)
 for instructions on resolving it.
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [TracTickets](TracTickets) , [TracIni](TracIni) ,
 [TracGuide](TracGuide)

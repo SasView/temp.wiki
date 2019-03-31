@@ -1,5 +1,10 @@
-\<html\>\<body\>\<h1 id=\"CodeCampIVInitialWorkingGroups\"\>Code Camp IV
-Initial Working Groups\</h1\> \<h2 id=\"SESANS\"\>SESANS\</h2\>
+\<html\>\<body\>
+
+Code Camp IV Initial Working Groups
+===================================
+
+SESANS
+------
 
 -   Wim Bouwman
 -   Jurrian Bakker
@@ -10,7 +15,8 @@ Initial Working Groups\</h1\> \<h2 id=\"SESANS\"\>SESANS\</h2\>
 
 [SESANSAnalysis](SESANSAnalysis)
 
-\<h2 id=\"Sasmodels\"\>Sasmodels\</h2\>
+Sasmodels
+---------
 
 -   Paul Kienzle
 -   Piotr Rozyczko
@@ -22,8 +28,8 @@ Initial Working Groups\</h1\> \<h2 id=\"SESANS\"\>SESANS\</h2\>
 
 [ListofModels](ListofModels) for conversion (& status)
 
-\<h2 id=\"Sasmodelsintegrationbuild\"\>Sasmodels integration /
-build\</h2\>
+Sasmodels integration / build
+-----------------------------
 
 -   Andrew Jackson
 -   Torben Nielsen
@@ -31,7 +37,8 @@ build\</h2\>
 [Build System
 Minutes](http://trac.sasview.org/wiki/CodeCampIV/Planning/WorkingGroups/Build_Minutes_CC4)
 
-\<h2 id=\"DocumentationTraining\"\>Documentation & Training\</h2\>
+Documentation & Training
+------------------------
 
 -   Steve King
 -   Paul Butler

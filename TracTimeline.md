@@ -1,4 +1,7 @@
-\<html\>\<body\>\<h1 id=\"TheTracTimeline\"\>The Trac Timeline\</h1\>
+\<html\>\<body\>
+
+The Trac Timeline
+=================
 
 \<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
 
@@ -73,14 +76,15 @@ See TracIni\'s [\[timeline\]
 section](http://trac.sasview.org/wiki/TracIni#timeline-section) for
 timeline configuration options.
 
-\<h2 id=\"RSSSupport\"\>RSS Support\</h2\>
+RSS Support
+-----------
 
 The Timeline module supports subscription using RSS 2.0 syndication. To
 subscribe to project events, click the orange **XML** icon at the bottom
 of the page. See [TracRss](TracRss) for more information on RSS support
 in Trac.
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [TracGuide](TracGuide) , [TracIni](TracIni) ,
 [TracWiki](TracWiki) , [WikiFormatting](WikiFormatting) ,

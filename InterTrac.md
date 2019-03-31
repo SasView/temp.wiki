@@ -1,17 +1,20 @@
-\<html\>\<body\>\<h1 id=\"InterTracLinks\"\> [InterTrac](InterTrac)
-Links\</h1\>
+\<html\>\<body\>
+
+[InterTrac](InterTrac) Links
+============================
 
 Trac supports a convenient way to refer to resources of other Trac
 servers, from within the Wiki markup, since version 0.10.
 
-\<h2 id=\"Definitions\"\>Definitions\</h2\>
+Definitions
+-----------
 
 An [InterTrac](InterTrac) link can be seen as a scoped
 [TracLinks](TracLinks) . It is used for referring to a Trac resource
 (Wiki page, changeset, ticket, ...) located in another Trac environment.
 
-\<h2 id=\"ListofActiveInterTracPrefixes\"\>List of Active
-[InterTrac](InterTrac) Prefixes\</h2\>
+List of Active [InterTrac](InterTrac) Prefixes
+----------------------------------------------
 
 \<tbody\>
 
@@ -25,7 +28,8 @@ An [InterTrac](InterTrac) link can be seen as a scoped
 
 \</tbody\>
 
-\<h2 id=\"LinkSyntax\"\>Link Syntax\</h2\>
+Link Syntax
+-----------
 
 Simply use the name of the other Trac environment as a prefix, followed
 by a colon, ending with the resource located in the other environment.
@@ -49,7 +53,8 @@ one can use an alias as an immediate prefix for the identifier of a
 ticket, changeset or report: (e.g. \<tt\>\#T234\</tt\>,
 \<tt\>\[T1508\]\</tt\>, \<tt\>\[trac 1508\]\</tt\>, ...)
 
-\<h2 id=\"Examples\"\>Examples\</h2\>
+Examples
+--------
 
 It is necessary to setup a configuration for the [InterTrac](InterTrac)
 facility. This configuration has to be done in the [TracIni](TracIni)
@@ -132,7 +137,7 @@ ticket module) and for the rest
 [TracSearch\#quickjump](TracSearch#quickjump) facility of the remote
 Trac.
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [TracLinks](TracLinks) , [InterWiki](InterWiki)
 

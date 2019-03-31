@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h1 id=\"CustomizingtheTracInterface\"\>Customizing the
-Trac Interface\</h1\>
+\<html\>\<body\>
+
+Customizing the Trac Interface
+==============================
 
 \<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
 
@@ -44,7 +46,8 @@ Trac Interface\</h1\>
 
 \</div\>
 
-\<h2 id=\"Introduction\"\>Introduction\</h2\>
+Introduction
+------------
 
 This page is meant to give users suggestions on how they can customize
 the look of Trac. Topics on this page cover editing the HTML templates
@@ -53,7 +56,8 @@ to show users how they can modify the look of Trac to meet their
 specific needs. Suggestions for changes to Trac\'s interface applicable
 to all users should be filed as tickets, not listed on this page.
 
-\<h2 id=\"ProjectLogoandIcon\"\>Project Logo and Icon\</h2\>
+Project Logo and Icon
+---------------------
 
 The easiest parts of the Trac interface to customize are the logo and
 the site icon. Both of these can be configured with settings in
@@ -69,7 +73,7 @@ Trac version prior to 0.9 you will need to create this folder* )
 
 Now configure the appropriate section of your [trac.ini](TracIni) :
 
-\<h3 id=\"Logo\"\>Logo\</h3\>
+### Logo
 
 Change the \<tt\>src\</tt\> setting to \<tt\>site/\</tt\> followed by
 the name of your image file. The \<tt\>width\</tt\> and
@@ -89,7 +93,7 @@ be \'site/red\_logo.gif\', not \'sandbox/red\_logo.gif\'.
     width = 300
     height = 100
 
-\<h3 id=\"Icon\"\>Icon\</h3\>
+### Icon
 
 Icons should be a 32x32 image in \<tt\>.gif\</tt\> or \<tt\>.ico\</tt\>
 format. Change the \<tt\>icon\</tt\> setting to \<tt\>site/\</tt\>
@@ -116,7 +120,8 @@ favicon file extension.
     [project]
     icon = /favicon.ico?
 
-\<h2 id=\"CustomNavigationEntries\"\>Custom Navigation Entries\</h2\>
+Custom Navigation Entries
+-------------------------
 
 The new \[mainnav\] and \[metanav\] can now be used to customize the
 text and link used for the navigation items, or even to disable them
@@ -136,7 +141,8 @@ link to a specific report .
 See also [TracNavigation](TracNavigation) for a more detailed
 explanation of the mainnav and metanav terms.
 
-\<h2 id=\"SiteAppearance\"\>Site Appearance\</h2\>
+Site Appearance
+---------------
 
 Trac is using [\<span
 class=\"icon\"\>​\</span\>Genshi](http://genshi.edgewall.org) as the
@@ -262,7 +268,8 @@ from 0.10 for larger installations) as one new global
 \<tt\>site.html\</tt\> file can be made to include any existing header,
 footer and newticket snippets.
 
-\<h2 id=\"ProjectList\"\>Project List\</h2\>
+Project List
+------------
 
 You can use a custom Genshi template to display the list of projects if
 you are using Trac with multiple projects.
@@ -337,7 +344,8 @@ shell used to launch tracd:
 
     \</div\>
 
-\<h2 id=\"ProjectTemplates\"\>Project Templates\</h2\>
+Project Templates
+-----------------
 
 The appearance of each individual Trac environment (that is, instance of
 a project) can be customized independently of other projects, even those
@@ -379,7 +387,7 @@ the Trac egg.
 Trac caches templates in memory by default to improve performance. To
 apply a template you need to restart the server.
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also [TracGuide](TracGuide) , [TracIni](TracIni)
 

@@ -1,5 +1,9 @@
-\<html\>\<body\>\<h1 id=\"InstallingTracasCGI\"\>Installing Trac as
-CGI\</h1\> \<div class=\"important\"\>
+\<html\>\<body\>
+
+Installing Trac as CGI
+======================
+
+\<div class=\"important\"\>
 
 > *Please note that using Trac via CGI is the slowest deployment method
 > available. It is slower than [mod\_python](TracModPython) ,
@@ -20,8 +24,8 @@ the given path. *Make sure it is executable by your web server* . This
 command also copies \<tt\>static resource\</tt\> files to a
 \<tt\>htdocs\</tt\> directory of a given destination.
 
-\<h2 id=\"Apacheweb-serverconfiguration\"\>Apache web-server
-configuration\</h2\>
+Apache web-server configuration
+-------------------------------
 
 In [\<span class=\"icon\"\>​\</span\>Apache](http://httpd.apache.org/)
 there are two ways to run Trac as CGI:
@@ -82,7 +86,7 @@ path. On a Windows system you may need to configure Windows to know how
 to execute a .cgi file (Explorer → Tools → Folder Options → File Types →
 CGI).
 
-\<h3 id=\"UsingWSGI\"\>Using WSGI\</h3\>
+### Using WSGI
 
 You can run a [\<span class=\"icon\"\>​\</span\>WSGI
 handler](http://henry.precheur.org/python/how_to_serve_cgi) [\<span
@@ -92,19 +96,21 @@ CGI](http://pythonweb.org/projects/webmodules/doc/0.5.3/html_multipage/lib/examp
 function](http://trac.sasview.org/wiki/TracModWSGI#Thetrac.wsgiscript) ,
 or use the deployed trac.wsgi\'s application.
 
-\<h2 id=\"MappingStaticResources\"\>Mapping Static Resources\</h2\>
+Mapping Static Resources
+------------------------
 
 See
 [TracInstall\#MappingStaticResources](TracInstall#MappingStaticResources)
 .
 
-\<h2 id=\"AddingAuthentication\"\>Adding Authentication\</h2\>
+Adding Authentication
+---------------------
 
 See
 [TracInstall\#ConfiguringAuthentication](TracInstall#ConfiguringAuthentication)
 .
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [TracGuide](TracGuide) , [TracInstall](TracInstall) ,
 [TracModWSGI](TracModWSGI) , [TracFastCgi](TracFastCgi) ,

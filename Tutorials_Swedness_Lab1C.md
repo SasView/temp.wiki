@@ -1,6 +1,7 @@
-\<html\>\<body\>\<h1
-id=\"KEMM37Lab1B-SANSDataAnalysisusingSasView\"\>KEMM37 Lab 1B - SANS
-Data Analysis using SasView\</h1\>
+\<html\>\<body\>
+
+KEMM37 Lab 1B - SANS Data Analysis using SasView
+================================================
 
 \<tbody\>
 
@@ -19,8 +20,8 @@ Density](Tutorials_Swedness_Lab1C#section52)
 
 \</tbody\>
 
-\<h2 id=\"a5.FittingSANSdata\"\>\<span class=\"wikianchor\"
-id=\"section5\"\>5. Fitting SANS data\</span\>\</h2\>
+\<span class=\"wikianchor\" id=\"section5\"\>5. Fitting SANS data\</span\>
+--------------------------------------------------------------------------
 
 This part of the exercise will use the same real SANS data as the
 previous exercises - taken from a study of surfactant self assembly in
@@ -34,9 +35,9 @@ Restart SasView
 Before starting this part of the exercise, you should have a clean
 SasView instance. Quit SasView and restart it.
 
-\</div\>\<h3 id=\"a5.1BackgroundInformation\"\>\<span
-class=\"wikianchor\" id=\"section51\"\>5.1 Background
-Information\</span\>\</h3\>
+\</div\>
+
+### \<span class=\"wikianchor\" id=\"section51\"\>5.1 Background Information\</span\>
 
 Deep eutectic solvents are a class of ionic liquids formed from a
 hydrogen bond donor and a halide salt. At a certain mixture ratio, the
@@ -142,9 +143,7 @@ signal on absolute scale.
 Additionally there is a folder called \"Not subtracted\" containing the
 data for task 14.
 
-\<h3 id=\"a5.2CalculatingScatteringLengthDensity\"\>\<span
-class=\"wikianchor\" id=\"section52\"\>5.2 Calculating Scattering Length
-Density\</span\>\</h3\>
+### \<span class=\"wikianchor\" id=\"section52\"\>5.2 Calculating Scattering Length Density\</span\>
 
 The scattering length density is given by
 
@@ -243,9 +242,9 @@ to calculate the overall scattering length density:
 src=\"http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1C/kemm37\_volumefraction\_sld.png\"
 /\>](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1C/kemm37_volumefraction_sld.png)
 
-\<h3 id=\"a5.3Fittingthedata\"\>\<span class=\"wikianchor\"
-id=\"section5.\"\>5.3 Fitting the data\</span\>\</h3\> \<div
-style=\"background: lightblue\" class=\"wikipage\"\>
+### \<span class=\"wikianchor\" id=\"section5.\"\>5.3 Fitting the data\</span\>
+
+\<div style=\"background: lightblue\" class=\"wikipage\"\>
 
 \<span class=\"wikianchor\" id=\"task19\"\> **TASK 19:** \</span\>
 Fitting the lowest concentration data.
@@ -283,8 +282,10 @@ Summarising the results
 Having fitted all the data sets you can now summarise the results and
 comment on the trends you observe.
 
-\</div\>\<h2 id=\"Resources\"\>\<span class=\"wikianchor\"
-id=\"resources\"\>Resources\</span\>\</h2\>
+\</div\>
+
+\<span class=\"wikianchor\" id=\"resources\"\>Resources\</span\>
+----------------------------------------------------------------
 
 -   NIST SLD calculator [\<span
     class=\"icon\"\>​\</span\>https://www.ncnr.nist.gov/resources/activation/](https://www.ncnr.nist.gov/resources/activation/)

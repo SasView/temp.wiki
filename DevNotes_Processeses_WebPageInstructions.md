@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h1 id=\"Howtoupdatethewebpages\"\>How to update the
-webpages\</h1\>
+\<html\>\<body\>
+
+How to update the webpages
+==========================
 
 Check out web pages from from GitHub at [\<span
 class=\"icon\"\>​\</span\>https://github.com/SasView/sasview.github.io](https://github.com/SasView/sasview.github.io)

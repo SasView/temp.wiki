@@ -1,4 +1,7 @@
-\<html\>\<body\>\<h1 id=\"TracBackup\"\>Trac Backup\</h1\>
+\<html\>\<body\>
+
+Trac Backup
+===========
 
 \<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
 
@@ -40,7 +43,8 @@ Luckily, [trac-admin](TracAdmin) has a command to make backups easier:
 > to make it easier to remember when managing both Trac and Subversion
 > servers.*
 
-\<h2 id=\"CreatingaBackup\"\>Creating a Backup\</h2\>
+Creating a Backup
+-----------------
 
 To create a backup of a live [TracEnvironment](TracEnvironment) , simply
 run:
@@ -59,7 +63,7 @@ and when such exists, hotcopy ends with error: \<tt\>Command failed:
 class=\"icon\"\>​\</span\>\#3198](http://trac.edgewall.org/intertrac/ticket%3A3198 "ticket:3198 in Trac project trac")
 .
 
-\<h3 id=\"RestoringaBackup\"\>Restoring a Backup\</h3\>
+### Restoring a Backup
 
 Backups are simply a copied snapshot of the entire [project
 environment](TracEnvironment) directory, including the SQLite database.
@@ -69,7 +73,7 @@ To restore an environment from a backup, stop the process running Trac
 of your backup (path/to/backupdir) to your [project
 environment](TracEnvironment) directory and restart the service.
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [TracAdmin](TracAdmin) , [TracEnvironment](TracEnvironment) ,
 [TracGuide](TracGuide) , [\<span

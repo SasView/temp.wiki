@@ -1,11 +1,14 @@
-\<html\>\<body\>\<h1 id=\"CustomTicketFields\"\>Custom Ticket
-Fields\</h1\>
+\<html\>\<body\>
+
+Custom Ticket Fields
+====================
 
 Trac supports adding custom, user-defined fields to the ticket module.
 Using custom fields, you can add typed, site-specific properties to
 tickets.
 
-\<h2 id=\"Configuration\"\>Configuration\</h2\>
+Configuration
+-------------
 
 Configuring custom ticket fields is done in the [trac.ini](TracIni)
 file. All field definitions should be under a section named
@@ -19,8 +22,7 @@ The syntax of each field definition is:
 
 The example below should help to explain the syntax.
 
-\<h3 id=\"AvailableFieldTypesandOptions\"\>Available Field Types and
-Options\</h3\>
+### Available Field Types and Options
 
 -   **text** : A simple (one line) text field.
     -   label: Descriptive label.
@@ -59,7 +61,7 @@ Options\</h3\>
         \<tt\>wiki\</tt\> to interpret the content as
         [WikiFormatting](WikiFormatting) . ( *since 0.11.3* )
 
-\<h3 id=\"SampleConfig\"\>Sample Config\</h3\>
+### Sample Config
 
     [ticket-custom]
 
@@ -95,8 +97,7 @@ Options\</h3\>
 optional, specify a leading \<tt\>|\</tt\> in the
 \<tt\>fieldname.options\</tt\> option.*
 
-\<h3 id=\"ReportsInvolvingCustomFields\"\>Reports Involving Custom
-Fields\</h3\>
+### Reports Involving Custom Fields
 
 Custom ticket fields are stored in the \<tt\>ticket\_custom\</tt\>
 table, not in the \<tt\>ticket\</tt\> table. So to display the values
@@ -146,7 +147,7 @@ that is in the query.
 
 Note in particular the \<tt\>LEFT OUTER JOIN\</tt\> statement here.
 
-\<h3 id=\"Updatingthedatabase\"\>Updating the database\</h3\>
+### Updating the database
 
 As noted above, any tickets created before a custom field has been
 defined will not have a value for that field. Here\'s a bit of SQL
@@ -187,7 +188,9 @@ adding the exact custom field name to the query:
           <span class="k">SELECT</span> ticket <span class="k">FROM</span> ticket_custom <span class="k">WHERE</span> name <span class="o">=</span> <span class="s1">'request_source'</span>
        <span class="p">);</span>
 
-\</div\>\<hr /\>
+\</div\>
+
+------------------------------------------------------------------------
 
 See also: [TracTickets](TracTickets) , [TracIni](TracIni)
 

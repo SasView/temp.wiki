@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h1 id=\"DeveloperGuidesandSasViewAPI\"\>Developer
-Guides and SasView API\</h1\>
+\<html\>\<body\>
+
+Developer Guides and SasView API
+================================
 
 -   [Easy Developer Setup Using Anaconda for SasView
     4.x](http://trac.sasview.org/wiki/DevNotes/DevGuide/CondaDevSetup4.x)

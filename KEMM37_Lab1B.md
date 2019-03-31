@@ -1,6 +1,7 @@
-\<html\>\<body\>\<h1
-id=\"KEMM37Lab1B-SANSDataAnalysisusingSasView\"\>KEMM37 Lab 1B - SANS
-Data Analysis using SasView\</h1\>
+\<html\>\<body\>
+
+KEMM37 Lab 1B - SANS Data Analysis using SasView
+================================================
 
 \<tbody\>
 
@@ -20,8 +21,8 @@ Data Analysis using SasView\</h1\>
 
 \</tbody\>
 
-\<h2 id=\"a3.FittingSANSdata\"\>\<span class=\"wikianchor\"
-id=\"section3\"\>3. Fitting SANS data\</span\>\</h2\>
+\<span class=\"wikianchor\" id=\"section3\"\>3. Fitting SANS data\</span\>
+--------------------------------------------------------------------------
 
 This part of the exercise will use real SANS data taken from a study of
 surfactant self assembly in deep eutectic solvents (DES).
@@ -34,9 +35,9 @@ Restart SasView
 Before starting this part of the exercise, you should have a clean
 SasView instance. Quit SasView and restart it.
 
-\</div\>\<h3 id=\"a3.1BackgroundInformation\"\>\<span
-class=\"wikianchor\" id=\"section31\"\>3.1 Background
-Information\</span\>\</h3\>
+\</div\>
+
+### \<span class=\"wikianchor\" id=\"section31\"\>3.1 Background Information\</span\>
 
 Deep eutectic solvents are a class of ionic liquids formed from a
 hydrogen bond donor and a halide salt. At a certain mixture ratio, the
@@ -142,9 +143,7 @@ signal on absolute scale.
 Additionally there is a folder called \"Not subtracted\" containing the
 data for task 14.
 
-\<h3 id=\"a3.2CalculatingScatteringLengthDensity\"\>\<span
-class=\"wikianchor\" id=\"section32\"\>3.2 Calculating Scattering Length
-Density\</span\>\</h3\>
+### \<span class=\"wikianchor\" id=\"section32\"\>3.2 Calculating Scattering Length Density\</span\>
 
 The scattering length density is given by
 
@@ -234,10 +233,9 @@ multiple ways to do so, including:
 Try calculating by hand and one or more of the other ways and see if you
 get the same answer!
 
-\</div\>\<h3
-id=\"a3.5LoadingdataandSubtractingaSolventBackground\"\>\<span
-class=\"wikianchor\" id=\"section33\"\>3.5 Loading data and Subtracting
-a Solvent Background\</span\>\</h3\>
+\</div\>
+
+### \<span class=\"wikianchor\" id=\"section33\"\>3.5 Loading data and Subtracting a Solvent Background\</span\>
 
 You will now load in the original reduced data for the 0.5 wt%
 concentration of SDS and subtract the solvent background from it.
@@ -294,9 +292,9 @@ solvent scattering from the sample scattering had on the scattering
 curve? What are possible sources of the background signal that you are
 removing?
 
-\</div\>\<h3 id=\"a3.4LoadingandPlottingthesubtracteddata\"\>\<span
-class=\"wikianchor\" id=\"section34\"\>3.4 Loading and Plotting the
-subtracted data\</span\>\</h3\>
+\</div\>
+
+### \<span class=\"wikianchor\" id=\"section34\"\>3.4 Loading and Plotting the subtracted data\</span\>
 
 You will now load the background subtracted data into SasView and make a
 plot in order to visually inspect the scattering curves.
@@ -357,9 +355,11 @@ needed.
 -   What can you say about the possible solution structure from looking
     at the data?
 
-\</div\>\<h3 id=\"a3.5Fittingthedata\"\>\<span class=\"wikianchor\"
-id=\"section35\"\>3.5 Fitting the data\</span\>\</h3\> \<div
-style=\"background: lightblue\" class=\"wikipage\"\>
+\</div\>
+
+### \<span class=\"wikianchor\" id=\"section35\"\>3.5 Fitting the data\</span\>
+
+\<div style=\"background: lightblue\" class=\"wikipage\"\>
 
 \<span class=\"wikianchor\" id=\"task19\"\> **TASK 19:** \</span\>
 Fitting the lowest concentration data.
@@ -395,13 +395,16 @@ Summarising the results
 Having fitted all the data sets you can now summarise the results and
 comment on the trends you observe.
 
-\</div\>\<h2 id=\"WhatsNext\"\>What\'s Next?\</h2\>
+\</div\>
+
+What\'s Next?
+-------------
 
 You can now move on to finishing your lab report - details are here :
 [KEMM37 Lab 1 Report](KEMM37_Report)
 
-\<h2 id=\"Resources\"\>\<span class=\"wikianchor\"
-id=\"resources\"\>Resources\</span\>\</h2\>
+\<span class=\"wikianchor\" id=\"resources\"\>Resources\</span\>
+----------------------------------------------------------------
 
 -   NIST SLD calculator [\<span
     class=\"icon\"\>​\</span\>https://www.ncnr.nist.gov/resources/activation/](https://www.ncnr.nist.gov/resources/activation/)

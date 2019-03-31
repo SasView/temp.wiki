@@ -1,7 +1,10 @@
-\<html\>\<body\>\<h1
-id=\"EasyDeveloperSetuponWindowsUsingAnaconda\"\>Easy Developer Setup on
-Windows Using Anaconda\</h1\> \<h2 id=\"CurrentIssues\"\>Current
-Issues\</h2\>
+\<html\>\<body\>
+
+Easy Developer Setup on Windows Using Anaconda
+==============================================
+
+Current Issues
+--------------
 
 -   For now this is Windows only, though you may try other operating
     systems if you\'re happy to use the current versions of all
@@ -13,7 +16,8 @@ Issues\</h2\>
     Anaconda. Either turn OpenMP off when building (see below), or
     download your own version of MinGW for now.
 
-\<h2 id=\"Step1-InstallAnaconda\"\>Step 1 - Install Anaconda\</h2\>
+Step 1 - Install Anaconda
+-------------------------
 
 Download the latest Windows **32-Bit** Python **2.7** Installer from
 [\<span
@@ -31,8 +35,8 @@ and run it.
     who do not work on multiple Python projects can just accept the
     defaults here.
 
-\<h2 id=\"Step2-InstallDependencies\"\>Step 2 - Install
-Dependencies\</h2\>
+Step 2 - Install Dependencies
+-----------------------------
 
 Add the channel containing extra dependencies needed by SasView:
 
@@ -79,8 +83,10 @@ periodictable, first *uninstall* any versions already installed.
 You *may* need to issue these commands more than once to ensure that all
 previous versions are cleaned out.
 
-\<h2 id=\"Step3-InstallGitoroptionallystaywithSVN\"\>Step 3 - Install
-Git (or optionally stay with SVN)\</h2\> \<h3 id=\"Git\"\>Git\</h3\>
+Step 3 - Install Git (or optionally stay with SVN)
+--------------------------------------------------
+
+### Git
 
 Download: [\<span
 class=\"icon\"\>​\</span\>http://git-scm.com/download/win](http://git-scm.com/download/win)
@@ -95,13 +101,13 @@ Set up your credentials:
     git config --global user.name "John Doe"
     git config --global user.email johndoe@example.com
 
-\<h3 id=\"SVN\"\>SVN\</h3\>
+### SVN
 
 Download: [\<span
 class=\"icon\"\>​\</span\>http://sourceforge.net/projects/win32svn/files/latest/download](http://sourceforge.net/projects/win32svn/files/latest/download)
 
-\<h2 id=\"Step4-DownloadtheSasViewandSasModelsSourceCode\"\>Step 4 -
-Download the SasView and SasModels Source Code\</h2\>
+Step 4 - Download the SasView and SasModels Source Code
+-------------------------------------------------------
 
 The SasView source code requires the sasmodels source directory to be in
 the same base directory for proper referencing. The dependencies also
@@ -115,8 +121,8 @@ require the directories be named sasview and sasmodels.
     svn checkout https://github.com/SasView/sasmodels sasmodels
     cd sasview
 
-\<h2 id=\"Step5-DownloadtheOptimiserPackagePeriodicTablePackage\"\>Step
-5 - Download the Optimiser Package & Periodic Table Package\</h2\>
+Step 5 - Download the Optimiser Package & Periodic Table Package
+----------------------------------------------------------------
 
 Added by smk78
 
@@ -130,8 +136,8 @@ for bumps and periodictable.
     svn checkout https://github.com/bumps/bumps.git bumps
     svn checkout https://github.com/pkienzle/periodictable.git periodictable
 
-\<h2 id=\"Step6-CheckthattheRightVersionofPythonisBeingUsed\"\>Step 6 -
-Check that the Right Version of Python is Being Used\</h2\>
+Step 6 - Check that the Right Version of Python is Being Used
+-------------------------------------------------------------
 
 Ask your console which versions of Python it can find:
 
@@ -169,8 +175,8 @@ Some things to consider:
     Anaconda. Uninstall it using the Control Panel and it should clear
     everything up.
 
-\<h2 id=\"Step7-InstalltheOptimiserPackagePeriodicTablePackage\"\>Step 7
-- Install the Optimiser Package & Periodic Table Package\</h2\>
+Step 7 - Install the Optimiser Package & Periodic Table Package
+---------------------------------------------------------------
 
 Added by smk78
 
@@ -185,7 +191,8 @@ Navigate to the periodictable folder:
 
     python setup.py clean
 
-\<h2 id=\"Step8-BuildSasView\"\>Step 8 - Build SasView\</h2\>
+Step 8 - Build SasView
+----------------------
 
 Navigate to the sasview-code folder. Optionally check that you have
 everything by:
@@ -209,15 +216,15 @@ altogether - in which case remember to change your Path environment
 variable accordingly). Alternatively try adding the command switch -t t
 after the -cmingw32.
 
-\<h2 id=\"Step9-RunSasViewfromtheCode\"\>Step 9 - Run SasView from the
-Code\</h2\>
+Step 9 - Run SasView from the Code
+----------------------------------
 
 You should then be able to run SasView "in-place" from the code, using:
 
     python run.py
 
-\<h2 id=\"Step10-BuildingtheHelpDocs\"\>Step 10 - Building the Help
-Docs\</h2\>
+Step 10 - Building the Help Docs
+--------------------------------
 
 The process for building the help docs has been steadily evolving. The
 latest instructions might be found [here](DevNotes_DevGuide_BuildDocs)

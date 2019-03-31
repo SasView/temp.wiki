@@ -1,6 +1,7 @@
-\<html\>\<body\>\<h1
-id=\"HistoricalArchiveofObsoleteWikiPages\"\>Historical Archive of
-Obsolete Wiki Pages\</h1\>
+\<html\>\<body\>
+
+Historical Archive of Obsolete Wiki Pages
+=========================================
 
 As the project advances some pages become completely obsolete and
 clutter up the wiki site. However one is loathe to delete artifacts

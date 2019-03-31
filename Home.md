@@ -1,23 +1,35 @@
-\<html\>\<body\>\<h1 id=\"SasViewDeveloperSite\"\>SasView Developer
-Site\</h1\> \<div class=\"wikiextras box shadow left\"
-style=\"width:178px\"\>\<h1 id=\"LatestRelease\"\>Latest Release\</h1\>
+\<html\>\<body\>
+
+SasView Developer Site
+======================
+
+\<div class=\"wikiextras box shadow left\" style=\"width:178px\"\>
+
+Latest Release
+==============
 
 [\<span
 class=\"icon\"\>​\</span\>GitHub](https://github.com/SasView/sasview/releases/latest)
 
-\</div\>\<div class=\"wikiextras box shadow\"
-style=\"width:178px\"\>\<h1 id=\"NightlyBuilds\"\>Nightly Builds\</h1\>
+\</div\>\<div class=\"wikiextras box shadow\" style=\"width:178px\"\>
+
+Nightly Builds
+==============
 
 [\<span
 class=\"icon\"\>​\</span\>Jenkins](https://jenkins.esss.dk/sasview/view/Master-Builds/)
 
-\</div\>\<div class=\"wikiextras box shadow\"\>\<h1
-id=\"SourceCode\"\>Source Code\</h1\>
+\</div\>\<div class=\"wikiextras box shadow\"\>
+
+Source Code
+===========
 
     git clone https://github.com/SasView/sasview; git clone https://github.com/Sasview/sasmodels
 
-\</div\>\<div class=\"wikiextras box shadow\"\>\<h1
-id=\"TheDevelopersCorner\"\>The Developers\' Corner\</h1\>
+\</div\>\<div class=\"wikiextras box shadow\"\>
+
+The Developers\' Corner
+=======================
 
 Memos, tools, \'How to\' guides, and other resources for developers can
 be found on these [Developer Notes](DevNotes) pages
@@ -26,8 +38,10 @@ Please comment on [\<span class=\"icon\"\>​\</span\>SasView 5.0 feedback
 form](https://docs.google.com/forms/d/1vq0kv8UxmQ0G3WHP7vAttU3ghDvT5ALFhF9N9_sihDM/edit)
 to go to sas2018 SasView user meeting attendees.
 
-\</div\>\<div class=\"wikiextras box shadow\"\>\<h1
-id=\"ForTutorialAuthors\"\>For Tutorial Authors\</h1\>
+\</div\>\<div class=\"wikiextras box shadow\"\>
+
+For Tutorial Authors
+====================
 
 The philosophy behind the Next-Generation Tutorials for SasView are
 here: [TutorialsTNG](TutorialsTNG)
@@ -36,8 +50,10 @@ The current list of Next-Generation Tutorials, and instructions on how
 to write and contribute them are here:
 [TutorialsTNGForAuthors](TutorialsTNGForAuthors)
 
-\</div\>\<div class=\"wikiextras box shadow\"\>\<h1
-id=\"CodeCamps\"\>Code Camps\</h1\>
+\</div\>\<div class=\"wikiextras box shadow\"\>
+
+Code Camps
+==========
 
 [Code Camp planning page](CodeCampPlanning)
 

@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h1 id=\"WorkPlanforCodeCampIV\"\>Work Plan for Code
-Camp IV\</h1\>
+\<html\>\<body\>
+
+Work Plan for Code Camp IV
+==========================
 
 The primary work plan consists of the tickets that the team have [marked
 as blocker or critical for
@@ -16,8 +18,8 @@ can be looked at.
 As tickets are closed or updated during the Code Camp they will appear
 on the [work done list](CodeCampIV_Planning_WorkDone) .
 
-\<h2 id=\"TicketsMarkedCriticalorBlockerforRelease4.0\"\>Tickets Marked
-Critical or Blocker for Release 4.0\</h2\>
+Tickets Marked Critical or Blocker for Release 4.0
+--------------------------------------------------
 
 \<div xmlns=\"http://www.w3.org/1999/xhtml\"\> \<thead\> \</thead\>
 \<tbody\> \</tbody\>
@@ -41,8 +43,8 @@ No tickets found
 
 \</div\>
 
-\<h2 id=\"SESANSIntegrationTicketsProgress:\"\>SESANS Integration
-Tickets Progress:\</h2\>
+SESANS Integration Tickets Progress:
+------------------------------------
 
 Progress: [\<span
 class=\"icon\"\>​\</span\>http://sasview.org/wiki/SESANS%20Analysis](http://sasview.org/wiki/SESANS%20Analysis)
@@ -217,8 +219,8 @@ SESANS Integration
 
 \</div\>
 
-\<h2 id=\"OtherTicketsforRelease4.0\"\>Other Tickets for Release
-4.0\</h2\>
+Other Tickets for Release 4.0
+-----------------------------
 
 \<div xmlns=\"http://www.w3.org/1999/xhtml\"\> \<thead\> \</thead\>
 \<tbody\> \</tbody\>

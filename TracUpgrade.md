@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h1 id=\"UpgradeInstructions\"\>Upgrade
-Instructions\</h1\>
+\<html\>\<body\>
+
+Upgrade Instructions
+====================
 
 \<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
 
@@ -61,20 +63,20 @@ Instructions\</h1\>
 
 \</div\>
 
-\<h2 id=\"Instructions\"\>Instructions\</h2\>
+Instructions
+------------
 
 Typically, there are seven steps involved in upgrading to a newer
 version of Trac:
 
-\<h3 id=\"a1.Bringyourserveroff-line\"\>1. Bring your server
-off-line\</h3\>
+### 1. Bring your server off-line
 
 It is not a good idea to update a running server: the server processes
 may have parts of the current packages cached in memory, and updating
 the code will likely trigger [internal
 errors](TracUpgrade#ZipImportError) .
 
-\<h3 id=\"UpdatetheTracCode\"\>2. Update the Trac Code\</h3\>
+### 2. Update the Trac Code
 
 Get the new version as described in [TracInstall](TracInstall) , or your
 operating system specific procedure.
@@ -114,8 +116,7 @@ issues later on, as you won\'t waste your time looking at code or
 templates from a previous release that are not being used anymore... As
 usual, make a backup before actually deleting things.
 
-\<h3 id=\"UpgradetheTracEnvironment\"\>3. Upgrade the Trac
-Environment\</h3\>
+### 3. Upgrade the Trac Environment
 
 Environment upgrades are not necessary for minor version releases unless
 otherwise noted.
@@ -135,8 +136,7 @@ database manually. Then, to perform the actual upgrade, run:
 
     trac-admin /path/to/projenv upgrade --no-backup
 
-\<h3 id=\"UpdatetheTracDocumentation\"\>4. Update the Trac
-Documentation\</h3\>
+### 4. Update the Trac Documentation
 
 Every [Trac environment](TracEnvironment) includes a copy of the Trac
 documentation for the installed version. As you probably want to keep
@@ -148,8 +148,7 @@ the included documentation in sync with the installed version of Trac,
 Note that this procedure will leave your \<tt\>WikiStart\</tt\> page
 intact.
 
-\<h3 id=\"a5.Refreshstaticresources\"\>5. Refresh static
-resources\</h3\>
+### 5. Refresh static resources
 
 If you have set up a web server to give out static resources directly
 (accessed using the \<tt\>/chrome/\</tt\> URL) then you will need to
@@ -166,9 +165,9 @@ aggressively, so you may need to instruct your users to manually erase
 the contents of their browser\'s cache, a forced refreshed
 (\<tt\>\<F5\>\</tt\>) should be enough.
 
-\<h3 id=\"a6.StepsspecifictoagivenTracversion\"\>6. Steps specific to a
-given Trac version\</h3\> \<h4 id=\"to1.0\"\>Upgrading from Trac 0.12 to
-Trac 1.0\</h4\>
+### 6. Steps specific to a given Trac version
+
+\<h4 id=\"to1.0\"\>Upgrading from Trac 0.12 to Trac 1.0\</h4\>
 
 The Trac components for Subversion support are no longer enabled by
 default. To enable the svn support, you need to make sure the
@@ -329,16 +328,17 @@ new \<tt\>trac.cgi\</tt\> location and \<tt\>htdocs\</tt\> location.
 If you had the webadmin plugin installed, you can uninstall it as it is
 part of the Trac code base since 0.11.
 
-\<h3 id=\"RestarttheWebServer\"\>7. Restart the Web Server\</h3\>
+### 7. Restart the Web Server
 
 If you are not running [CGI](TracCgi) , reload the new Trac code by
 restarting your web server.
 
-\<h2 id=\"KnownIssues\"\>Known Issues\</h2\>
+Known Issues
+------------
 
 Things you should pay attention to, while upgrading.
 
-\<h3 id=\"CustomizedTemplates\"\>Customized Templates\</h3\>
+### Customized Templates
 
 Trac supports customization of its Genshi templates by placing copies of
 the templates in the \<tt\>\<env\>/templates\</tt\> folder of your
@@ -359,7 +359,7 @@ won\'t modify element \<tt\>id\</tt\>s or change CSS
 \<tt\>class\</tt\>es, and if we have to do so, this will be documented
 in the [TracDev/ApiChanges?](TracDev_ApiChanges) pages.
 
-\<h3 id=\"ZipImportError\"\>ZipImportError\</h3\>
+### ZipImportError
 
 Due to internal caching of zipped packages, whenever the content of the
 packages change on disk, the in-memory zip index will no longer match
@@ -368,13 +368,13 @@ and bring your server down for maintenance before upgrading. See [\<span
 class=\"icon\"\>​\</span\>\#7014](http://trac.edgewall.org/intertrac/%237014 "#7014 in Trac project trac")
 for details.
 
-\<h3 id=\"WikiUpgrade\"\>Wiki Upgrade\</h3\>
+### Wiki Upgrade
 
 \<tt\>trac-admin\</tt\> will not delete or remove default wiki pages
 that were present in a previous version but are no longer in the new
 version.
 
-\<h3 id=\"Tracdatabaseupgrade\"\>Trac database upgrade\</h3\>
+### Trac database upgrade
 
 A known issue in some versions of [PySqlite?](PySqlite) (2.5.2-2.5.4)
 prevents the trac-admin upgrade script from successfully upgrading the
@@ -384,13 +384,15 @@ ticket [\<span
 class=\"icon\"\>​\</span\>\#9434](http://trac.edgewall.org/intertrac/%239434 "#9434 in Trac project trac")
 .
 
-\<h3 id=\"parentdir\"\>parent dir\</h3\>
+### parent dir
 
 If you use a trac parent env configuration and one of the plugins in one
 child does not work, none of the children work.
 
-\<h2 id=\"Relatedtopics\"\>Related topics\</h2\> \<h3
-id=\"UpgradingPython\"\>Upgrading Python\</h3\>
+Related topics
+--------------
+
+### Upgrading Python
 
 Upgrading Python to a newer version will require reinstallation of
 Python packages: Trac of course; also [\<span
@@ -407,7 +409,8 @@ the Python bindings readily available (see
 [TracSubversion?](TracSubversion) ). The good news is, that works with
 no tweaking.
 
-\<h3 id=\"ChangingDatabaseBackend\"\>Changing Database Backend\</h3\>
+### Changing Database Backend
+
 \<h4 id=\"SQLitetoPostgreSQL\"\>SQLite to PostgreSQL\</h4\>
 
 The [\<span
@@ -417,13 +420,13 @@ class=\"icon\"\>​\</span\>trac-hacks.org](http://trac-hacks.org) has
 been written to assist in migrating a SQLite database to a PostgreSQL
 database
 
-\<h3 id=\"OlderVersions\"\>Upgrading from older versions of Trac\</h3\>
+### Upgrading from older versions of Trac
 
 For upgrades from versions older than Trac 0.10, refer first to [\<span
 class=\"icon\"\>​\</span\>wiki:0.10/TracUpgrade\#SpecificVersions](http://trac.edgewall.org/intertrac/wiki%3A0.10/TracUpgrade%23SpecificVersions "wiki:0.10/TracUpgrade#SpecificVersions in Trac project trac")
 .
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [TracGuide](TracGuide) , [TracInstall](TracInstall)
 

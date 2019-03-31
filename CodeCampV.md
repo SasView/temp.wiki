@@ -1,5 +1,10 @@
-\<html\>\<body\>\<h1 id=\"SasViewCodeCampV\"\>SasView Code Camp V\</h1\>
-\<h2 id=\"Introduction\"\>Introduction\</h2\>
+\<html\>\<body\>
+
+SasView Code Camp V
+===================
+
+Introduction
+------------
 
 The fifth SasView Code Camp was held at the [\<span
 class=\"icon\"\>​\</span\>Spallation Neutron
@@ -9,7 +14,8 @@ Source](http://neutrons.ornl.gov) , Oak Ridge, Tennessee from 4th to
 Local arrangements were made by Mathieu Doucet with details on the
 [planning page](CodeCampV_Planning) .
 
-\<h2 id=\"InitialGoals\"\>Initial Goals\</h2\>
+Initial Goals
+-------------
 
 The management team met on Monday afternoon just prior to the Code Camp
 to work on a proposed set of goals for the Camp based on the [\<span
@@ -80,7 +86,8 @@ are the integration of SESANS analysis, improvements to the Save Project
 functionality, inclusion of some models from SasFit, enhanced
 documentation and improved reliability.
 
-\<h2 id=\"Participants\"\>Participants\</h2\>
+Participants
+------------
 
 \<tbody\>
 
@@ -112,7 +119,8 @@ Jurrian Bakker (Delft)
 
 \</tbody\>
 
-\<h2 id=\"ProgressandOutcomes\"\>Progress and Outcomes\</h2\>
+Progress and Outcomes
+---------------------
 
 This code camp brought 13 developers together to work for 7 days on the
 [\<span
@@ -209,7 +217,7 @@ not yet stable enough.
 
 Overall, very good progress was made towards the 4.1 release goals.
 
-\<h3 id=\"CodeStats\"\>Code Stats\</h3\>
+### Code Stats
 
 Over the camp \<span class=\"query\_count\" title=\"81 tickets for which
 changetime=2016-10-03..2016-10-11&status=closed&group=milestone&desc=1&max=0&order=id\"\>81\</span\>
@@ -227,7 +235,8 @@ repository](http://github.com/sasview/sasmodels) . There were 52 commits
 to all branches and master had 1 pull request and a total of 46 commits.
 57 files changed with 1,462 additions and 550 deletions.
 
-\<h2 id=\"NextSteps\"\>Next Steps\</h2\>
+Next Steps
+----------
 
 All the developers will continue to work on the tickets that are
 assigned to them. The aim is for anything that is going to make it into
@@ -236,7 +245,8 @@ mid-November at latest. It is interesting to not the ever increasing
 productivity and efficiency of the code camps, an indication of the
 growth and maturation of the development community.
 
-\<h2 id=\"Photos\"\>Photos\</h2\>
+Photos
+------
 
 [\<span class=\"icon\"\>​\</span\>All photos from the code camp on
 Flickr](https://flic.kr/s/aHskJrKEMo)
@@ -257,15 +267,20 @@ alt=\"https://c8.staticflickr.com/9/8560/30267014415\_7605539c24\_n.jpg\"
 title=\"https://c8.staticflickr.com/9/8560/30267014415\_7605539c24\_n.jpg\"
 /\>](https://c8.staticflickr.com/9/8560/30267014415_7605539c24_n.jpg)
 
-\<h2 id=\"TicketSummary\"\>Ticket Summary\</h2\> \<h3
-id=\"TicketsClosed\"\>Tickets Closed\</h3\>
+Ticket Summary
+--------------
 
-\<div xmlns=\"http://www.w3.org/1999/xhtml\"\> \<h2
-class=\"report-result\"\>Milestone: SansView 2.1.1 \<span
-class=\"numrows\"\>(1 match)\</span\>\</h2\> \<thead\> \</thead\>
-\<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
+### Tickets Closed
+
+\<div xmlns=\"http://www.w3.org/1999/xhtml\"\>
+
+Milestone: SansView 2.1.1 \<span class=\"numrows\"\>(1 match)\</span\>
+----------------------------------------------------------------------
+
+\<thead\> \</thead\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
 \</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
-\</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\>
+\</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
+\</tbody\>
 
 \<tbody\>
 
@@ -287,8 +302,8 @@ fixed
 
 butlerpd
 
-\<h2 class=\"report-result\"\>Milestone: SasView 4.0.0 \<span
-class=\"numrows\"\>(10 matches)\</span\>\</h2\>
+Milestone: SasView 4.0.0 \<span class=\"numrows\"\>(10 matches)\</span\>
+------------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -397,8 +412,8 @@ lewis
 
 mathieu
 
-\<h2 class=\"report-result\"\>Milestone: SasView 4.1.0 \<span
-class=\"numrows\"\>(64 matches)\</span\>\</h2\>
+Milestone: SasView 4.1.0 \<span class=\"numrows\"\>(64 matches)\</span\>
+------------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -1072,8 +1087,8 @@ jhjcho
 
 ajjackson
 
-\<h2 class=\"report-result\"\>Milestone: Admin Tasks \<span
-class=\"numrows\"\>(2 matches)\</span\>\</h2\>
+Milestone: Admin Tasks \<span class=\"numrows\"\>(2 matches)\</span\>
+---------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -1105,8 +1120,8 @@ ajj
 
 smk78
 
-\<h2 class=\"report-result\"\>Milestone: SasView Next Release +1 \<span
-class=\"numrows\"\>(4 matches)\</span\>\</h2\>
+Milestone: SasView Next Release +1 \<span class=\"numrows\"\>(4 matches)\</span\>
+---------------------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 

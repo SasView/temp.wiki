@@ -1,11 +1,13 @@
-\<html\>\<body\>\<h1
-id=\"SasViewTutorials:TheNextGeneration-AuthorInstructions\"\>SasView
-Tutorials: The Next Generation - Author Instructions\</h1\>
+\<html\>\<body\>
+
+SasView Tutorials: The Next Generation - Author Instructions
+============================================================
 
 Click [here](TutorialsTNGForAuthors#Tutorials) to jump straight to the
 current list of Tutorials.
 
-\<h2 id=\"Software\"\>Software\</h2\>
+Software
+--------
 
 You will need to install [\<span class=\"icon\"\>​\</span\>LibreOffice
 Writer](https://www.libreoffice.org/) if you do not already have it
@@ -17,13 +19,15 @@ document format that our version control system can recognise, and
 because it allows us to generate several different types of document
 format from this (eg, PDF, etc).
 
-\<h2 id=\"TutorialTemplate\"\>Tutorial Template\</h2\>
+Tutorial Template
+-----------------
 
 Click [\<span
 class=\"icon\"\>​\</span\>here](http://www.sasview.org/tutorials/sasview_tutorial_template.fodt)
 to download a Tutorial template for LibreOffice Writer.
 
-\<h2 id=\"ContributingaNEWTutorial\"\>Contributing a NEW Tutorial\</h2\>
+Contributing a NEW Tutorial
+---------------------------
 
 Here are some simple steps to contributing a *new* Tutorial:
 
@@ -90,8 +94,8 @@ Tutorial (or any other Tutorials) in the future:
     -   click the green button marked \'Commit changes\' to add your
         Tutorial file to the repository
 
-\<h2 id=\"EditinganEXISTINGTutorial\"\>Editing an EXISTING
-Tutorial\</h2\>
+Editing an EXISTING Tutorial
+----------------------------
 
 IMPORTANT! Once a Tutorial file is in the repository it is available for
 anyone to work on and make changes. Provided all authors *pull* a copy
@@ -139,7 +143,8 @@ not advise that you edit the XML directly* !!!
 
 \<span class=\"wikianchor\" id=\"Tutorials\"\>\</span\>
 
-\<h2 id=\"TutorialsAuthors\"\>Tutorials & Authors\</h2\>
+Tutorials & Authors
+-------------------
 
 The following table lists required and requested tutorials, their
 authors, and production status:

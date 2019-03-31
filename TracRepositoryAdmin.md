@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h1 id=\"RepositoryAdministration\"\>Repository
-Administration\</h1\>
+\<html\>\<body\>
+
+Repository Administration
+=========================
 
 \<div class=\"wiki-toc\"\>
 
@@ -20,7 +22,8 @@ Administration\</h1\>
 
 \</div\>
 
-\<h2 id=\"QuickStart\"\>Quick start\</h2\>
+Quick start
+-----------
 
 -   Manage repositories in the \"Repository\" admin panel, with
     \<tt\>trac-admin\</tt\> or in the \<tt\>\[repositories\]\</tt\>
@@ -38,7 +41,8 @@ Administration\</h1\>
     write access to the Trac environment, or use a tool like
     \<tt\>sudo\</tt\> to temporarily elevate privileges.
 
-\<h2 id=\"Repositories\"\>Specifying repositories\</h2\>
+Specifying repositories
+-----------------------
 
 Starting with 0.12, Trac can handle more than one repository per
 environment. The pre-0.12 way of specifying the repository with the
@@ -115,7 +119,9 @@ resync\</tt\> command.
 
 \<dl class=\"wiki\"\>\<dt\>\<tt\>repository resync
 \<repos\>\</tt\>\</dt\>\<dd\> Re-synchronize Trac with a repository.
-\</dd\>\</dl\> \<h3 id=\"ReposTracIni\"\>In \<tt\>trac.ini\</tt\>\</h3\>
+\</dd\>\</dl\>
+
+### In \<tt\>trac.ini\</tt\>
 
 Repositories and repository attributes can be specified in the
 \<tt\>\[repositories\]\</tt\> section of
@@ -161,7 +167,7 @@ to resolve to the \<tt\>project\</tt\> repository.
 Note that \<tt\>name.alias = target\</tt\> makes \<tt\>name\</tt\> an
 alias for the \<tt\>target\</tt\> repo, not the other way around.
 
-\<h3 id=\"ReposDatabase\"\>In the database\</h3\>
+### In the database
 
 Repositories can also be specified in the database, using either the
 \"Repositories\" admin panel under \"Version Control\", or the
@@ -194,7 +200,8 @@ need to be quoted when running \<tt\>trac-admin\</tt\> from a shell.
 Alternatively, the name \"\<tt\>(default)\</tt\>\" can be used instead,
 for example when running \<tt\>trac-admin\</tt\> in interactive mode.
 
-\<h2 id=\"Synchronization\"\>Repository synchronization\</h2\>
+Repository synchronization
+--------------------------
 
 Prior to 0.12, Trac synchronized its cache with the repository on every
 HTTP request. This approach is not very efficient and not practical
@@ -206,14 +213,14 @@ extension point *(IRepositoryChangeListener)* that is triggered by the
 post-commit hook when a changeset is added or modified, and can be used
 by plugins to perform actions on commit.
 
-\<h3 id=\"MercurialRepositories\"\>Mercurial Repositories\</h3\>
+### Mercurial Repositories
 
 Please note that at the time of writing, no initial resynchronization or
 any hooks are necessary for Mercurial repositories - see [\<span
 class=\"icon\"\>​\</span\>\#9485](http://trac.edgewall.org/intertrac/%239485 "#9485 in Trac project trac")
 for more information.
 
-\<h3 id=\"ExplicitSync\"\>Explicit synchronization\</h3\>
+### Explicit synchronization
 
 This is the preferred method of repository synchronization. It requires
 setting the \<tt\>\[trac\] repository\_sync\_per\_request\</tt\> option
@@ -345,7 +352,9 @@ and place it somewhere accessible):
     <span class="na">env</span> <span class="o">=</span> <span class="s">/path/to/env</span>
     <span class="na">trac-admin</span> <span class="o">=</span> <span class="s">/path/to/trac-admin</span>
 
-\</div\>\<h3 id=\"PerRequestSync\"\>Per-request synchronization\</h3\>
+\</div\>
+
+### Per-request synchronization
 
 If the post-commit hooks are not available, the environment can be set
 up for per-request synchronization. In that case, the \<tt\>\[trac\]
@@ -356,8 +365,8 @@ set to a comma-separated list of repository names to be synchronized.
 Note that in this case, the changeset listener extension point is not
 called, and therefore plugins using it will not work correctly.
 
-\<h2 id=\"Migration\"\>Migration from a single-repository setup
-(Subversion)\</h2\>
+Migration from a single-repository setup (Subversion)
+-----------------------------------------------------
 
 The following procedure illustrates a typical migration from a
 Subversion single-repository setup to multiple repositories.
@@ -376,8 +385,8 @@ Subversion single-repository setup to multiple repositories.
 6.  Repeat steps 2, 3 and 4 to add other \"named\" repositories as
     needed.
 
-\<h2 id=\"MigrationMercurial\"\>Migration from a single-repository setup
-(Mercurial)\</h2\>
+Migration from a single-repository setup (Mercurial)
+----------------------------------------------------
 
 The following procedure illustrates a typical migration from a Mercurial
 single-repository setup to multiple repositories. Please note that at
@@ -397,9 +406,10 @@ for more information.
     still resolve to the main repository.
 5.  Repeat step 3 to add other \"named\" repositories as needed.
 
-\<h2 id=\"Troubleshooting\"\>Troubleshooting\</h2\> \<h3
-id=\"trac-post-commit-hook\"\>My trac-post-commit-hook doesn\'t work
-anymore\</h3\>
+Troubleshooting
+---------------
+
+### My trac-post-commit-hook doesn\'t work anymore
 
 You must now use the optional components from
 \<tt\>tracopt.ticket.commit\_updater.\*\</tt\>, which you can activate

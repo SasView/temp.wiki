@@ -1,12 +1,14 @@
-\<html\>\<body\>\<h1 id=\"SESANSAnalysisWorkPackage\"\>SESANS Analysis
-Work Package\</h1\>
+\<html\>\<body\>
+
+SESANS Analysis Work Package
+============================
 
 The aim of this work package is to add the ability to analyse SESANS
 data using SasView. The long-term goal is to enable co-analysis of SANS
 and SESANS data as SESANS can be used (as with USANS) to extend the size
 range of an experiment into the micron size range.
 
-\<h3 id=\"CodeCampVITasks\"\>Code Camp VI Tasks\</h3\>
+### Code Camp VI Tasks
 
 1.  Data format (Adam Washington, Jurrian Bakker and Joachim
     Kohlbrecher)
@@ -24,7 +26,7 @@ range of an experiment into the micron size range.
 4.  Write chapter for PhD thesis on inclusion of SESANS analysis in
     sasview (Jurrian Bakker)
 
-\<h3 id=\"CodeCampIVTasks\"\>Code Camp IV Tasks\</h3\>
+### Code Camp IV Tasks
 
 Expanding on the work completed during Code Camp III, the goals and
 tasks for [\<span class=\"icon\"\>​\</span\>Code Camp
@@ -73,7 +75,7 @@ IV](http://sasview.org/wiki/CodeCampIVPlanning) are:
     3.  GUI Sketches
 6.  GUI Coding
 
-\<h3 id=\"CodeCampIIITasks\"\>Code Camp III Tasks\</h3\>
+### Code Camp III Tasks
 
 Work completed during [Code Camp III](CodeCampIII) :
 
@@ -86,7 +88,7 @@ Work completed during [Code Camp III](CodeCampIII) :
     class=\"icon\"\>​\</span\>PDF](http://sasview.org/attachment/wiki/CodeCampIII/SESANSinSASVIEW5.pdf)
     [HTML](DevNotes_Projects_sesans_SESANSCodeCampIIIStatusReport)
 
-\<h3 id=\"Developers\"\>Developers\</h3\>
+### Developers
 
 -   Wim Bouwman (DUT)
 -   Jurrian Bakker (DUT)

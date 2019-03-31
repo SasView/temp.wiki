@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h1 id=\"StepstoAddaNewWikiPage\"\>Steps to Add a New
-Wiki Page\</h1\>
+\<html\>\<body\>
+
+Steps to Add a New Wiki Page
+============================
 
 \<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
 
@@ -51,7 +53,8 @@ of the page in the quick-search field at the top of the page. But note
 that the page will effectively be \"orphaned\" unless you link to it
 from somewhere else.
 
-\<h2 id=\"renaming\"\>Rename a page\</h2\>
+Rename a page
+-------------
 
 While picking up good [WikiPageNames](WikiPageNames) is important, you
 can always change your mind and rename the page later.
@@ -61,7 +64,7 @@ allowed to do this. When renaming a page, you\'ll be offered the
 possibility to create a redirection page, so that links pointing to the
 old location will not be left dangling.
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [TracWiki](TracWiki) , [PageTemplates](PageTemplates) ,
 [WikiFormatting](WikiFormatting) , [TracLinks](TracLinks) ,

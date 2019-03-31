@@ -1,10 +1,14 @@
-\<html\>\<body\>\<h1 id=\"Tracd\"\>Tracd\</h1\>
+\<html\>\<body\>
+
+Tracd
+=====
 
 Tracd is a lightweight standalone Trac web server. It can be used in a
 variety of situations, from a test or development server to a
 multiprocess setup behind another web server used as a load balancer.
 
-\<h2 id=\"Pros\"\>Pros\</h2\>
+Pros
+----
 
 -   Fewer dependencies: You don\'t need to install apache or any other
     web-server.
@@ -17,7 +21,8 @@ multiprocess setup behind another web server used as a load balancer.
     whenever you make a change to the code (in Trac itself or in a
     plugin).
 
-\<h2 id=\"Cons\"\>Cons\</h2\>
+Cons
+----
 
 -   Fewer features: Tracd implements a very simple web-server and is not
     as configurable or as scalable as Apache httpd.
@@ -28,7 +33,8 @@ multiprocess setup behind another web server used as a load balancer.
     tracd](http://trac.edgewall.org/wiki/STunnelTracd) or Apache with
     mod\_proxy.
 
-\<h2 id=\"Usageexamples\"\>Usage examples\</h2\>
+Usage examples
+--------------
 
 A single project on port 8080. ( [\<span
 class=\"icon\"\>​\</span\>http://localhost:8080/](http://localhost:8080/)
@@ -65,8 +71,10 @@ To exit the server on Windows, be sure to use \<tt\>CTRL-BREAK\</tt\>
 --- using \<tt\>CTRL-C\</tt\> will leave a Python process running in the
 background.
 
-\<h2 id=\"InstallingasaWindowsService\"\>Installing as a Windows
-Service\</h2\> \<h3 id=\"Option1\"\>Option 1\</h3\>
+Installing as a Windows Service
+-------------------------------
+
+### Option 1
 
 To install as a Windows service, get the [\<span
 class=\"icon\"\>​\</span\>SRVANY](http://www.google.com/search?q=srvany.exe)
@@ -92,7 +100,7 @@ The spacing here is important.
 
 Once the service is installed, it might be simpler to run the Registry
 Editor rather than use the \<tt\>reg add\</tt\> command documented
-above. Navigate to:\<br /\>
+above. Navigate to:\
 \<tt\>HKEY\_LOCAL\_MACHINE\\SYSTEM\\CurrentControlSet\\Services\\tracd\\Parameters\</tt\>
 
 Three (string) parameters are provided:
@@ -132,7 +140,7 @@ utility and run:
 
     net start tracd
 
-\<h3 id=\"Option2\"\>Option 2\</h3\>
+### Option 2
 
 Use [\<span
 class=\"icon\"\>​\</span\>WindowsServiceScript](http://trac-hacks.org/wiki/WindowsServiceScript)
@@ -140,14 +148,15 @@ class=\"icon\"\>​\</span\>WindowsServiceScript](http://trac-hacks.org/wiki/Win
 Hacks](http://trac-hacks.org/) . Installs, removes, starts, stops, etc.
 your Trac service.
 
-\<h3 id=\"Option3\"\>Option 3\</h3\>
+### Option 3
 
 also cygwin\'s cygrunsrv.exe can be used:
 
     $ cygrunsrv --install tracd --path /cygdrive/c/Python27/Scripts/tracd.exe --args '--port 8000 --env-parent-dir E:\IssueTrackers\Trac\Projects'
     $ net start tracd
 
-\<h2 id=\"UsingAuthentication\"\>Using Authentication\</h2\>
+Using Authentication
+--------------------
 
 Tracd allows you to run Trac without the need for Apache, but you can
 take advantage of Apache\'s password tools (htpasswd and htdigest) to
@@ -209,8 +218,7 @@ project name:
        --auth="*,/path/to/users.htdigest,mycompany.com" \
        /path/to/project1 /path/to/project2
 
-\<h3 id=\"BasicAuthorization:Usingahtpasswdpasswordfile\"\>Basic
-Authorization: Using a htpasswd password file\</h3\>
+### Basic Authorization: Using a htpasswd password file
 
 This section describes how to use \<tt\>tracd\</tt\> with Apache
 .htpasswd files.
@@ -242,8 +250,7 @@ For example:
 *Note:* You might need to pass \"-m\" as a parameter to htpasswd on some
 platforms (OpenBSD).
 
-\<h3 id=\"Digestauthentication:Usingahtdigestpasswordfile\"\>Digest
-authentication: Using a htdigest password file\</h3\>
+### Digest authentication: Using a htdigest password file
 
 If you have Apache available, you can use the htdigest command to
 generate the password file. Type \'htdigest\' to get some usage
@@ -259,8 +266,7 @@ along with the [trac.ini](TracIni) file.
 Note that you can start tracd without the \<tt\>\--auth\</tt\> argument,
 but if you click on the *Login* link you will get an error.
 
-\<h3 id=\"GeneratingPasswordsWithoutApache\"\>Generating Passwords
-Without Apache\</h3\>
+### Generating Passwords Without Apache
 
 Basic Authorization can be accomplished via this [\<span
 class=\"icon\"\>​\</span\>online HTTP Password
@@ -324,7 +330,8 @@ digest-password file:
     path_to_file=
     echo ${user}:${realm}:$(printf "${user}:${realm}:${password}" | md5sum - | sed -e 's/\s\+-//') > ${path_to_file}
 
-\<h2 id=\"Reference\"\>Reference\</h2\>
+Reference
+---------
 
 Here\'s the online help, as a reminder (\<tt\>tracd \--help\</tt\>):
 
@@ -360,8 +367,10 @@ Here\'s the online help, as a reminder (\<tt\>tracd \--help\</tt\>):
 Use the -d option so that tracd doesn\'t hang if you close the terminal
 window where tracd was started.
 
-\<h2 id=\"Tips\"\>Tips\</h2\> \<h3 id=\"Servingstaticcontent\"\>Serving
-static content\</h3\>
+Tips
+----
+
+### Serving static content
 
 If \<tt\>tracd\</tt\> is the only web server used for the project, it
 can also be used to distribute static content (tarballs, Doxygen
@@ -382,7 +391,7 @@ in turn can be written as \<tt\>htdocs:software-0.1.tar.gz\</tt\> (
 > *Support for \<tt\>htdocs:\</tt\> [TracLinks](TracLinks) syntax was
 > added in version 0.10*
 
-\<h3 id=\"Usingtracdbehindaproxy\"\>Using tracd behind a proxy\</h3\>
+### Using tracd behind a proxy
 
 In some situations when you choose to use tracd behind Apache or another
 web server.
@@ -405,8 +414,7 @@ class=\"icon\"\>​\</span\>TracOnWindowsIisAjp](http://trac.edgewall.org/intert
 class=\"icon\"\>​\</span\>TracNginxRecipe](http://trac.edgewall.org/intertrac/TracNginxRecipe "TracNginxRecipe in Trac project trac")
 .
 
-\<h3 id=\"Authenticationfortracdbehindaproxy\"\>Authentication for tracd
-behind a proxy\</h3\>
+### Authentication for tracd behind a proxy
 
 It is convenient to provide central external authentication to your
 tracd instances, instead of using \<tt\>\--basic-auth\</tt\>. There is
@@ -482,15 +490,14 @@ Environment config (e.g. \<tt\>/srv/trac/envs/myenv\</tt\>):
     [inherit]
     file = /srv/trac/conf/trac.ini
 
-\<h3 id=\"Servingadifferentbasepaththan\"\>Serving a different base path
-than /\</h3\>
+### Serving a different base path than /
 
 Tracd supports serving projects with different base urls than
 /\<project\>. The parameter name to change this is
 
      $ tracd --base-path=/some/path
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [TracInstall](TracInstall) , [TracCgi](TracCgi) ,
 [TracModPython](TracModPython) , [TracGuide](TracGuide) , [\<span

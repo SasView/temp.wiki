@@ -1,4 +1,7 @@
-\<html\>\<body\>\<h1 id=\"TracNavigation\"\>Trac Navigation\</h1\>
+\<html\>\<body\>
+
+Trac Navigation
+===============
 
 Starting with Trac 0.11, it is now possible to customize the main and
 meta navigation entries in some basic ways.
@@ -10,7 +13,7 @@ used for the navigation items, or even to disable them. The
 \<tt\>\[trac\]\</tt\> configuration section can also be used to change
 the order.
 
-\<h3 id=\"mainnav-bar\"\>\<tt\>\[mainnav\]\</tt\>\</h3\>
+### \<tt\>\[mainnav\]\</tt\>
 
 \<tt\>\[mainnav\]\</tt\> corresponds to the **main navigation bar** ,
 the one containing entries such as *Wiki* , *Timeline* , *Roadmap* ,
@@ -30,7 +33,7 @@ Relevant excerpt from the [TracIni](TracIni) :
     wiki.label = Home
     tickets.href = /report/24
 
-\<h3 id=\"metanav-bar\"\>\<tt\>\[metanav\]\</tt\>\</h3\>
+### \<tt\>\[metanav\]\</tt\>
 
 \<tt\>\[metanav\]\</tt\> corresponds to the **meta navigation bar** , by
 default positioned above the main navigation bar and below the *Search*
@@ -48,7 +51,7 @@ logout button.
     help = disabled
     logout.redirect = wiki/Logout
 
-\<h3 id=\"Notes\"\>Notes\</h3\>
+### Notes
 
 Possible URL formats (for \<tt\>.href\</tt\> or \<tt\>.redirect\</tt\>):
 
@@ -72,7 +75,7 @@ Possible URL formats (for \<tt\>.href\</tt\> or \<tt\>.redirect\</tt\>):
 
 \</tbody\>
 
-\<h3 id=\"nav-order\"\>\<tt\>\[trac\]\</tt\>\</h3\>
+### \<tt\>\[trac\]\</tt\>
 
 The \<tt\>mainnav\</tt\> and \<tt\>metanav\</tt\> options in the
 \<tt\>\[trac\]\</tt\> configuration section control the order in which
@@ -92,13 +95,13 @@ Relevant excerpt from the [TracIni](TracIni) :
 The default order and item names can be viewed in the [trac section of
 TracIni](http://trac.sasview.org/wiki/TracIni#trac-section) .
 
-\<h3 id=\"ctxtnav-bar\"\>Context Navigation\</h3\>
+### Context Navigation
 
 Note that it is still not possible to customize the **contextual
 navigation bar** , i.e. the one usually placed below the main navigation
 bar.
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [TracInterfaceCustomization](TracInterfaceCustomization) , and
 the [\<span

@@ -1,11 +1,18 @@
-\<html\>\<body\>\<h1 id=\"CodeCampIVPlanning\"\>Code Camp IV
-Planning\</h1\> \<h2 id=\"Dates\"\>Dates\</h2\>
+\<html\>\<body\>
+
+Code Camp IV Planning
+=====================
+
+Dates
+-----
 
 The fourth SasView Code Camp will be hosted by the Reactor Instituut
 Delft from March 15th to 23rd 2016
 
-\<h2 id=\"TravelandAccommodation\"\>Travel and Accommodation\</h2\> \<h3
-id=\"HotelSuggestion\"\>Hotel Suggestion\</h3\>
+Travel and Accommodation
+------------------------
+
+### Hotel Suggestion
 
 -   We recommend the Hotel [\<span
     class=\"icon\"\>​\</span\>Leeuwenbrug](http://www.leeuwenbrug.nl) .
@@ -19,8 +26,7 @@ id=\"HotelSuggestion\"\>Hotel Suggestion\</h3\>
     not make an collective reservation.
 -   Or any other by your own choice.
 
-\<h3 id=\"GettingtoHotelLeeuwenbrug\"\>Getting to Hotel
-Leeuwenbrug\</h3\>
+### Getting to Hotel Leeuwenbrug
 
 When you arrive at Amsterdam Airport, we advise that you do the
 following: Take the direct train to station Delft. Every 16 and 46
@@ -29,15 +35,13 @@ or 6, but please check this. Alternatively you can take the train every
 27 and 57 minutes after the hour with a change over at Leiden Centraal,
 where you have to go to the diagonally other side of the platform. For
 more information check [\<span
-class=\"icon\"\>​\</span\>http://www.ns.nl/en](http://www.ns.nl/en)
-.\<br /\>
+class=\"icon\"\>​\</span\>http://www.ns.nl/en](http://www.ns.nl/en) .\
 
 In Delft, take the main exit on the east side and walk to the hotel in 7
 minutes. [\<span
 class=\"icon\"\>​\</span\>https://goo.gl/c3Q0XZ](https://goo.gl/c3Q0XZ)
 
-\<h3 id=\"GettingfromtheHoteltotheReactorInstitute\"\>Getting from the
-Hotel to the Reactor Institute\</h3\>
+### Getting from the Hotel to the Reactor Institute
 
 Important: always take your passport with you. Without your passport you
 can not enter the building. You can rent a bicycle at the hotel or walk
@@ -55,7 +59,8 @@ have some money left on it in the end, but it is less expensive than
 buying single tickets. [\<span
 class=\"icon\"\>​\</span\>https://www.ov-chipkaart.nl/apply-1/anonymous-ovchipkaart.htm](https://www.ov-chipkaart.nl/apply-1/anonymous-ovchipkaart.htm)
 
-\<h2 id=\"ContactInformation\"\>Contact Information\</h2\>
+Contact Information
+-------------------
 
 \<tbody\>
 
@@ -76,7 +81,8 @@ class=\"icon\"\>​\</span\>https://www.ov-chipkaart.nl/apply-1/anonymous-ovchip
 
 \</tbody\>
 
-\<h2 id=\"Confirmedparticipants\"\>Confirmed participants\</h2\>
+Confirmed participants
+----------------------
 
 -   Steve King (ISIS). Arrive (afternoon) 14 Mar - Depart (late) 21 Mar.
     Staying at the Hotel Leeuwenbrug.
@@ -104,7 +110,8 @@ class=\"icon\"\>​\</span\>https://www.ov-chipkaart.nl/apply-1/anonymous-ovchip
     Leeuwenbrug.
 -   Adam Washington (Sheffield).
 
-\<h2 id=\"Schedule\"\>Schedule\</h2\>
+Schedule
+--------
 
 [Tickets to be addressed at code camp](CodeCampIV_Planning_Tickets)
 
@@ -165,50 +172,55 @@ Monday 21
 
 Tuesday 22 - Post code camp wrap up as appropriate (optional)
 
-\<h2 id=\"Restaurants\"\>Restaurants\</h2\>
+Restaurants
+-----------
 
 Moodz: [\<span
-class=\"icon\"\>​\</span\>http://www.moodzdelft.nl/](http://www.moodzdelft.nl/)
-\<br /\> Sevenhills: [\<span
-class=\"icon\"\>​\</span\>http://www.sevenhillsdelft.nl/](http://www.sevenhillsdelft.nl/)
-\<br /\> La Cubanita: [\<span
-class=\"icon\"\>​\</span\>http://www.lacubanita.nl/](http://www.lacubanita.nl/)
-\<br /\> Mekhong: [\<span
-class=\"icon\"\>​\</span\>http://mekhongdelft.nl/](http://mekhongdelft.nl/)
-\<br /\> La Fontanella: [\<span
-class=\"icon\"\>​\</span\>http://www.fontanella.nl/](http://www.fontanella.nl/)
-\<br /\> Toros Santiago: [\<span
-class=\"icon\"\>​\</span\>http://www.torossantiago.nl/](http://www.torossantiago.nl/)
-\<br /\> Matties: [\<span
-class=\"icon\"\>​\</span\>http://www.restaurantmatties.nl/](http://www.restaurantmatties.nl/)
-\<br /\> De Kromme: [\<span
-class=\"icon\"\>​\</span\>http://www.restaurantdekromme.nl/](http://www.restaurantdekromme.nl/)
-\<br /\> De Kurk: [\<span
-class=\"icon\"\>​\</span\>http://www.dekurk.nl/](http://www.dekurk.nl/)
-\<br /\> De Waag: [\<span
-class=\"icon\"\>​\</span\>http://www.de-waag.nl/](http://www.de-waag.nl/)
-\<br /\> Het Postkantoor: [\<span
-class=\"icon\"\>​\</span\>http://www.postkantoordelft.nl/](http://www.postkantoordelft.nl/)
-\<br /\> Redjeki: [\<span
-class=\"icon\"\>​\</span\>http://www.redjeki.com/](http://www.redjeki.com/)
-\<br /\> Het gulden ABC: [\<span
-class=\"icon\"\>​\</span\>http://www.hetguldenabc.nl/](http://www.hetguldenabc.nl/)
-\<br /\> Stadskoffyhuis: [\<span
-class=\"icon\"\>​\</span\>http://stads-koffyhuis.nl/](http://stads-koffyhuis.nl/)
-\<br /\> University canteen: [\<span
+class=\"icon\"\>​\</span\>http://www.moodzdelft.nl/](http://www.moodzdelft.nl/)\
+Sevenhills: [\<span
+class=\"icon\"\>​\</span\>http://www.sevenhillsdelft.nl/](http://www.sevenhillsdelft.nl/)\
+La Cubanita: [\<span
+class=\"icon\"\>​\</span\>http://www.lacubanita.nl/](http://www.lacubanita.nl/)\
+Mekhong: [\<span
+class=\"icon\"\>​\</span\>http://mekhongdelft.nl/](http://mekhongdelft.nl/)\
+La Fontanella: [\<span
+class=\"icon\"\>​\</span\>http://www.fontanella.nl/](http://www.fontanella.nl/)\
+Toros Santiago: [\<span
+class=\"icon\"\>​\</span\>http://www.torossantiago.nl/](http://www.torossantiago.nl/)\
+Matties: [\<span
+class=\"icon\"\>​\</span\>http://www.restaurantmatties.nl/](http://www.restaurantmatties.nl/)\
+De Kromme: [\<span
+class=\"icon\"\>​\</span\>http://www.restaurantdekromme.nl/](http://www.restaurantdekromme.nl/)\
+De Kurk: [\<span
+class=\"icon\"\>​\</span\>http://www.dekurk.nl/](http://www.dekurk.nl/)\
+De Waag: [\<span
+class=\"icon\"\>​\</span\>http://www.de-waag.nl/](http://www.de-waag.nl/)\
+Het Postkantoor: [\<span
+class=\"icon\"\>​\</span\>http://www.postkantoordelft.nl/](http://www.postkantoordelft.nl/)\
+Redjeki: [\<span
+class=\"icon\"\>​\</span\>http://www.redjeki.com/](http://www.redjeki.com/)\
+Het gulden ABC: [\<span
+class=\"icon\"\>​\</span\>http://www.hetguldenabc.nl/](http://www.hetguldenabc.nl/)\
+Stadskoffyhuis: [\<span
+class=\"icon\"\>​\</span\>http://stads-koffyhuis.nl/](http://stads-koffyhuis.nl/)\
+University canteen: [\<span
 class=\"icon\"\>​\</span\>http://www.tudelft.nl/en/about-tu-delft/contact-and-accessibility/housing-tu-delft/accessibility/building-20/](http://www.tudelft.nl/en/about-tu-delft/contact-and-accessibility/housing-tu-delft/accessibility/building-20/)
 
-\<h2 id=\"Usefullinks\"\>Useful links\</h2\>
+Useful links
+------------
 
 Way to Reactor Institute Delft: [\<span
-class=\"icon\"\>​\</span\>http://www.tnw.tudelft.nl/en/cooperation/facilities/reactor-instituut-delft/accessibility/](http://www.tnw.tudelft.nl/en/cooperation/facilities/reactor-instituut-delft/accessibility/)
-\<br /\> Trains: [\<span
-class=\"icon\"\>​\</span\>http://www.ns.nl/en](http://www.ns.nl/en) \<br
-/\> Public transport: [\<span
-class=\"icon\"\>​\</span\>http://9292.nl/en\#](http://9292.nl/en#) \<br
-/\> Delft tourism: [\<span
-class=\"icon\"\>​\</span\>http://delft.nl/delften/Tourists](http://delft.nl/delften/Tourists)
-\<br /\> Precipitation forecast: [\<span
+class=\"icon\"\>​\</span\>http://www.tnw.tudelft.nl/en/cooperation/facilities/reactor-instituut-delft/accessibility/](http://www.tnw.tudelft.nl/en/cooperation/facilities/reactor-instituut-delft/accessibility/)\
+Trains: [\<span
+class=\"icon\"\>​\</span\>http://www.ns.nl/en](http://www.ns.nl/en)\
+Public transport: [\<span
+class=\"icon\"\>​\</span\>http://9292.nl/en\#](http://9292.nl/en#)\
+Delft tourism: [\<span
+class=\"icon\"\>​\</span\>http://delft.nl/delften/Tourists](http://delft.nl/delften/Tourists)\
+Precipitation forecast: [\<span
 class=\"icon\"\>​\</span\>http://www.buienradar.nl/](http://www.buienradar.nl/)
 
-\<h2 id=\"FAQ\"\>FAQ\</h2\> \</body\>\</html\>
+FAQ
+---
+
+\</body\>\</html\>

@@ -16,7 +16,8 @@
 
 \</div\>
 
-\<h1 id=\"TracwithFastCGI\"\>Trac with FastCGI\</h1\>
+Trac with FastCGI
+=================
 
 [\<span class=\"icon\"\>​\</span\>FastCGI](http://www.fastcgi.com/)
 interface allows Trac to remain resident much like with
@@ -52,8 +53,8 @@ class=\"icon\"\>​\</span\>ISAPI](http://trac.edgewall.org/intertrac/TracOnWind
 4.  [Simple LiteSpeed Configuration](#SimpleLiteSpeedConfiguration)
 5.  [Simple Nginx Configuration](#SimpleNginxConfiguration)
 
-\<h2 id=\"SimpleApacheconfiguration\"\>Simple Apache
-configuration\</h2\>
+Simple Apache configuration
+---------------------------
 
 There are two FastCGI modules commonly available for Apache:
 \<tt\>mod\_fastcgi\</tt\> and \<tt\>mod\_fcgid\</tt\> (preferred). The
@@ -69,8 +70,7 @@ specific permissions errors, mod\_fcgid will throw an ambiguous error if
 this has not been done. (Connection reset by peer: mod\_fcgid: error
 reading data from FastCGI server)
 
-\<h3 id=\"Setupwithmod\_fastcgi\"\>Set up with
-\<tt\>mod\_fastcgi\</tt\>\</h3\>
+### Set up with \<tt\>mod\_fastcgi\</tt\>
 
 \<tt\>mod\_fastcgi\</tt\> uses \<tt\>FastCgiIpcDir\</tt\> and
 \<tt\>FastCgiConfig\</tt\> directives that should be added to an
@@ -104,8 +104,7 @@ adding this:
 
     FastCgiConfig -initial-env TRAC_ENV_PARENT_DIR=/parent/dir/of/projects
 
-\<h3 id=\"Setupwithmod\_fcgid\"\>Set up with
-\<tt\>mod\_fcgid\</tt\>\</h3\>
+### Set up with \<tt\>mod\_fcgid\</tt\>
 
 Configure \<tt\>ScriptAlias\</tt\> (see [TracCgi](TracCgi) for details),
 but call \<tt\>trac.fcgi\</tt\> instead of \<tt\>trac.cgi\</tt\>. Note
@@ -120,8 +119,7 @@ to support multiple projects, try alternative environment setup below.
 
     DefaultInitEnv TRAC_ENV /path/to/env/trac/
 
-\<h3 id=\"alternativeenvironmentsetup\"\>alternative environment
-setup\</h3\>
+### alternative environment setup
 
 A better method to specify path to Trac environment is to embed the path
 into \<tt\>trac.fcgi\</tt\> script itself. That doesn\'t require
@@ -148,8 +146,8 @@ this:
 
     ScriptAlias / /srv/tracsite/cgi-bin/trac.fcgi/
 
-\<h2 id=\"SimpleCherokeeConfiguration\"\>Simple Cherokee
-Configuration\</h2\>
+Simple Cherokee Configuration
+-----------------------------
 
 The configuration on Cherokee\'s side is quite simple. You will only
 need to know that you can spawn Trac as an SCGI process. You can either
@@ -180,16 +178,18 @@ files: *\$TRAC\_LOCAL/htdocs/* (where \$TRAC\_LOCAL is a directory
 defined by the user or the system administrator to place local trac
 resources).
 
-Note:\<br /\> If the tracd process fails to start up, and cherokee
-displays a 503 error page, you might be missing the [\<span
+Note:\
+If the tracd process fails to start up, and cherokee displays a 503
+error page, you might be missing the [\<span
 class=\"icon\"\>​\</span\>python-flup](http://trac.saddi.com/flup)
-package.\<br /\> Python-flup is a dependency which provides trac with
-SCGI capability. You can install it on debian based systems with:
+package.\
+Python-flup is a dependency which provides trac with SCGI capability.
+You can install it on debian based systems with:
 
     sudo apt-get install python-flup
 
-\<h2 id=\"SimpleLighttpdConfiguration\"\>Simple Lighttpd
-Configuration\</h2\>
+Simple Lighttpd Configuration
+-----------------------------
 
 The FastCGI front-end was developed primarily for use with alternative
 webservers, such as [\<span
@@ -409,8 +409,8 @@ settings \<tt\>server.username = \"www-data\"\</tt\>,
 to the home directory of \<tt\>www-data\</tt\> or some other directory
 accessible to this account for writing.
 
-\<h2 id=\"SimpleLiteSpeedConfiguration\"\>Simple LiteSpeed
-Configuration\</h2\>
+Simple LiteSpeed Configuration
+------------------------------
 
 The FastCGI front-end was developed primarily for use with alternative
 webservers, such as [\<span
@@ -491,7 +491,8 @@ class=\"icon\"\>​\</span\>http://sherylcanter.com/encrypt.php](http://sherylca
 
     http://yourdomain.com/trac/
 
-\<h2 id=\"SimpleNginxConfiguration\"\>Simple Nginx Configuration\</h2\>
+Simple Nginx Configuration
+--------------------------
 
 Nginx is able to communicate with FastCGI processes, but can not spawn
 them. So you need to start FastCGI server for Trac separately.
@@ -629,7 +630,7 @@ users.
 Another way to run trac as a FCGI external application is offered in
 ticket \#T6224
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [TracGuide](TracGuide) , [TracInstall](TracInstall) ,
 [ModWSGI](TracModWSGI) , [CGI](TracCgi) , [ModPython](TracModPython) ,

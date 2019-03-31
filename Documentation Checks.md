@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h1 id=\"ModelDocumentationChecks\"\>Model
-Documentation Checks\</h1\>
+\<html\>\<body\>
+
+Model Documentation Checks
+==========================
 
 All models added to SasView need to be properly documented. This means
 there should be (in order):
@@ -112,7 +114,7 @@ the **name of the author **
 -   the *.py* file should also contain a comment identifying *who*
     converted/created the model file
 
-\<hr /\>
+------------------------------------------------------------------------
 
 **This table indicates the status of documentation compliance with the
 above rules (Y = compliant / . = status pending):**

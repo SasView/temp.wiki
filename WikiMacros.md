@@ -1,4 +1,7 @@
-\<html\>\<body\>\<h1 id=\"TracMacros\"\>Trac Macros\</h1\>
+\<html\>\<body\>
+
+Trac Macros
+===========
 
 \<div class=\"wiki-toc\"\>
 
@@ -25,13 +28,14 @@ larger \"blocks\" of information (like source code highlighting). They
 are used for processing the multiline \<tt\>{{{\#!wiki-processor-name
 \... }}}\</tt\> blocks.
 
-\<h2 id=\"UsingMacros\"\>Using Macros\</h2\>
+Using Macros
+------------
 
 Macro calls are enclosed in two *square brackets* . Like Python
 functions, macros can also have arguments, a comma separated list within
 parentheses.
 
-\<h3 id=\"GettingDetailedHelp\"\>Getting Detailed Help\</h3\>
+### Getting Detailed Help
 
 The list of available macros and the full help can be obtained using the
 MacroList macro, as seen [below](WikiMacros#AvailableMacros) .
@@ -44,7 +48,7 @@ argument to MacroList, e.g. \<tt\>\[\[MacroList(MacroList)\]\]\</tt\>,
 or, more conveniently, by appending a question mark (\<tt\>?\</tt\>) to
 the macro\'s name, like in \<tt\>\[\[MacroList?\]\]\</tt\>.
 
-\<h3 id=\"Example\"\>Example\</h3\>
+### Example
 
 A list of 3 most recently changed wiki pages starting with \'Trac\':
 
@@ -56,7 +60,9 @@ Display
 
     [[RecentChanges(Trac,3)]]
 
-\<div\>\<h3\>Oct 5, 2016\</h3\>
+\<div\>
+
+### Oct 5, 2016
 
 -   [TracNavigation](TracNavigation) \<small\> (
     [diff](http://trac.sasview.org/wiki/TracNavigation?action=diff&version=4)
@@ -72,8 +78,9 @@ Display
 
     [[RecentChanges?(Trac,3)]]
 
-\<div class=\"trac-macrolist\"\>\<h3 id=\"RecentChanges-macro\"\>
-`       [[RecentChanges]]      ` \</h3\>
+\<div class=\"trac-macrolist\"\>
+
+### `        [[RecentChanges]]       `
 
 List all pages that have recently been modified, ordered by the time
 they were last modified.
@@ -104,43 +111,57 @@ want to filter by prefix, specify an empty first parameter, e.g.
 
     [[?]]
 
-\<div style=\"font-size: 80%\" class=\"trac-macrolist\"\> \<h3\>
-`       [[Image]]      ` \</h3\>Embed an image in wiki-formatted text.
-The first argument is the file ... \<h3\> `       [[InterTrac]]      `
-\</h3\>Provide a list of known [InterTrac](/wiki/InterTrac) prefixes.
-\<h3\> `       [[InterWiki]]      ` \</h3\>Provide a description list
-for the known [InterWiki](/wiki/InterWiki) prefixes. \<h3\>
-`       [[KnownMimeTypes]]      ` \</h3\>List all known mime-types which
-can be used as [WikiProcessors](/wiki/WikiProcessors) . Can be
-...\</div\>
+\<div style=\"font-size: 80%\" class=\"trac-macrolist\"\>
+
+### `        [[Image]]       `
+
+Embed an image in wiki-formatted text. The first argument is the file
+...
+
+### `        [[InterTrac]]       `
+
+Provide a list of known [InterTrac](/wiki/InterTrac) prefixes.
+
+### `        [[InterWiki]]       `
+
+Provide a description list for the known [InterWiki](/wiki/InterWiki)
+prefixes.
+
+### `        [[KnownMimeTypes]]       `
+
+List all known mime-types which can be used as
+[WikiProcessors](/wiki/WikiProcessors) . Can be ...\</div\>
 
 etc.
 
 \</tbody\>
 
-\<h2 id=\"AvailableMacros\"\>Available Macros\</h2\>
+Available Macros
+----------------
 
 *Note that the following list will only contain the macro documentation
 if you\'ve not enabled \<tt\>-OO\</tt\> optimizations, or not set the
 \<tt\>PythonOptimize\</tt\> option for [mod\_python](TracModPython) .*
 
-\<div class=\"trac-macrolist\"\>\<h3 id=\"AboutWikiBoxes-macro\"\>
-`    [[AboutWikiBoxes]]   ` \</h3\>
+\<div class=\"trac-macrolist\"\>
+
+### `     [[AboutWikiBoxes]]    `
 
 Display a wiki page on how to use boxes.
 
-\<h3 id=\"AboutWikiIcons-macro\"\> `    [[AboutWikiIcons]]   ` \</h3\>
+### `     [[AboutWikiIcons]]    `
 
 Display a wiki page on how to use icons.
 
-\<h3 id=\"AboutWikiPhrases-macro\"\> `    [[AboutWikiPhrases]]   `
-\</h3\>
+### `     [[AboutWikiPhrases]]    `
 
 Display a wiki page on how to use attentional phrases.
 
-\<h3 id=\"CiteCode-macro\"\> `    [[CiteCode]]   ` \</h3\> *Sorry, no
-documentation found* \<h3 id=\"Color-macro\"\> `    [[Color]]   `
-\</h3\>
+### `     [[CiteCode]]    `
+
+*Sorry, no documentation found*
+
+### `     [[Color]]    `
 
 Decorate text with colors.
 
@@ -183,8 +204,7 @@ color *parameter only)* :
     ...
     }}}
 
-\<h3 id=\"CommitTicketReference-macro\"\>
-`    [[CommitTicketReference]]   ` \</h3\>
+### `     [[CommitTicketReference]]    `
 
 Insert a changeset message into the output.
 
@@ -199,7 +219,7 @@ where the arguments are the following:
 -   \<tt\>repository\</tt\>: the repository containing the changeset
 -   \<tt\>revision\</tt\>: the revision of the desired changeset
 
-\<h3 id=\"Icon-macro\"\> `    [[Icon]]   ` \</h3\>
+### `     [[Icon]]    `
 
 Shows a named icon that can be in line with text.
 
@@ -231,7 +251,7 @@ Following wiki markup is equivalent to using this macro:
 
     (|name, size|)
 
-\<h3 id=\"Image-macro\"\> `    [[Image]]   ` \</h3\>
+### `     [[Image]]    `
 
 Embed an image in wiki-formatted text.
 
@@ -299,16 +319,16 @@ You can use image from other page, other ticket or other module.
 class=\"icon\"\>​\</span\>gotoh\@taiyo.co.jp](mailto:gotoh@taiyo.co.jp)
 \>*
 
-\<h3 id=\"InterTrac-macro\"\> `    [[InterTrac]]   ` \</h3\>
+### `     [[InterTrac]]    `
 
 Provide a list of known [InterTrac](InterTrac) prefixes.
 
-\<h3 id=\"InterWiki-macro\"\> `    [[InterWiki]]   ` \</h3\>
+### `     [[InterWiki]]    `
 
 Provide a description list for the known [InterWiki](InterWiki)
 prefixes.
 
-\<h3 id=\"KnownMimeTypes-macro\"\> `    [[KnownMimeTypes]]   ` \</h3\>
+### `     [[KnownMimeTypes]]    `
 
 List all known mime-types which can be used as
 [WikiProcessors](WikiProcessors) .
@@ -316,7 +336,7 @@ List all known mime-types which can be used as
 Can be given an optional argument which is interpreted as mime-type
 filter.
 
-\<h3 id=\"ListTagged-macro\"\> `    [[ListTagged]]   ` \</h3\>
+### `     [[ListTagged]]    `
 
 List tagged resources.
 
@@ -326,7 +346,7 @@ List tagged resources.
 
 > See tags documentation for the query syntax.
 
-\<h3 id=\"MacroList-macro\"\> `    [[MacroList]]   ` \</h3\>
+### `     [[MacroList]]    `
 
 Display a list of all installed Wiki macros, including documentation if
 available.
@@ -338,7 +358,7 @@ Note that this macro will not be able to display the documentation of
 macros if the \<tt\>PythonOptimize\</tt\> option is enabled for
 mod\_python!
 
-\<h3 id=\"PageOutline-macro\"\> `    [[PageOutline]]   ` \</h3\>
+### `     [[PageOutline]]    `
 
 Display a structural outline of the current wiki page, each item in the
 outline being a link to the corresponding heading.
@@ -364,7 +384,7 @@ This macro accepts four optional parameters:
     \<tt\>unnumbered\</tt\> (the former being the default). This
     parameter only has an effect in \<tt\>inline\</tt\> style.
 
-\<h3 id=\"RecentChanges-macro\"\> `    [[RecentChanges]]   ` \</h3\>
+### `     [[RecentChanges]]    `
 
 List all pages that have recently been modified, ordered by the time
 they were last modified.
@@ -391,7 +411,7 @@ Tip: if you only want to specify a maximum number of entries and don\'t
 want to filter by prefix, specify an empty first parameter, e.g.
 \<tt\>\[\[RecentChanges(,10,group=none)\]\]\</tt\>.
 
-\<h3 id=\"RepositoryIndex-macro\"\> `    [[RepositoryIndex]]   ` \</h3\>
+### `     [[RepositoryIndex]]    `
 
 Display the list of available repositories.
 
@@ -414,12 +434,12 @@ repository names (defaults to \'\*\') \</dd\>\<dt\> *order*
 
 ( *since 0.12* )
 
-\<h3 id=\"ShowEntities-macro\"\> `    [[ShowEntities]]   ` \</h3\>
+### `     [[ShowEntities]]    `
 
 Renders in a table the list of HTML entities. Optional argument is the
 number of columns in the table (defaults 3).
 
-\<h3 id=\"ShowIcons-macro\"\> `    [[ShowIcons]]   ` \</h3\>
+### `     [[ShowIcons]]    `
 
 Renders in a table a list of available icons. No more than 96 icons are
 displayed to prevent exhaustive network traffic.
@@ -454,7 +474,7 @@ Example:
     [[ShowIcons(smile*, 10, nohead)]]  # no header
     [[ShowIcons(smile*, m)]]           # medium-size
 
-\<h3 id=\"ShowPhrases-macro\"\> `    [[ShowPhrases]]   ` \</h3\>
+### `     [[ShowPhrases]]    `
 
 Renders in a table the list of known phrases that are highlighted to
 catch attention.
@@ -466,7 +486,7 @@ without the colon (\<tt\>:\</tt\>) which would not look natural.
 Prefixing a phrase with \<tt\>!\</tt\> prevents it from being
 highlighted.
 
-\<h3 id=\"ShowSmileys-macro\"\> `    [[ShowSmileys]]   ` \</h3\>
+### `     [[ShowSmileys]]    `
 
 Renders in a table the list of available smileys. Optional argument is
 the number of columns in the table (defaults 3).
@@ -474,12 +494,12 @@ the number of columns in the table (defaults 3).
 Comment: Prefixing a character sequence with \<tt\>!\</tt\> prevents it
 from being interpreted as a smiley.
 
-\<h3 id=\"ShowSymbols-macro\"\> `    [[ShowSymbols]]   ` \</h3\>
+### `     [[ShowSymbols]]    `
 
 Renders in a table the list of known symbols. Optional argument is the
 number of columns in the table (defaults 3).
 
-\<h3 id=\"TagCloud-macro\"\> `    [[TagCloud]]   ` \</h3\>
+### `     [[TagCloud]]    `
 
 Display a tag cloud.
 
@@ -496,7 +516,7 @@ tags with smaller count. \</dd\>\</dl\>
 
 > See tags documentation for the query syntax.
 
-\<h3 id=\"TicketQuery-macro\"\> `    [[TicketQuery]]   ` \</h3\>
+### `     [[TicketQuery]]    `
 
 Wiki macro listing tickets that match certain criteria.
 
@@ -556,7 +576,7 @@ parameter given to the macro, it will be used to specify the
 \<tt\>format\</tt\>. Also, using \"&\" as a field separator still works
 (except for \<tt\>order\</tt\>) but is deprecated.
 
-\<h3 id=\"TitleIndex-macro\"\> `    [[TitleIndex]]   ` \</h3\>
+### `     [[TitleIndex]]    `
 
 Insert an alphabetic list of all wiki pages into the output.
 
@@ -592,7 +612,7 @@ can be specified:
 The \<tt\>include\</tt\> and \<tt\>exclude\</tt\> lists accept
 shell-style patterns.
 
-\<h3 id=\"TracAdminHelp-macro\"\> `    [[TracAdminHelp]]   ` \</h3\>
+### `     [[TracAdminHelp]]    `
 
 Display help for trac-admin commands.
 
@@ -603,7 +623,7 @@ Examples:
     [[TracAdminHelp(wiki export)]]  # the "wiki export" command
     [[TracAdminHelp(upgrade)]]      # the upgrade command
 
-\<h3 id=\"TracGuideToc-macro\"\> `    [[TracGuideToc]]   ` \</h3\>
+### `     [[TracGuideToc]]    `
 
 Display a table of content for the Trac guide.
 
@@ -613,7 +633,7 @@ Trac\* and [WikiFormatting](WikiFormatting) pages, and can\'t be
 customized. Search for [TocMacro?](TocMacro) for a a more customizable
 table of contents.
 
-\<h3 id=\"TracIni-macro\"\> `    [[TracIni]]   ` \</h3\>
+### `     [[TracIni]]    `
 
 Produce documentation for the Trac configuration file.
 
@@ -622,7 +642,7 @@ arguments are a configuration section filter, and a configuration option
 name filter: only the configuration options whose section and name start
 with the filters are output.
 
-\<h3 id=\"Workflow-macro\"\> `    [[Workflow]]   ` \</h3\>
+### `     [[Workflow]]    `
 
 Render a workflow graph.
 
@@ -663,7 +683,7 @@ Examples:
         reopen.operations = del_resolution
         }}}
 
-\<h3 id=\"box-macro\"\> `    [[box]]   ` \</h3\>
+### `     [[box]]    `
 
 View wiki text in a box.
 
@@ -743,7 +763,7 @@ A \<tt\>style\</tt\> parameter is also accepted, to allow for custom
 styling of the box. See also the \<tt\>rbox\</tt\>, \<tt\>newsbox\</tt\>
 and \<tt\>imagebox\</tt\> macros (processors).
 
-\<h3 id=\"imagebox-macro\"\> `    [[imagebox]]   ` \</h3\>
+### `     [[imagebox]]    `
 
 Present a centered box suitable for one image.
 
@@ -777,7 +797,7 @@ The following parameters are also accepted:
 See also the \<tt\>box\</tt\>, \<tt\>rbox\</tt\> and
 \<tt\>newsbox\</tt\> macros (processors).
 
-\<h3 id=\"latex-macro\"\> `    [[latex]]   ` \</h3\>
+### `     [[latex]]    `
 
 > This plugin allows embedded equations in Trac markup. Basically a port
 > of [\<span
@@ -797,7 +817,7 @@ See also the \<tt\>box\</tt\>, \<tt\>rbox\</tt\> and
 > you can also use \<tt\>\$\[latex formula\]\$\</tt\> for inline math or
 > \<tt\>\$\$\[latex formula\]\$\$\</tt\> for display math.
 
-\<h3 id=\"lbox-macro\"\> `    [[lbox]]   ` \</h3\>
+### `     [[lbox]]    `
 
 View a left-aligned box. (This is a shorthand for \<tt\>box
 align=left\</tt\>)
@@ -874,7 +894,7 @@ A \<tt\>style\</tt\> parameter is also accepted, to allow for custom
 styling of the box. See also the \<tt\>box\</tt\>, \<tt\>newsbox\</tt\>
 and \<tt\>imagebox\</tt\> macros (processors).
 
-\<h3 id=\"newsbox-macro\"\> `    [[newsbox]]   ` \</h3\>
+### `     [[newsbox]]    `
 
 Present a news box to the right. (This is a shorthand for \<tt\>rbox
 news\</tt\>)
@@ -895,7 +915,7 @@ See also the \<tt\>box\</tt\>, \<tt\>rbox\</tt\> and
 \<tt\>imagebox\</tt\> macros (processors). *(Comment: This box
 corresponds to the well-known* \<tt\>NewsFlash\</tt\> *macro.)*
 
-\<h3 id=\"rbox-macro\"\> `    [[rbox]]   ` \</h3\>
+### `     [[rbox]]    `
 
 View a right-aligned box. (This is a shorthand for \<tt\>box
 align=right\</tt\>)
@@ -974,8 +994,8 @@ and \<tt\>imagebox\</tt\> macros (processors).
 
 \</div\>
 
-\<h2 id=\"Macrosfromaroundtheworld\"\>Macros from around the
-world\</h2\>
+Macros from around the world
+----------------------------
 
 The [\<span class=\"icon\"\>​\</span\>Trac
 Hacks](http://trac-hacks.org/) site provides a wide collection of macros
@@ -983,7 +1003,8 @@ and other Trac [plugins](TracPlugins) contributed by the Trac community.
 If you\'re looking for new macros, or have written one that you\'d like
 to share with the world, please don\'t hesitate to visit that site.
 
-\<h2 id=\"DevelopingCustomMacros\"\>Developing Custom Macros\</h2\>
+Developing Custom Macros
+------------------------
 
 Macros, like Trac itself, are written in the [\<span
 class=\"icon\"\>​\</span\>Python programming
@@ -1004,7 +1025,7 @@ macros and at the [\<span
 class=\"icon\"\>​\</span\>macros/README](http://trac.edgewall.org/intertrac/source%3Atags/trac-0.11/wiki-macros/README "source:tags/trac-0.11/wiki-macros/README in Trac project trac")
 which provides a little more insight about the transition.
 
-\<h3 id=\"Macrowithoutarguments\"\>Macro without arguments\</h3\>
+### Macro without arguments
 
 To test the following code, you should saved it in a
 \<tt\>timestamp\_sample.py\</tt\> file located in the
@@ -1030,7 +1051,9 @@ To test the following code, you should saved it in a
             t <span class="o">=</span> datetime<span class="o">.</span>now<span class="p">(</span>utc<span class="p">)</span>
             <span class="k">return</span> tag<span class="o">.</span>b<span class="p">(</span>format_datetime<span class="p">(</span>t<span class="p">,</span> <span class="s">'</span><span class="si">%c</span><span class="s">'</span><span class="p">))</span>
 
-\</div\>\<h3 id=\"Macrowitharguments\"\>Macro with arguments\</h3\>
+\</div\>
+
+### Macro with arguments
 
 To test the following code, you should saved it in a
 \<tt\>helloworld\_sample.py\</tt\> file located in the
@@ -1073,10 +1096,10 @@ To test the following code, you should saved it in a
 
 \</div\>
 
-Note that \<tt\>expand\_macro\</tt\> optionally takes a
-4\<sup\>th\</sup\> parameter *\<tt\>args\</tt\>* . When the macro is
-called as a [WikiProcessor](WikiProcessors) , it\'s also possible to
-pass \<tt\>key=value\</tt\> [processor
+Note that \<tt\>expand\_macro\</tt\> optionally takes a 4 ^th^ parameter
+*\<tt\>args\</tt\>* . When the macro is called as a
+[WikiProcessor](WikiProcessors) , it\'s also possible to pass
+\<tt\>key=value\</tt\> [processor
 parameters](WikiProcessors#UsingProcessors) . If given, those are stored
 in a dictionary and passed in this extra \<tt\>args\</tt\> parameter. On
 the contrary, when called as a macro, \<tt\>args\</tt\> is

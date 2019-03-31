@@ -1,6 +1,7 @@
-\<html\>\<body\>\<h1
-id=\"SwednessSANSCourse-SANSDataAnalysisusingSasView\"\>Swedness SANS
-Course - SANS Data Analysis using SasView\</h1\>
+\<html\>\<body\>
+
+Swedness SANS Course - SANS Data Analysis using SasView
+=======================================================
 
 \<tbody\>
 
@@ -16,8 +17,8 @@ Course - SANS Data Analysis using SasView\</h1\>
 
 \</tbody\>
 
-\<h2 id=\"a5.RapidEvaluationofSANSdata\"\>\<span class=\"wikianchor\"
-id=\"section4\"\>5. Rapid Evaluation of SANS data\</span\>\</h2\>
+\<span class=\"wikianchor\" id=\"section4\"\>5. Rapid Evaluation of SANS data\</span\>
+--------------------------------------------------------------------------------------
 
 This part of the exercise will use the same real SANS data as the last
 exercise - taken from a study of surfactant self assembly in deep
@@ -35,9 +36,9 @@ Restart SasView
 Before starting this part of the exercise, you should have a clean
 SasView instance. Quit SasView and restart it.
 
-\</div\>\<h3 id=\"a4.1BackgroundInformation\"\>\<span
-class=\"wikianchor\" id=\"section41\"\>4.1 Background
-Information\</span\>\</h3\>
+\</div\>
+
+### \<span class=\"wikianchor\" id=\"section41\"\>4.1 Background Information\</span\>
 
 Deep eutectic solvents are a class of ionic liquids formed from a
 hydrogen bond donor and a halide salt. At a certain mixture ratio, the
@@ -140,9 +141,7 @@ All the data files have been processed to 1D scattering curves with the
 solvent background subtracted to leave only the coherent scattering
 signal on absolute scale.
 
-\<h3 id=\"a4.2Evaluationofthesubtracteddata\"\>\<span
-class=\"wikianchor\" id=\"section42\"\>4.2 Evaluation of the subtracted
-data\</span\>\</h3\>
+### \<span class=\"wikianchor\" id=\"section42\"\>4.2 Evaluation of the subtracted data\</span\>
 
 You will now load the background subtracted data into SasView and make a
 plot in order to visually inspect the scattering curves.
@@ -203,10 +202,11 @@ needed.
 -   What can you say about the possible solution structure from looking
     at the data?
 
-\</div\>\<h3 id=\"a4.3GuinerandKratkyPlots\"\>\<span
-class=\"wikianchor\" id=\"section43\"\>4.3 Guiner and Kratky
-Plots\</span\>\</h3\> \<div style=\"background: lightblue\"
-class=\"wikipage\"\>
+\</div\>
+
+### \<span class=\"wikianchor\" id=\"section43\"\>4.3 Guiner and Kratky Plots\</span\>
+
+\<div style=\"background: lightblue\" class=\"wikipage\"\>
 
 \<span class=\"wikianchor\" id=\"task19\"\> **TASK 18:** \</span\>
 Guiner Analysis
@@ -237,13 +237,16 @@ and create a new plot of that data set.
 
 -   Make a Kratky plot
 
-\</div\>\<h2 id=\"WhatsNext\"\>What\'s Next?\</h2\>
+\</div\>
+
+What\'s Next?
+-------------
 
 You can now move on to the next exercise [SLD Calculation and Data
 Fitting](Tutorials_Swedness_Lab1C)
 
-\<h2 id=\"Resources\"\>\<span class=\"wikianchor\"
-id=\"resources\"\>Resources\</span\>\</h2\>
+\<span class=\"wikianchor\" id=\"resources\"\>Resources\</span\>
+----------------------------------------------------------------
 
 -   NIST SLD calculator [\<span
     class=\"icon\"\>​\</span\>https://www.ncnr.nist.gov/resources/activation/](https://www.ncnr.nist.gov/resources/activation/)

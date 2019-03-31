@@ -1,4 +1,7 @@
-\<html\>\<body\>\<h1 id=\"SasViewTracSite\"\>SasView Trac Site\</h1\>
+\<html\>\<body\>
+
+SasView Trac Site
+=================
 
 The following are the SasView dependencies currently installed on our
 Windows build machine:

@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h1 id=\"TheTracUserandAdministrationGuide\"\>The Trac
-User and Administration Guide\</h1\>
+\<html\>\<body\>
+
+The Trac User and Administration Guide
+======================================
 
 \<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
 
@@ -34,8 +36,10 @@ User and Administration Guide\</h1\>
 serve as a starting point for all documentation regarding Trac usage and
 development. The guide is a free document, a collaborative effort, and a
 part of the [\<span class=\"icon\"\>​\</span\>Trac
-Project](http://trac.edgewall.org) itself.* \</span\>\<h2
-id=\"Introduction\"\>Introduction\</h2\>
+Project](http://trac.edgewall.org) itself.* \</span\>
+
+Introduction
+------------
 
 Trac is an enhanced wiki and issue tracking system for software
 development projects. Trac uses a minimalistic approach to web-based
@@ -53,7 +57,8 @@ events in order, making the acquisition of an overview of the project
 and tracking progress very easy. The roadmap shows the road ahead,
 listing the upcoming milestones.
 
-\<h2 id=\"UserGuide\"\>User Guide\</h2\>
+User Guide
+----------
 
 -   Using the Wiki subsystem
     -   [TracWiki](TracWiki) --- How to use the built-in Wiki.
@@ -80,7 +85,8 @@ listing the upcoming milestones.
     -   [TracAccessibility](TracAccessibility) --- Accessibility keys
         support
 
-\<h2 id=\"AdministratorGuide\"\>Administrator Guide\</h2\>
+Administrator Guide
+-------------------
 
 -   Installation and upgrade
     -   [TracInstall](TracInstall) --- How to install and run Trac.
@@ -113,8 +119,8 @@ listing the upcoming milestones.
     -   [TracAdmin](TracAdmin) --- Administering a Trac project via the
         command-line.
 
-\<h2 id=\"SupportandOtherSourcesofInformation\"\>Support and Other
-Sources of Information\</h2\>
+Support and Other Sources of Information
+----------------------------------------
 
 -   [\<span class=\"icon\"\>​\</span\>Trac
     FAQ](http://trac.edgewall.org/intertrac/TracFaq "TracFaq in Trac project trac")

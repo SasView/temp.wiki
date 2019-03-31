@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h1 id=\"TracLinksinreStructuredText\"\>
-[TracLinks](TracLinks) in reStructuredText\</h1\>
+\<html\>\<body\>
+
+[TracLinks](TracLinks) in reStructuredText
+==========================================
 
 This document illustrates how to use the \<tt\>:trac:\</tt\> role in
 reStructuredText. The page is written like:
@@ -28,7 +30,9 @@ reStructuredText. The page is written like:
 
 Provided you have docutils installed, the above block will render as:
 
-\<hr /\> \<div class=\"document\"\>
+------------------------------------------------------------------------
+
+\<div class=\"document\"\>
 
 Examples:
 
@@ -62,7 +66,9 @@ An explicit label can be specified, separated from the link by a space:
 > -   See [ticket 1](http://trac.sasview.org/ticket/1) and the
 >     [license]() .
 
-\</div\> \<hr /\>
+\</div\>
+
+------------------------------------------------------------------------
 
 Note also that any of the above could have been written using
 substitution references and the \<tt\>trac::\</tt\> directive:
@@ -76,11 +82,15 @@ substitution references and the \<tt\>trac::\</tt\> directive:
 
 This renders as:
 
-\<hr /\> \<div class=\"document\"\>
+------------------------------------------------------------------------
+
+\<div class=\"document\"\>
 
 See [this ticket]() .
 
-\</div\> \<hr /\>
+\</div\>
+
+------------------------------------------------------------------------
 
 See also: [WikiRestructuredText](WikiRestructuredText) ,
 [TracLinks](TracLinks)

@@ -1,9 +1,12 @@
-\<html\>\<body\>\<h1 id=\"SasViewCodeCamp-IV\"\>SasView Code
-Camp-IV\</h1\>
+\<html\>\<body\>
+
+SasView Code Camp-IV
+====================
 
 *(Last edited: 05-Jan-2016)*
 
-\<h2 id=\"Introduction\"\>Introduction\</h2\>
+Introduction
+------------
 
 The fourth [\<span
 class=\"icon\"\>​\</span\>SasView](http://www.sasview.org/) Code Camp
@@ -16,7 +19,8 @@ Netherlands.
 Local arrangements were made by Wim Bouwman with details on the
 [planning page](CodeCampIV_Planning) .
 
-\<h2 id=\"InitialGoals\"\>Initial Goals\</h2\>
+Initial Goals
+-------------
 
 The primary goals of this code camp were those from the [\<span
 class=\"icon\"\>​\</span\>roadmap](https://github.com/SasView/documents/blob/master/SasView%20Roadmap.md)
@@ -82,7 +86,8 @@ focussed on the goal of delivering v4.0 of SasView, as per the roadmap.
 > documentation will be reviewed and the tutorial documentation will
 > begin to be redone.
 
-\<h2 id=\"Participants\"\>Participants\</h2\>
+Participants
+------------
 
 \<tbody\>
 
@@ -116,7 +121,8 @@ Steven Parnell (DUT)
 
 \</tbody\>
 
-\<h2 id=\"ProgressandOutcomes\"\>Progress and Outcomes\</h2\>
+Progress and Outcomes
+---------------------
 
 This code camp brought together 14 developers working for 7 days on the
 [\<span
@@ -175,7 +181,7 @@ all model calculations were now called from sasmodels. Some vestiges
 remain - in particular the easy sum/multi model framework is still from
 the old code - but this should be weeded out over the coming months.
 
-\<h3 id=\"CodeStats\"\>Code Stats\</h3\>
+### Code Stats
 
 Over the camp \<span class=\"query\_count\" title=\"30 tickets for which
 changetime=2016-03-12..2016-03-25&status=closed&group=milestone&desc=1&max=0&order=id\"\>30\</span\>
@@ -193,7 +199,8 @@ repository](http://github.com/sasview/sasmodels) . There were 244
 commits to all branches and master had 201 commits, with 301 files
 changed and 11,538 additions and 7,489 deletions.
 
-\<h2 id=\"NextSteps\"\>Next Steps\</h2\>
+Next Steps
+----------
 
 We expect to produce an alpha release of 4.0 relatively soon to allow
 user testing of the new build using sasmodels. This will contain simple
@@ -208,7 +215,8 @@ The ESS developers will be following the SINE2020 project plan, with the
 next step being a redesign of the SasView-sascalc API as a first step to
 full separation of UI and calculation codes.
 
-\<h2 id=\"Photos\"\>Photos\</h2\>
+Photos
+------
 
 [\<span class=\"icon\"\>​\</span\>All photos from the code camp on
 Flickr](https://www.flickr.com/gp/andrewjjackson/ZL874e)
@@ -229,13 +237,17 @@ alt=\"https://farm2.staticflickr.com/1694/25680359950\_9e12bfe165\_n.jpg\"
 title=\"https://farm2.staticflickr.com/1694/25680359950\_9e12bfe165\_n.jpg\"
 /\>](https://farm2.staticflickr.com/1694/25680359950_9e12bfe165_n.jpg)
 
-\<h2 id=\"TicketSummary\"\>Ticket Summary\</h2\> \<h3
-id=\"Milestone4.0TicketsClosed\"\>Milestone 4.0 Tickets Closed\</h3\>
+Ticket Summary
+--------------
 
-\<div xmlns=\"http://www.w3.org/1999/xhtml\"\> \<h2
-class=\"report-result\"\>Milestone: SasView 4.0.0 \<span
-class=\"numrows\"\>(30 matches)\</span\>\</h2\> \<thead\> \</thead\>
-\<tbody\> \</tbody\>
+### Milestone 4.0 Tickets Closed
+
+\<div xmlns=\"http://www.w3.org/1999/xhtml\"\>
+
+Milestone: SasView 4.0.0 \<span class=\"numrows\"\>(30 matches)\</span\>
+------------------------------------------------------------------------
+
+\<thead\> \</thead\> \<tbody\> \</tbody\>
 
 \<tbody\>
 

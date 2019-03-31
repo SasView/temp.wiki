@@ -1,17 +1,22 @@
-\<html\>\<body\>\<h1 id=\"CodeCampIX\"\>Code Camp IX\</h1\>
+\<html\>\<body\>
+
+Code Camp IX
+============
 
 The ninth SasView Code Camp was be held in Grenoble, France starting
 March 25th 2019.
 
 Planning details are on the [Planning Page](CodeCampIX_Planning)
 
-\<h2 id=\"Photos\"\>Photos\</h2\>
+Photos
+------
 
 All the photos from the code camp can be found on Flickr here: [\<span
 class=\"icon\"\>​\</span\>SasView Code Camp
 IX](https://www.flickr.com/photos/andrewjjackson/albums/72157707782093654)
 
-\<h2 id=\"WorkgroupsWorktopics\"\>Workgroups/Work topics\</h2\>
+Workgroups/Work topics
+----------------------
 
 The following is a list of proposed areas pulled from current tickets,
 work packages, and recent discussions and feedback on major areas of
@@ -110,18 +115,21 @@ Tickets](http://trac.sasview.org/query?status=accepted&status=assigned&status=ne
 
 \</tbody\>
 
-\<h2 id=\"WorkDone\"\>Work Done\</h2\>
+Work Done
+---------
 
 **Tickets Created and Addressed During the Code Camp**
 
-\<div xmlns=\"http://www.w3.org/1999/xhtml\"\> \<h2
-class=\"report-result\"\>Milestone: SasView 5.0.0 \<span
-class=\"numrows\"\>(5 matches)\</span\>\</h2\> \<thead\> \</thead\>
-\<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
+\<div xmlns=\"http://www.w3.org/1999/xhtml\"\>
+
+Milestone: SasView 5.0.0 \<span class=\"numrows\"\>(5 matches)\</span\>
+-----------------------------------------------------------------------
+
+\<thead\> \</thead\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
 \</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
 \</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
 \</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
-\</tbody\>
+\</tbody\> \<tbody\> \</tbody\>
 
 \<tbody\>
 
@@ -172,8 +180,8 @@ pkienzle
 
 ajjackson
 
-\<h2 class=\"report-result\"\>Milestone: SasView 4.2.2 \<span
-class=\"numrows\"\>(2 matches)\</span\>\</h2\>
+Milestone: SasView 4.2.2 \<span class=\"numrows\"\>(2 matches)\</span\>
+-----------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?time=2019-03-23..2019-04-01&or&changetime=2019-03-23..2019-04-01&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -205,8 +213,8 @@ smk78
 
 smk78
 
-\<h2 class=\"report-result\"\>Milestone: Admin Tasks \<span
-class=\"numrows\"\>(8 matches)\</span\>\</h2\>
+Milestone: Admin Tasks \<span class=\"numrows\"\>(8 matches)\</span\>
+---------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?time=2019-03-23..2019-04-01&or&changetime=2019-03-23..2019-04-01&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -290,8 +298,8 @@ piotr
 
 butler
 
-\<h2 class=\"report-result\"\>Milestone: SasView 4.3.0 \<span
-class=\"numrows\"\>(24 matches)\</span\>\</h2\>
+Milestone: SasView 4.3.0 \<span class=\"numrows\"\>(24 matches)\</span\>
+------------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?time=2019-03-23..2019-04-01&or&changetime=2019-03-23..2019-04-01&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -499,8 +507,8 @@ butler
 
 butler
 
-\<h2 class=\"report-result\"\>Milestone: SasView 5.1.0 \<span
-class=\"numrows\"\>(5 matches)\</span\>\</h2\>
+Milestone: SasView 5.1.0 \<span class=\"numrows\"\>(5 matches)\</span\>
+-----------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?time=2019-03-23..2019-04-01&or&changetime=2019-03-23..2019-04-01&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -553,8 +561,8 @@ polydispersity](/ticket/17 "View ticket")
 
 ajjackson
 
-\<h2 class=\"report-result\"\>Milestone: SasView Next Release +1 \<span
-class=\"numrows\"\>(8 matches)\</span\>\</h2\>
+Milestone: SasView Next Release +1 \<span class=\"numrows\"\>(8 matches)\</span\>
+---------------------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?time=2019-03-23..2019-04-01&or&changetime=2019-03-23..2019-04-01&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -639,8 +647,8 @@ none
 
 ajj
 
-\<h2 class=\"report-result\"\>Milestone: sasmodels 1.0 \<span
-class=\"numrows\"\>(3 matches)\</span\>\</h2\>
+Milestone: sasmodels 1.0 \<span class=\"numrows\"\>(3 matches)\</span\>
+-----------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?time=2019-03-23..2019-04-01&or&changetime=2019-03-23..2019-04-01&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -683,8 +691,8 @@ richardh
 
 \</div\>
 
-\<h2 id=\"SasView5.0DeveloperToolsLinks\"\>SasView 5.0 Developer Tools
-Links\</h2\>
+SasView 5.0 Developer Tools Links
+---------------------------------
 
 FOR 5.0 GUI work ONLY:
 
@@ -707,11 +715,12 @@ AND:
 -   Trac: [\<span
     class=\"icon\"\>​\</span\>http://trac.sasview.org](http://trac.sasview.org)
 
-\<h2 id=\"Agendatentative\"\>Agenda (tentative)\</h2\>
+Agenda (tentative)
+------------------
 
 \<tbody\>
 
-\<h3 id=\"MondayMarch25th\"\>Monday March 25th\</h3\>
+### Monday March 25th
 
 -   09:00 Arrival at ESRF/ILL site
 -   09:15 Introduction to the site and computer setup
@@ -739,7 +748,7 @@ AND:
 -   MD-1-21 (ESRF ring)
 -   La Brasserie/Hotel Restaurant
 
-\<h3 id=\"TuesdayMarch26th\"\>Tuesday March 26th\</h3\>
+### Tuesday March 26th
 
 -   9:10 Arrival at ESRF/ILL site
 -   9:15 start work
@@ -767,7 +776,7 @@ AND:
 -   MD-1-21 (ESRF ring)
 -   On your own
 
-\<h3 id=\"WednesdayMarch27th\"\>Wednesday March 27th\</h3\>
+### Wednesday March 27th
 
 -   9:00 Arrival at ESRF/ILL site - start Work
 -   9:05 Daily issues discussion
@@ -798,7 +807,7 @@ AND:
 -   MD-1-21 (ESRF ring)
 -   Cheese night at La Ferme a Dede
 
-\<h3 id=\"ThursdayMarch28th\"\>Thursday March 28th\</h3\>
+### Thursday March 28th
 
 -   09:00 Arrival at ESRF/ILL site
 -   9:15 start work
@@ -814,7 +823,7 @@ AND:
 -   MD-1-21 (ESRF ring)
 -   On your own
 
-\<h3 id=\"FridayMarch29th\"\>Friday March 29th\</h3\>
+### Friday March 29th
 
 -   9:00 Arrival at ESRF/ILL site - start Work
 -   9:15 start work
@@ -836,7 +845,7 @@ AND:
 -   MD-1-21 (ESRF ring)
 -   La Fortune du Pot
 
-\<h3 id=\"SaturdayMarch30th\"\>Saturday March 30th\</h3\>
+### Saturday March 30th
 
 -   9:00 Arrival at ESRF/ILL site - start Work
 -   9:15 start work
@@ -852,7 +861,7 @@ AND:
 -   MD-1-21 (ESRF ring)
 -   Out and about on your own
 
-\<h3 id=\"SundayMarch31st\"\>Sunday March 31st\</h3\>
+### Sunday March 31st
 
 -   9:30 Arrival at ESRF/ILL site - start Work
 -   9:15 start work
@@ -868,7 +877,8 @@ AND:
 
 \</tbody\>
 
-\<h2 id=\"Participantscurrentlist\"\>Participants (current list)\</h2\>
+Participants (current list)
+---------------------------
 
 \<tbody\>
 

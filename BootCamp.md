@@ -1,4 +1,6 @@
-\<html\>\<body\>\<h3 id=\"GOAL\"\>GOAL\</h3\>
+\<html\>\<body\>
+
+### GOAL
 
 Lower entry barrier for new developers. Teach python basics, introduce
 to sasview code base, familiarize with github and other developers
@@ -9,7 +11,7 @@ First day will be mostly introduction to python. Day 2 dedicated to
 specifically to [SasView?](SasView) . Experienced python programmers
 will skip Day 1. Target group: students, graduate students, postdocs.
 
-\<h3 id=\"AGENDAtentative\"\>AGENDA (tentative)\</h3\>
+### AGENDA (tentative)
 
 -   Day 1 (optional)
     -   Introduction to python (basics, jupyter notebook, math libraries

@@ -1,5 +1,10 @@
-\<html\>\<body\>\<h1 id=\"CodeCampVPlanning\"\>Code Camp V
-Planning\</h1\> \<h2 id=\"Dates\"\>Dates\</h2\>
+\<html\>\<body\>
+
+Code Camp V Planning
+====================
+
+Dates
+-----
 
 The fifth SasView Code Camp will be held at the Spallation Neutron
 Source, Oak Ridge, Tennessee from 4th to 11th October, 2016
@@ -7,7 +12,8 @@ Source, Oak Ridge, Tennessee from 4th to 11th October, 2016
 The meeting will start on the morning of Tuesday October 4th and run
 through the end of the day on October 11th.
 
-\<h2 id=\"Schedule\"\>Schedule\</h2\>
+Schedule
+--------
 
 [Tickets to be addressed at code camp](CodeCampV_Planning_Tickets)
 
@@ -84,13 +90,14 @@ Tuesday 11
 -   12:30 Lunch and depart (for some)
 -   13:30 Post camp wrap up
 
-\<h2 id=\"TravelandAccommodation\"\>Travel and Accommodation\</h2\>
+Travel and Accommodation
+------------------------
 
 -   The distance from Oak Ridge to the lab is about 20 min drive. It is
     recommended that a number of participants have rental cars during
     the code camp.
 
-\<h3 id=\"HotelSuggestion\"\>Hotel Suggestion\</h3\>
+### Hotel Suggestion
 
 -   We suggest staying at the [\<span
     class=\"icon\"\>​\</span\>DoubleTree](http://doubletree3.hilton.com/en/hotels/tennessee/doubletree-by-hilton-hotel-oak-ridge-knoxville-ORKDTDT/index.html)
@@ -99,8 +106,7 @@ Tuesday 11
     class=\"icon\"\>​\</span\>SASVIEW Code Camp
     V](http://doubletree.hilton.com/en/dt/groups/personalized/O/ORKDTDT-SCC-20161004/index.jhtml?WT.mc_id=POG)
 
-\<h3 id=\"GettingtotheHotelandtheSNS\"\>Getting to the Hotel and the
-SNS\</h3\>
+### Getting to the Hotel and the SNS
 
 -   The hotel is about 30 minutes aways from [\<span
     class=\"icon\"\>​\</span\>McGhee Tyson
@@ -110,12 +116,15 @@ SNS\</h3\>
 -   SNS is a [\<span class=\"icon\"\>​\</span\>short
     drive](https://goo.gl/maps/zcEetJzYXwq) away from the hotel.
 
-\<h2 id=\"ContactInformation\"\>Contact Information\</h2\>
+Contact Information
+-------------------
 
 \<tbody\>
 
-Oak Ridge National Laboratory\<br /\> 1 Bethel Valley Road\<br /\> Oak
-Ridge, TN 37831 \<br /\> USA
+Oak Ridge National Laboratory\
+1 Bethel Valley Road\
+Oak Ridge, TN 37831\
+USA
 
 Mathieu Doucet
 
@@ -127,7 +136,8 @@ Phone: +1 865 574-7399
 
 \</tbody\>
 
-\<h2 id=\"Participants\"\>Participants\</h2\>
+Participants
+------------
 
 \<tbody\>
 

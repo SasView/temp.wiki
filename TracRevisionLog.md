@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h1 id=\"ViewingRevisionLogs\"\>Viewing Revision
-Logs\</h1\>
+\<html\>\<body\>
+
+Viewing Revision Logs
+=====================
 
 \<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
 
@@ -35,7 +37,8 @@ When you browse the repository, it\'s always possible to query the
 This will display a list of the most recent changesets in which the
 current path or any other path below it has been modified.
 
-\<h2 id=\"TheRevisionLogForm\"\>The Revision Log Form\</h2\>
+The Revision Log Form
+---------------------
 
 It\'s possible to set the revision at which the revision log should
 start, using the *View log starting at* field. An empty value or a value
@@ -71,8 +74,8 @@ Finally, there\'s also a checkbox *Show full log messages* , which
 controls whether the full content of the commit log message should be
 displayed for each change, or only a shortened version of it.
 
-\<h2 id=\"TheRevisionLogInformation\"\>The Revision Log
-Information\</h2\>
+The Revision Log Information
+----------------------------
 
 For each revision log entry, there are 7 columns:
 
@@ -101,8 +104,8 @@ For each revision log entry, there are 7 columns:
     commit log message, depending on the value of the *Show full log
     messages* checkbox in the form above.
 
-\<h2 id=\"InspectingChangesBetweenRevisions\"\>Inspecting Changes
-Between Revisions\</h2\>
+Inspecting Changes Between Revisions
+------------------------------------
 
 The *View changes...* buttons (placed above and below the list of
 changes, on the left side) will show the set of differences
@@ -118,14 +121,16 @@ what has been done in the given range of revisions.
 Finally, if the two revisions are identical, the corresponding changeset
 will be shown (same effect as clicking on the ChangeSet number).
 
-\<h2 id=\"AlternativeFormats\"\>Alternative Formats\</h2\> \<h3
-id=\"TheChangeLogText\"\>The ChangeLog Text\</h3\>
+Alternative Formats
+-------------------
+
+### The ChangeLog Text
 
 At the bottom of the page, there\'s a *ChangeLog* link that will show
 the range of revisions as currently shown, but as a simple text,
 matching the usual conventions for ChangeLog files.
 
-\<h3 id=\"RSSSupport\"\>RSS Support\</h3\>
+### RSS Support
 
 The revision log also provides a RSS feed to monitor the changes. To
 subscribe to a RSS feed for a file or directory, open its revision log
@@ -133,7 +138,7 @@ in the browser and click the orange \'XML\' icon at the bottom of the
 page. For more information on RSS support in Trac, see
 [TracRss](TracRss) .
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [TracBrowser](TracBrowser) , [TracChangeset](TracChangeset) ,
 [TracGuide](TracGuide)

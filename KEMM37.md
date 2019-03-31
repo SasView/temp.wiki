@@ -1,6 +1,7 @@
-\<html\>\<body\>\<h1
-id=\"KEMM37Lab1:AnalysisofSmallAngleScatteringDatausingSasView\"\>KEMM
-37 Lab 1 : Analysis of Small Angle Scattering Data using SasView\</h1\>
+\<html\>\<body\>
+
+KEMM 37 Lab 1 : Analysis of Small Angle Scattering Data using SasView
+=====================================================================
 
 -   [Install SasView](KEMM37_InstallSasView)
 

@@ -1,6 +1,7 @@
-\<html\>\<body\>\<h1
-id=\"SwednessSANSCourse-SANSDataAnalysisusingSasView\"\>Swedness SANS
-Course - SANS Data Analysis using SasView\</h1\>
+\<html\>\<body\>
+
+Swedness SANS Course - SANS Data Analysis using SasView
+=======================================================
 
 \<tbody\>
 
@@ -24,8 +25,8 @@ Course - SANS Data Analysis using SasView\</h1\>
 
 \</tbody\>
 
-\<h2 id=\"Introduction\"\>\<span class=\"wikianchor\"
-id=\"intro\"\>Introduction\</span\>\</h2\>
+\<span class=\"wikianchor\" id=\"intro\"\>Introduction\</span\>
+---------------------------------------------------------------
 
 This exercise will introduce you to analysing SANS data using
 geometrical models in SasView. In the first lab session you will look at
@@ -51,10 +52,12 @@ Tasks you should perform are shown thus:
 **TASK 0:** Install SasView. Installation instructions can be found
 here: [KEMM37/InstallSasView](KEMM37_InstallSasView)
 
-\</div\>\<h2 id=\"a1.FamiliarisationwithSasView\"\>\<span
-class=\"wikianchor\" id=\"section1\"\>1.\</span\> Familiarisation with
-SasView\</h2\> \<div style=\"background: lightblue\"
-class=\"wikipage\"\>
+\</div\>
+
+\<span class=\"wikianchor\" id=\"section1\"\>1.\</span\> Familiarisation with SasView
+-------------------------------------------------------------------------------------
+
+\<div style=\"background: lightblue\" class=\"wikipage\"\>
 
 \<span class=\"wikianchor\" id=\"task1\"\> **TASK 1:** \</span\> Start
 SasView. The application should open and look something like the images
@@ -111,9 +114,10 @@ each part of the GUI.
 familiarise yourself with SasView panels, menus and documentation. Try
 changing to different analysis tools.
 
-\</div\>\<h2 id=\"a2.Exploringgeometricalmodels\"\>\<span
-class=\"wikianchor\" id=\"section2\"\>2. Exploring geometrical
-models\</span\>\</h2\>
+\</div\>
+
+\<span class=\"wikianchor\" id=\"section2\"\>2. Exploring geometrical models\</span\>
+-------------------------------------------------------------------------------------
 
 In this part of the exercise, you will plot the scattering patterns
 calculated using different geometrical models and explore the effect
@@ -127,9 +131,11 @@ SasView
 Before starting this part of the exercise, you should have a clean
 SasView instance. Quit SasView and restart it.
 
-\</div\>\<h3 id=\"a2.1Spheres\"\>\<span class=\"wikianchor\"
-id=\"section21\"\>2.1 Spheres\</span\>\</h3\> \<div style=\"background:
-lightblue\" class=\"wikipage\"\>
+\</div\>
+
+### \<span class=\"wikianchor\" id=\"section21\"\>2.1 Spheres\</span\>
+
+\<div style=\"background: lightblue\" class=\"wikipage\"\>
 
 \<span class=\"wikianchor\" id=\"task4\"\> **TASK 4:** \</span\> Plot
 the scattering from a collection of spherical particles
@@ -174,9 +180,11 @@ What effect do the each of the parameters have on the scattering curve?
 -   sld and sld\_solvent
 -   radius
 
-\</div\>\<h3 id=\"a2.2Cylinders\"\>\<span class=\"wikianchor\"
-id=\"section22\"\>2.2 Cylinders\</span\>\</h3\> \<div
-style=\"background: lightblue\" class=\"wikipage\"\>
+\</div\>
+
+### \<span class=\"wikianchor\" id=\"section22\"\>2.2 Cylinders\</span\>
+
+\<div style=\"background: lightblue\" class=\"wikipage\"\>
 
 \<span class=\"wikianchor\" id=\"task6\"\> **TASK 6:** \</span\> Plot
 the scattering from a collection of cylindrical particles
@@ -224,9 +232,11 @@ What effect do the each of the parameters have on the scattering curve?
 -   radius
 -   length
 
-\</div\>\<h3 id=\"a2.3Polydispersity\"\>\<span class=\"wikianchor\"
-id=\"section23\"\>2.3 Polydispersity\</span\>\</h3\> \<div
-style=\"background: lightblue\" class=\"wikipage\"\>
+\</div\>
+
+### \<span class=\"wikianchor\" id=\"section23\"\>2.3 Polydispersity\</span\>
+
+\<div style=\"background: lightblue\" class=\"wikipage\"\>
 
 \<span class=\"wikianchor\" id=\"task8\"\> **TASK 8:** \</span\> Apply
 polydispersity to model parameters
@@ -249,9 +259,11 @@ curve?
 
 Repeat the exercise for the cylinder model in \"Fitpage2\"
 
-\</div\>\<h3 id=\"a2.4Resolution\"\>\<span class=\"wikianchor\"
-id=\"section24\"\>2.4 Resolution\</span\>\</h3\> \<div
-style=\"background: lightblue\" class=\"wikipage\"\>
+\</div\>
+
+### \<span class=\"wikianchor\" id=\"section24\"\>2.4 Resolution\</span\>
+
+\<div style=\"background: lightblue\" class=\"wikipage\"\>
 
 \<span class=\"wikianchor\" id=\"task9\"\> **TASK 9:** \</span\> Apply
 resolution functions to your model
@@ -280,8 +292,10 @@ Find the section labelled \"Set Instrumental Smearing\"
 
 What effect does this have on the scattering curve?
 
-\</div\>\<h2 id=\"a3.HandlingSANSdata\"\>\<span class=\"wikianchor\"
-id=\"section3\"\>3. Handling SANS data\</span\>\</h2\>
+\</div\>
+
+\<span class=\"wikianchor\" id=\"section3\"\>3. Handling SANS data\</span\>
+---------------------------------------------------------------------------
 
 This part of the exercise will use real SANS data taken from a study of
 surfactant self assembly in deep eutectic solvents (DES).
@@ -294,9 +308,9 @@ Restart SasView
 Before starting this part of the exercise, you should have a clean
 SasView instance. Quit SasView and restart it.
 
-\</div\>\<h3 id=\"a3.1BackgroundInformation\"\>\<span
-class=\"wikianchor\" id=\"section31\"\>3.1 Background
-Information\</span\>\</h3\>
+\</div\>
+
+### \<span class=\"wikianchor\" id=\"section31\"\>3.1 Background Information\</span\>
 
 Deep eutectic solvents are a class of ionic liquids formed from a
 hydrogen bond donor and a halide salt. At a certain mixture ratio, the
@@ -402,9 +416,7 @@ signal on absolute scale.
 Additionally there is a folder called \"Not subtracted\" containing the
 data for TASKS 12 and 13.
 
-\<h3 id=\"a3.2LoadingdataandSubtractingaSolventBackground\"\>\<span
-class=\"wikianchor\" id=\"section33\"\>3.2 Loading data and Subtracting
-a Solvent Background\</span\>\</h3\>
+### \<span class=\"wikianchor\" id=\"section33\"\>3.2 Loading data and Subtracting a Solvent Background\</span\>
 
 You will now load in the original reduced data for the 0.5 wt%
 concentration of SDS and subtract the solvent background from it.
@@ -461,9 +473,9 @@ solvent scattering from the sample scattering had on the scattering
 curve? What are possible sources of the background signal that you are
 removing?
 
-\</div\>\<h3 id=\"a3.4LoadingandPlottingthesubtracteddata\"\>\<span
-class=\"wikianchor\" id=\"section34\"\>3.4 Loading and Plotting the
-subtracted data\</span\>\</h3\>
+\</div\>
+
+### \<span class=\"wikianchor\" id=\"section34\"\>3.4 Loading and Plotting the subtracted data\</span\>
 
 You will now load the background subtracted data into SasView and make a
 plot in order to visually inspect the scattering curves.
@@ -512,7 +524,8 @@ like:
 src=\"http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1A/kemm37\_dataplot.png\"
 /\>](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_dataplot.png)
 
-\<h2 id=\"WhatsNext\"\>What\'s Next?\</h2\>
+What\'s Next?
+-------------
 
 You can now move on to the second lab session looking at evaluation of
 data : [Data Analysis II Rapid Evaluation](Tutorials_Swedness_Lab1B)

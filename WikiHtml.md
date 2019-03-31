@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h1 id=\"UsingHTMLinWikiText\"\>Using HTML in Wiki
-Text\</h1\>
+\<html\>\<body\>
+
+Using HTML in Wiki Text
+=======================
 
 Trac supports inserting HTML into any wiki context, accomplished using
 the \<tt\>\#!html\</tt\> [WikiProcessor](WikiProcessors) .
@@ -18,7 +20,8 @@ use of dedicated \<tt\>\#!div\</tt\>, \<tt\>\#!span\</tt\> and
 Those Wiki processors are built-in, and does not require installing any
 additional packages.
 
-\<h2 id=\"HowtoUseHTML\"\>How to use \<tt\>\#!html\</tt\>\</h2\>
+How to use \<tt\>\#!html\</tt\>
+-------------------------------
 
 To inform the wiki engine that a block of text should be treated as
 HTML, use the *html* processor.
@@ -34,7 +37,8 @@ Display
     <h1 style="text-align: right; color: blue">HTML Test</h1>
     }}}
 
-\<h1 style=\"text-align: right; color: blue\"\>HTML Test\</h1\>
+HTML Test
+=========
 
 \</tbody\>
 
@@ -49,8 +53,8 @@ for opening a \<div\>, the second for closing it, in order to wrap
 arbitrary wiki text. The new way to wrap any wiki content inside a
 \<div\> is to use the \<tt\>\#!div\</tt\> Wiki processor.
 
-\<h2 id=\"HowtoUseDivSpan\"\>How to use \<tt\>\#!div\</tt\> and
-\<tt\>\#!span\</tt\>\</h2\>
+How to use \<tt\>\#!div\</tt\> and \<tt\>\#!span\</tt\>
+-------------------------------------------------------
 
 \<tbody\>
 
@@ -149,8 +153,8 @@ Display
 
 \</tbody\>
 
-\<h2 id=\"Tables\"\>How to use \<tt\>\#!td\</tt\> and other table
-related processors\</h2\>
+How to use \<tt\>\#!td\</tt\> and other table related processors
+----------------------------------------------------------------
 
 \<tt\>\#!td\</tt\> or \<tt\>\#!th\</tt\> processors are actually the
 main ones, for creating table data and header cells, respectively. The
@@ -370,7 +374,8 @@ numbers
 
 \</tbody\>
 
-\<h2 id=\"HTMLcomments\"\>HTML comments\</h2\>
+HTML comments
+-------------
 
 HTML comments are stripped from the output of the \<tt\>html\</tt\>
 processor. To add an HTML comment to a wiki page, use the
@@ -399,7 +404,8 @@ Display
 Please note that the character sequence \"\<tt\>\--\</tt\>\" is not
 allowed in HTML comments, and will generate a rendering error.
 
-\<h2 id=\"MoreInformation\"\>More Information\</h2\>
+More Information
+----------------
 
 -   [\<span
     class=\"icon\"\>​\</span\>http://www.w3.org/](http://www.w3.org/)
@@ -408,7 +414,7 @@ allowed in HTML comments, and will generate a rendering error.
     class=\"icon\"\>​\</span\>http://www.w3.org/MarkUp/](http://www.w3.org/MarkUp/)
     --- HTML Markup Home Page
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [WikiProcessors](WikiProcessors) ,
 [WikiFormatting](WikiFormatting) ,

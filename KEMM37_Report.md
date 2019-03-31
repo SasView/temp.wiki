@@ -1,4 +1,7 @@
-\<html\>\<body\>\<h1 id=\"Lab1Report\"\>Lab 1 Report\</h1\>
+\<html\>\<body\>
+
+Lab 1 Report
+============
 
 The lab report consists of writing up some of the results you have
 obtained from the practical work and should follow a similar form to an
@@ -17,28 +20,27 @@ and wording something like the following:
 You should write up the following tasks from [Lab 1A](KEMM37_Lab1A) and
 [Lab 1B](KEMM37_Lab1B)
 
-\<h3 id=\"ScatteringModels\"\>Scattering Models\</h3\>
+### Scattering Models
 
 Include your plot results from tasks [5](KEMM37_Lab1A#task5) and
 [7](KEMM37_Lab1A#task7) and answer the questions there.
 
-\<h3 id=\"PolydispersityandResolution\"\>Polydispersity and
-Resolution\</h3\>
+### Polydispersity and Resolution
 
 Include your plot results from tasks [8](KEMM37_Lab1A#task8) and
 [9](KEMM37_Lab1A#task9) . Answer the questions there and compare the
 effects of polydispersity and resolution on the data.
 
-\<h3 id=\"SLDCalculation\"\>SLD Calculation\</h3\>
+### SLD Calculation
 
 Calculate SLD by hand and using one other method from the list in task
 [12](KEMM37_Lab1B#task12) . Show your working for the hand calculation.
 
-\<h3 id=\"DataProcessing\"\>Data Processing\</h3\>
+### Data Processing
 
 Include your plot from task 14 and answer the questions there.
 
-\<h3 id=\"DataAnalysis\"\>Data Analysis\</h3\>
+### Data Analysis
 
 Include your plot from task 17. Answer the questions in tasks
 [18](KEMM37_Lab1B#task18) , [20](KEMM37_Lab1B#task20) &

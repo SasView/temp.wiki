@@ -1,4 +1,7 @@
-\<html\>\<body\>\<h1 id=\"TracPermissions\"\>Trac Permissions\</h1\>
+\<html\>\<body\>
+
+Trac Permissions
+================
 
 \<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
 
@@ -53,7 +56,8 @@ rights in effect when authenticated and logged into the system. All
 logged in users belong to the virtual group \"authenticated\", which
 inherits permissions from \"anonymous\".
 
-\<h2 id=\"GraphicalAdminTab\"\>Graphical Admin Tab\</h2\>
+Graphical Admin Tab
+-------------------
 
 *This feature is new in version 0.11.*
 
@@ -92,7 +96,8 @@ class=\"icon\"\>​\</span\>AccountManagerPlugin](http://trac-hacks.org/wiki/Acc
 , create a new admin account graphically and then remove the TRAC\_ADMIN
 permission from the anonymous user.
 
-\<h2 id=\"AvailablePrivileges\"\>Available Privileges\</h2\>
+Available Privileges
+--------------------
 
 To enable all privileges for a user, use the \<tt\>TRAC\_ADMIN\</tt\>
 permission. Having \<tt\>TRAC\_ADMIN\</tt\> is like being
@@ -103,7 +108,7 @@ Otherwise, individual privileges can be assigned to users for the
 various different functional areas of Trac ( **note that the privilege
 names are case-sensitive** ):
 
-\<h3 id=\"RepositoryBrowser\"\>Repository Browser\</h3\>
+### Repository Browser
 
 \<tbody\>
 
@@ -126,7 +131,7 @@ View [repository check-ins](TracChangeset)
 
 \</tbody\>
 
-\<h3 id=\"TicketSystem\"\>Ticket System\</h3\>
+### Ticket System
 
 \<tbody\>
 
@@ -186,7 +191,7 @@ panel.
 Attention: the \"view tickets\" button appears with the
 \<tt\>REPORT\_VIEW\</tt\> permission.
 
-\<h3 id=\"Roadmap\"\>Roadmap\</h3\>
+### Roadmap
 
 \<tbody\>
 
@@ -224,7 +229,7 @@ class=\"icon\"\>​\</span\>\#3022](http://trac.edgewall.org/intertrac/%233022 "
 
 \</tbody\>
 
-\<h3 id=\"Reports\"\>Reports\</h3\>
+### Reports
 
 \<tbody\>
 
@@ -254,7 +259,7 @@ All \<tt\>REPORT\_\*\</tt\> permissions
 
 \</tbody\>
 
-\<h3 id=\"WikiSystem\"\>Wiki System\</h3\>
+### Wiki System
 
 \<tbody\>
 
@@ -285,7 +290,7 @@ pages.
 
 \</tbody\>
 
-\<h3 id=\"Permissions\"\>Permissions\</h3\>
+### Permissions
 
 \<tbody\>
 
@@ -303,7 +308,7 @@ All \<tt\>PERMISSION\_\*\</tt\> permissions
 
 \</tbody\>
 
-\<h3 id=\"Others\"\>Others\</h3\>
+### Others
 
 \<tbody\>
 
@@ -328,7 +333,8 @@ configuration option is false
 
 \</tbody\>
 
-\<h2 id=\"CreatingNewPrivileges\"\>Creating New Privileges\</h2\>
+Creating New Privileges
+-----------------------
 
 To create custom permissions, for example to be used in a custom
 workflow, enable the optional [\<span
@@ -339,7 +345,8 @@ permissions to the \<tt\>\[extra-permissions\]\</tt\> section in your
 . For more information, please refer to the documentation of the
 component in the admin panel.
 
-\<h2 id=\"GrantingPrivileges\"\>Granting Privileges\</h2\>
+Granting Privileges
+-------------------
 
 You grant privileges to users using [trac-admin](TracAdmin) . The
 current set of privileges can be listed with the following command:
@@ -359,7 +366,8 @@ Or add all privileges:
 
       $ trac-admin /path/to/projenv permission add bob TRAC_ADMIN
 
-\<h2 id=\"PermissionGroups\"\>Permission Groups\</h2\>
+Permission Groups
+-----------------
 
 There are two built-in groups, \"authenticated\" and \"anonymous\". Any
 user who has not logged in is automatically in the \"anonymous\" group.
@@ -386,8 +394,8 @@ with no further arguments; the resulting output will include group
 memberships. **Use at least one lowercase character in group names, as
 all-uppercase names are reserved for permissions** .
 
-\<h2 id=\"AddingaNewGroupandPermissions\"\>Adding a New Group and
-Permissions\</h2\>
+Adding a New Group and Permissions
+----------------------------------
 
 Permission groups can be created by assigning a user to a group you wish
 to create, then assign permissions to that group.
@@ -399,7 +407,8 @@ will inherit the WIKI\_ADMIN permission)
        $ trac-admin /path/to/projenv permission add bob beta_testers
        $ trac-admin /path/to/projenv permission add beta_testers WIKI_ADMIN
 
-\<h2 id=\"RemovingPermissions\"\>Removing Permissions\</h2\>
+Removing Permissions
+--------------------
 
 Permissions can be removed using the \'remove\' command. For example:
 
@@ -418,7 +427,8 @@ Or one privilege for all users:
 
       $ trac-admin /path/to/projenv permission remove '*' REPORT_ADMIN
 
-\<h2 id=\"DefaultPermissions\"\>Default Permissions\</h2\>
+Default Permissions
+-------------------
 
 By default on a new Trac installation, the \<tt\>anonymous\</tt\> user
 will have *view* access to everything in Trac, but will not be able to
@@ -448,7 +458,7 @@ and modify tickets and wiki pages* .
      WIKI_CREATE 
      WIKI_MODIFY  
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [TracAdmin](TracAdmin) , [TracGuide](TracGuide) and
 [TracFineGrainedPermissions](TracFineGrainedPermissions)

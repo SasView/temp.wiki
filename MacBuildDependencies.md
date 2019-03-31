@@ -1,4 +1,7 @@
-\<html\>\<body\>\<h1 id=\"SansViewTracSite\"\>SansView Trac Site\</h1\>
+\<html\>\<body\>
+
+SansView Trac Site
+==================
 
 The following are the SasView dependencies currently installed on our
 Mac OS X 10.6 build machine:

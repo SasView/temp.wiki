@@ -1,18 +1,25 @@
-\<html\>\<body\>\<h1 id=\"CodeCampVIIPlanning\"\>Code Camp VII
-Planning\</h1\> \<h2 id=\"Dates\"\>Dates\</h2\>
+\<html\>\<body\>
+
+Code Camp VII Planning
+======================
+
+Dates
+-----
 
 The seventh SasView Code Camp will held at ESS/DMSC in Copenhagen from
 23rd to 29th October 2017. We will run code camp from Monday morning
 till Sunday afternoon (half day). People are encouraged to arrive on the
 22nd and leave late on the 29th or on the 30th
 
-\<h2 id=\"TravelandAccommodation\"\>Travel and Accommodation\</h2\> \<h3
-id=\"HotelSuggestion\"\>Hotel Suggestion\</h3\>
+Travel and Accommodation
+------------------------
+
+### Hotel Suggestion
 
 The code camp hotel is Kong Arthur [\<span
 class=\"icon\"\>​\</span\>http://www.arthurhotels.dk/dk/hotel-kong-arthur/](http://www.arthurhotels.dk/dk/hotel-kong-arthur/)
 
-\<h3 id=\"GettingtoESSDMSC\"\>Getting to ESS DMSC\</h3\>
+### Getting to ESS DMSC
 
 -   The DMSC is located in Cobis at Ole Maaløes Vej 3, 2200 Copenhagen
     N, Denmark. **Please note: DMSC location\'s changed since the last
@@ -21,12 +28,13 @@ class=\"icon\"\>​\</span\>http://www.arthurhotels.dk/dk/hotel-kong-arthur/](ht
     class=\"icon\"\>​\</span\>DMSC
     Directions](https://europeanspallationsource.se/sites/default/files/downloads/2017/09/Directions%20to%20DMSC%20in%20Copenhagen.pdf)
 
-\<h2 id=\"EntrancetotheCobis\"\>Entrance to the Cobis\</h2\>
+Entrance to the Cobis
+---------------------
 
 Entrance token needed during the weekend, otherwise entrance through
 reception desk. The code camp room is M10A
 
-\<h3 id=\"Tickets\"\>Tickets\</h3\>
+### Tickets
 
 -   Unles you plan to walk to Cobis, you can buy a 7 day flex card
     (260DKK). With this card, you will be able to travel freely in zones
@@ -43,7 +51,8 @@ reception desk. The code camp room is M10A
     buying tickets from the bus driver. Single trip is 24 DKK
 -   Lastly one can use DOT Mobilbilletter app
 
-\<h2 id=\"Meals\"\>Meals\</h2\>
+Meals
+-----
 
 We will have a lunch in nearby cantine(s) (there are a few in the
 neighbourhood). Table reservation will be made for first two days then
@@ -75,11 +84,13 @@ Restaurants near Hotel Kong Arthur (No recommendations -- just a list)
 -   Haché Gourmet Burgers Rømersgade 20
 -   La Petanque (French, including Crepes/Galettes) Rømersgade 9
 
-\<h2 id=\"ContactInformation\"\>Contact Information\</h2\>
+Contact Information
+-------------------
 
 Wojtek Potrzebowski (phone +45 25 50 39 18)
 
-\<h2 id=\"Participantstentative\"\>Participants (tentative)\</h2\>
+Participants (tentative)
+------------------------
 
 In the last column please indicate if you want to use an external screen
 during the code camp and what operating system you work on. I will do my

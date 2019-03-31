@@ -1,6 +1,7 @@
-\<html\>\<body\>\<h2
-id=\"CreateInstallerfromSasViewPullRequest\"\>Create Installer from
-SasView Pull Request\</h2\>
+\<html\>\<body\>
+
+Create Installer from SasView Pull Request
+------------------------------------------
 
 Currently this only works for the sasview branch. Adding the following
 comments to the PR will get Jenkins to build an installer from the PR

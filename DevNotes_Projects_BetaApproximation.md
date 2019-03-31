@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h2 id=\"BetaApproximationWorkPackage\"\>Beta
-Approximation Work Package\</h2\>
+\<html\>\<body\>
+
+Beta Approximation Work Package
+-------------------------------
 
 Incorporation of the \'Beta Approximation\' or \'Beta Correction\' for
 S(Q) has long been identified as an important, yet often ignored,
@@ -17,7 +19,7 @@ radius, etc).
 As part of the implementation process, computations from SasView are
 also being validated against those from SASfit, FISH and Matlab.
 
-\<h3 id=\"Tasks\"\>Tasks\</h3\>
+### Tasks
 
 -   Understand exactly what the Beta Approximation calculation requires
 -   Figure out how the SasView \'middle layer\' needs to change to
@@ -30,7 +32,7 @@ also being validated against those from SASfit, FISH and Matlab.
 -   Provide unit tests
 -   Provide documentation
 
-\<h3 id=\"GuidingReferences\"\>Guiding References\</h3\>
+### Guiding References
 
 -   *Analysis of small angle neutron scattering spectra from
     polydisperse interacting colloids.* M Kotlarchyk & S‐H Chen.
@@ -46,7 +48,8 @@ also being validated against those from SASfit, FISH and Matlab.
     Structures* . June 5 - 9, (2000) [\<span
     class=\"icon\"\>​\</span\>https://www.ncnr.nist.gov/programs/sans/pdf/sans\_conc\_disp.pdf](https://www.ncnr.nist.gov/programs/sans/pdf/sans_conc_disp.pdf)
 
-\<h2 id=\"Contributors\"\>Contributors\</h2\>
+Contributors
+------------
 
 -   Paul Kienzle & Greg Suczewski (student)
 -   Richard Heenan & Torin Cooper-Bennun (student)
@@ -59,14 +62,17 @@ also being validated against those from SASfit, FISH and Matlab.
 -   William Heller
 -   Steve King
 
-\<h2 id=\"Tickets\"\>Tickets\</h2\>
+Tickets
+-------
 
-\<div xmlns=\"http://www.w3.org/1999/xhtml\"\> \<h2
-class=\"report-result\"\>Milestone: SasView 5.0.0 \<span
-class=\"numrows\"\>(7 matches)\</span\>\</h2\> \<thead\> \</thead\>
-\<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
+\<div xmlns=\"http://www.w3.org/1999/xhtml\"\>
+
+Milestone: SasView 5.0.0 \<span class=\"numrows\"\>(7 matches)\</span\>
+-----------------------------------------------------------------------
+
+\<thead\> \</thead\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
 \</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
-\</tbody\>
+\</tbody\> \<tbody\> \</tbody\>
 
 \<tbody\>
 
@@ -145,8 +151,8 @@ wontfix
 
 richardh
 
-\<h2 class=\"report-result\"\>Milestone: SasView Next Release +1 \<span
-class=\"numrows\"\>(14 matches)\</span\>\</h2\>
+Milestone: SasView Next Release +1 \<span class=\"numrows\"\>(14 matches)\</span\>
+----------------------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?workpackage=Beta+Approximation+Project&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -270,8 +276,8 @@ models](/ticket/475 "View ticket")
 
 smk78
 
-\<h2 class=\"report-result\"\>Milestone: sasmodels 1.0 \<span
-class=\"numrows\"\>(5 matches)\</span\>\</h2\>
+Milestone: sasmodels 1.0 \<span class=\"numrows\"\>(5 matches)\</span\>
+-----------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?workpackage=Beta+Approximation+Project&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -327,8 +333,8 @@ wojciech
 
 butler
 
-\<h2 class=\"report-result\"\>Milestone: sasmodels Next Release +1
-\<span class=\"numrows\"\>(2 matches)\</span\>\</h2\>
+Milestone: sasmodels Next Release +1 \<span class=\"numrows\"\>(2 matches)\</span\>
+-----------------------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?workpackage=Beta+Approximation+Project&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 

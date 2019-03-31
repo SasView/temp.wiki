@@ -5,7 +5,7 @@ SasView 3.x to sasmodels. For writing new models, see the user manual
 [\<span
 class=\"icon\"\>​\</span\>http://www.sasview.org/docs/user/sasgui/perspectives/fitting/plugin.html](http://www.sasview.org/docs/user/sasgui/perspectives/fitting/plugin.html)
 
-\<hr /\>
+------------------------------------------------------------------------
 
 **INTRODUCTION**
 
@@ -140,11 +140,10 @@ The model interface definition is in the .py file. This file contains:
             making it easy, for example, to force the radius to always
             be greater than zero.
     -   **also note that as of Code Camp IV, sld\'s should be specified
-        in units of 10\<sup\>-6\</sup\> Ang\<sup\>-2\</sup\> *and not*
-        simply Ang\<sup\>-2\</sup\>** . This is because *sasmodels* now
-        parses the parameter name looking for \"sld\" to decide if a
-        parameter is an sld and automatically adjusts the volume
-        normalisation factor accordingly!!!
+        in units of 10 ^-6^ Ang ^-2^ *and not* simply Ang ^-2^** . This
+        is because *sasmodels* now parses the parameter name looking for
+        \"sld\" to decide if a parameter is an sld and automatically
+        adjusts the volume normalisation factor accordingly!!!
     -   \"type\" can take 3 values at this time: "", "volume", or
         "orientation".
         -   \"volume\" parameters are passed to Iq(), Iqxy(), and

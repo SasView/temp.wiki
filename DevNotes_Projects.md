@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h1 id=\"CurrentlyActiveProjectPages\"\>Currently
-Active Project Pages\</h1\>
+\<html\>\<body\>
+
+Currently Active Project Pages
+==============================
 
 -   [Beta Approximation Work
     Package](DevNotes_Projects_BetaApproximation)

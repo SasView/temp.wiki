@@ -1,9 +1,10 @@
-\<html\>\<body\>\<h1 id=\"BuildInstructionsforOSX\"\>Build Instructions
-for OSX\</h1\>
+\<html\>\<body\>
+
+Build Instructions for OSX
+==========================
 
 -   Install python 2.6 from [\<span
-    class=\"icon\"\>​\</span\>http://www.python.org/download/releases/](http://www.python.org/download/releases/)
-    \<br /\>
+    class=\"icon\"\>​\</span\>http://www.python.org/download/releases/](http://www.python.org/download/releases/)\
 
 *Building the SasView application on Mac requires you to install python
 from python.org. The version of python bundled with OSX will cause
@@ -12,36 +13,38 @@ the python executable bundled in the application.*
 
 -   Run the [\<span
     class=\"icon\"\>​\</span\>deps.py](http://sansviewproject.svn.sourceforge.net/viewvc/sansviewproject/trunk/deps.py?view=log)
-    script found at the top of the trunk branch in 32-bit mode:\<br /\>
+    script found at the top of the trunk branch in 32-bit mode:\
 
         arch -i386 python2.6 deps.py
 
-\<h2 id=\"InstallwxPython2.8\"\>Install wxPython 2.8\</h2\>
+Install wxPython 2.8
+--------------------
 
 -   Get wxPython 2.8 (not 2.9) from [\<span
     class=\"icon\"\>​\</span\>http://sourceforge.net/projects/wxpython/files/wxPython/2.8.12.1/wxPython2.8-osx-unicode-2.8.12.1-universal-py2.6.dmg/download](http://sourceforge.net/projects/wxpython/files/wxPython/2.8.12.1/wxPython2.8-osx-unicode-2.8.12.1-universal-py2.6.dmg/download)
 
-\<h2 id=\"InstallMatplotlib1.0.1\"\>Install Matplotlib 1.0.1\</h2\>
+Install Matplotlib 1.0.1
+------------------------
 
 -   Get the matplotlib code from here: [\<span
-    class=\"icon\"\>​\</span\>https://sourceforge.net/projects/matplotlib/files/matplotlib/matplotlib-1.1.0/](https://sourceforge.net/projects/matplotlib/files/matplotlib/matplotlib-1.1.0/)
-    \<br /\>
+    class=\"icon\"\>​\</span\>https://sourceforge.net/projects/matplotlib/files/matplotlib/matplotlib-1.1.0/](https://sourceforge.net/projects/matplotlib/files/matplotlib/matplotlib-1.1.0/)\
 
 <!-- -->
 
 -   Modify the make.osx file so that it has the correct OSX version at
-    the top:\<br /\>
+    the top:\
 
         MACOSX_DEPLOYMENT_TARGET=10.7
         OSX_SDK_VER=10.7
 
 <!-- -->
 
--   Build and install matplotlib:\<br /\>
+-   Build and install matplotlib:\
 
         make -f make.osx PREFIX=$HOME/.local PYVERSION=2.6 fetch deps mpl_install
 
-\<h2 id=\"InstallScipy0.10.0\"\>Install Scipy 0.10.0\</h2\>
+Install Scipy 0.10.0
+--------------------
 
 -   Get the scipy code from here: [\<span
     class=\"icon\"\>​\</span\>http://sourceforge.net/projects/scipy/files/scipy/0.10.0/scipy-0.10.0.tar.gz/download/](http://sourceforge.net/projects/scipy/files/scipy/0.10.0/scipy-0.10.0.tar.gz/download/)
@@ -54,11 +57,12 @@ the python executable bundled in the application.*
 
 <!-- -->
 
--   Build and install scipy:\<br /\>
+-   Build and install scipy:\
 
         python2.6 setup.py install --user
 
-\<h2 id=\"CompileSasView\"\>Compile SasView\</h2\>
+Compile SasView
+---------------
 
 -   Build and install SansView using the [\<span
     class=\"icon\"\>​\</span\>setup.py](https://svn.code.sf.net/p/sasview/code/trunk/setup.py?view=log)
@@ -80,11 +84,12 @@ the python executable bundled in the application.*
 
 <!-- -->
 
--   Run SansView with:\<br /\>
+-   Run SansView with:\
 
         arch -i386 python2.6 sansview.py
 
-\<h2 id=\"Py2appextras\"\>Py2app extras\</h2\>
+Py2app extras
+-------------
 
 If you want to build a Mac application, you will need to install the
 following packages:
@@ -94,8 +99,8 @@ following packages:
     easy_install-2.6 macholib==1.3
     easy_install-2.6 py2app
 
-\<h2 id=\"BuildingSasViewonMACOSX10.11ElCapitan\"\>Building SasView on
-MAC OSX 10.11 (El Capitan)\</h2\>
+Building SasView on MAC OSX 10.11 (El Capitan)
+----------------------------------------------
 
 There are some issues with matplotlib and wxPython installation on 10.11
 distribution. Below are listed potential solutions to this problems.
@@ -117,7 +122,8 @@ Brew itself can be installed using
     ruby -e "$(curl -fsSL \
     https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
-\<h2 id=\"BuildingtheHelpDocs\"\>Building the Help Docs\</h2\>
+Building the Help Docs
+----------------------
 
 The process for building the help docs has been steadily evolving. The
 latest instructions might be found [here](BuildDocs)

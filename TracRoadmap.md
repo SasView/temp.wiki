@@ -1,4 +1,7 @@
-\<html\>\<body\>\<h1 id=\"TheTracRoadmap\"\>The Trac Roadmap\</h1\>
+\<html\>\<body\>
+
+The Trac Roadmap
+================
 
 \<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
 
@@ -32,7 +35,8 @@
 The roadmap provides a view on the [ticket system](TracTickets) that
 helps planning and managing the future development of a project.
 
-\<h2 id=\"TheRoadmapView\"\>The Roadmap View\</h2\>
+The Roadmap View
+----------------
 
 Basically, the roadmap is just a list of future milestones. You can add
 a description to milestones (using [WikiFormatting](WikiFormatting) )
@@ -50,7 +54,8 @@ milestones* and *hide milestones with no due date* are selected,
 *completed* milestones with no due date \<span
 class=\"underline\"\>will\</span\> be shown.
 
-\<h2 id=\"TheMilestoneView\"\>The Milestone View\</h2\>
+The Milestone View
+------------------
 
 You can add a description for each milestone (using
 [WikiFormatting](WikiFormatting) ) describing main objectives, for
@@ -67,7 +72,8 @@ be grouped and displayed by component. You can also regroup the status
 by other criteria, such as ticket owner or severity. Ticket numbers are
 linked to [custom queries](TracQuery) listing corresponding tickets.
 
-\<h2 id=\"RoadmapAdministration\"\>Roadmap Administration\</h2\>
+Roadmap Administration
+----------------------
 
 With appropriate permissions it is possible to add, modify and remove
 milestones using either the web interface (roadmap and milestone pages),
@@ -76,7 +82,8 @@ web administration interface or by using \<tt\>trac-admin\</tt\>.
 **Note:** Milestone descriptions can not currently be edited using
 \'trac-admin\'.
 
-\<h2 id=\"iCalendarSupport\"\>iCalendar Support\</h2\>
+iCalendar Support
+-----------------
 
 The Roadmap supports the [\<span
 class=\"icon\"\>​\</span\>iCalendar](http://www.ietf.org/rfc/rfc2445.txt)
@@ -122,7 +129,7 @@ More information about iCalendar can be found at [\<span
 class=\"icon\"\>​\</span\>Wikipedia](http://en.wikipedia.org/wiki/ICalendar)
 .
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [TracTickets](TracTickets) , [TracReports](TracReports) ,
 [TracQuery](TracQuery) , [\<span

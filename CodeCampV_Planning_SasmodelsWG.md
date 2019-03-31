@@ -1,12 +1,17 @@
-\<html\>\<body\>\<h2 id=\"CodeCampVWorkingGroupSasmodels\"\>CodeCampV
-Working Group Sasmodels\</h2\> \<h3 id=\"Team\"\>Team\</h3\>
+\<html\>\<body\>
+
+CodeCampV Working Group Sasmodels
+---------------------------------
+
+### Team
 
 -   Wojciech Potrzebowski
 -   Dirk Honecker
 -   Richard Heenan
 -   Mathieu Doucet
 
-\<h2 id=\"Tickets\"\>Tickets\</h2\>
+Tickets
+-------
 
 [\#548](http://trac.sasview.org/ticket/548)
 [\#662](http://trac.sasview.org/ticket/662)

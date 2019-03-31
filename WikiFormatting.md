@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h1 id=\"WikiFormatting\"\>
-[WikiFormatting](WikiFormatting) \</h1\>
+\<html\>\<body\>
+
+[WikiFormatting](WikiFormatting)
+================================
 
 \<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
 
@@ -59,7 +61,8 @@ markup in more depth:
 -   [WikiProcessors](WikiProcessors) and [WikiHtml](WikiHtml) details
     how parts of the wiki text can be processed in special ways
 
-\<h2 id=\"Cheatsheet\"\>Cheat sheet\</h2\>
+Cheat sheet
+-----------
 
 \<tbody\>
 
@@ -90,8 +93,10 @@ markup in more depth:
     == Level 2 ==
     === Level 3 ^([#hn note])^
 
-\<h2 id=\"Level2\"\>Level 2\</h2\> \<h3 id=\"Level3note\"\>Level 3
-\<sup\>( [note](WikiFormatting#hn) )\</sup\>\</h3\>
+Level 2
+-------
+
+### Level 3 ^(\ [note](WikiFormatting#hn)\ )^
 
 [Paragraphs](WikiFormatting#Paragraphs)
 
@@ -287,13 +292,16 @@ Code highlighting:
     Line \\ break
     ----
 
-Line \<br /\> break Line \<br /\> break
+Line\
+break Line\
+break
 
-\<hr /\>
+------------------------------------------------------------------------
 
 \</tbody\>
 
-\<h2 id=\"FontStyles\"\>Font Styles\</h2\>
+Font Styles
+-----------
 
 The Trac wiki supports the following font styles:
 
@@ -326,8 +334,8 @@ Display
 -   \<tt\>monospace\</tt\> or \<tt\>monospace\</tt\> (hence
     \<tt\>{{{\</tt\> or \<tt\>\`\</tt\> quoting)
 -   \<del\>strike-through\</del\>
--   \<sup\>superscript\</sup\>
--   \<sub\>subscript\</sub\>
+-   ^superscript^
+-   ~subscript~
 -   **also bold** , *italic as well* , and ***bold italic*** *(since
     0.12)*
 
@@ -346,7 +354,8 @@ Notes:
     italic can\'t be paired with a \<tt\>//\</tt\> one, and
     \<tt\>\'\'\'\</tt\> can\'t be paired with \<tt\>\*\*\</tt\>)
 
-\<h2 id=\"Headings\"\>Headings\</h2\>
+Headings
+--------
 
 You can create heading by starting a line with one up to six *equal*
 characters (\"=\") followed by a single space and the headline text.
@@ -370,14 +379,27 @@ Display
     === Explicit id === #using-explicit-id-in-heading
     == Subheading #sub2
 
-\<div class=\"wikipage\"\>\<h1 id=\"Heading\"\>Heading\</h1\> \<h2
-id=\"Subheading\"\>Subheading\</h2\> \<h3 id=\"Aboutthis\"\>About *this*
-\</h3\> \<h3 id=\"using-explicit-id-in-heading\"\>Explicit id\</h3\>
-\<h2 id=\"sub2\"\>Subheading\</h2\> \</div\>
+\<div class=\"wikipage\"\>
+
+Heading
+=======
+
+Subheading
+----------
+
+### About *this*
+
+### Explicit id
+
+Subheading
+----------
+
+\</div\>
 
 \</tbody\>
 
-\<h2 id=\"Paragraphs\"\>Paragraphs\</h2\>
+Paragraphs
+----------
 
 A new text paragraph is created whenever two blocks of text are
 separated by one or more empty lines.
@@ -398,7 +420,8 @@ Display
     Paragraph 
     two
 
-> Line 1\<br /\>Line 2
+> Line 1\
+> Line 2
 
 > Paragraph one
 
@@ -406,7 +429,8 @@ Display
 
 \</tbody\>
 
-\<h2 id=\"Lists\"\>Lists\</h2\>
+Lists
+-----
 
 The wiki supports both ordered/numbered and unordered lists.
 
@@ -471,7 +495,8 @@ And numbered lists can also be restarted with an explicit number:
 
 \</tbody\>
 
-\<h2 id=\"DefinitionLists\"\>Definition Lists\</h2\>
+Definition Lists
+----------------
 
 The wiki also supports definition lists.
 
@@ -495,7 +520,8 @@ hair (can you spot the typo?) \</dd\>\</dl\>
 
 Note that you need a space in front of the defined term.
 
-\<h2 id=\"PreformattedText\"\>Preformatted Text\</h2\>
+Preformatted Text
+-----------------
 
 Block containing preformatted text are suitable for source code
 snippets, notes and examples. Use three *curly braces* wrapped around
@@ -521,7 +547,8 @@ Display
 Note that this kind of block is also used for selecting lines that
 should be processed through [WikiProcessors](WikiProcessors) .
 
-\<h2 id=\"Blockquotes\"\>Blockquotes\</h2\>
+Blockquotes
+-----------
 
 In order to mark a paragraph as blockquote, indent that paragraph with
 two spaces.
@@ -541,7 +568,8 @@ Paragraph
 
 \</tbody\>
 
-\<h2 id=\"DiscussionCitations\"\>Discussion Citations\</h2\>
+Discussion Citations
+--------------------
 
 To delineate a citation in an ongoing discussion thread, such as the
 ticket comment area, e-mail-like citation marks (\"\>\", \"\>\>\", etc.)
@@ -568,8 +596,10 @@ My reply text
 
 \</tbody\>
 
-\<h2 id=\"Tables\"\>Tables\</h2\> \<h3 id=\"SimpleTables\"\>Simple
-Tables\</h3\>
+Tables
+------
+
+### Simple Tables
 
 Simple tables can be created like this:
 
@@ -758,7 +788,7 @@ that\'s column 3 and last one
 
 \</tbody\>
 
-\<h3 id=\"ComplexTables\"\>Complex Tables\</h3\>
+### Complex Tables
 
 If the possibilities offered by the simple \"pipe\"-based markup for
 tables described above are not enough for your needs, you can create
@@ -766,7 +796,8 @@ more elaborated tables by using [WikiProcessor based
 tables](http://trac.sasview.org/wiki/WikiFormatting#Processors-example-tables)
 .
 
-\<h2 id=\"Links\"\>Links\</h2\>
+Links
+-----
 
 Hyperlinks are automatically created for [WikiPageNames](WikiPageNames)
 and URLs. WikiPageLinks can be disabled by prepending an exclamation
@@ -845,7 +876,8 @@ macro (typical examples being [TitleIndex](TitleIndex) ,
 \<tt\>\[\[TitleIndex\]\]\</tt\> you will actually call the macro instead
 of linking to the page.
 
-\<h2 id=\"TracLinks\"\>Trac Links\</h2\>
+Trac Links
+----------
 
 Wiki pages can link directly to other parts of the Trac system. Pages
 can refer to tickets, reports, changesets, milestones, source files and
@@ -885,7 +917,8 @@ There are many more flavors of Trac links, see [TracLinks](TracLinks)
 for more in-depth information and a reference for all the default link
 resolvers.
 
-\<h2 id=\"SettingAnchors\"\>Setting Anchors\</h2\>
+Setting Anchors
+---------------
 
 An anchor, or more correctly speaking, an [\<span
 class=\"icon\"\>​\</span\>anchor
@@ -933,8 +966,8 @@ For more complex anchors (e.g. when a custom title is wanted), one can
 use the Span macro, e.g. \<tt\>\[\[span(id=point2, class=wikianchor,
 title=Point 2, \^(2)\^)\]\]\</tt\>.
 
-\<h2 id=\"Escaping\"\>Escaping Links, [WikiPageNames](WikiPageNames) and
-other Markup\</h2\>
+Escaping Links, [WikiPageNames](WikiPageNames) and other Markup
+---------------------------------------------------------------
 
 You may avoid making hyperlinks out of [TracLinks](TracLinks) by
 preceding an expression with a single \"!\" (exclamation mark).
@@ -957,12 +990,14 @@ Display
 
 Various forms of escaping for list markup:
 
-> \<tt\>-\</tt\> escaped minus sign \<br /\> \<tt\>\</tt\>1. escaped
-> number \<br /\> \<tt\>\*\</tt\> escaped asterisk sign
+> \<tt\>-\</tt\> escaped minus sign\
+> \<tt\>\</tt\>1. escaped number\
+> \<tt\>\*\</tt\> escaped asterisk sign
 
 \</tbody\>
 
-\<h2 id=\"Images\"\>Images\</h2\>
+Images
+------
 
 Urls ending with \<tt\>.png\</tt\>, \<tt\>.gif\</tt\> or
 \<tt\>.jpg\</tt\> are no longer automatically interpreted as image
@@ -1004,7 +1039,8 @@ See [WikiMacros](WikiMacros) for further documentation on the
 \<tt\>\[\[Image()\]\]\</tt\> macro, which has several useful options
 (\<tt\>title=\</tt\>, \<tt\>link=\</tt\>, etc.)
 
-\<h2 id=\"Macros\"\>Macros\</h2\>
+Macros
+------
 
 Macros are *custom functions* to insert dynamic content in a page.
 
@@ -1016,7 +1052,9 @@ Display
 
     [[RecentChanges(Trac,3)]]
 
-\<div\>\<h3\>Oct 5, 2016\</h3\>
+\<div\>
+
+### Oct 5, 2016
 
 -   [TracNavigation](TracNavigation) \<small\> (
     [diff](http://trac.sasview.org/wiki/TracNavigation?action=diff&version=4)
@@ -1046,8 +1084,9 @@ Display
 
     [[MacroList?]]
 
-\<div class=\"trac-macrolist\"\>\<h3 id=\"MacroList-macro\"\>
-`       [[MacroList]]      ` \</h3\>
+\<div class=\"trac-macrolist\"\>
+
+### `        [[MacroList]]       `
 
 Display a list of all installed Wiki macros, including documentation if
 available.
@@ -1063,7 +1102,8 @@ mod\_python!
 
 \</tbody\>
 
-\<h2 id=\"Processors\"\>Processors\</h2\>
+Processors
+----------
 
 Trac supports alternative markup formats using
 [WikiProcessors](WikiProcessors) . For example, processors are used to
@@ -1086,7 +1126,8 @@ Display
     </h1>
     }}}
 
-\<h1 style=\"text-align: right; color: blue\"\>HTML Test\</h1\>
+HTML Test
+=========
 
 > \<span class=\"wikianchor\"
 > id=\"Processors-example-highlight\"\>Example 2:\</span\> Code
@@ -1175,7 +1216,8 @@ be convenient to write content on multiple lines.
 
 See [WikiProcessors](WikiProcessors) for more information.
 
-\<h2 id=\"Comments\"\>Comments\</h2\>
+Comments
+--------
 
 Comments can be added to the plain text. These will not be rendered and
 will not display in any other format than plain text.
@@ -1201,7 +1243,8 @@ Display
 
 \</tbody\>
 
-\<h2 id=\"Miscellaneous\"\>Miscellaneous\</h2\>
+Miscellaneous
+-------------
 
 An horizontal line can be used to separated different parts of your
 page:
@@ -1219,17 +1262,20 @@ Display
 
 Four or more dashes will be replaced by an horizontal line (\<HR\>)
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See?
 
     "macro" style [[br]] line break
 
-\"macro\" style \<br /\> line break
+\"macro\" style\
+line break
 
     !WikiCreole style \\ line\\break
 
-WikiCreole style \<br /\> line\<br /\>break
+WikiCreole style\
+line\
+break
 
 \</tbody\>
 

@@ -1,8 +1,12 @@
-\<html\>\<body\>\<h1 id=\"ReleaseProcess\"\>Release Process\</h1\>
+\<html\>\<body\>
+
+Release Process
+===============
 
 The following outlines the SasView release process.
 
-\<h2 id=\"Reminders\"\>Reminders\</h2\>
+Reminders
+---------
 
 -   The SasView builds can be found here: [\<span
     class=\"icon\"\>​\</span\>https://jenkins.esss.dk/sasview/view/Master-Builds/](https://jenkins.esss.dk/sasview/view/Master-Builds/)
@@ -12,8 +16,8 @@ The following outlines the SasView release process.
     class=\"icon\"\>​\</span\>GitHub](https://github.com/SasView/sasview/releases)
     .
 
-\<h2 id=\"Planninganewmajorrelease\"\>Planning a new major
-release\</h2\>
+Planning a new major release
+----------------------------
 
 -   Releases are discussed at the bi-weekly meeting. As a release date
     approaches the team agrees on what changes/pull requests will be
@@ -34,7 +38,8 @@ release\</h2\>
     manager will need to have release privileges on the repository and
     on Jenkins.
 
-\<h2 id=\"Testinganewmajorrelease\"\>Testing a new major release\</h2\>
+Testing a new major release
+---------------------------
 
 Besides the ongoing testing with every pull request, extra care in
 testing should be taken for a major release. A first step should be for
@@ -51,10 +56,10 @@ testers.
 Once everyone agrees that the master build is ready, the release manager
 will start the final release process.
 
-\<h2
-id=\"Penultimatereleasestepsperformedbythereleasemanager\"\>Penultimate
-release steps performed by the release manager\</h2\> \<h3
-id=\"sasviewupdate\"\>sasview update\</h3\>
+Penultimate release steps performed by the release manager
+----------------------------------------------------------
+
+### sasview update
 
 -   Create a proposed\_release\_x\_y\_z branch
 -   Update the /sasview/docs/sphinx-docs/source/user/RELEASE.rst with
@@ -91,7 +96,7 @@ id=\"sasviewupdate\"\>sasview update\</h3\>
 **NOTE:** sasview.latestversion has now been superseded by the json file
 stored at the sasview site.
 
-\<h3 id=\"sasmodelsupdate\"\>sasmodels update\</h3\>
+### sasmodels update
 
 We should only be using tagged version of sasmodels in a SasView release
 unless there is a compelling reason to release from the current
@@ -110,8 +115,7 @@ sasmodels
         . NOTE: creating a \<tt\>Draft release\</tt\> will **NOT**
         create a tag
 
-\<h3 id=\"CreatetheJenkinsreleasebuilds\"\>Create the Jenkins release
-builds\</h3\>
+### Create the Jenkins release builds
 
 -   Log into the Jenkins server, navigate to the releases tab and for
     each platform use \"configure\" to edit the configuration to use the
@@ -119,8 +123,7 @@ builds\</h3\>
 -   Next, manually launch the Jenkins build processes for each platform
     being supported.
 
-\<h3 id=\"Finalupdateofthegithubreleasepage\"\>Final update of the
-github release page\</h3\>
+### Final update of the github release page
 
 -   Once the build process is complete, download the mac and windows
     builds from the Jenkins release build tab and upload the binaries to
@@ -136,7 +139,8 @@ github release page\</h3\>
     of the Release Description section... with the correct DOI and
     version numbers of course.
 
-\<h2 id=\"Finalreleasesteps\"\>Final release steps\</h2\>
+Final release steps
+-------------------
 
 -   The release manager will email the team to announce the release
     process is complete.
@@ -155,8 +159,7 @@ github release page\</h3\>
     -   Finally update the website links to the documentation to point
         to the new versions - see next steps
 
-\<h3 id=\"updateposteddocumentation\"\>update posted
-documentation\</h3\>
+### update posted documentation
 
 Currently we maintain both an html and a PDF copy of the documentation
 available on the SasView website. Make sure to follow **BOTH** steps
@@ -204,7 +207,8 @@ below.
         sasview.github.io/downloads folder.
     -   Commit and push changes
 
-\<h2 id=\"Uploadingsasmodelstopypi\"\>Uploading sasmodels to pypi\</h2\>
+Uploading sasmodels to pypi
+---------------------------
 
 sasmodels are also avaialble from pypi (sascalc should be avaialable in
 the future). In order to do this, one needs to checkout tagged version
@@ -212,7 +216,8 @@ and then build dist in sasmodels folder: python setup.py sdist
 bdist\_wheel Once this is done one can upload sasmodels to pypi using
 twine: twine upload dist/\*.
 
-\<h2 id=\"Postreleasesteps\"\>Post release steps\</h2\>
+Post release steps
+------------------
 
 Once the release is completely done and out, it is recommended that the
 version numbers in \<tt\>src/sas/sasview/\_init\_.py\</tt\> of master
@@ -220,13 +225,14 @@ get updated to the next planned release version number so that
 developers testing can easily tell they are running a post release
 version.
 
-\<h2 id=\"Patchreleases\"\>Patch releases\</h2\>
+Patch releases
+--------------
 
 Currently patch releases follow the same process as major releases but
 the cycle is usually much abbreviated.
 
-\<h2 id=\"Prereleasesalphaandbetareleases\"\>Pre releases (alpha and
-beta releases)\</h2\>
+Pre releases (alpha and beta releases)
+--------------------------------------
 
 Pre-releases follow a much less formal acceptance process but otherwise
 follows the same technical process - make sure to click \"This is a

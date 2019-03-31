@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h1 id=\"TheTracRepositoryBrowser\"\>The Trac
-Repository Browser\</h1\>
+\<html\>\<body\>
+
+The Trac Repository Browser
+===========================
 
 \<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
 
@@ -43,9 +45,8 @@ repository. When such a default repository is present, its top-level
 files and directories are also listed, in a **Default Repository**
 section placed before the repository index. If the default repository is
 the only repository associated with the Trac environment the
-**Repository Index** will be omitted \<sup\>
-[(1)](http://trac.sasview.org/wiki/TracBrowser#note-multirepos)
-\</sup\>.
+**Repository Index** will be omitted
+^[(1)](http://trac.sasview.org/wiki/TracBrowser#note-multirepos)^ .
 
 Directory entries are displayed in a list with sortable columns. The
 list entries can be sorted by *Name* , *Size* , *Age* or *Author* by
@@ -127,7 +128,9 @@ available:
     \<tt\>\[trac\]\</tt\> section of
     [trac.ini](http://trac.sasview.org/wiki/TracIni#trac-section) .
 
-\<hr /\> \<div style=\"font-size:85%\" class=\"wikipage\"\>
+------------------------------------------------------------------------
+
+\<div style=\"font-size:85%\" class=\"wikipage\"\>
 
 \<span class=\"wikianchor\" id=\"note-multirepos\"\>(1)\</span\> This
 means that after upgrading a single-repository Trac of version 0.11 (or

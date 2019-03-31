@@ -1,4 +1,7 @@
-\<html\>\<body\>\<h1 id=\"TracAdmin\"\> [TracAdmin](TracAdmin) \</h1\>
+\<html\>\<body\>
+
+[TracAdmin](TracAdmin)
+======================
 
 \<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
 
@@ -38,7 +41,8 @@ interface, an updated version of the [\<span
 class=\"icon\"\>​\</span\>WebAdmin](http://trac.edgewall.org/intertrac/WebAdmin "WebAdmin in Trac project trac")
 plugin now integrated within Trac (since version 0.11).
 
-\<h2 id=\"Usage\"\>Usage\</h2\>
+Usage
+-----
 
 For nearly every \<tt\>trac-admin\</tt\> command, you\'ll need to
 specify the path to the [TracEnvironment](TracEnvironment) that you want
@@ -63,8 +67,7 @@ specifying the command\'s name as a subcommand for \<tt\>help\</tt\>:
 
     trac-admin /path/to/projenv help <command>
 
-\<h3 id=\"initenv\"\>\<tt\>trac-admin \<targetdir\>
-initenv\</tt\>\</h3\>
+### \<tt\>trac-admin \<targetdir\> initenv\</tt\>
 
 This subcommand is very important as it\'s the one used to create a
 [TracEnvironment](TracEnvironment) in the specified
@@ -105,7 +108,8 @@ error that reads **\'\<tt\>Wrong number of arguments to initenv:
 4\</tt\>** \', then this is because you\'re using a
 \<tt\>trac-admin\</tt\> script from an **older** version of Trac.
 
-\<h2 id=\"InteractiveMode\"\>Interactive Mode\</h2\>
+Interactive Mode
+----------------
 
 When passing the environment path as the only argument,
 \<tt\>trac-admin\</tt\> starts in interactive mode. Commands can then be
@@ -126,7 +130,8 @@ To get help on all the Wiki-related commands, run:
 
     > help wiki
 
-\<h2 id=\"FullCommandReference\"\>Full Command Reference\</h2\>
+Full Command Reference
+----------------------
 
 You\'ll find below the detailed help for all the commands available by
 default in \<tt\>trac-admin\</tt\>. Note that this may not match the
@@ -543,7 +548,7 @@ add their own commands.
 
         Upgrade default wiki pages to current version
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [TracGuide](TracGuide) , [TracBackup](TracBackup) ,
 [TracPermissions](TracPermissions) , [TracEnvironment](TracEnvironment)

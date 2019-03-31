@@ -1,4 +1,7 @@
-\<html\>\<body\>\<h1 id=\"Tracplugins\"\>Trac plugins\</h1\>
+\<html\>\<body\>
+
+Trac plugins
+============
 
 \<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
 
@@ -37,7 +40,8 @@ architecture](http://trac.edgewall.org/intertrac/TracDev/ComponentArchitecture "
 , with peculiarities described in the [plugin
 development?](TracDev_PluginDevelopment) page.
 
-\<h2 id=\"Plugindiscovery\"\>Plugin discovery\</h2\>
+Plugin discovery
+----------------
 
 From the user\'s point of view, a plugin is either a standalone .py file
 or an .egg package. Trac looks for plugins in the global shared plugins
@@ -48,7 +52,8 @@ globally-installed plugins should be explicitly enabled in the
 [\[components\]](http://trac.sasview.org/wiki/TracIni#components-section)
 section of the trac.ini file.
 
-\<h2 id=\"RequirementsforTraceggs\"\>Requirements for Trac eggs\</h2\>
+Requirements for Trac eggs
+--------------------------
 
 To use egg-based plugins in Trac, you need to have [\<span
 class=\"icon\"\>​\</span\>setuptools](http://peak.telecommunity.com/DevCenter/setuptools)
@@ -70,8 +75,10 @@ Plugins can also consist of a single \<tt\>.py\</tt\> file dropped
 directly into either the project\'s or the shared \<tt\>plugins\</tt\>
 directory.
 
-\<h2 id=\"InstallingaTracplugin\"\>Installing a Trac plugin\</h2\> \<h3
-id=\"Forasingleproject\"\>For a single project\</h3\>
+Installing a Trac plugin
+------------------------
+
+### For a single project
 
 Plugins are typically packaged as [\<span
 class=\"icon\"\>​\</span\>Python
@@ -114,8 +121,9 @@ projects of a multi-project setup. It may be safer to install plugins
 for all projects (see below), and then enable them selectively on a
 project-by-project basis.
 
-\<h3 id=\"Forallprojects\"\>For all projects\</h3\> \<h4
-id=\"Withan.eggfile\"\>With an .egg file\</h4\>
+### For all projects
+
+\<h4 id=\"Withan.eggfile\"\>With an .egg file\</h4\>
 
 Some plugins (such as [\<span
 class=\"icon\"\>​\</span\>SpamFilter](http://trac.edgewall.org/intertrac/SpamFilter "SpamFilter in Trac project trac")
@@ -207,7 +215,8 @@ when enabling the plugin):
     >>> print myplugin.__file__
     /opt/local/python24/lib/site-packages/myplugin-0.4.2-py2.4.egg/myplugin/__init__.pyc
 
-\<h2 id=\"Settinguptheplugincache\"\>Setting up the plugin cache\</h2\>
+Setting up the plugin cache
+---------------------------
 
 Some plugins will need to be extracted by the Python eggs runtime
 (\<tt\>pkg\_resources\</tt\>), so that their contents are actual files
@@ -257,7 +266,7 @@ environment variables.
 
     FastCgiConfig -initial-env TRAC_ENV=/var/lib/trac -initial-env PYTHON_EGG_CACHE=/var/lib/trac/plugin-cache
 
-\<h3 id=\"Abouthookscripts\"\>About hook scripts\</h3\>
+### About hook scripts
 
 If you\'ve set up some subversion hook scripts that call the Trac
 engine, such as the post-commit hook script provided in the
@@ -265,9 +274,10 @@ engine, such as the post-commit hook script provided in the
 \<tt\>PYTHON\_EGG\_CACHE\</tt\> environment variable within these
 scripts as well.
 
-\<h2 id=\"Troubleshooting\"\>Troubleshooting\</h2\> \<h3
-id=\"Issetuptoolsproperlyinstalled\"\>Is setuptools properly
-installed?\</h3\>
+Troubleshooting
+---------------
+
+### Is setuptools properly installed?
 
 Try this from the command line:
 
@@ -276,8 +286,7 @@ Try this from the command line:
 If you get **no output** , setuptools **is** installed. Otherwise,
 you\'ll need to install it before plugins will work in Trac.
 
-\<h3 id=\"DidyougetthecorrectversionofthePythonegg\"\>Did you get the
-correct version of the Python egg?\</h3\>
+### Did you get the correct version of the Python egg?
 
 Python eggs have the Python version encoded in their filename. For
 example, \<tt\>MyPlugin-1.0-py2.5.egg\</tt\> is an egg for Python 2.5,
@@ -288,7 +297,7 @@ Also, verify that the egg file you downloaded is indeed a .zip archive.
 If you downloaded it from a Trac site, chances are you downloaded the
 HTML preview page instead.
 
-\<h3 id=\"Isthepluginenabled\"\>Is the plugin enabled?\</h3\>
+### Is the plugin enabled?
 
 If you install a plugin globally (i.e., *not* inside the
 \<tt\>plugins\</tt\> directory of the Trac project environment), you
@@ -299,19 +308,17 @@ must explicitly enable it in [trac.ini](TracIni) . Make sure that:
 -   ...the package/module names are correct.
 -   ...the value is \"enabled\", not \"enable\" or \"Enable\".
 
-\<h3 id=\"Checkthepermissionsonthe.eggfile\"\>Check the permissions on
-the .egg file\</h3\>
+### Check the permissions on the .egg file
 
 Trac must be able to read the .egg file.
 
-\<h3 id=\"Checkthelogfiles\"\>Check the log files\</h3\>
+### Check the log files
 
 Enable [logging](TracLogging) and set the log level to
 \<tt\>DEBUG\</tt\>, then watch the log file for messages about loading
 plugins.
 
-\<h3 id=\"Verifyyouhaveproperpermissions\"\>Verify you have proper
-permissions\</h3\>
+### Verify you have proper permissions
 
 Some plugins require you have special permissions in order to use them.
 [\<span
@@ -319,8 +326,7 @@ class=\"icon\"\>​\</span\>WebAdmin](http://trac.edgewall.org/intertrac/WebAdmi
 , for example, requires the user to have TRAC\_ADMIN permissions for it
 to show up on the navigation bar.
 
-\<h3 id=\"Isthewrongversionofthepluginloading\"\>Is the wrong version of
-the plugin loading?\</h3\>
+### Is the wrong version of the plugin loading?
 
 If you put your plugins inside plugins directories, and certainly if you
 have more than one project, you need to make sure that the correct
@@ -350,7 +356,7 @@ version of the plugin is loading. Here are some basic rules:
     which one will be located first when Trac searches the directory for
     plugins.
 
-\<h3 id=\"Ifalloftheabovefailed\"\>If all of the above failed\</h3\>
+### If all of the above failed
 
 Okay, so the logs don\'t mention plugins, the egg is readable, the
 Python version is correct, *and* the egg has been installed globally
@@ -359,8 +365,8 @@ error messages or any other indication as to why. Hop on the [\<span
 class=\"icon\"\>​\</span\>IrcChannel](http://trac.edgewall.org/intertrac/IrcChannel "IrcChannel in Trac project trac")
 and ask away!
 
-\<h2 id=\"Web-basedpluginadministration\"\>Web-based plugin
-administration\</h2\>
+Web-based plugin administration
+-------------------------------
 
 The [WebAdmin?](WebAdmin) plugin (part of the core since 0.11) offers
 limited support for plugin configuration through the web to users with
@@ -378,7 +384,7 @@ add the line
 This disables the whole panel, so the first function will no longer be
 available either.
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also [TracGuide](TracGuide) , [\<span
 class=\"icon\"\>​\</span\>plugin

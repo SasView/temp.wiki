@@ -1,6 +1,7 @@
-\<html\>\<body\>\<h1
-id=\"AnalysisofSmallAngleScatteringDatausingSasView\"\>Analysis of Small
-Angle Scattering Data using SasView\</h1\>
+\<html\>\<body\>
+
+Analysis of Small Angle Scattering Data using SasView
+=====================================================
 
 -   [Install SasView](Tutorials_Swedness_InstallSasView)
 

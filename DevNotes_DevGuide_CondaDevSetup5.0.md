@@ -1,12 +1,14 @@
-\<html\>\<body\>\<h1
-id=\"EasyDeveloperSetupforSasView5.0UsingAnaconda\"\>Easy Developer
-Setup for SasView 5.0 Using Anaconda\</h1\>
+\<html\>\<body\>
+
+Easy Developer Setup for SasView 5.0 Using Anaconda
+===================================================
 
 Note - if you want to be able to build SasView 5 alongside SasView  4
 and then switch between them, please compare the Sasview 4 instructions,
 especially \"Step 6\".
 
-\<h2 id=\"Step1-InstallAnaconda\"\>Step 1 - Install Anaconda\</h2\>
+Step 1 - Install Anaconda
+-------------------------
 
 Download the latest **64-Bit** Python **3.6** Installer from [\<span
 class=\"icon\"\>​\</span\>https://repo.continuum.io/archive/](https://repo.continuum.io/archive/)
@@ -33,15 +35,15 @@ class=\"icon\"\>​\</span\>https://repo.continuum.io/archive/](https://repo.con
     installation, you need to open Anaconda Prompt from Menu Start.
     Otherwise you can install anaconda for everyone, which requires root
     privileges. If \"conda\" is not a recognised command then add the
-    install directory to your Windows user Path variable.\<br /\>
+    install directory to your Windows user Path variable.\
 -   If you have a failing reference to a
     \"conda.binstar.org/PeterParker/win-64/repodata.json\" file, then
     edit this out of the anaconda start up file at
     users/username/.condarc as you may still have left it there from an
     older sasview installation system.
 
-\<h2 id=\"Step1.2-InstallMicrosoftVisualC14BuildTools\"\>Step 1.2 -
-Install Microsoft Visual C++ 14 Build Tools\</h2\>
+Step 1.2 - Install Microsoft Visual C++ 14 Build Tools
+------------------------------------------------------
 
 Some Python packages installed later require the Microsoft Visual C++ 14
 build tools. If not already installed, e.g. by the complete Visual
@@ -51,8 +53,8 @@ Tools](http://go.microsoft.com/fwlink/?LinkId=691126&fixForIE=.exe.)
 directly. That will install Visual C++ 14 without installing Visual
 Studio. It requires Administrator permissions.
 
-\<h2 id=\"Step1.3-Updatecondatothelatestversion\"\>Step 1.3 - Update
-conda to the latest version\</h2\>
+Step 1.3 - Update conda to the latest version
+---------------------------------------------
 
 By opening the newly installed \'Anaconda Prompt\' and running
 
@@ -68,8 +70,8 @@ might interrupt the installation of the packages required for
 In this case, update conda as shown above, delete the environment folder
 \'C:\\Users\\tom\\Anaconda3\\envs\\qt5\_win\' and try again.
 
-\<h2 id=\"Step2-DownloadSasViewandsasmodelsfromgithub\"\>Step 2 -
-Download SasView and sasmodels from github\</h2\>
+Step 2 - Download SasView and sasmodels from github
+---------------------------------------------------
 
 If you don\'t have git installed, go to the GIT section below ( [Step
 7](http://trac.sasview.org/wiki/DevNotes/DevGuide/CondaDevSetup5.0#anchor1)
@@ -78,8 +80,8 @@ If you don\'t have git installed, go to the GIT section below ( [Step
     git clone https://github.com/SasView/sasview.git sasview
     git clone https://github.com/SasView/sasmodels.git sasmodels
 
-\<h2 id=\"Step3checkoutESSGUIbranch\"\>Step 3 checkout ESS GUI
-branch\</h2\>
+Step 3 checkout ESS GUI branch
+------------------------------
 
 Go to folder:
 
@@ -89,8 +91,8 @@ and run:
 
     git checkout ESS_GUI
 
-\<h2 id=\"Step4-Installdependencies\"\>Step 4 - Install
-dependencies\</h2\>
+Step 4 - Install dependencies
+-----------------------------
 
 Go to folder:
 
@@ -108,7 +110,7 @@ to be run from top-level not within a conda virtual environment)
     #Linux
     conda env create -f conda_qt5_min_ubuntu.yml
 
-\<h3 id=\"Otherdependencies\"\>Other dependencies\</h3\>
+### Other dependencies
 
 Note that in order to build the documentation, you will require a
 version of GNU Make (the \<tt\>make\</tt\> command). On Linux, you can
@@ -125,8 +127,8 @@ Ensure that you add the install directory to your PATH.
 
 See further notes at \"Step 6\" of the SasView 4 developer notes.
 
-\<h2 id=\"Step5-activatecondaenviroment\"\>Step 5 - activate conda
-enviroment\</h2\>
+Step 5 - activate conda enviroment
+----------------------------------
 
     #Windows
     activate qt5_win
@@ -140,7 +142,8 @@ enviroment\</h2\>
     #Linux
     source activate qt5_ubuntu
 
-\<h2 id=\"Step6-runSasView\"\>Step 6 - run SasView\</h2\>
+Step 6 - run SasView
+--------------------
 
 You should be ready to run sasview. Go to sasview directory and run
 
@@ -154,8 +157,8 @@ You should be ready to run sasview. Go to sasview directory and run
 
     python setup.py docs 
 
-\<h2 id=\"Step7-InstallGitOptional\"\>\<span class=\"wikianchor\"
-id=\"anchor1\"\>Step 7 - Install Git (Optional)\</span\>\</h2\>
+\<span class=\"wikianchor\" id=\"anchor1\"\>Step 7 - Install Git (Optional)\</span\>
+------------------------------------------------------------------------------------
 
 Install Git for your platform by following instructions:
 

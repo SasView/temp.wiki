@@ -1,20 +1,24 @@
-\<html\>\<body\>\<h1 id=\"DeveloperSetupforWindows64-bit\"\>Developer
-Setup for Windows (64-bit)\</h1\>
+\<html\>\<body\>
+
+Developer Setup for Windows (64-bit)
+====================================
 
 Make sure to download 64 bit packages!
 
-\<h2 id=\"InstallMSVisualCRedistributable\"\>Install MS Visual C
-Redistributable\</h2\>
+Install MS Visual C Redistributable
+-----------------------------------
 
 Install MSVC++ for Python from [\<span
 class=\"icon\"\>​\</span\>https://www.microsoft.com/en-us/download/details.aspx?id=44266](https://www.microsoft.com/en-us/download/details.aspx?id=44266)
 
-\<h2 id=\"InstallAnaconda\"\>Install Anaconda\</h2\>
+Install Anaconda
+----------------
 
 Install Anaconda 64-bit Python 2.7 from [\<span
 class=\"icon\"\>​\</span\>https://www.continuum.io/downloads](https://www.continuum.io/downloads)
 
-\<h2 id=\"GetSasView\"\>Get SasView\</h2\>
+Get SasView
+-----------
 
 Install Git from [\<span
 class=\"icon\"\>​\</span\>https://git-scm.com/download/win](https://git-scm.com/download/win)
@@ -22,8 +26,8 @@ class=\"icon\"\>​\</span\>https://git-scm.com/download/win](https://git-scm.co
      git clone https://github.com/SasView/sasview.git
      git clone https://github.com/SasView/sasmodels.git
 
-\<h2 id=\"InstallPackageDependencies\"\>Install Package
-Dependencies\</h2\>
+Install Package Dependencies
+----------------------------
 
      conda install numpy scipy wxpython matplotlib pil lxml pillow pylint pyparsing sphinx reportlab pytest cffi decorator py
      pip install pyopencl xmlrunner unittest-xml-reporting xhtml2pdf html5lib
@@ -51,16 +55,19 @@ previous versions are cleaned out.
     docs.
 -   To build the windows installer you also need innosetup and py2exe.
 
-\<h2 id=\"BuildSasView\"\>Build SasView\</h2\>
+Build SasView
+-------------
 
      cd sasview
      python setup.py build
 
-\<h2 id=\"TrytheBuild\"\>Try the Build!\</h2\>
+Try the Build!
+--------------
 
      python run.py
 
-\<h2 id=\"BuildingtheHelpDocs\"\>Building the Help Docs\</h2\>
+Building the Help Docs
+----------------------
 
 The process for building the help docs has been steadily evolving. The
 latest instructions might be found [here](BuildDocs)

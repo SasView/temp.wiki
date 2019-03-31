@@ -1,5 +1,10 @@
-\<html\>\<body\>\<h1 id=\"Tickets\"\>Tickets\</h1\> \<h2
-id=\"OwnedTickets\"\>Owned Tickets\</h2\>
+\<html\>\<body\>
+
+Tickets
+=======
+
+Owned Tickets
+-------------
 
 \<div xmlns=\"http://www.w3.org/1999/xhtml\"\> \<thead\> \</thead\>
 \<tbody\> \</tbody\>
@@ -114,7 +119,8 @@ Support Infrastructure
 
 \</div\>
 
-\<h2 id=\"TicketsClosedatCodeCamp\"\>Tickets Closed at Code Camp\</h2\>
+Tickets Closed at Code Camp
+---------------------------
 
 \<div xmlns=\"http://www.w3.org/1999/xhtml\"\> \<thead\> \</thead\>
 \<tbody\> \</tbody\>
@@ -271,7 +277,8 @@ smk78
 
 \</div\>
 
-\<h2 id=\"ReportedTickets\"\>Reported Tickets\</h2\>
+Reported Tickets
+----------------
 
 \<div xmlns=\"http://www.w3.org/1999/xhtml\"\> \<thead\> \</thead\>
 \<tbody\> \</tbody\>
@@ -455,4 +462,7 @@ Support Infrastructure
 
 \</div\>
 
-\<h1 id=\"Notes\"\>Notes\</h1\> \</body\>\</html\>
+Notes
+=====
+
+\</body\>\</html\>

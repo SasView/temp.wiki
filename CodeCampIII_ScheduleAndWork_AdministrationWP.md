@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h2 id=\"AdministrativeTasks\"\>Administrative
-Tasks\</h2\>
+\<html\>\<body\>
+
+Administrative Tasks
+--------------------
 
 \<div\>\<dl class=\"wiki compact\"\>\<dt\>
 [\#23](/ticket/23 "Provide ability to submit bug report directly from SasView")
@@ -151,7 +153,8 @@ services going away\</dd\>\<dt\>
 [\#1238](/ticket/1238 "can we get citations added to zenodo?")
 \</dt\>\<dd\>can we get citations added to zenodo?\</dd\>\</dl\>\</div\>
 
-\<h2 id=\"Developers\"\>Developers\</h2\>
+Developers
+----------
 
 -   Andrew Jackson
 -   Paul Butler

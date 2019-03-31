@@ -15,8 +15,8 @@ Proposal](http://trac.sasview.org/wiki/Rework%20Proposal)
 Model [Documentation
 Checks](http://trac.sasview.org/wiki/Documentation%20Checks)
 
-\<h2 id=\"DocumentationTasksCodeCampIII\"\>Documentation Tasks Code Camp
-III\</h2\>
+Documentation Tasks Code Camp III
+---------------------------------
 
 Proper documentation has long been identified as a critical, yet often
 overlooked, component for usable and sustainable software. Currently (as
@@ -325,7 +325,8 @@ Tasks - **ALL \<span class=\"wikiextras phrase done\"\>DONE\</span\>**
     However the initial restructuring and implementation is - **\<span
     class=\"wikiextras phrase done\"\>DONE\</span\>**
 
-\<h2 id=\"Developers\"\>Developers\</h2\>
+Developers
+----------
 
 -   Steve King
 -   Peter Parker

@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h1 id=\"HowtolinkcommitswithTracticketactions\"\>How
-to link commits with Trac ticket actions\</h1\>
+\<html\>\<body\>
+
+How to link commits with Trac ticket actions
+============================================
 
 To refer to trac tickets in commit messages the basic syntax is of the
 form \[command\] \[ticketreference\]. A colon between the command and

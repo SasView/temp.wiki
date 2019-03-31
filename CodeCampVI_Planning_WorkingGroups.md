@@ -1,7 +1,12 @@
-\<html\>\<body\>\<h1 id=\"CodeCampVIInitialWorkingGroups\"\>Code Camp VI
-Initial Working Groups\</h1\> \<h2 id=\"ToppriorityforRelease4.2\"\>Top
-priority for Release 4.2\</h2\> \<h3
-id=\"Orientationsasmodels\"\>Orientation (sasmodels)\</h3\>
+\<html\>\<body\>
+
+Code Camp VI Initial Working Groups
+===================================
+
+Top priority for Release 4.2
+----------------------------
+
+### Orientation (sasmodels)
 
 \<tbody\>
 
@@ -16,7 +21,7 @@ id=\"Orientationsasmodels\"\>Orientation (sasmodels)\</h3\>
 
 \</tbody\>
 
-\<h3 id=\"sasmodelscleanup\"\>sasmodels cleanup\</h3\>
+### sasmodels cleanup
 
 \<tbody\>
 
@@ -30,8 +35,7 @@ id=\"Orientationsasmodels\"\>Orientation (sasmodels)\</h3\>
 
 \</tbody\>
 
-\<h3 id=\"sasviewandsascalcenhancements\"\>sasview and sascalc
-enhancements\</h3\>
+### sasview and sascalc enhancements
 
 \<tbody\>
 
@@ -48,8 +52,10 @@ enhancements\</h3\>
 
 \</tbody\>
 
-\<h2 id=\"Highlongtermpriorityforalaterrelease\"\>High long term
-priority (for a later release)\</h2\> \<h3 id=\"NewGUI\"\>New GUI\</h3\>
+High long term priority (for a later release)
+---------------------------------------------
+
+### New GUI
 
 \<tbody\>
 
@@ -64,7 +70,7 @@ priority (for a later release)\</h2\> \<h3 id=\"NewGUI\"\>New GUI\</h3\>
 
 \</tbody\>
 
-\<h3 id=\"SasFit\"\>SasFit\</h3\>
+### SasFit
 
 \<tbody\>
 
@@ -80,7 +86,7 @@ priority (for a later release)\</h2\> \<h3 id=\"NewGUI\"\>New GUI\</h3\>
 
 \</tbody\>
 
-\<h3 id=\"DocumentationTraining\"\>Documentation & Training\</h3\>
+### Documentation & Training
 
 \<tbody\>
 
@@ -101,9 +107,7 @@ Checks](http://trac.sasview.org/wiki/Documentation%20Checks)
 
 \</tbody\>
 
-\<h3 id=\"SESANS\"\>
-[SESANS?](http://trac.sasview.org/wiki/CodeCampVI/Planning/SESANS%20Analysis)
-\</h3\>
+### [SESANS?](http://trac.sasview.org/wiki/CodeCampVI/Planning/SESANS%20Analysis)
 
 \<tbody\>
 
@@ -121,7 +125,7 @@ Checks](http://trac.sasview.org/wiki/Documentation%20Checks)
 
 \</tbody\>
 
-\<h3 id=\"AdminandOps\"\>Admin and Ops\</h3\>
+### Admin and Ops
 
 \<tbody\>
 
@@ -139,9 +143,10 @@ Checks](http://trac.sasview.org/wiki/Documentation%20Checks)
 
 \</tbody\>
 
-\<h2 id=\"Release4.2\"\>Release 4.2\</h2\> \<h3
-id=\"Modelcheckingandvalidationsasmodels\"\>Model checking and
-validation (sasmodels)\</h3\>
+Release 4.2
+-----------
+
+### Model checking and validation (sasmodels)
 
 \<tbody\>
 
@@ -157,7 +162,7 @@ validation (sasmodels)\</h3\>
 
 \</tbody\>
 
-\<h3 id=\"sasmodelsenhancements\"\>sasmodels enhancements\</h3\>
+### sasmodels enhancements
 
 \<tbody\>
 
@@ -176,7 +181,7 @@ validation (sasmodels)\</h3\>
 
 \</tbody\>
 
-\<h3 id=\"sasmodelsnewmodels\"\>sasmodels new models\</h3\>
+### sasmodels new models
 
 \<tbody\>
 

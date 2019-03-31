@@ -1,4 +1,7 @@
-\<html\>\<body\>\<h1 id=\"Tracandmod\_wsgi\"\>Trac and mod\_wsgi\</h1\>
+\<html\>\<body\>
+
+Trac and mod\_wsgi
+==================
 
 [\<span
 class=\"icon\"\>​\</span\>mod\_wsgi](http://code.google.com/p/modwsgi/)
@@ -32,13 +35,14 @@ written completely in C and provides very good performances.
     3.  [Trac with PostgreSQL](#TracwithPostgreSQL)
     4.  [Other resources](#Otherresources)
 
-\<h2 id=\"Thetrac.wsgiscript\"\>The \<tt\>trac.wsgi\</tt\> script\</h2\>
+The \<tt\>trac.wsgi\</tt\> script
+---------------------------------
 
 Trac can be run on top of mod\_wsgi with the help of the following
 application script, which is just a Python file, though usually saved
 with a \<tt\>.wsgi\</tt\> extension).
 
-\<h3 id=\"Averybasicscript\"\>A very basic script\</h3\>
+### A very basic script
 
 In its simplest form, the script could be:
 
@@ -60,7 +64,7 @@ directory, you can also use \<tt\>TRAC\_ENV\_PARENT\_DIR\</tt\>
 instead), while the \<tt\>PYTHON\_EGG\_CACHE\</tt\> should be a
 directory where Python can temporarily extract Python eggs.
 
-\<h3 id=\"Amoreelaboratescript\"\>A more elaborate script\</h3\>
+### A more elaborate script
 
 If you\'re using multiple \<tt\>.wsgi\</tt\> files (for example one per
 Trac environment) you must *not* use
@@ -102,8 +106,7 @@ the top of the wsgi script:
 
 Change it according to the path you installed the Trac libs at.
 
-\<h3 id=\"Recommendedtrac.wsgiscript\"\>Recommended
-\<tt\>trac.wsgi\</tt\> script\</h3\>
+### Recommended \<tt\>trac.wsgi\</tt\> script
 
 A somewhat robust and generic version of this file can be created using
 the \<tt\>trac-admin \<env\> deploy \<dir\>\</tt\> command which
@@ -111,8 +114,8 @@ automatically substitutes the required paths (see
 [TracInstall\#cgi-bin](http://trac.sasview.org/wiki/TracInstall#cgi-bin)
 ).
 
-\<h2 id=\"Mappingrequeststothescript\"\>Mapping requests to the
-script\</h2\>
+Mapping requests to the script
+------------------------------
 
 After you\'ve done preparing your .wsgi script, add the following to
 your Apache configuration file (\<tt\>httpd.conf\</tt\> for example).
@@ -169,7 +172,8 @@ wiki](http://code.google.com/p/modwsgi/wiki/) and more specifically the
 class=\"icon\"\>​\</span\>IntegrationWithTrac](http://code.google.com/p/modwsgi/wiki/IntegrationWithTrac)
 page.
 
-\<h2 id=\"ConfiguringAuthentication\"\>Configuring Authentication\</h2\>
+Configuring Authentication
+--------------------------
 
 We describe in the the following sections different methods for setting
 up authentication.
@@ -178,7 +182,7 @@ See also [\<span class=\"icon\"\>​\</span\>Authentication, Authorization
 and Access Control](http://httpd.apache.org/docs/2.2/howto/auth.html) in
 the Apache guide.
 
-\<h3 id=\"UsingBasicAuthentication\"\>Using Basic Authentication\</h3\>
+### Using Basic Authentication
 
 The simplest way to enable authentication with Apache is to create a
 password file. Use the \<tt\>htpasswd\</tt\> program to create the
@@ -222,12 +226,12 @@ for all of them:
     </LocationMatch>
 
 Note that neither a file nor a directory named \'login\' needs to
-exist.\<br /\> See also the [\<span
+exist.\
+See also the [\<span
 class=\"icon\"\>​\</span\>mod\_auth\_basic](http://httpd.apache.org/docs/2.2/mod/mod_auth_basic.html)
 documentation.
 
-\<h3 id=\"UsingDigestAuthentication\"\>Using Digest
-Authentication\</h3\>
+### Using Digest Authentication
 
 For better security, it is recommended that you either enable SSL or at
 least use the "digest" authentication scheme instead of "Basic".
@@ -262,7 +266,7 @@ See also the [\<span
 class=\"icon\"\>​\</span\>mod\_auth\_digest](http://httpd.apache.org/docs/2.2/mod/mod_auth_digest.html)
 documentation.
 
-\<h3 id=\"UsingLDAPAuthentication\"\>Using LDAP Authentication\</h3\>
+### Using LDAP Authentication
 
 Configuration for [\<span
 class=\"icon\"\>​\</span\>mod\_ldap](http://httpd.apache.org/docs/2.2/mod/mod_ldap.html)
@@ -352,7 +356,7 @@ See also:
     class=\"icon\"\>​\</span\>TracHacks:LdapPlugin](http://trac-hacks.org/wiki/LdapPlugin)
     for storing [TracPermissions](TracPermissions) in LDAP.
 
-\<h3 id=\"UsingSSPIAuthentication\"\>Using SSPI Authentication\</h3\>
+### Using SSPI Authentication
 
 If you are using Apache on Windows, you can use mod\_auth\_sspi to
 provide single-sign-on. Download the module from the SourceForge [\<span
@@ -389,10 +393,7 @@ See also [\<span
 class=\"icon\"\>​\</span\>TracOnWindows/Advanced](http://trac.edgewall.org/intertrac/TracOnWindows/Advanced "TracOnWindows/Advanced in Trac project trac")
 .
 
-\<h3
-id=\"UsingApacheauthenticationwiththeAccountManagerpluginsLoginform\"\>Using
-Apache authentication with the Account Manager plugin\'s Login
-form\</h3\>
+### Using Apache authentication with the Account Manager plugin\'s Login form
 
 To begin with, see the basic instructions for using the Account Manager
 plugin\'s [\<span class=\"icon\"\>​\</span\>Login
@@ -427,10 +428,7 @@ This will generally be matched with an Apache config like:
 Note that **authFile** need not exist. See the HttpAuthStore link above
 for examples where multiple Trac projects are hosted on a server.
 
-\<h3
-id=\"Example:Apachemod\_wsgiwithBasicAuthenticationTracbeingattherootofavirtualhost\"\>Example:
-Apache/mod\_wsgi with Basic Authentication, Trac being at the root of a
-virtual host\</h3\>
+### Example: Apache/mod\_wsgi with Basic Authentication, Trac being at the root of a virtual host
 
 Per the mod\_wsgi documentation linked to above, here is an example
 Apache configuration that a) serves the Trac instance from a virtualhost
@@ -479,8 +477,10 @@ with the following contents:
 Note: for subdomains to work you would probably also need to alter
 \<tt\>/etc/hosts\</tt\> and add A-Records to your host\'s DNS.
 
-\<h2 id=\"Troubleshooting\"\>Troubleshooting\</h2\> \<h3
-id=\"Usearecentversion\"\>Use a recent version\</h3\>
+Troubleshooting
+---------------
+
+### Use a recent version
 
 Please use either version 1.6, 2.4 or later of \<tt\>mod\_wsgi\</tt\>.
 Versions prior to 2.4 in the 2.X branch have problems with some Apache
@@ -500,7 +500,8 @@ class=\"icon\"\>​\</span\>\#132](http://code.google.com/p/modwsgi/issues/detai
 Error on my system (Apache 2.2.11 and Trac 0.11.2.1). Upgrading to
 Python 2.6.2 (as suggested [\<span
 class=\"icon\"\>​\</span\>here](http://www.mail-archive.com/modwsgi@googlegroups.com/msg01917.html)
-) solved this for me\<br /\>--- Graham Shanks*
+) solved this for me\
+--- Graham Shanks*
 
 If you plan to use \<tt\>mod\_wsgi\</tt\> in embedded mode on Windows or
 with the MPM worker on Linux, then you\'ll even need version 0.3.4 or
@@ -508,8 +509,7 @@ greater (see [\<span
 class=\"icon\"\>​\</span\>\#10675](http://trac.edgewall.org/intertrac/%2310675 "#10675 in Trac project trac")
 for details).
 
-\<h3 id=\"GettingTractoworknicelywithSSPIandRequireGroup\"\>Getting Trac
-to work nicely with SSPI and \'Require Group\'\</h3\>
+### Getting Trac to work nicely with SSPI and \'Require Group\'
 
 If like me you\'ve set Trac up on Apache, Win32 and configured SSPI, but
 added a \'Require group\' option to your apache configuration, then the
@@ -532,7 +532,9 @@ This WSGI script \'fixes\' things, hope it helps:
             environ<span class="p">[</span><span class="s">'REMOTE_USER'</span><span class="p">]</span> <span class="o">=</span> environ<span class="p">[</span><span class="s">'REMOTE_USER'</span><span class="p">]</span><span class="o">.</span>split<span class="p">(</span><span class="s">"</span><span class="se">\\</span><span class="s">"</span><span class="p">,</span> <span class="mi">1</span><span class="p">)[</span><span class="mi">1</span><span class="p">]</span>
         <span class="k">return</span> trac<span class="o">.</span>web<span class="o">.</span>main<span class="o">.</span>dispatch_request<span class="p">(</span>environ<span class="p">,</span> start_response<span class="p">)</span>
 
-\</div\>\<h3 id=\"TracwithPostgreSQL\"\>Trac with PostgreSQL\</h3\>
+\</div\>
+
+### Trac with PostgreSQL
 
 When using the mod\_wsgi adapter with multiple Trac instances and
 PostgreSQL (or MySQL?) as a database back-end, the server *may* create a
@@ -562,7 +564,7 @@ bottom of the [\<span class=\"icon\"\>​\</span\>mod\_wsgi\'s
 IntegrationWithTrac](http://code.google.com/p/modwsgi/wiki/IntegrationWithTrac)
 wiki page.*
 
-\<h3 id=\"Otherresources\"\>Other resources\</h3\>
+### Other resources
 
 For more troubleshooting tips, see also the [mod\_python
 troubleshooting](TracModPython#Troubleshooting) section, as most
@@ -574,7 +576,7 @@ class=\"icon\"\>​\</span\>Integration With
 Trac](http://code.google.com/p/modwsgi/wiki/IntegrationWithTrac)
 document.
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [TracGuide](TracGuide) , [TracInstall](TracInstall) ,
 [FastCGI](TracFastCgi) , [ModPython](TracModPython) , [\<span

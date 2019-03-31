@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h2 id=\"McSASIntegrationProject\"\>McSAS Integration
-Project\</h2\>
+\<html\>\<body\>
+
+McSAS Integration Project
+-------------------------
 
 There is a desire to incorporate McSAS into SasView as another
 optimization tool for the users without having to install and run a
@@ -26,7 +28,7 @@ should use the underlying infrastructure created for ticket
 [\#17](http://trac.sasview.org/ticket/17 "enhancement: Ability to plot the distribution functions from polydispersity (closed: fixed)")
 .
 
-\<h3 id=\"Tasks\"\>Tasks\</h3\>
+### Tasks
 
 We can take a stepwise approach where each part could be worked on
 independently. For example number 2 and 4 would be useful independently
@@ -39,16 +41,19 @@ of integrating or not McSAS.
 5.  Refine UI for ease of use of McSAS fitting and switching between
     regular fitting vs McSAS fitting.
 
-\<h2 id=\"Tickets\"\>Tickets\</h2\>
+Tickets
+-------
 
-\<div xmlns=\"http://www.w3.org/1999/xhtml\"\> \<h2
-class=\"report-result\"\>Milestone: SasView 4.2.0 \<span
-class=\"numrows\"\>(1 match)\</span\>\</h2\> \<thead\> \</thead\>
-\<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
+\<div xmlns=\"http://www.w3.org/1999/xhtml\"\>
+
+Milestone: SasView 4.2.0 \<span class=\"numrows\"\>(1 match)\</span\>
+---------------------------------------------------------------------
+
+\<thead\> \</thead\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
 \</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
 \</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
 \</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
-\</tbody\>
+\</tbody\> \<tbody\> \</tbody\>
 
 \<tbody\>
 
@@ -72,8 +77,8 @@ pkienzle
 
 butler
 
-\<h2 class=\"report-result\"\>Milestone: SasView 4.2.1 \<span
-class=\"numrows\"\>(1 match)\</span\>\</h2\>
+Milestone: SasView 4.2.1 \<span class=\"numrows\"\>(1 match)\</span\>
+---------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?workpackage=McSAS+Integration+Project&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -96,8 +101,8 @@ GitHub \<noreply\@github.com\>
 
 butler
 
-\<h2 class=\"report-result\"\>Milestone: SasView 5.0.0 \<span
-class=\"numrows\"\>(2 matches)\</span\>\</h2\>
+Milestone: SasView 5.0.0 \<span class=\"numrows\"\>(2 matches)\</span\>
+-----------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?workpackage=McSAS+Integration+Project&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -124,8 +129,8 @@ pkienzle
 
 toqduj
 
-\<h2 class=\"report-result\"\>Milestone: SasView 4.3.0 \<span
-class=\"numrows\"\>(7 matches)\</span\>\</h2\>
+Milestone: SasView 4.3.0 \<span class=\"numrows\"\>(7 matches)\</span\>
+-----------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?workpackage=McSAS+Integration+Project&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -188,8 +193,8 @@ hollow\_cylinder](/ticket/1169 "View ticket")
 
 butler
 
-\<h2 class=\"report-result\"\>Milestone: SasView 5.1.0 \<span
-class=\"numrows\"\>(5 matches)\</span\>\</h2\>
+Milestone: SasView 5.1.0 \<span class=\"numrows\"\>(5 matches)\</span\>
+-----------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?workpackage=McSAS+Integration+Project&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -242,8 +247,8 @@ polydispersity](/ticket/17 "View ticket")
 
 ajjackson
 
-\<h2 class=\"report-result\"\>Milestone: SasView Next Release +1 \<span
-class=\"numrows\"\>(1 match)\</span\>\</h2\>
+Milestone: SasView Next Release +1 \<span class=\"numrows\"\>(1 match)\</span\>
+-------------------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?workpackage=McSAS+Integration+Project&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -262,8 +267,8 @@ parameter](/ticket/1177 "View ticket")
 
 pkienzle
 
-\<h2 class=\"report-result\"\>Milestone: sasmodels 1.0 \<span
-class=\"numrows\"\>(1 match)\</span\>\</h2\>
+Milestone: sasmodels 1.0 \<span class=\"numrows\"\>(1 match)\</span\>
+---------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?workpackage=McSAS+Integration+Project&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 

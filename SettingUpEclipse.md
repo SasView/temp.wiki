@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h1 id=\"SettingupaWindowsIDEinEclipse\"\>Setting up a
-Windows IDE in Eclipse\</h1\>
+\<html\>\<body\>
+
+Setting up a Windows IDE in Eclipse
+===================================
 
 (with thanks to Pete Jemian, APS)
 

@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h1 id=\"DeletingaWikiPage\"\>Deleting a Wiki
-Page\</h1\>
+\<html\>\<body\>
+
+Deleting a Wiki Page
+====================
 
 Existing wiki pages can be completely deleted using the *Delete Page* or
 the *Delete this Version* buttons at the bottom of the wiki page. These
@@ -23,7 +25,7 @@ link such as "See SomeOtherPage".
 However, deleting specific versions or even complete pages can make
 sense to remove spam or other abusive submissions.
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [TracWiki](TracWiki) , [TracPermissions](TracPermissions)
 

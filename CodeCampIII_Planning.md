@@ -1,17 +1,21 @@
-\<html\>\<body\>\<h2 id=\"Dates\"\>Dates\</h2\>
+\<html\>\<body\>
+
+Dates
+-----
 
 The next code camp will be hosted by the ESS in Copenhagen from February
 11 - February 20
 
-\<h2 id=\"TravelandAccommodation\"\>Travel and Accommodation\</h2\> \<h3
-id=\"HotelSuggestion\"\>Hotel Suggestion\</h3\>
+Travel and Accommodation
+------------------------
+
+### Hotel Suggestion
 
 -   Use ESS-DMSC suggestion [\<span
     class=\"icon\"\>​\</span\>Hotel\_Kong\_Arthur](http://www.arthurhotels.dk/hotel-kong-arthur/rooms/single/)
 -   Or any other by your own choice
 
-\<h3 id=\"GettingtoHotelKongArthur\"\>Getting to Hotel Kong
-Arthur\</h3\>
+### Getting to Hotel Kong Arthur
 
 -   When you arrive at Copenhagen Airport, we advise that you do the
     following:
@@ -30,7 +34,7 @@ Arthur\</h3\>
     Nørreport station so you simply get on the first metro train that
     arrives.
 
-\<h3 id=\"GettingtoESSDMSC\"\>Getting to ESS DMSC\</h3\>
+### Getting to ESS DMSC
 
 -   The DMSC is located only 11 minutes by bus from traffic nerve center
     Nørreport station.
@@ -48,7 +52,8 @@ Arthur\</h3\>
     or at [\<span
     class=\"icon\"\>​\</span\>VisitCopenhagen](http://www.visitcopenhagen.com/copenhagen/transportation/getting-around-copenhagen)
 
-\<h2 id=\"ContactInformation\"\>Contact Information\</h2\>
+Contact Information
+-------------------
 
 \<tbody\>
 
@@ -71,7 +76,8 @@ Arthur\</h3\>
 
 \</tbody\>
 
-\<h2 id=\"Confirmedparticipants\"\>Confirmed participants\</h2\>
+Confirmed participants
+----------------------
 
 -   Steve King (ISIS). Arrive 11 Feb - Depart 20 Feb. Staying at the
     Hotel Kong Arthur.
@@ -97,7 +103,8 @@ Arthur\</h3\>
 -   Torben Nielsen (ESS).
 -   Martin Cramer (KU).
 
-\<h2 id=\"FAQ\"\>FAQ\</h2\>
+FAQ
+---
 
 -   Does the hotel Kong Arthur have wifi in the rooms? Yes
 -   Do busses still take cash? Normal single trip tickets can be bought

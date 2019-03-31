@@ -1,6 +1,10 @@
-\<html\>\<body\>\<h1 id=\"SasViewTutorials:TheNextGeneration\"\>SasView
-Tutorials: The Next Generation\</h1\> \<h2
-id=\"Background\"\>Background\</h2\>
+\<html\>\<body\>
+
+SasView Tutorials: The Next Generation
+======================================
+
+Background
+----------
 
 We need to replace the dated and monolithic (SasView 2.x) Tutorial
 [\<span
@@ -53,7 +57,8 @@ infrastructure for new tutorial material in [\<span
 class=\"icon\"\>​\</span\>this
 document](https://github.com/SasView/documents/blob/master/Development/Tutorials/DAM-SasViewtutorial-040417-1545-114.pdf)
 
-\<h2 id=\"TheBiggerPicture\"\>The Bigger Picture\</h2\>
+The Bigger Picture
+------------------
 
 Any tutorials we produce will be *part* of a bigger portfolio of
 \'documentation\' comprising:
@@ -74,7 +79,8 @@ Any tutorials we produce will be *part* of a bigger portfolio of
 Whilst there will be some cross-over between these different strands
 they should *not* seek to duplicate material unnecessarily.
 
-\<h2 id=\"SoWhatIsATutorial\"\>So What Is A Tutorial?\</h2\>
+So What Is A Tutorial?
+----------------------
 
 A Tutorial is self-paced instruction that provides a step-by-step
 approach to some learning unit.
@@ -84,7 +90,8 @@ and provide some form of feedback or test of learning (such as through
 question-answer exercises and/or providing access to comparative
 results).
 
-\<h2 id=\"TheNeedForAPhilosophy\"\>The Need For A Philosophy\</h2\>
+The Need For A Philosophy
+-------------------------
 
 The problem with the Tutorial definition above is that it potentially
 encompasses a wide range of delivery mechanisms. Within the SasView
@@ -98,7 +105,8 @@ Anything else simply cannot be a priority for us at the moment. It
 could, however, be provided by enthusiastic members of the Community if
 they so wished...
 
-\<h2 id=\"TheToolForTheJob\"\>The Tool For The Job\</h2\>
+The Tool For The Job
+--------------------
 
 If we agree that we shall provide some Tutorial *documents* then, to
 ease production, maximise buy-in, and encourage Community contributions
@@ -127,7 +135,8 @@ both independently edited and git behaved as expected.
 *Recommendation: We should use LibreOffice Writer to generate Tutorial
 documents saved in .fodt format*
 
-\<h2 id=\"GettingStarted\"\>Getting Started\</h2\>
+Getting Started
+---------------
 
 Click [here](TutorialsTNGForAuthors) for the current list of Tutorials
 and instructions on how to write and contribute them.

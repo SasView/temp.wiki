@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h2 id=\"BuildingtheHelpDocs\"\>Building the Help
-Docs\</h2\>
+\<html\>\<body\>
+
+Building the Help Docs
+----------------------
 
 The process for building the help docs has been steadily evolving as we
 transition from *SasView* 3.x to *SasView* 4.x. This is because in

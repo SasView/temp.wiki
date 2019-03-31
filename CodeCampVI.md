@@ -1,5 +1,10 @@
-\<html\>\<body\>\<h1 id=\"SasViewCodeCampVI\"\>SasView Code Camp
-VI\</h1\> \<h2 id=\"Introduction\"\>Introduction\</h2\>
+\<html\>\<body\>
+
+SasView Code Camp VI
+====================
+
+Introduction
+------------
 
 The sixth SasView Code Camp was held at the [\<span
 class=\"icon\"\>​\</span\>ESRF](http://www.esrf.eu) and the [\<span
@@ -10,24 +15,40 @@ class=\"icon\"\>​\</span\>Institut Laue Langevin
 Local arrangements were made by Miguel Gonzales with details on the
 [planning page](CodeCampVI_Planning) .
 
-\<h2 id=\"InitialGoals\"\>Initial Goals\</h2\> \<h2
-id=\"Participants\"\>Participants\</h2\> \<h2
-id=\"ProgressandOutcomes\"\>Progress and Outcomes\</h2\> \<h3
-id=\"CodeStats\"\>Code Stats\</h3\> \<h2 id=\"NextSteps\"\>Next
-Steps\</h2\> \<h2 id=\"Photos\"\>Photos\</h2\>
+Initial Goals
+-------------
+
+Participants
+------------
+
+Progress and Outcomes
+---------------------
+
+### Code Stats
+
+Next Steps
+----------
+
+Photos
+------
 
 [\<span class=\"icon\"\>​\</span\>All photos from the code camp on
 Flickr](https://www.flickr.com/photos/andrewjjackson/albums/72157678996673014)
 
-\<h2 id=\"TicketSummary\"\>Ticket Summary\</h2\> \<h3
-id=\"TicketsClosed\"\>Tickets Closed\</h3\>
+Ticket Summary
+--------------
 
-\<div xmlns=\"http://www.w3.org/1999/xhtml\"\> \<h2
-class=\"report-result\"\>Milestone: SasView 4.2.0 \<span
-class=\"numrows\"\>(12 matches)\</span\>\</h2\> \<thead\> \</thead\>
-\<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
+### Tickets Closed
+
+\<div xmlns=\"http://www.w3.org/1999/xhtml\"\>
+
+Milestone: SasView 4.2.0 \<span class=\"numrows\"\>(12 matches)\</span\>
+------------------------------------------------------------------------
+
+\<thead\> \</thead\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
 \</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
-\</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\>
+\</tbody\> \<tbody\> \</tbody\> \<tbody\> \</tbody\> \<tbody\>
+\</tbody\>
 
 \<tbody\>
 
@@ -163,8 +184,8 @@ butler
 
 butler
 
-\<h2 class=\"report-result\"\>Milestone: Admin Tasks \<span
-class=\"numrows\"\>(5 matches)\</span\>\</h2\>
+Milestone: Admin Tasks \<span class=\"numrows\"\>(5 matches)\</span\>
+---------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?status=closed&changetime=2017-04-03..2017-04-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -225,8 +246,8 @@ ajj
 
 butler
 
-\<h2 class=\"report-result\"\>Milestone: SasView Next Release +1 \<span
-class=\"numrows\"\>(9 matches)\</span\>\</h2\>
+Milestone: SasView Next Release +1 \<span class=\"numrows\"\>(9 matches)\</span\>
+---------------------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?status=closed&changetime=2017-04-03..2017-04-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -313,8 +334,8 @@ used](/ticket/230 "View ticket")
 
 ajj
 
-\<h2 class=\"report-result\"\>Milestone: SasView WishList \<span
-class=\"numrows\"\>(1 match)\</span\>\</h2\>
+Milestone: SasView WishList \<span class=\"numrows\"\>(1 match)\</span\>
+------------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?status=closed&changetime=2017-04-03..2017-04-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 
@@ -335,8 +356,8 @@ use](/ticket/48 "View ticket")
 
 anonymous
 
-\<h2 class=\"report-result\"\>Milestone: sasmodels Next Release +1
-\<span class=\"numrows\"\>(1 match)\</span\>\</h2\>
+Milestone: sasmodels Next Release +1 \<span class=\"numrows\"\>(1 match)\</span\>
+---------------------------------------------------------------------------------
 
 [Ticket](http://trac.sasview.org/query?status=closed&changetime=2017-04-03..2017-04-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
 

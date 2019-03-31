@@ -1,10 +1,16 @@
-\<html\>\<body\>\<h1 id=\"CodeCampVIPlanning\"\>Code Camp VI
-Planning\</h1\> \<h2 id=\"Dates\"\>Dates\</h2\>
+\<html\>\<body\>
+
+Code Camp VI Planning
+=====================
+
+Dates
+-----
 
 The sixth SasView Code Camp was held at the ESRF and the Institut Laue
 Langevin (ILL) in Grenoble, France from 4th to 11th April 2017.
 
-\<h2 id=\"Schedule\"\>Schedule\</h2\>
+Schedule
+--------
 
 [Tickets to be addressed at code camp](CodeCampVI_Planning_Tickets)
 
@@ -86,8 +92,10 @@ Tuesday 11
 -   12:30 Lunch
 -   13:30 Final work for those with late flights/next day flights
 
-\<h2 id=\"TravelandAccommodation\"\>Travel and Accommodation\</h2\> \<h3
-id=\"HotelSuggestion\"\>Hotel Suggestion\</h3\>
+Travel and Accommodation
+------------------------
+
+### Hotel Suggestion
 
 The code camp hotel is Royal Hotel ( [\<span
 class=\"icon\"\>​\</span\>http://www.royalhotelgrenoble.com](http://www.royalhotelgrenoble.com)
@@ -106,8 +114,7 @@ Please confirm your reservation individually by emailing the hotel
 soon as possible, in particular if your incoming or departure dates are
 different, and in any case no later than March 15th.
 
-\<h3 id=\"GettingtofromtheHotelandthePolygoneScientifique\"\>Getting
-to/from the Hotel and the Polygone Scientifique\</h3\>
+### Getting to/from the Hotel and the Polygone Scientifique
 
 The hotel is situated at 2 rue Gabriel Peri, just 20 meters from the
 Avenue Alsace-Lorraine. The easiest way to get to the ILL is to take the
@@ -117,13 +124,15 @@ Presqu\'ile. You get off at the last stop and walk about 500 m heading
 North along the Avenue des Martyrs until reaching the entrance of the
 EPN (ILL-ESRF-EMBL-IBS) campus to your left.
 
-\<h2 id=\"ContactInformation\"\>Contact Information\</h2\>
+Contact Information
+-------------------
 
 Miguel A. Gonzalez (phone +33 476 20 71 66 / +33 606 41 13 87)
 
 Secretary: Brigitte Dubouloz (phone +33 476 20 72 26)
 
-\<h2 id=\"EntrancetotheILL\"\>Entrance to the ILL\</h2\>
+Entrance to the ILL
+-------------------
 
 Please check if you have an account in the ILL User Club ( [\<span
 class=\"icon\"\>​\</span\>http://userclub.ill.eu](http://userclub.ill.eu)
@@ -131,7 +140,8 @@ class=\"icon\"\>​\</span\>http://userclub.ill.eu](http://userclub.ill.eu)
 we can request your entrance permission. Bring your passport when you
 arrive to the ILL.
 
-\<h2 id=\"Participantstentative\"\>Participants (tentative)\</h2\>
+Participants (tentative)
+------------------------
 
 \<tbody\>
 

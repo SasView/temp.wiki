@@ -1,6 +1,10 @@
-\<html\>\<body\>\<h1 id=\"CodeCampVIIIPlanning\"\>Code Camp VIII
-Planning\</h1\> \<h2 id=\"ProposedWorkgroupsWorktopics\"\>Proposed
-Workgroups/Worktopics\</h2\>
+\<html\>\<body\>
+
+Code Camp VIII Planning
+=======================
+
+Proposed Workgroups/Worktopics
+------------------------------
 
 The following are initial proposed work areas. The participants are a
 suggestion and you should look at the work and decided where your
@@ -84,7 +88,8 @@ Paul, Andrew, Steve, Richard etc etc
 
 \</tbody\>
 
-\<h2 id=\"DeveloperToolsLinks\"\>Developer Tools Links\</h2\>
+Developer Tools Links
+---------------------
 
 JIRA : [\<span class=\"icon\"\>​\</span\>Kanban Board for SasGUI
 work](https://jira.esss.lu.se/secure/RapidBoard.jspa?rapidView=617&projectKey=SASVIEW)
@@ -94,11 +99,12 @@ class=\"icon\"\>​\</span\>https://jenkins.esss.dk/sasview-beta/](https://jenki
 
 Conda setup : <http://trac.sasview.org/wiki/CondaDevSetup5.0>
 
-\<h2 id=\"Agendatentative\"\>Agenda (tentative)\</h2\>
+Agenda (tentative)
+------------------
 
 \<tbody\>
 
-\<h3 id=\"MondaySep3rd\"\>Monday Sep 3rd\</h3\>
+### Monday Sep 3rd
 
 -   9:00 Meeting at ESS site (Follow signs to **ESS Reception** not SEC
     Reception)
@@ -117,7 +123,7 @@ Conda setup : <http://trac.sasview.org/wiki/CondaDevSetup5.0>
 -   Everest 08:00-18:30
 -   Humphreys 13:00-17:00
 
-\<h3 id=\"TuesdaySep4th\"\>Tuesday Sep 4th\</h3\>
+### Tuesday Sep 4th
 
 -   9:00 Arrival at ESS site
 -   9:15 Daily Stand up meeting
@@ -136,7 +142,7 @@ Conda setup : <http://trac.sasview.org/wiki/CondaDevSetup5.0>
 -   Everest 11:00-18:30
 -   Humphreys 11:00-17:00
 
-\<h3 id=\"WednesdaySep5th\"\>Wednesday Sep 5th\</h3\>
+### Wednesday Sep 5th
 
 -   9:00 Arrival at ESS site
 -   9:15 Daily Stand up meeting
@@ -152,7 +158,7 @@ Conda setup : <http://trac.sasview.org/wiki/CondaDevSetup5.0>
 -   Tellus 08:00-18:30
 -   Scorpius 13:00-17:00
 
-\<h3 id=\"ThursdaySep6th\"\>Thursday Sep 6th\</h3\>
+### Thursday Sep 6th
 
 -   9:00 Arrival at ESS site
 -   9:15 Daily Stand up meeting
@@ -169,7 +175,7 @@ Conda setup : <http://trac.sasview.org/wiki/CondaDevSetup5.0>
 -   Tambourine 08:00-11:30
 -   Humphreys 13:00-17:00
 
-\<h3 id=\"FridaySep7th\"\>Friday Sep 7th\</h3\>
+### Friday Sep 7th
 
 -   9:00 Arrival at ESS site
 -   9:15 Daily Stand up meeting
@@ -188,7 +194,7 @@ Conda setup : <http://trac.sasview.org/wiki/CondaDevSetup5.0>
 -   Everest 08:00-18:30
 -   Humphreys 13:00-17:00
 
-\<h3 id=\"SaturdaySep8th\"\>Saturday Sep 8th\</h3\>
+### Saturday Sep 8th
 
 -   8:45 Meeting in the Ideon hotel lobby
 -   9:00 Arriving at Biochemistry at LU (NOTE: we change location)
@@ -206,14 +212,17 @@ Conda setup : <http://trac.sasview.org/wiki/CondaDevSetup5.0>
     -   Arrive between 6 and 7pm.
     -   Wifi available!
 
-\<h3 id=\"SundaySep9th\"\>Sunday Sep 9th\</h3\>
+### Sunday Sep 9th
 
 -   9:00 Finish up work at Ideon Hotel (room/space TBC)
 -   11:00 Code Camp Wrap-Up
 
 \</tbody\>
 
-\<h2 id=\"Meals\"\>Meals\</h2\> \<h3 id=\"Lunch\"\>Lunch\</h3\>
+Meals
+-----
+
+### Lunch
 
 There is a lunch cabin on site that serves a daily meat and vegetarian
 set option for about 70 SEK - we can probably pre-order in the morning
@@ -221,7 +230,7 @@ to save us all queuing. There are also vending fridges that we can get
 food from as needed - though the selection tends to have thinned out by
 12:30, but they have snacks and cold drinks.
 
-\<h3 id=\"Dinner\"\>Dinner\</h3\>
+### Dinner
 
 Dinner on Saturday evening will be at Andrew\'s house in Lund.
 
@@ -268,13 +277,16 @@ fine) :
     -   **M.E.A.T** : [\<span
         class=\"icon\"\>​\</span\>http://meatgrill.se/](http://meatgrill.se/)
 
-\<h2 id=\"Dates\"\>Dates\</h2\>
+Dates
+-----
 
 The eighth SasView Code Camp will held in Lund, Sweden starting
 September 3rd 2018.
 
-\<h2 id=\"TravelandAccommodation\"\>Travel and Accommodation\</h2\> \<h3
-id=\"HotelSuggestion\"\>Hotel Suggestion\</h3\>
+Travel and Accommodation
+------------------------
+
+### Hotel Suggestion
 
 This is quite busy time in Lund and we don\'t have too many options
 
@@ -296,12 +308,12 @@ This is quite busy time in Lund and we don\'t have too many options
 All hotel rates are for 7 nights (Sep 2nd to 9th) include breakfast and
 ESS discount.
 
-\<h3 id=\"TourofESS\"\>Tour of ESS\</h3\>
+### Tour of ESS
 
 We hope to arrange a tour of the ESS (now \>40% complete). This may be
 on the morning of September 4th.
 
-\<h3 id=\"GettingtoLundvenue\"\>Getting to Lund/venue\</h3\>
+### Getting to Lund/venue
 
 See [\<span
 class=\"icon\"\>​\</span\>https://europeanspallationsource.se/contact/visitor-information](https://europeanspallationsource.se/contact/visitor-information)
@@ -336,12 +348,14 @@ Bus route maps and timetables are here:
 -   Bus 4 : [\<span
     class=\"icon\"\>​\</span\>https://www.skanetrafiken.se/tidtabeller/Stadsbuss/180819\_181208/Stadsbuss\_Lund\_4\_180819\_181208.pdf](https://www.skanetrafiken.se/tidtabeller/Stadsbuss/180819_181208/Stadsbuss_Lund_4_180819_181208.pdf)
 
-\<h2 id=\"ContactInformation\"\>Contact Information\</h2\>
+Contact Information
+-------------------
 
 -   Wojtek Potrzebowski (phone +45 25 50 39 18)
 -   Andrew Jackson (phone +46 72 179 2015)
 
-\<h2 id=\"Participantscurrentlist\"\>Participants (current list)\</h2\>
+Participants (current list)
+---------------------------
 
 \<tbody\>
 
@@ -489,4 +503,7 @@ will try to join remotely
 
 \</tbody\>
 
-\<h2 id=\"photos\"\>photos\</h2\> \</body\>\</html\>
+photos
+------
+
+\</body\>\</html\>

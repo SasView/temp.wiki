@@ -1,9 +1,11 @@
-\<html\>\<body\>\<h1 id=\"SasViewCodeCamp-IIPlanning\"\>SasView Code
-Camp-II Planning\</h1\>
+\<html\>\<body\>
+
+SasView Code Camp-II Planning
+=============================
 
 *(Last edited: 25-Mar-2014)*
 
-\<br /\>
+\
 
 **Where**
 
@@ -14,7 +16,7 @@ class=\"icon\"\>​\</span\>ISIS](http://www.isis.stfc.ac.uk/) & the
 [\<span class=\"icon\"\>​\</span\>Diamond Light
 Source](http://www.diamond.ac.uk/) .
 
-\<br /\>
+\
 
 **When**
 
@@ -26,7 +28,7 @@ following week.
 It is planned that there will be a \'meet-and-greet\' over dinner on the
 evening of Sunday 30 March.
 
-\<br /\>
+\
 
 **Getting to/from RAL**
 
@@ -54,7 +56,7 @@ Taxis between Didcot at RAL cost \~£12, or there is a bus service
 class=\"icon\"\>​\</span\>32/X1/X32](http://www.thames-travel.co.uk/timetables-fares/oxfordshire-and-reading/x32/)
 ). Get off at the Harwell Campus Bus Station.
 
-\<br /\>
+\
 
 **Taxis**
 
@@ -91,7 +93,7 @@ HF Driving Service [\<span
 class=\"icon\"\>​\</span\>www.didcottaxi.co.uk](http://www.didcottaxi.co.uk)
 01235 470 016
 
-\<br /\>
+\
 
 **Purpose of the Code Camp**
 
@@ -100,14 +102,14 @@ class=\"icon\"\>​\</span\>www.didcottaxi.co.uk](http://www.didcottaxi.co.uk)
     expert environment
 -   To shape the future development of SasView
 
-\<br /\>
+\
 
 **Local Organiser**
 
 [\<span class=\"icon\"\>​\</span\>Dr Stephen
 King](http://www.isis.stfc.ac.uk/People/stephen_king5779.html)
 
-\<br /\>
+\
 
 **Cost**
 
@@ -115,7 +117,7 @@ There is no registration fee for the Camp. Participants will be
 responsible for their own travel, accommodation, and subsistence (meals)
 costs. Refreshments will be provided.
 
-\<br /\>
+\
 
 **Formalities**
 
@@ -133,7 +135,7 @@ the RAL Restaurant!
 *NOTE: Please would internal participants also contact the Local
 Organiser so that a track can be kept on attendance*
 
-\<br /\>
+\
 
 **Accommodation**
 
@@ -169,7 +171,7 @@ Chilton is 1 mile from RAL and you could easily walk in. If this option
 interests you, talk to Paul Butler. *NOTE: There are no shops/stores in
 Chilton, but there is a pub* !
 
-\<br /\>
+\
 
 **Housekeeping**
 
@@ -182,7 +184,7 @@ The venue is equipped with wireless networking (including Eduroam), a
 limited number of fixed network sockets (if needed), and a data
 projector.
 
-\<br /\>
+\
 
 **Participants**
 

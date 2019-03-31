@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h1 id=\"WikiPageTemplates\"\>Wiki Page
-Templates\</h1\>
+\<html\>\<body\>
+
+Wiki Page Templates
+===================
 
 > *(since [\<span
 > class=\"icon\"\>​\</span\>0.11](http://trac.edgewall.org/milestone/0.11)
@@ -34,7 +36,7 @@ Available templates:
 
 \</div\>
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [TracWiki](TracWiki)
 

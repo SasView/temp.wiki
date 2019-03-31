@@ -1,5 +1,6 @@
-\<html\>\<body\>\<h3 id=\"DANSESeverUpgradePlan\"\>DANSE Sever Upgrade
-Plan\</h3\>
+\<html\>\<body\>
+
+### DANSE Sever Upgrade Plan
 
 The DANSE servers have served the community well for over a decade and
 continue to be relied on for a variety of services. However at Code Camp
@@ -9,7 +10,8 @@ for over 3 years. Further it was realized that no regular backups were
 being made. While all disks passed error tests it was felt that a plan
 needed to provide for long term reliabilty.
 
-\<h2 id=\"PhaseI\"\>Phase I\</h2\>
+Phase I
+-------
 
 \<span class=\"wikiextras phrase done\"\>DONE\</span\>
 
@@ -32,11 +34,12 @@ needed to provide for long term reliabilty.
 
 \<span class=\"wikiextras phrase todo\"\>TODO\</span\>
 
--   Verify contents of 3\<sup\>rd\</sup\> disk on danse2 (sdc)
+-   Verify contents of 3 ^rd^ disk on danse2 (sdc)
 -   Once copied what is needed from sdc of danse2 remove that drive
 -   Migrate all services one by one from danse1 to danse2
 
-\<h2 id=\"PhaseII-tentative\"\>Phase II - tentative\</h2\>
+Phase II - tentative
+--------------------
 
 -   Shut down danse1
 -   Transfer danse2 drives to danse1
@@ -44,12 +47,14 @@ needed to provide for long term reliabilty.
     -   Upgrade memory on danse1
     -   Replace 4T disk with new one during transfer to danse1
 
-\<h2 id=\"PhaseIII-backupplan\"\>Phase III - backup plan\</h2\>
+Phase III - backup plan
+-----------------------
 
 -   Crashplan with Andrew is only stopgap need a versioned backup to
     guard against corruption of data/hacking/ransomware etc.
 
-\<h2 id=\"PhaseIV-tentative\"\>Phase IV - tentative\</h2\>
+Phase IV - tentative
+--------------------
 
 -   Install mirrors
     -   Potential locations/funding - estimate \<\$3000 each

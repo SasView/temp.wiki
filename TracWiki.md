@@ -1,5 +1,7 @@
-\<html\>\<body\>\<h1 id=\"TheTracWikiSystem\"\>The Trac Wiki
-System\</h1\>
+\<html\>\<body\>
+
+The Trac Wiki System
+====================
 
 \<div class=\"wiki-toc\"\>\<h4\>Table of Contents\</h4\>
 
@@ -103,7 +105,7 @@ Some more information about wikis on the web:
 -   A wiki page explaining [\<span class=\"icon\"\>​\</span\>why wiki
     works](http://www.usemod.com/cgi-bin/mb.pl?WhyWikiWorks)
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [TracGuide](TracGuide)
 

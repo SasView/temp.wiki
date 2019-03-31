@@ -2,7 +2,9 @@
 
 **[Index by Title](TitleIndex)** | **Index by Date**
 
-\<div\>\<h3\>Mar 31, 2019\</h3\>
+\<div\>
+
+### Mar 31, 2019
 
 -   [CodeCampIX/BreakOut1](CodeCampIX_BreakOut1) \<small\> (
     [diff](http://trac.sasview.org/wiki/CodeCampIX/BreakOut1?action=diff&version=4)
@@ -21,7 +23,7 @@
     [diff](http://trac.sasview.org/wiki/CodeCampPlanning?action=diff&version=3)
     )\</small\>
 
-\<h3\>Mar 29, 2019\</h3\>
+### Mar 29, 2019
 
 -   [CodeCampIX/RoadmapDiscuss](CodeCampIX_RoadmapDiscuss) \<small\> (
     [diff](http://trac.sasview.org/wiki/CodeCampIX/RoadmapDiscuss?action=diff&version=5)
@@ -33,11 +35,11 @@
     [diff](http://trac.sasview.org/wiki/BoothCamp?action=diff&version=3)
     )\</small\>
 
-\<h3\>Mar 26, 2019\</h3\>
+### Mar 26, 2019
 
 -   [CodeCampIX/AJJNotes](CodeCampIX_AJJNotes)
 
-\<h3\>Mar 25, 2019\</h3\>
+### Mar 25, 2019
 
 -   [DevNotes/DevGuide/CondaDevSetup5.0](http://trac.sasview.org/wiki/DevNotes/DevGuide/CondaDevSetup5.0)
     \<small\> (
@@ -46,21 +48,21 @@
 -   [CodeCampIX/MagenticSANS](CodeCampIX_MagenticSANS)
 -   [CodeCampIX/Planning](CodeCampIX_Planning)
 
-\<h3\>Mar 19, 2019\</h3\>
+### Mar 19, 2019
 
 -   [DevNotes/DevGuide](DevNotes_DevGuide) \<small\> (
     [diff](http://trac.sasview.org/wiki/DevNotes/DevGuide?action=diff&version=13)
     )\</small\>
 -   [DevNotes/DevGuide/CondaDevSetup4.x](http://trac.sasview.org/wiki/DevNotes/DevGuide/CondaDevSetup4.x)
 
-\<h3\>Mar 14, 2019\</h3\>
+### Mar 14, 2019
 
 -   [DevNotes/DevGuide/CondaDevSetup](DevNotes_DevGuide_CondaDevSetup)
     \<small\> (
     [diff](http://trac.sasview.org/wiki/DevNotes/DevGuide/CondaDevSetup?action=diff&version=34)
     )\</small\>
 
-\<h3\>Mar 1, 2019\</h3\>
+### Mar 1, 2019
 
 -   [DevNotes/Projects/sesans](DevNotes_Projects_sesans) \<small\> (
     [diff](http://trac.sasview.org/wiki/DevNotes/Projects/sesans?action=diff&version=13)
@@ -79,14 +81,14 @@
 -   [CondaDevSetup5.0](http://trac.sasview.org/wiki/CondaDevSetup5.0)
 -   [DevNotes/CondaDevSetup](DevNotes_CondaDevSetup)
 
-\<h3\>Feb 15, 2019\</h3\>
+### Feb 15, 2019
 
 -   [DevNotes/Processeses/DeploymentProcess](DevNotes_Processeses_DeploymentProcess)
     \<small\> (
     [diff](http://trac.sasview.org/wiki/DevNotes/Processeses/DeploymentProcess?action=diff&version=29)
     )\</small\>
 
-\<h3\>Feb 10, 2019\</h3\>
+### Feb 10, 2019
 
 -   [DevNotes/Projects/WebsiteUpgrade](DevNotes_Projects_WebsiteUpgrade)
 -   [CodeCampIII/ScheduleAndWork/DocumentationWP](CodeCampIII_ScheduleAndWork_DocumentationWP)
@@ -94,7 +96,7 @@
     [diff](http://trac.sasview.org/wiki/CodeCampIII/ScheduleAndWork/DocumentationWP?action=diff&version=7)
     )\</small\>
 
-\<h3\>Nov 14, 2018\</h3\>
+### Nov 14, 2018
 
 -   [DevNotes/Obsolete/WebsiteUpgrade](DevNotes_Obsolete_WebsiteUpgrade)
     \<small\> (
@@ -105,46 +107,46 @@
     [diff](http://trac.sasview.org/wiki/DevNotes/Projects/ServerUpgrade?action=diff&version=3)
     )\</small\>
 
-\<h3\>Oct 30, 2018\</h3\>
+### Oct 30, 2018
 
 -   [DevNotes/Processeses/UTKServerAdminNotes](DevNotes_Processeses_UTKServerAdminNotes)
     \<small\> (
     [diff](http://trac.sasview.org/wiki/DevNotes/Processeses/UTKServerAdminNotes?action=diff&version=16)
     )\</small\>
 
-\<h3\>Sep 27, 2018\</h3\>
+### Sep 27, 2018
 
 -   [TutorialsTNGForAuthors](TutorialsTNGForAuthors) \<small\> (
     [diff](http://trac.sasview.org/wiki/TutorialsTNGForAuthors?action=diff&version=14)
     )\</small\>
 
-\<h3\>Sep 16, 2018\</h3\>
+### Sep 16, 2018
 
 -   [TartuSchoolSasView](TartuSchoolSasView) \<small\> (
     [diff](http://trac.sasview.org/wiki/TartuSchoolSasView?action=diff&version=39)
     )\</small\>
 
-\<h3\>Sep 7, 2018\</h3\>
+### Sep 7, 2018
 
 -   [CodeCampVIII](CodeCampVIII) \<small\> (
     [diff](http://trac.sasview.org/wiki/CodeCampVIII?action=diff&version=72)
     )\</small\>
 
-\<h3\>Sep 5, 2018\</h3\>
+### Sep 5, 2018
 
 -   [DevNotes/Processeses/MarketplaceDeployment](DevNotes_Processeses_MarketplaceDeployment)
     \<small\> (
     [diff](http://trac.sasview.org/wiki/DevNotes/Processeses/MarketplaceDeployment?action=diff&version=3)
     )\</small\>
 
-\<h3\>Sep 4, 2018\</h3\>
+### Sep 4, 2018
 
 -   [DevNotes/Projects/McSASIntegration](DevNotes_Projects_McSASIntegration)
     \<small\> (
     [diff](http://trac.sasview.org/wiki/DevNotes/Projects/McSASIntegration?action=diff&version=5)
     )\</small\>
 
-\<h3\>Aug 22, 2018\</h3\>
+### Aug 22, 2018
 
 -   [Tutorials/Swedness/Lab1A](Tutorials_Swedness_Lab1A) \<small\> (
     [diff](http://trac.sasview.org/wiki/Tutorials/Swedness/Lab1A?action=diff&version=7)
@@ -160,49 +162,49 @@
     )\</small\>
 -   [Tutorials/Swedness/InstallSasView](Tutorials_Swedness_InstallSasView)
 
-\<h3\>Aug 13, 2018\</h3\>
+### Aug 13, 2018
 
 -   [Tutorials/KU/SAS](Tutorials_KU_SAS) \<small\> (
     [diff](http://trac.sasview.org/wiki/Tutorials/KU/SAS?action=diff&version=5)
     )\</small\>
 
-\<h3\>Aug 6, 2018\</h3\>
+### Aug 6, 2018
 
 -   [DevNotes/DevGuide/BuildPullRequest](DevNotes_DevGuide_BuildPullRequest)
 
-\<h3\>Aug 1, 2018\</h3\>
+### Aug 1, 2018
 
 -   [DevNotes/Processeses](DevNotes_Processeses) \<small\> (
     [diff](http://trac.sasview.org/wiki/DevNotes/Processeses?action=diff&version=20)
     )\</small\>
 
-\<h3\>Jul 21, 2018\</h3\>
+### Jul 21, 2018
 
 -   [DevNotes/Projects/Debian](DevNotes_Projects_Debian) \<small\> (
     [diff](http://trac.sasview.org/wiki/DevNotes/Projects/Debian?action=diff&version=3)
     )\</small\>
 
-\<h3\>Jul 19, 2018\</h3\>
+### Jul 19, 2018
 
 -   [DevNotes/Projects/BetaApproximation](DevNotes_Projects_BetaApproximation)
     \<small\> (
     [diff](http://trac.sasview.org/wiki/DevNotes/Projects/BetaApproximation?action=diff&version=10)
     )\</small\>
 
-\<h3\>Jul 6, 2018\</h3\>
+### Jul 6, 2018
 
 -   [SAS2018\_User\_Meeting](http://trac.sasview.org/wiki/SAS2018_User_Meeting)
     \<small\> (
     [diff](http://trac.sasview.org/wiki/SAS2018_User_Meeting?action=diff&version=5)
     )\</small\>
 
-\<h3\>Feb 7, 2018\</h3\>
+### Feb 7, 2018
 
 -   [KEMM37/Report](KEMM37_Report) \<small\> (
     [diff](http://trac.sasview.org/wiki/KEMM37/Report?action=diff&version=8)
     )\</small\>
 
-\<h3\>Jan 25, 2018\</h3\>
+### Jan 25, 2018
 
 -   [KEMM37/Lab1B](KEMM37_Lab1B) \<small\> (
     [diff](http://trac.sasview.org/wiki/KEMM37/Lab1B?action=diff&version=10)
@@ -217,14 +219,14 @@
     [diff](http://trac.sasview.org/wiki/KEMM37/InstallSasView?action=diff&version=2)
     )\</small\>
 
-\<h3\>Oct 30, 2017\</h3\>
+### Oct 30, 2017
 
 -   [DevNotes/Obsolete/AnacondaSetup](DevNotes_Obsolete_AnacondaSetup)
     \<small\> (
     [diff](http://trac.sasview.org/wiki/DevNotes/Obsolete/AnacondaSetup?action=diff&version=35)
     )\</small\>
 
-\<h3\>Oct 29, 2017\</h3\>
+### Oct 29, 2017
 
 -   [DevNotes/Obsolete/UML\_v1.9](http://trac.sasview.org/wiki/DevNotes/Obsolete/UML_v1.9)
 -   [CodeCampVII](CodeCampVII) \<small\> (
@@ -320,81 +322,81 @@
     [diff](http://trac.sasview.org/wiki/CodeCampV?action=diff&version=29)
     )\</small\>
 
-\<h3\>Oct 27, 2017\</h3\>
+### Oct 27, 2017
 
 -   [DevNotes/Processeses/MailmanConfig](DevNotes_Processeses_MailmanConfig)
     \<small\> (
     [diff](http://trac.sasview.org/wiki/DevNotes/Processeses/MailmanConfig?action=diff&version=10)
     )\</small\>
 
-\<h3\>Sep 18, 2017\</h3\>
+### Sep 18, 2017
 
 -   [LinuxBuild](LinuxBuild) \<small\> (
     [diff](http://trac.sasview.org/wiki/LinuxBuild?action=diff&version=10)
     )\</small\>
 
-\<h3\>Sep 14, 2017\</h3\>
+### Sep 14, 2017
 
 -   [TartuSchoolSasViewInstall](TartuSchoolSasViewInstall) \<small\> (
     [diff](http://trac.sasview.org/wiki/TartuSchoolSasViewInstall?action=diff&version=8)
     )\</small\>
 
-\<h3\>Jul 19, 2017\</h3\>
+### Jul 19, 2017
 
 -   [OpenClTest](OpenClTest) \<small\> (
     [diff](http://trac.sasview.org/wiki/OpenClTest?action=diff&version=52)
     )\</small\>
 
-\<h3\>Apr 11, 2017\</h3\>
+### Apr 11, 2017
 
 -   [TutorialsTNG](TutorialsTNG) \<small\> (
     [diff](http://trac.sasview.org/wiki/TutorialsTNG?action=diff&version=29)
     )\</small\>
 
-\<h3\>Apr 10, 2017\</h3\>
+### Apr 10, 2017
 
 -   [CodeCampVI/Planning/WorkingGroups/AJJNotes](CodeCampVI_Planning_WorkingGroups_AJJNotes)
     \<small\> (
     [diff](http://trac.sasview.org/wiki/CodeCampVI/Planning/WorkingGroups/AJJNotes?action=diff&version=3)
     )\</small\>
 
-\<h3\>Apr 7, 2017\</h3\>
+### Apr 7, 2017
 
 -   [DevIntroTutorial](DevIntroTutorial) \<small\> (
     [diff](http://trac.sasview.org/wiki/DevIntroTutorial?action=diff&version=10)
     )\</small\>
 
-\<h3\>Apr 3, 2017\</h3\>
+### Apr 3, 2017
 
 -   [CodeCampVI/Planning/WorkDone](CodeCampVI_Planning_WorkDone)
 
-\<h3\>Nov 17, 2016\</h3\>
+### Nov 17, 2016
 
 -   [ModelConvInst](ModelConvInst) \<small\> (
     [diff](http://trac.sasview.org/wiki/ModelConvInst?action=diff&version=54)
     )\</small\>
 
-\<h3\>Oct 14, 2016\</h3\>
+### Oct 14, 2016
 
 -   [ListofModels](ListofModels) \<small\> (
     [diff](http://trac.sasview.org/wiki/ListofModels?action=diff&version=183)
     )\</small\>
 
-\<h3\>Oct 11, 2016\</h3\>
+### Oct 11, 2016
 
 -   [CodeCampV/Planning/WorkingGroups/Richard](CodeCampV_Planning_WorkingGroups_Richard)
     \<small\> (
     [diff](http://trac.sasview.org/wiki/CodeCampV/Planning/WorkingGroups/Richard?action=diff&version=6)
     )\</small\>
 
-\<h3\>Oct 10, 2016\</h3\>
+### Oct 10, 2016
 
 -   [CodeCampV/Planning/SasmodelsWG](CodeCampV_Planning_SasmodelsWG)
     \<small\> (
     [diff](http://trac.sasview.org/wiki/CodeCampV/Planning/SasmodelsWG?action=diff&version=19)
     )\</small\>
 
-\<h3\>Oct 5, 2016\</h3\>
+### Oct 5, 2016
 
 -   [TracNavigation](TracNavigation) \<small\> (
     [diff](http://trac.sasview.org/wiki/TracNavigation?action=diff&version=4)
@@ -562,25 +564,25 @@
     [diff](http://trac.sasview.org/wiki/TracWorkflow?action=diff&version=4)
     )\</small\>
 
-\<h3\>Oct 3, 2016\</h3\>
+### Oct 3, 2016
 
 -   [CodeCampV/Planning/WorkDone](CodeCampV_Planning_WorkDone)
 
-\<h3\>Aug 29, 2016\</h3\>
+### Aug 29, 2016
 
 -   [TracBatchModify](TracBatchModify)
 
-\<h3\>Aug 28, 2016\</h3\>
+### Aug 28, 2016
 
 -   [NewDevInst](NewDevInst)
 
-\<h3\>Aug 10, 2016\</h3\>
+### Aug 10, 2016
 
 -   [CodeCampIII/Planning](CodeCampIII_Planning) \<small\> (
     [diff](http://trac.sasview.org/wiki/CodeCampIII/Planning?action=diff&version=2)
     )\</small\>
 
-\<h3\>Jun 21, 2016\</h3\>
+### Jun 21, 2016
 
 -   [DevNotes/DevGuide/BuildDocs](DevNotes_DevGuide_BuildDocs) \<small\>
     (
@@ -596,7 +598,7 @@
     [diff](http://trac.sasview.org/wiki/MacBuild?action=diff&version=24)
     )\</small\>
 
-\<h3\>Jun 20, 2016\</h3\>
+### Jun 20, 2016
 
 -   [WinBuild](WinBuild) \<small\> (
     [diff](http://trac.sasview.org/wiki/WinBuild?action=diff&version=8)
@@ -608,7 +610,7 @@
     [diff](http://trac.sasview.org/wiki/WinBuildDependencies?action=diff&version=11)
     )\</small\>
 
-\<h3\>Mar 27, 2016\</h3\>
+### Mar 27, 2016
 
 -   [Documentation
     Checks](http://trac.sasview.org/wiki/Documentation%20Checks)
@@ -616,7 +618,7 @@
     [diff](http://trac.sasview.org/wiki/Documentation%20Checks?action=diff&version=45)
     )\</small\>
 
-\<h3\>Mar 16, 2016\</h3\>
+### Mar 16, 2016
 
 -   [Rework Proposal](http://trac.sasview.org/wiki/Rework%20Proposal)
     \<small\> (
@@ -627,86 +629,86 @@
     [diff](http://trac.sasview.org/wiki/CodeCampIV/Planning/WorkingGroups/SasmodelsMinutes?action=diff&version=18)
     )\</small\>
 
-\<h3\>Mar 15, 2016\</h3\>
+### Mar 15, 2016
 
 -   [DevNotes/Projects/sesans/SESANSCodeCampIIIStatusReport](DevNotes_Projects_sesans_SESANSCodeCampIIIStatusReport)
 
-\<h3\>Feb 28, 2016\</h3\>
+### Feb 28, 2016
 
 -   [CodeCampIV/Planning/WorkDone](CodeCampIV_Planning_WorkDone)
 
-\<h3\>Feb 4, 2016\</h3\>
+### Feb 4, 2016
 
 -   [LinuxBuildDependencies](LinuxBuildDependencies) \<small\> (
     [diff](http://trac.sasview.org/wiki/LinuxBuildDependencies?action=diff&version=3)
     )\</small\>
 
-\<h3\>Dec 16, 2015\</h3\>
+### Dec 16, 2015
 
 -   [SasmodelsAttributes](SasmodelsAttributes) \<small\> (
     [diff](http://trac.sasview.org/wiki/SasmodelsAttributes?action=diff&version=2)
     )\</small\>
 
-\<h3\>Jul 2, 2015\</h3\>
+### Jul 2, 2015
 
 -   [DevNotes/Obsolete/v3p1PunchList](DevNotes_Obsolete_v3p1PunchList)
     \<small\> (
     [diff](http://trac.sasview.org/wiki/DevNotes/Obsolete/v3p1PunchList?action=diff&version=28)
     )\</small\>
 
-\<h3\>Apr 26, 2015\</h3\>
+### Apr 26, 2015
 
 -   [DevNotes/Obsolete/Development](DevNotes_Obsolete_Development)
     \<small\> (
     [diff](http://trac.sasview.org/wiki/DevNotes/Obsolete/Development?action=diff&version=7)
     )\</small\>
 
-\<h3\>Mar 13, 2015\</h3\>
+### Mar 13, 2015
 
 -   [DevNotes/Obsolete/CodeRefactoring](DevNotes_Obsolete_CodeRefactoring)
     \<small\> (
     [diff](http://trac.sasview.org/wiki/DevNotes/Obsolete/CodeRefactoring?action=diff&version=13)
     )\</small\>
 
-\<h3\>Feb 22, 2015\</h3\>
+### Feb 22, 2015
 
 -   [MacBuildDependencies](MacBuildDependencies) \<small\> (
     [diff](http://trac.sasview.org/wiki/MacBuildDependencies?action=diff&version=6)
     )\</small\>
 
-\<h3\>Jan 14, 2015\</h3\>
+### Jan 14, 2015
 
 -   [CodeCampIII/ScheduleAndWork/AdministrationWP](CodeCampIII_ScheduleAndWork_AdministrationWP)
 
-\<h3\>Apr 4, 2014\</h3\>
+### Apr 4, 2014
 
 -   [DevNotes/Obsolete/OldBuildServers](DevNotes_Obsolete_OldBuildServers)
     \<small\> (
     [diff](http://trac.sasview.org/wiki/DevNotes/Obsolete/OldBuildServers?action=diff&version=5)
     )\</small\>
 
-\<h3\>Apr 6, 2013\</h3\>
+### Apr 6, 2013
 
 -   [DevNotes/Obsolete/OldWebPageInstructions](DevNotes_Obsolete_OldWebPageInstructions)
     \<small\> (
     [diff](http://trac.sasview.org/wiki/DevNotes/Obsolete/OldWebPageInstructions?action=diff&version=4)
     )\</small\>
 
-\<h3\>Aug 28, 2012\</h3\>
+### Aug 28, 2012
 
 -   [DevNotes/Projects/categories](DevNotes_Projects_categories)
     \<small\> (
     [diff](http://trac.sasview.org/wiki/DevNotes/Projects/categories?action=diff&version=4)
     )\</small\>
 
-\<h3\>Aug 23, 2012\</h3\>
+### Aug 23, 2012
 
 -   [DevNotes/Obsolete/Transitioning](DevNotes_Obsolete_Transitioning)
     \<small\> (
     [diff](http://trac.sasview.org/wiki/DevNotes/Obsolete/Transitioning?action=diff&version=2)
     )\</small\>
 
-\<h3\>Dec 16, 2008\</h3\>
+### Dec 16, 2008
 
 -   [InterMapTxt](InterMapTxt)
 

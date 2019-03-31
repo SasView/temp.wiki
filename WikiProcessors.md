@@ -1,4 +1,7 @@
-\<html\>\<body\>\<h1 id=\"WikiProcessors\"\>Wiki Processors\</h1\>
+\<html\>\<body\>
+
+Wiki Processors
+===============
 
 Processors are [WikiMacros](WikiMacros) designed to provide alternative
 markup formats for the [Wiki engine](TracWiki) . Processors can be
@@ -16,7 +19,8 @@ various different purposes, like:
     [Restructured Text](WikiRestructuredText) , or [\<span
     class=\"icon\"\>​\</span\>textile](http://www.textism.com/tools/textile/)
 
-\<h2 id=\"UsingProcessors\"\>Using Processors\</h2\>
+Using Processors
+----------------
 
 To use a processor on a block of text, first delimit the lines using a
 Wiki *code block* :
@@ -48,7 +52,8 @@ possible to *nest* processor blocks. You may want to indent the content
 of nested blocks for increased clarity, this extra indentation will be
 ignored when processing the content.
 
-\<h2 id=\"Examples\"\>Examples\</h2\>
+Examples
+--------
 
 \<tbody\>
 
@@ -63,7 +68,8 @@ Display
     <h1 style="color: grey">This is raw HTML</h1>
     }}}
 
-\<h1 style=\"color: grey\"\>This is raw HTML\</h1\>
+This is raw HTML
+================
 
 > \<span class=\"underline\"\>Example 2\</span\>: Highlighted Python
 > code in a \<div\> block with custom style
@@ -119,7 +125,8 @@ value=\"Search by Keywords\" /\> \</div\>\</form\>
 
 \</tbody\>
 
-\<h2 id=\"AvailableProcessors\"\>Available Processors\</h2\>
+Available Processors
+--------------------
 
 The following processors are included in the Trac distribution:
 
@@ -193,21 +200,28 @@ reference](http://www.textism.com/tools/textile/) .
 
 **Code Highlighting Support**
 
-**\<tt\>\#!c\</tt\>** \<br /\> **\<tt\>\#!cpp\</tt\>** (C++) \<br /\>
-**\<tt\>\#!python\</tt\>** \<br /\> **\<tt\>\#!perl\</tt\>** \<br /\>
-**\<tt\>\#!ruby\</tt\>** \<br /\> **\<tt\>\#!php\</tt\>** \<br /\>
-**\<tt\>\#!asp\</tt\>** \<br /\> **\<tt\>\#!java\</tt\>** \<br /\>
-**\<tt\>\#!js\</tt\>** (Javascript) \<br /\> **\<tt\>\#!sql\</tt\>**
-\<br /\> **\<tt\>\#!xml\</tt\>** (XML or HTML) \<br /\>
-**\<tt\>\#!sh\</tt\>** (Bourne/Bash shell) \<br /\> **etc.** \<br /\>
+**\<tt\>\#!c\</tt\>**\
+**\<tt\>\#!cpp\</tt\>** (C++)\
+**\<tt\>\#!python\</tt\>**\
+**\<tt\>\#!perl\</tt\>**\
+**\<tt\>\#!ruby\</tt\>**\
+**\<tt\>\#!php\</tt\>**\
+**\<tt\>\#!asp\</tt\>**\
+**\<tt\>\#!java\</tt\>**\
+**\<tt\>\#!js\</tt\>** (Javascript)\
+**\<tt\>\#!sql\</tt\>**\
+**\<tt\>\#!xml\</tt\>** (XML or HTML)\
+**\<tt\>\#!sh\</tt\>** (Bourne/Bash shell)\
+**etc.**\
 
 Trac includes processors to provide inline syntax highlighting for
-source code in various languages. \<br /\> \<br /\> Trac relies on
-external software packages for syntax coloring, like [\<span
-class=\"icon\"\>​\</span\>Pygments](http://pygments.org) . \<br /\> \<br
-/\> See [TracSyntaxColoring](TracSyntaxColoring) for information about
-which languages are supported and how to enable support for more
-languages.
+source code in various languages.\
+\
+Trac relies on external software packages for syntax coloring, like
+[\<span class=\"icon\"\>​\</span\>Pygments](http://pygments.org) .\
+\
+See [TracSyntaxColoring](TracSyntaxColoring) for information about which
+languages are supported and how to enable support for more languages.
 
 \</tbody\>
 
@@ -259,10 +273,14 @@ supported](TracSyntaxColoring#SyntaxColoringSupport) .
 
 \<div xmlns=\"http://www.w3.org/1999/xhtml\" class=\"diff\"\>
 
--   \<h2\> Version \</h2\> \<colgroup\>\<col class=\"lineno\" /\>\<col
-    class=\"lineno\" /\>\<col class=\"content\" /\>\</colgroup\>
-    \<thead\> \</thead\> \<tbody class=\"unmod\"\> \</tbody\>\<tbody
-    class=\"mod\"\> \</tbody\>\<tbody class=\"unmod\"\> \</tbody\>
+-   Version
+    -------
+
+    \<colgroup\>\<col class=\"lineno\" /\>\<col class=\"lineno\"
+    /\>\<col class=\"content\" /\>\</colgroup\> \<thead\> \</thead\>
+    \<tbody class=\"unmod\"\> \</tbody\>\<tbody class=\"mod\"\>
+    \</tbody\>\<tbody class=\"unmod\"\> \</tbody\>
+
     \<tbody\>
 
 \</div\>
@@ -283,7 +301,7 @@ work the same way, only the usage syntax differs. See
 [WikiMacros\#DevelopingCustomMacros](WikiMacros#DevelopingCustomMacros)
 for more information.
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [WikiMacros](WikiMacros) , [WikiHtml](WikiHtml) ,
 [WikiRestructuredText](WikiRestructuredText) ,

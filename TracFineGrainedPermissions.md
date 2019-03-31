@@ -15,7 +15,8 @@
 
 \</div\>
 
-\<h1 id=\"Finegrainedpermissions\"\>Fine grained permissions\</h1\>
+Fine grained permissions
+========================
 
 Before Trac 0.11, it was only possible to define fine-grained
 permissions checks on the repository browser sub-system.
@@ -30,7 +31,8 @@ as an optional module (in \<tt\>tracopt.perm.authz\_policy.\*\</tt\>),
 so it\'s installed by default and can simply be activated via the
 *Plugins* panel in the Trac administration module.
 
-\<h2 id=\"PermissionPolicies\"\>Permission Policies\</h2\>
+Permission Policies
+-------------------
 
 A great diversity of permission policies can be implemented, and Trac
 comes with a few examples.
@@ -64,8 +66,9 @@ See also [\<span
 class=\"icon\"\>​\</span\>sample-plugins/permissions](http://trac.edgewall.org/intertrac/source%3Abranches/0.12-stable/sample-plugins/permissions "source:branches/0.12-stable/sample-plugins/permissions in Trac project trac")
 for more examples.
 
-\<h3 id=\"AuthzPolicy\"\>AuthzPolicy\</h3\> \<h4
-id=\"Configuration\"\>Configuration\</h4\>
+### AuthzPolicy
+
+\<h4 id=\"Configuration\"\>Configuration\</h4\>
 
 -   Install [\<span
     class=\"icon\"\>​\</span\>ConfigObj](http://www.voidspace.org.uk/python/configobj.html)
@@ -290,8 +293,7 @@ Permission groups are not supported either. You cannot do the following:
     @team2 = permission_level_2
     @team3 = permission_level_2, TICKET_CREATE
 
-\<h3 id=\"AuthzSourcePolicy\"\>AuthzSourcePolicy (mod\_authz\_svn-like
-permission policy)\</h3\>
+### AuthzSourcePolicy (mod\_authz\_svn-like permission policy)
 
 At the time of this writing, the old fine grained permissions system
 from Trac 0.11 and before used for restricting access to the repository
@@ -382,7 +384,8 @@ For information about how to restrict access to entire projects in a
 multiple project environment see [\<span
 class=\"icon\"\>​\</span\>wiki:TracMultipleProjectsSVNAccess](http://trac.edgewall.org/intertrac/wiki%3ATracMultipleProjectsSVNAccess "wiki:TracMultipleProjectsSVNAccess in Trac project trac")
 
-\<h2 id=\"Debuggingpermissions\"\>Debugging permissions\</h2\>
+Debugging permissions
+---------------------
 
 In trac.ini set:
 
@@ -398,7 +401,7 @@ And watch:
 to understand what checks are being performed. See the sourced
 documentation of the plugin for more info.
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [TracPermissions](TracPermissions) , [\<span
 class=\"icon\"\>​\</span\>TracHacks:FineGrainedPageAuthzEditorPlugin](http://trac-hacks.org/wiki/FineGrainedPageAuthzEditorPlugin)

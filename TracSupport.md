@@ -1,4 +1,7 @@
-\<html\>\<body\>\<h1 id=\"TracSupport\"\>Trac Support\</h1\>
+\<html\>\<body\>
+
+Trac Support
+============
 
 Like in most [\<span class=\"icon\"\>​\</span\>open source
 projects](http://www.opensource.org/) , \"free\" Trac support is
@@ -37,7 +40,7 @@ class=\"icon\"\>​\</span\>NewTicketGuidelines](http://trac.edgewall.org/intert
 guidelines, the higher the chances are that it will be fixed or
 implemented promptly!
 
-\<hr /\>
+------------------------------------------------------------------------
 
 See also: [\<span
 class=\"icon\"\>​\</span\>MailingList](http://trac.edgewall.org/intertrac/MailingList "MailingList in Trac project trac")

@@ -1,6 +1,7 @@
-\<html\>\<body\>\<h2
-id=\"SasmodelsEnhancementDiscussionAgenda\"\>Sasmodels Enhancement
-Discussion Agenda\</h2\>
+\<html\>\<body\>
+
+Sasmodels Enhancement Discussion Agenda
+---------------------------------------
 
 -   From Roadmap
     -   reparametrization of models -
@@ -34,8 +35,10 @@ Discussion Agenda\</h2\>
         -   Use cases covering broad base of different **types** of
             problems
 
-\<h2 id=\"Minutes\"\>Minutes\</h2\> \<h3
-id=\"Reparameterisationofmodels\"\>Reparameterisation of models\</h3\>
+Minutes
+-------
+
+### Reparameterisation of models
 
 -   Use Cases:
     -   Amounts of water in outer layer vs SLD of layer
@@ -73,8 +76,7 @@ id=\"Reparameterisationofmodels\"\>Reparameterisation of models\</h3\>
 
 AGREED - Start with a simple test, then maybe talk to Paul Kienzle
 
-\<h3 id=\"Includemorecomplexstructurefactors\"\>Include more complex
-structure factors\</h3\>
+### Include more complex structure factors
 
 -   Discussion of the implementation of F(Q)
     -   We don't have complex amplitudes
@@ -106,8 +108,7 @@ becomes lower priority, since what is left is both quite complicated and
 not easy to be general (i.e. each solution will work for a very small
 number of cases).
 
-\<h3 id=\"IncludematerialfromScatter\"\>Include material from
-Scatter\</h3\>
+### Include material from Scatter
 
 -   Andrew has had student working on this. It is quite difficult. Key
     is the use of hypergeometric functions. This might also be good for
@@ -119,7 +120,7 @@ Scatter\</h3\>
         [BornAgain?](CodeCampIX_BornAgain) team integrate their code.
         \*Check SasFit - Joachim may have implemented already.
 
-\<h3 id=\"a1Dorienteddata\"\>1D oriented data ...\</h3\>
+### 1D oriented data ...
 
 -   How to fit a slice from a 2D data sets (oriented objects, magnetic
     scattering, etc.)
@@ -139,8 +140,7 @@ Scatter\</h3\>
         process
 -   AJJ to make some simulated data and share with everyone.
 
-\<h3 id=\"Projecttodobenchmarkingofoptimisers\"\>Project to do
-benchmarking of optimisers\</h3\>
+### Project to do benchmarking of optimisers
 
 -   Wojciech : Idea is that there is a summer student at ISIS working
     with Anders
@@ -156,9 +156,7 @@ benchmarking of optimisers\</h3\>
     -   RKH - What about things where we have models that have multiple
         possible simulations?
 
-\<h3
-id=\"Computationspeedandintegrationoptionsandapproaches\"\>Computation
-speed and integration options and approaches\</h3\>
+### Computation speed and integration options and approaches
 
 -   Ingo : Suggestion - improve the integrations inside models.
     -   Get rid of nested integrals

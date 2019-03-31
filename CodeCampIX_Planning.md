@@ -1,9 +1,15 @@
-\<html\>\<body\>\<h1 id=\"CodeCampIXPlanning\"\>Code Camp IX
-Planning\</h1\> \<h2 id=\"Wifi\"\>Wifi\</h2\>
+\<html\>\<body\>
+
+Code Camp IX Planning
+=====================
+
+Wifi
+----
 
 eduroam or EPN\_Visitors (mantid / Mtv2019)
 
-\<h2 id=\"Dates\"\>Dates\</h2\>
+Dates
+-----
 
 The ninth SasView Code Camp will be held in Grenoble, France starting
 March 25th 2019.
@@ -14,8 +20,10 @@ directly (see contact info below)
 
 **DEADLINE:** March 15, 2019
 
-\<h2 id=\"TravelandAccommodation\"\>Travel and Accommodation\</h2\> \<h3
-id=\"HotelSuggestion\"\>Hotel Suggestion\</h3\>
+Travel and Accommodation
+------------------------
+
+### Hotel Suggestion
 
 As the Guesthouse is closed as will the canteen for dinners, we will
 once again stay in a hotel in the center of town. In keeping with the
@@ -64,7 +72,7 @@ A few other options recommended by the ILL at our last user meeting can
 be found here: [\<span
 class=\"icon\"\>​\</span\>http://www.neutrons4europe.com/index.php?langue=en&onglet=5&acces=&idUser=&emailUser=&messageConfirmation=](http://www.neutrons4europe.com/index.php?langue=en&onglet=5&acces=&idUser=&emailUser=&messageConfirmation=)
 
-\<h3 id=\"GettingtothePresquîle\"\>Getting to the Presqu\'île\</h3\>
+### Getting to the Presqu\'île
 
 See [\<span
 class=\"icon\"\>​\</span\>https://www.ill.eu/about-ill/travelling-to-the-ill/](https://www.ill.eu/about-ill/travelling-to-the-ill/)
@@ -72,11 +80,13 @@ class=\"icon\"\>​\</span\>https://www.ill.eu/about-ill/travelling-to-the-ill/]
 And to arrive to the main meeting room, see [\<span
 class=\"icon\"\>​\</span\>http://www.esrf.eu/files/live/sites/www/files/events/conferences/2013/holographicImaging/accessMD1-21.pdf](http://www.esrf.eu/files/live/sites/www/files/events/conferences/2013/holographicImaging/accessMD1-21.pdf)
 
-\<h2 id=\"ContactInformation\"\>Contact Information\</h2\>
+Contact Information
+-------------------
 
 -   Miguel Gonzalez (phone +33 476 20 71 66) gonzalezm at ill.fr
 
-\<h2 id=\"Participantscurrentlist\"\>Participants (current list)\</h2\>
+Participants (current list)
+---------------------------
 
 \<tbody\>
 
@@ -268,13 +278,16 @@ Europole
 
 \</tbody\>
 
-\<h2 id=\"Meals\"\>Meals\</h2\> \<h3 id=\"Lunch\"\>Lunch\</h3\>
+Meals
+-----
+
+### Lunch
 
 Lunches from Monday to Friday will be taken on the onsite canteen. As
 both the ILL and the ESRF will be shut down during the code camp period,
 the canteen will not be open for dinner and on the weekend.
 
-\<h3 id=\"Dinner\"\>Dinner\</h3\>
+### Dinner
 
 If we want to eat together in town in the evenings then many places will
 need a booking for the number we have. Suggestions will be added here in
