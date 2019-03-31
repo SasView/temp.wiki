@@ -138,10 +138,11 @@ on [WikiStart](WikiStart)
         denied rather than granted.
 
 The username will match any of \'anonymous\', \'authenticated\',
-\<username\> or \'\*\', using normal Trac permission rules. **Note:**
-Other groups which are created by user (e.g. by \'adding subjects to
-groups\' on web interface page *Admin / Permissions* ) cannot be used.
-See
+\<username\> or \'\*\', using normal Trac permission rules.
+
+**Note:** Other groups which are created by user (e.g. by \'adding
+subjects to groups\' on web interface page *Admin / Permissions* )
+cannot be used. See
 [​\#5648](http://trac.edgewall.org/intertrac/ticket%3A5648 "ticket:5648 in Trac project trac")
 for details about this missing feature
 

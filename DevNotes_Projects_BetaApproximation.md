@@ -63,94 +63,44 @@ Tickets
 Milestone: SasView 5.0.0 (7 matches)
 ------------------------------------
 
-[Ticket](http://trac.sasview.org/query?workpackage=Beta+Approximation+Project&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
-[Resolution](http://trac.sasview.org/query?workpackage=Beta+Approximation+Project&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=resolution "Sort by Resolution (ascending)")
-[Summary](http://trac.sasview.org/query?workpackage=Beta+Approximation+Project&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=summary "Sort by Summary (ascending)")
-[Owner](http://trac.sasview.org/query?workpackage=Beta+Approximation+Project&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=owner "Sort by Owner (ascending)")
-[Reporter](http://trac.sasview.org/query?workpackage=Beta+Approximation+Project&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
-[\#1149](/ticket/1149 "View ticket") [qt5 - Separate composition of
-mixture models in GUI](/ticket/1149 "View ticket") tcbennun tcbennun
-[\#1136](/ticket/1136 "View ticket") fixed [QT5 GUI - rename FitPage0 to
-Fitpage1 or rename M1 to M0](/ticket/1136 "View ticket") richardh
-richardh [\#1135](/ticket/1135 "View ticket") [QT GUI - complex
-constraints (master ticket)](/ticket/1135 "View ticket") tcbennun
-tcbennun [\#1130](/ticket/1130 "View ticket") fixed [QT GUI - cannot fit
-any S(Q) params if using P(Q)S(Q) model](/ticket/1130 "View ticket")
-tcbennun [\#1119](/ticket/1119 "View ticket") duplicate [external calls
-to sasmodels needing beta(Q)](/ticket/1119 "View ticket") richardh
-richardh [\#1116](/ticket/1116 "View ticket") [qt5 user level, changes
-to model tab](/ticket/1116 "View ticket") tcbennun richardh
-[\#1115](/ticket/1115 "View ticket") wontfix [qt5 user level S(Q)
-tab](/ticket/1115 "View ticket") richardh
-
-Milestone: SasView Next Release +1 (14 matches)
------------------------------------------------
-
-[Ticket](http://trac.sasview.org/query?workpackage=Beta+Approximation+Project&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
-[Resolution](http://trac.sasview.org/query?workpackage=Beta+Approximation+Project&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=resolution "Sort by Resolution (ascending)")
-[Summary](http://trac.sasview.org/query?workpackage=Beta+Approximation+Project&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=summary "Sort by Summary (ascending)")
-[Owner](http://trac.sasview.org/query?workpackage=Beta+Approximation+Project&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=owner "Sort by Owner (ascending)")
-[Reporter](http://trac.sasview.org/query?workpackage=Beta+Approximation+Project&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
-[\#1153](/ticket/1153 "View ticket") [Separate composition of mixture
-models in GUI](/ticket/1153 "View ticket") tcbennun
-[\#1126](/ticket/1126 "View ticket") [Passing additional computed,
-non-fitting, parameter values back from
-models](/ticket/1126 "View ticket") richardh richardh
-[\#1122](/ticket/1122 "View ticket") [General documentation for beta(Q)
-modification of S(Q)](/ticket/1122 "View ticket") richardh richardh
-[\#1117](/ticket/1117 "View ticket") fixed [qt5 user level Data
-window](/ticket/1117 "View ticket") richardh
-[\#1114](/ticket/1114 "View ticket") fixed [qt5 gui - model parameter
-table not displaying well in Windows](/ticket/1114 "View ticket")
-tcbennun richardh [\#1113](/ticket/1113 "View ticket") wontfix [qt5 gui
-- constraints not working?](/ticket/1113 "View ticket") richardh
-richardh [\#1065](/ticket/1065 "View ticket") [Check the parameter names
-for complex mixture models](/ticket/1065 "View ticket") pkienzle
-[\#1063](/ticket/1063 "View ticket") [Need unit tests for combined
-models P(Q)S(Q) etc](/ticket/1063 "View ticket") awashington awashington
-[\#1001](/ticket/1001 "View ticket") [allow mixtures with some
-components being P\*S](/ticket/1001 "View ticket") pkienzle
-[\#780](/ticket/780 "View ticket") [let the user set effective radius in
-P(Q)\*S(Q)](/ticket/780 "View ticket") pkienzle
-[\#746](/ticket/746 "View ticket") wontfix [Consider enhanced fitting
-constraints](/ticket/746 "View ticket") richardh
-[\#587](/ticket/587 "View ticket") [Refactor sum/product
-model](/ticket/587 "View ticket") pkienzle
-[\#487](/ticket/487 "View ticket") [Constraints should be relational
-operator not assignment operators](/ticket/487 "View ticket") butler
-[\#475](/ticket/475 "View ticket") [Add volume fraction explicitly in
-all relevant models](/ticket/475 "View ticket") smk78
-
-Milestone: sasmodels 1.0 (5 matches)
-------------------------------------
-
-[Ticket](http://trac.sasview.org/query?workpackage=Beta+Approximation+Project&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
-[Resolution](http://trac.sasview.org/query?workpackage=Beta+Approximation+Project&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=resolution "Sort by Resolution (ascending)")
-[Summary](http://trac.sasview.org/query?workpackage=Beta+Approximation+Project&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=summary "Sort by Summary (ascending)")
-[Owner](http://trac.sasview.org/query?workpackage=Beta+Approximation+Project&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=owner "Sort by Owner (ascending)")
-[Reporter](http://trac.sasview.org/query?workpackage=Beta+Approximation+Project&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
-[\#1202](/ticket/1202 "View ticket") fixed [beta approx branch doesn\'t
-support ER/VR tests](/ticket/1202 "View ticket") GitHub
-\<noreply\@github.com\> pkienzle [\#1201](/ticket/1201 "View ticket")
-fixed [default effective radius type](/ticket/1201 "View ticket") GitHub
-\<noreply\@github.com\> pkienzle [\#1121](/ticket/1121 "View ticket")
-[validation of beta(Q) and other calculations against external
-code](/ticket/1121 "View ticket") richardh
-[\#1120](/ticket/1120 "View ticket") [beta(Q) approx models to
-edit](/ticket/1120 "View ticket") richardh richardh
-[\#491](/ticket/491 "View ticket") [adding support for F(Q) in
-sasmodels](/ticket/491 "View ticket") wojciech butler
-
-Milestone: sasmodels Next Release +1 (2 matches)
-------------------------------------------------
-
-[Ticket](http://trac.sasview.org/query?workpackage=Beta+Approximation+Project&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
-[Resolution](http://trac.sasview.org/query?workpackage=Beta+Approximation+Project&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=resolution "Sort by Resolution (ascending)")
-[Summary](http://trac.sasview.org/query?workpackage=Beta+Approximation+Project&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=summary "Sort by Summary (ascending)")
-[Owner](http://trac.sasview.org/query?workpackage=Beta+Approximation+Project&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=owner "Sort by Owner (ascending)")
-[Reporter](http://trac.sasview.org/query?workpackage=Beta+Approximation+Project&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
-[\#1118](/ticket/1118 "View ticket") [middle level - sort out P(Q)S(Q)
-including beta(Q)](/ticket/1118 "View ticket") richardh richardh
-[\#1096](/ticket/1096 "View ticket") [improve structure factor
-calculations with beta approximation](/ticket/1096 "View ticket")
-pkienzle
++-----------------------------------------------------------------------+
+| [Ticket](http://trac.sasview.org/query?workpackage=Beta+Approximation |
+| +Project&group=milestone&max=0&col=id&col=resolution&col=summary&col= |
+| owner&col=reporter&order=id "Sort by Ticket (ascending)")             |
+| [Resolution](http://trac.sasview.org/query?workpackage=Beta+Approxima |
+| tion+Project&group=milestone&max=0&col=id&col=resolution&col=summary& |
+| col=owner&col=reporter&order=resolution "Sort by Resolution (ascendin |
+| g)")                                                                  |
+| [Summary](http://trac.sasview.org/query?workpackage=Beta+Approximatio |
+| n+Project&group=milestone&max=0&col=id&col=resolution&col=summary&col |
+| =owner&col=reporter&order=summary "Sort by Summary (ascending)")      |
+| [Owner](http://trac.sasview.org/query?workpackage=Beta+Approximation+ |
+| Project&group=milestone&max=0&col=id&col=resolution&col=summary&col=o |
+| wner&col=reporter&order=owner "Sort by Owner (ascending)")            |
+| [Reporter](http://trac.sasview.org/query?workpackage=Beta+Approximati |
+| on+Project&group=milestone&max=0&col=id&col=resolution&col=summary&co |
+| l=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")   |
++=======================================================================+
+| [\#1149](/ticket/1149 "View ticket") [qt5 - Separate composition of   |
+| mixture models in GUI](/ticket/1149 "View ticket") tcbennun tcbennun  |
++-----------------------------------------------------------------------+
+| Milestone: SasView Next Release +1 (14 matches)                       |
+| -----------------------------------------------                       |
++-----------------------------------------------------------------------+
+| [\#1153](/ticket/1153 "View ticket") [Separate composition of mixture |
+| models in GUI](/ticket/1153 "View ticket") tcbennun                   |
++-----------------------------------------------------------------------+
+| Milestone: sasmodels 1.0 (5 matches)                                  |
+| ------------------------------------                                  |
++-----------------------------------------------------------------------+
+| [\#1202](/ticket/1202 "View ticket") fixed [beta approx branch        |
+| doesn\'t support ER/VR tests](/ticket/1202 "View ticket") GitHub      |
+| \<noreply\@github.com\> pkienzle                                      |
++-----------------------------------------------------------------------+
+| Milestone: sasmodels Next Release +1 (2 matches)                      |
+| ------------------------------------------------                      |
++-----------------------------------------------------------------------+
+| [\#1118](/ticket/1118 "View ticket") [middle level - sort out         |
+| P(Q)S(Q) including beta(Q)](/ticket/1118 "View ticket") richardh      |
+| richardh                                                              |
++-----------------------------------------------------------------------+

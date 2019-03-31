@@ -45,68 +45,90 @@ like in \[\[MacroList?\]\].
 
 A list of 3 most recently changed wiki pages starting with \'Trac\':
 
-Wiki Markup Display \[\[RecentChanges(Trac,3)\]\]
-
-### Oct 5, 2016
-
--   [TracNavigation](TracNavigation) (
-    [diff](http://trac.sasview.org/wiki/TracNavigation?action=diff&version=4)
-    )
--   [TracIni](TracIni) (
-    [diff](http://trac.sasview.org/wiki/TracIni?action=diff&version=4) )
--   [TracModPython](TracModPython) (
-    [diff](http://trac.sasview.org/wiki/TracModPython?action=diff&version=3)
-    )
-
-\[\[RecentChanges?(Trac,3)\]\]
-
-### \[\[RecentChanges\]\]
-
-List all pages that have recently been modified, ordered by the time
-they were last modified.
-
-This macro accepts two ordered arguments and a named argument. The named
-argument can be placed in any position within the argument list.
-
-The first parameter is a prefix string: if provided, only pages with
-names that start with the prefix are included in the resulting list. If
-this parameter is omitted, all pages are included in the list.
-
-The second parameter is the maximum number of pages to include in the
-list.
-
-The group parameter determines how the list is presented:
-
-group=dateThe pages are presented in bulleted lists that are grouped by
-date (default). group=noneThe pages are presented in a single bulleted
-list.
-
-Tip: if you only want to specify a maximum number of entries and don\'t
-want to filter by prefix, specify an empty first parameter, e.g.
-\[\[RecentChanges(,10,group=none)\]\].
-
-\[\[?\]\]
-
-### \[\[Image\]\]
-
-Embed an image in wiki-formatted text. The first argument is the file
-\...
-
-### \[\[InterTrac\]\]
-
-Provide a list of known [InterTrac](/wiki/InterTrac) prefixes.
-
-### \[\[InterWiki\]\]
-
-Provide a description list for the known [InterWiki](/wiki/InterWiki)
-prefixes.
-
-### \[\[KnownMimeTypes\]\]
-
-List all known mime-types which can be used as
-[WikiProcessors](/wiki/WikiProcessors) . Can be \...
-
-etc.
++-----------------+-----------------+-----------------+-----------------+
+| Wiki Markup     | \[\[RecentChang | \[\[RecentChang | \[\[?\]\]       |
+| Display         | es(Trac,3)\]\]  | es?(Trac,3)\]\] |                 |
+|                 |                 |                 | ### \[\[Image\] |
+|                 | ### Oct 5, 2016 | ### \[\[RecentC | \]              |
+|                 |                 | hanges\]\]      |                 |
+|                 | -   [TracNaviga |                 | Embed an image  |
+|                 | tion](TracNavig | List all pages  | in              |
+|                 | ation)          | that have       | wiki-formatted  |
+|                 |     (           | recently been   | text. The first |
+|                 |     [diff](http | modified,       | argument is the |
+|                 | ://trac.sasview | ordered by the  | file \...       |
+|                 | .org/wiki/TracN | time they were  |                 |
+|                 | avigation?actio | last modified.  | ### \[\[InterTr |
+|                 | n=diff&version= |                 | ac\]\]          |
+|                 | 4)              | This macro      |                 |
+|                 |     )           | accepts two     | Provide a list  |
+|                 | -   [TracIni](T | ordered         | of known        |
+|                 | racIni)         | arguments and a | [InterTrac](/wi |
+|                 |     (           | named argument. | ki/InterTrac)   |
+|                 |     [diff](http | The named       | prefixes.       |
+|                 | ://trac.sasview | argument can be |                 |
+|                 | .org/wiki/TracI | placed in any   | ### \[\[InterWi |
+|                 | ni?action=diff& | position within | ki\]\]          |
+|                 | version=4)      | the argument    |                 |
+|                 |     )           | list.           | Provide a       |
+|                 | -   [TracModPyt |                 | description     |
+|                 | hon](TracModPyt | The first       | list for the    |
+|                 | hon)            | parameter is a  | known           |
+|                 |     (           | prefix string:  | [InterWiki](/wi |
+|                 |     [diff](http | if provided,    | ki/InterWiki)   |
+|                 | ://trac.sasview | only pages with | prefixes.       |
+|                 | .org/wiki/TracM | names that      |                 |
+|                 | odPython?action | start with the  | ### \[\[KnownMi |
+|                 | =diff&version=3 | prefix are      | meTypes\]\]     |
+|                 | )               | included in the |                 |
+|                 |     )           | resulting list. | List all known  |
+|                 |                 | If this         | mime-types      |
+|                 |                 | parameter is    | which can be    |
+|                 |                 | omitted, all    | used as         |
+|                 |                 | pages are       | [WikiProcessors |
+|                 |                 | included in the | ](/wiki/WikiPro |
+|                 |                 | list.           | cessors)        |
+|                 |                 |                 | . Can be \...   |
+|                 |                 | The second      |                 |
+|                 |                 | parameter is    | etc.            |
+|                 |                 | the maximum     |                 |
+|                 |                 | number of pages |                 |
+|                 |                 | to include in   |                 |
+|                 |                 | the list.       |                 |
+|                 |                 |                 |                 |
+|                 |                 | The group       |                 |
+|                 |                 | parameter       |                 |
+|                 |                 | determines how  |                 |
+|                 |                 | the list is     |                 |
+|                 |                 | presented:      |                 |
+|                 |                 |                 |                 |
+|                 |                 | group=dateThe   |                 |
+|                 |                 | pages are       |                 |
+|                 |                 | presented in    |                 |
+|                 |                 | bulleted lists  |                 |
+|                 |                 | that are        |                 |
+|                 |                 | grouped by date |                 |
+|                 |                 | (default).      |                 |
+|                 |                 | group=noneThe   |                 |
+|                 |                 | pages are       |                 |
+|                 |                 | presented in a  |                 |
+|                 |                 | single bulleted |                 |
+|                 |                 | list.           |                 |
+|                 |                 |                 |                 |
+|                 |                 | Tip: if you     |                 |
+|                 |                 | only want to    |                 |
+|                 |                 | specify a       |                 |
+|                 |                 | maximum number  |                 |
+|                 |                 | of entries and  |                 |
+|                 |                 | don\'t want to  |                 |
+|                 |                 | filter by       |                 |
+|                 |                 | prefix, specify |                 |
+|                 |                 | an empty first  |                 |
+|                 |                 | parameter, e.g. |                 |
+|                 |                 | \[\[RecentChang |                 |
+|                 |                 | es(,10,group=no |                 |
+|                 |                 | ne)\]\].        |                 |
++-----------------+-----------------+-----------------+-----------------+
 
 Available Macros
 ----------------
@@ -614,11 +636,9 @@ where
     with an icon (except for news) and colored, depending on what
     *urgency* the type represents:
 
-Urgency *(box color)* type warn *(red)* bug, critical, error, important,
-stop, warning highlight *(yellow)* help, information, note, question,
-tips elaborate *(blue)* bad, chat, comment, discussion, good, no, nok,
-ok, talk, yes news *(green)* news normal *(white)* configuration,
-configure, details, look, magnifier, tool
+  ---------------------------- -------------- ------------------------------------------------ ---------------------- ----------------------------------------- -------------------- -------------------------------------------------------------- ---------------- ------ ------------------ ----------------------------------------------------------
+  Urgency *(box color)* type   warn *(red)*   bug, critical, error, important, stop, warning   highlight *(yellow)*   help, information, note, question, tips   elaborate *(blue)*   bad, chat, comment, discussion, good, no, nok, ok, talk, yes   news *(green)*   news   normal *(white)*   configuration, configure, details, look, magnifier, tool
+  ---------------------------- -------------- ------------------------------------------------ ---------------------- ----------------------------------------- -------------------- -------------------------------------------------------------- ---------------- ------ ------------------ ----------------------------------------------------------
 
 type may be abbreviated as long as the abbreviation is unique for one of
 the keywords above.
@@ -697,11 +717,9 @@ where
     with an icon (except for news) and colored, depending on what
     *urgency* the type represents:
 
-Urgency *(box color)* type warn *(red)* bug, critical, error, important,
-stop, warning highlight *(yellow)* help, information, note, question,
-tips elaborate *(blue)* bad, chat, comment, discussion, good, no, nok,
-ok, talk, yes news *(green)* news normal *(white)* configuration,
-configure, details, look, magnifier, tool
+  ---------------------------- -------------- ------------------------------------------------ ---------------------- ----------------------------------------- -------------------- -------------------------------------------------------------- ---------------- ------ ------------------ ----------------------------------------------------------
+  Urgency *(box color)* type   warn *(red)*   bug, critical, error, important, stop, warning   highlight *(yellow)*   help, information, note, question, tips   elaborate *(blue)*   bad, chat, comment, discussion, good, no, nok, ok, talk, yes   news *(green)*   news   normal *(white)*   configuration, configure, details, look, magnifier, tool
+  ---------------------------- -------------- ------------------------------------------------ ---------------------- ----------------------------------------- -------------------- -------------------------------------------------------------- ---------------- ------ ------------------ ----------------------------------------------------------
 
 type may be abbreviated as long as the abbreviation is unique for one of
 the keywords above.
@@ -752,11 +770,9 @@ where
     with an icon (except for news) and colored, depending on what
     *urgency* the type represents:
 
-Urgency *(box color)* type warn *(red)* bug, critical, error, important,
-stop, warning highlight *(yellow)* help, information, note, question,
-tips elaborate *(blue)* bad, chat, comment, discussion, good, no, nok,
-ok, talk, yes news *(green)* news normal *(white)* configuration,
-configure, details, look, magnifier, tool
+  ---------------------------- -------------- ------------------------------------------------ ---------------------- ----------------------------------------- -------------------- -------------------------------------------------------------- ---------------- ------ ------------------ ----------------------------------------------------------
+  Urgency *(box color)* type   warn *(red)*   bug, critical, error, important, stop, warning   highlight *(yellow)*   help, information, note, question, tips   elaborate *(blue)*   bad, chat, comment, discussion, good, no, nok, ok, talk, yes   news *(green)*   news   normal *(white)*   configuration, configure, details, look, magnifier, tool
+  ---------------------------- -------------- ------------------------------------------------ ---------------------- ----------------------------------------- -------------------- -------------------------------------------------------------- ---------------- ------ ------------------ ----------------------------------------------------------
 
 type may be abbreviated as long as the abbreviation is unique for one of
 the keywords above.

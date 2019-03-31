@@ -114,32 +114,24 @@ Travel and Accommodation
 Contact Information
 -------------------
 
-Oak Ridge National Laboratory\
-1 Bethel Valley Road\
-Oak Ridge, TN 37831\
-USA
-
-Mathieu Doucet
-
-Phone: +1 865 574-6494
-
-Admin contact: Toni Sawyer
-
-Phone: +1 865 574-7399
++-----------------------------------------------------------------------+
+| Oak Ridge National Laboratory\                                        |
+| 1 Bethel Valley Road\                                                 |
+| Oak Ridge, TN 37831\                                                  |
+| USA                                                                   |
+|                                                                       |
+| Mathieu Doucet                                                        |
+|                                                                       |
+| Phone: +1 865 574-6494                                                |
+|                                                                       |
+| Admin contact: Toni Sawyer                                            |
+|                                                                       |
+| Phone: +1 865 574-7399                                                |
++-----------------------------------------------------------------------+
 
 Participants
 ------------
 
-ParticipantAffiliationArrivalDepartureHotelCar Andrew Jackson ESS 22:13
-Oct 2 on UA4361 06:00 Oct 12 on UA4317 Doubletree Plan to rent Paul
-Butler NIST Oct 2 late Oct 12 Doubletree Plan to rent Steve King STFC
-19:27 Oct 2 via CLT 17:41 Oct 11 via CLT Doubletree Plan to rent Richard
-Heenan STFC 19:27 Oct 2 via CLT 17:41 Oct 11 via CLT Doubletree share
-Steve\'s Wim Bouwman Delft 14:54 Oct 3 15:38 11 Oct Doubletree Plan to
-rent Jurrian Bakker Delft 14:54 Oct 3 15:38 11 Oct Doubletree share
-Wim\'s Mathieu Doucet ORNL Ricardo Ferraz Leal ORNL Wojciech
-Potrzebowski ESS 18:51 Oct 3 17:05 Oct 11 Doubletree share Piotr\'s
-Piotr Rozyczko ESS 18:51 Oct 3 17:05 Oct 11 Doubletree Renting Jeff
-Krzywon NIST 14:16 Oct 3 14:50 Oct 11 Doubletree Renting Dirk Honecker
-ILL Oct 3 Oct 12 Doubletree Renting David Mannicke ANSTO 18:55 Oct 2 via
-DFW 17:41 Oct 11 via CLT Doubletree share Steve\'s
+  ------------- ----------------------------------------- ----------------------------------------------------------------------------------------- ------------------------------------------------------------ ---------------------------------------------------------------------------------- ---------------------------------------------------------------------------------------- -------------------------------------------------------------------- ----------------------------------------------------------------------- --------------------- -------------------------- ------------------------------------------------------------------------------ ---------------------------------------------------------------- --------------------------------------------------------------- --------------------------------------------------- -----------------------------------------------------------------------------------------
+  Participant   Affiliation Arrival Departure Hotel Car   Andrew Jackson ESS 22:13 Oct 2 on UA4361 06:00 Oct 12 on UA4317 Doubletree Plan to rent   Paul Butler NIST Oct 2 late Oct 12 Doubletree Plan to rent   Steve King STFC 19:27 Oct 2 via CLT 17:41 Oct 11 via CLT Doubletree Plan to rent   Richard Heenan STFC 19:27 Oct 2 via CLT 17:41 Oct 11 via CLT Doubletree share Steve\'s   Wim Bouwman Delft 14:54 Oct 3 15:38 11 Oct Doubletree Plan to rent   Jurrian Bakker Delft 14:54 Oct 3 15:38 11 Oct Doubletree share Wim\'s   Mathieu Doucet ORNL   Ricardo Ferraz Leal ORNL   Wojciech Potrzebowski ESS 18:51 Oct 3 17:05 Oct 11 Doubletree share Piotr\'s   Piotr Rozyczko ESS 18:51 Oct 3 17:05 Oct 11 Doubletree Renting   Jeff Krzywon NIST 14:16 Oct 3 14:50 Oct 11 Doubletree Renting   Dirk Honecker ILL Oct 3 Oct 12 Doubletree Renting   David Mannicke ANSTO 18:55 Oct 2 via DFW 17:41 Oct 11 via CLT Doubletree share Steve\'s
+  ------------- ----------------------------------------- ----------------------------------------------------------------------------------------- ------------------------------------------------------------ ---------------------------------------------------------------------------------- ---------------------------------------------------------------------------------------- -------------------------------------------------------------------- ----------------------------------------------------------------------- --------------------- -------------------------- ------------------------------------------------------------------------------ ---------------------------------------------------------------- --------------------------------------------------------------- --------------------------------------------------- -----------------------------------------------------------------------------------------

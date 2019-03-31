@@ -46,121 +46,260 @@ ignored when processing the content.
 Examples
 --------
 
-Wiki Markup Display
-
-Example 1: Inserting raw HTML
-
-{{{ \#!html \<h1 style=\"color: grey\"\>This is raw HTML\</h1\> }}}
-
-This is raw HTML
-================
-
-Example 2: Highlighted Python code in a \<div\> block with custom style
-
-{{{\#!div style=\"background: \#ffd; border: 3px ridge\" This is an
-example of embedded \"code\" block: {{{ \#!python def hello(): return
-\"world\" }}} }}}
-
-This is an example of embedded \"code\" block:
-
-def hello(): return \"world\"
-
-Example 3: Searching tickets from a wiki page, by keywords.
-
-{{{ \#!html \<form action=\"/query\" method=\"get\"\>\<div\> \<input
-type=\"text\" name=\"keywords\" value=\"\~\" size=\"30\"/\> \<input
-type=\"submit\" value=\"Search by Keywords\"/\> \<!\-- To control what
-fields show up use hidden fields \<input type=\"hidden\" name=\"col\"
-value=\"id\"/\> \<input type=\"hidden\" name=\"col\"
-value=\"summary\"/\> \<input type=\"hidden\" name=\"col\"
-value=\"status\"/\> \<input type=\"hidden\" name=\"col\"
-value=\"milestone\"/\> \<input type=\"hidden\" name=\"col\"
-value=\"version\"/\> \<input type=\"hidden\" name=\"col\"
-value=\"owner\"/\> \<input type=\"hidden\" name=\"col\"
-value=\"priority\"/\> \<input type=\"hidden\" name=\"col\"
-value=\"component\"/\> \--\> \</div\>\</form\> }}}
++---------+---------+---------+---------+---------+---------+---------+
+| Wiki    | Example | {{{     | Example | {{{\#!d | Example | {{{     |
+| Markup  | 1:      | \#!html | 2:      | iv      | 3:      | \#!html |
+| Display | Inserti | \<h1    | Highlig | style=\ | Searchi | \<form  |
+|         | ng      | style=\ | hted    | "backgr | ng      | action= |
+|         | raw     | "color: | Python  | ound:   | tickets | \"/quer |
+|         | HTML    | grey\"\ | code in | \#ffd;  | from a  | y\"     |
+|         |         | >This   | a       | border: | wiki    | method= |
+|         |         | is raw  | \<div\> | 3px     | page,   | \"get\" |
+|         |         | HTML\</ | block   | ridge\" | by      | \>\<div |
+|         |         | h1\>    | with    | This is | keyword | \>      |
+|         |         | }}}     | custom  | an      | s.      | \<input |
+|         |         |         | style   | example |         | type=\" |
+|         |         | This is |         | of      |         | text\"  |
+|         |         |  raw HT |         | embedde |         | name=\" |
+|         |         | ML      |         | d       |         | keyword |
+|         |         | ======= |         | \"code\ |         | s\"     |
+|         |         | ======= |         | "       |         | value=\ |
+|         |         | ==      |         | block:  |         | "\~\"   |
+|         |         |         |         | {{{     |         | size=\" |
+|         |         |         |         | \#!pyth |         | 30\"/\> |
+|         |         |         |         | on      |         | \<input |
+|         |         |         |         | def     |         | type=\" |
+|         |         |         |         | hello() |         | submit\ |
+|         |         |         |         | :       |         | "       |
+|         |         |         |         | return  |         | value=\ |
+|         |         |         |         | \"world |         | "Search |
+|         |         |         |         | \"      |         | by      |
+|         |         |         |         | }}} }}} |         | Keyword |
+|         |         |         |         |         |         | s\"/\>  |
+|         |         |         |         | This is |         | \<!\--  |
+|         |         |         |         | an      |         | To      |
+|         |         |         |         | example |         | control |
+|         |         |         |         | of      |         | what    |
+|         |         |         |         | embedde |         | fields  |
+|         |         |         |         | d       |         | show up |
+|         |         |         |         | \"code\ |         | use     |
+|         |         |         |         | "       |         | hidden  |
+|         |         |         |         | block:  |         | fields  |
+|         |         |         |         |         |         | \<input |
+|         |         |         |         | def     |         | type=\" |
+|         |         |         |         | hello() |         | hidden\ |
+|         |         |         |         | :       |         | "       |
+|         |         |         |         | return  |         | name=\" |
+|         |         |         |         | \"world |         | col\"   |
+|         |         |         |         | \"      |         | value=\ |
+|         |         |         |         |         |         | "id\"/\ |
+|         |         |         |         |         |         | >       |
+|         |         |         |         |         |         | \<input |
+|         |         |         |         |         |         | type=\" |
+|         |         |         |         |         |         | hidden\ |
+|         |         |         |         |         |         | "       |
+|         |         |         |         |         |         | name=\" |
+|         |         |         |         |         |         | col\"   |
+|         |         |         |         |         |         | value=\ |
+|         |         |         |         |         |         | "summar |
+|         |         |         |         |         |         | y\"/\>  |
+|         |         |         |         |         |         | \<input |
+|         |         |         |         |         |         | type=\" |
+|         |         |         |         |         |         | hidden\ |
+|         |         |         |         |         |         | "       |
+|         |         |         |         |         |         | name=\" |
+|         |         |         |         |         |         | col\"   |
+|         |         |         |         |         |         | value=\ |
+|         |         |         |         |         |         | "status |
+|         |         |         |         |         |         | \"/\>   |
+|         |         |         |         |         |         | \<input |
+|         |         |         |         |         |         | type=\" |
+|         |         |         |         |         |         | hidden\ |
+|         |         |         |         |         |         | "       |
+|         |         |         |         |         |         | name=\" |
+|         |         |         |         |         |         | col\"   |
+|         |         |         |         |         |         | value=\ |
+|         |         |         |         |         |         | "milest |
+|         |         |         |         |         |         | one\"/\ |
+|         |         |         |         |         |         | >       |
+|         |         |         |         |         |         | \<input |
+|         |         |         |         |         |         | type=\" |
+|         |         |         |         |         |         | hidden\ |
+|         |         |         |         |         |         | "       |
+|         |         |         |         |         |         | name=\" |
+|         |         |         |         |         |         | col\"   |
+|         |         |         |         |         |         | value=\ |
+|         |         |         |         |         |         | "versio |
+|         |         |         |         |         |         | n\"/\>  |
+|         |         |         |         |         |         | \<input |
+|         |         |         |         |         |         | type=\" |
+|         |         |         |         |         |         | hidden\ |
+|         |         |         |         |         |         | "       |
+|         |         |         |         |         |         | name=\" |
+|         |         |         |         |         |         | col\"   |
+|         |         |         |         |         |         | value=\ |
+|         |         |         |         |         |         | "owner\ |
+|         |         |         |         |         |         | "/\>    |
+|         |         |         |         |         |         | \<input |
+|         |         |         |         |         |         | type=\" |
+|         |         |         |         |         |         | hidden\ |
+|         |         |         |         |         |         | "       |
+|         |         |         |         |         |         | name=\" |
+|         |         |         |         |         |         | col\"   |
+|         |         |         |         |         |         | value=\ |
+|         |         |         |         |         |         | "priori |
+|         |         |         |         |         |         | ty\"/\> |
+|         |         |         |         |         |         | \<input |
+|         |         |         |         |         |         | type=\" |
+|         |         |         |         |         |         | hidden\ |
+|         |         |         |         |         |         | "       |
+|         |         |         |         |         |         | name=\" |
+|         |         |         |         |         |         | col\"   |
+|         |         |         |         |         |         | value=\ |
+|         |         |         |         |         |         | "compon |
+|         |         |         |         |         |         | ent\"/\ |
+|         |         |         |         |         |         | >       |
+|         |         |         |         |         |         | \--\>   |
+|         |         |         |         |         |         | \</div\ |
+|         |         |         |         |         |         | >\</for |
+|         |         |         |         |         |         | m\>     |
+|         |         |         |         |         |         | }}}     |
++---------+---------+---------+---------+---------+---------+---------+
 
 Available Processors
 --------------------
 
 The following processors are included in the Trac distribution:
 
-**\#!default** Present the text verbatim in a preformatted text block.
-This is the same as specifying *no* processor name (and no \#!)
-**\#!comment** Do not process the text in this section (i.e. contents
-exist only in the plain text - not in the rendered page). **HTML
-related** **\#!html** Insert custom HTML in a wiki page.
-**\#!htmlcomment** Insert an HTML comment in a wiki page ( *since 0.12*
-). Note that \#!html blocks have to be *self-contained* , i.e. you
-can\'t start an HTML element in one block and close it later in a second
-block. Use the following processors for achieving a similar effect.
-**\#!div** Wrap an arbitrary Wiki content inside a \<div\> element (
-*since 0.11* ). **\#!span** Wrap an arbitrary Wiki content inside a
-\<span\> element ( *since 0.11* ). **\#!td** Wrap an arbitrary Wiki
-content inside a \<td\> element ( *since 0.12* ) **\#!th** Wrap an
-arbitrary Wiki content inside a \<th\> element ( *since 0.12* )
-**\#!tr** Can optionally be used for wrapping \#!td and \#!th blocks,
-either for specifying row attributes of better visual grouping ( *since
-0.12* ) See [WikiHtml](WikiHtml) for example usage and more details
-about these processors. **Other Markups** **\#!rst** Trac support for
-Restructured Text. See [WikiRestructuredText](WikiRestructuredText) .
-**\#!textile** Supported if
-[​Textile](http://cheeseshop.python.org/pypi/textile) is installed. See
-[​a Textile reference](http://www.textism.com/tools/textile/) . **Code
-Highlighting Support** **\#!c**\
-**\#!cpp** (C++)\
-**\#!python**\
-**\#!perl**\
-**\#!ruby**\
-**\#!php**\
-**\#!asp**\
-**\#!java**\
-**\#!js** (Javascript)\
-**\#!sql**\
-**\#!xml** (XML or HTML)\
-**\#!sh** (Bourne/Bash shell)\
-**etc.**\
-Trac includes processors to provide inline syntax highlighting for
-source code in various languages.\
-Trac relies on external software packages for syntax coloring, like
-[​Pygments](http://pygments.org) .\
-See [TracSyntaxColoring](TracSyntaxColoring) for information about which
-languages are supported and how to enable support for more languages.
+  ---------------------------------------------------------------------------------------------------------------------------------------- --------------------------------------------------------------------------------------------------------------------------------- ------------------ ------------------------------------------------ ---------------------------------------------------------------------------- -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- -------------------------------------------------------------------------------------- ---------------------------------------------------------------------------------------- ----------------------------------------------------------------------------------- ----------------------------------------------------------------------------------- ------------------------------------------------------------------------------------------------------------------------------------------------------- ------------------------------------------------------------------------------------- ------------------- --------------------------------------------------------------------------------------------------- --------------------------------------------------------------------------------------------------------------------------------------------------------------------- ------------------------------- ------------------------------------------------------------------------------------------------------------------------------------------------
+  **\#!default** Present the text verbatim in a preformatted text block. This is the same as specifying *no* processor name (and no \#!)   **\#!comment** Do not process the text in this section (i.e. contents exist only in the plain text - not in the rendered page).   **HTML related**   **\#!html** Insert custom HTML in a wiki page.   **\#!htmlcomment** Insert an HTML comment in a wiki page ( *since 0.12* ).   Note that \#!html blocks have to be *self-contained* , i.e. you can\'t start an HTML element in one block and close it later in a second block. Use the following processors for achieving a similar effect.   **\#!div** Wrap an arbitrary Wiki content inside a \<div\> element ( *since 0.11* ).   **\#!span** Wrap an arbitrary Wiki content inside a \<span\> element ( *since 0.11* ).   **\#!td** Wrap an arbitrary Wiki content inside a \<td\> element ( *since 0.12* )   **\#!th** Wrap an arbitrary Wiki content inside a \<th\> element ( *since 0.12* )   **\#!tr** Can optionally be used for wrapping \#!td and \#!th blocks, either for specifying row attributes of better visual grouping ( *since 0.12* )   See [WikiHtml](WikiHtml) for example usage and more details about these processors.   **Other Markups**   **\#!rst** Trac support for Restructured Text. See [WikiRestructuredText](WikiRestructuredText) .   **\#!textile** Supported if [​Textile](http://cheeseshop.python.org/pypi/textile) is installed. See [​a Textile reference](http://www.textism.com/tools/textile/) .   **Code Highlighting Support**   **\#!c**\
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 **\#!cpp** (C++)\
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 **\#!python**\
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 **\#!perl**\
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 **\#!ruby**\
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 **\#!php**\
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 **\#!asp**\
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 **\#!java**\
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 **\#!js** (Javascript)\
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 **\#!sql**\
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 **\#!xml** (XML or HTML)\
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 **\#!sh** (Bourne/Bash shell)\
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 **etc.**\
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 Trac includes processors to provide inline syntax highlighting for source code in various languages.\
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 Trac relies on external software packages for syntax coloring, like [​Pygments](http://pygments.org) .\
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 See [TracSyntaxColoring](TracSyntaxColoring) for information about which languages are supported and how to enable support for more languages.
+
+  ---------------------------------------------------------------------------------------------------------------------------------------- --------------------------------------------------------------------------------------------------------------------------------- ------------------ ------------------------------------------------ ---------------------------------------------------------------------------- -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- -------------------------------------------------------------------------------------- ---------------------------------------------------------------------------------------- ----------------------------------------------------------------------------------- ----------------------------------------------------------------------------------- ------------------------------------------------------------------------------------------------------------------------------------------------------- ------------------------------------------------------------------------------------- ------------------- --------------------------------------------------------------------------------------------------- --------------------------------------------------------------------------------------------------------------------------------------------------------------------- ------------------------------- ------------------------------------------------------------------------------------------------------------------------------------------------
 
 Using the MIME type as processor, it is possible to syntax-highlight the
 same languages that are supported when browsing source code.
 
-**MIME Type Processors**
-
-Some examples:
-
-{{{ \#!text/html \<h1\>text\</h1\> }}}
-
-The result will be syntax highlighted HTML code:
-
-\<h1\>text\</h1\>
-
-The same is valid for all other [mime types
-supported](TracSyntaxColoring#SyntaxColoringSupport) .
-
-{{{ \#!diff \-\-- Version 55 +++ Version 56 @@ -115,8 +115,9 @@
-name=\'TracHelloWorld\', version=\'1.0\',
-packages=find\_packages(exclude=\[\'\*.tests\*\'\]), - entry\_points =
-\"\"\" - \[trac.plugins\] - helloworld = myplugs.helloworld - \"\"\", +
-entry\_points = { + \'trac.plugins\': \[ + \'helloworld =
-myplugs.helloworld\', + \], + }, ) }}}
-
-**\#!diff** has a particularly nice renderer:
-
--   Version
-    -------
-
-    115115 name=\'TracHelloWorld\', version=\'1.0\', 116116
-    packages=find\_packages(exclude=\[\'\*.tests\*\'\]), 117
-    entry\_points = \"\"\" 118 \[trac.plugins\] 119 helloworld =
-    myplugs.helloworld 120 \"\"\", 117 entry\_points = { 118
-    \'trac.plugins\': \[ 119 \'helloworld = myplugs.helloworld\', 120
-    \], 121 }, 121122)
++-----------------------+-----------------------+-----------------------+
+| **MIME Type           | Some examples:        | {{{ \#!diff \-\--     |
+| Processors**          |                       | Version 55 +++        |
+|                       | {{{ \#!text/html      | Version 56 @@ -115,8  |
+|                       | \<h1\>text\</h1\> }}} | +115,9 @@             |
+|                       |                       | name=\'TracHelloWorld |
+|                       | The result will be    | \',                   |
+|                       | syntax highlighted    | version=\'1.0\',      |
+|                       | HTML code:            | packages=find\_packag |
+|                       |                       | es(exclude=\[\'\*.tes |
+|                       | \<h1\>text\</h1\>     | ts\*\'\]),            |
+|                       |                       | - entry\_points =     |
+|                       | The same is valid for | \"\"\" -              |
+|                       | all other [mime types | \[trac.plugins\] -    |
+|                       | supported](TracSyntax | helloworld =          |
+|                       | Coloring#SyntaxColori | myplugs.helloworld -  |
+|                       | ngSupport)            | \"\"\", +             |
+|                       | .                     | entry\_points = { +   |
+|                       |                       | \'trac.plugins\': \[  |
+|                       |                       | + \'helloworld =      |
+|                       |                       | myplugs.helloworld\', |
+|                       |                       | + \], + }, ) }}}      |
+|                       |                       |                       |
+|                       |                       | **\#!diff** has a     |
+|                       |                       | particularly nice     |
+|                       |                       | renderer:             |
+|                       |                       |                       |
+|                       |                       | -   Version           |
+|                       |                       |     -------           |
+|                       |                       |                       |
+|                       |                       |       --------- ----- |
+|                       |                       | --------------------- |
+|                       |                       | ----------------- --- |
+|                       |                       | ------ -------------- |
+|                       |                       | --------------------- |
+|                       |                       | ------------------- - |
+|                       |                       | ---- ---------------- |
+|                       |                       | ----------------- --- |
+|                       |                       | -- --------- ----- -- |
+|                       |                       | ----------------- --- |
+|                       |                       | -- ------------------ |
+|                       |                       | ---- ----- ---------- |
+|                       |                       | --------------------- |
+|                       |                       | ------- ----- ----- - |
+|                       |                       | ---- ----             |
+|                       |                       |       115 115   name= |
+|                       |                       | \'TracHelloWorld\', v |
+|                       |                       | ersion=\'1.0\',   116 |
+|                       |                       |  116   packages=find\ |
+|                       |                       | _packages(exclude=\[\ |
+|                       |                       | '\*.tests\*\'\]),     |
+|                       |                       |                       |
+|                       |                       |                       |
+|                       |                       |                       |
+|                       |                       |                       |
+|                       |                       |                       |
+|                       |                       |                       |
+|                       |                       |                       |
+|                       |                       |                       |
+|                       |                       |                       |
+|                       |                       |       117       entry |
+|                       |                       | \_points = \"\"\"     |
+|                       |                       |                   118 |
+|                       |                       |        \[trac.plugins |
+|                       |                       | \]                    |
+|                       |                       |                     1 |
+|                       |                       | 19   helloworld = myp |
+|                       |                       | lugs.helloworld   120 |
+|                       |                       |    \"\"\",   117   en |
+|                       |                       | try\_points = {   118 |
+|                       |                       |    \'trac.plugins\':  |
+|                       |                       | \[   119   \'hellowor |
+|                       |                       | ld = myplugs.hellowor |
+|                       |                       | ld\',   120   \],   1 |
+|                       |                       | 21   },               |
+|                       |                       |       121 122   )     |
+|                       |                       |                       |
+|                       |                       |                       |
+|                       |                       |                       |
+|                       |                       |                       |
+|                       |                       |                       |
+|                       |                       |                       |
+|                       |                       |                       |
+|                       |                       |                       |
+|                       |                       |                       |
+|                       |                       |                       |
+|                       |                       |                       |
+|                       |                       |                       |
+|                       |                       |                       |
+|                       |                       |                       |
+|                       |                       |       --------- ----- |
+|                       |                       | --------------------- |
+|                       |                       | ----------------- --- |
+|                       |                       | ------ -------------- |
+|                       |                       | --------------------- |
+|                       |                       | ------------------- - |
+|                       |                       | ---- ---------------- |
+|                       |                       | ----------------- --- |
+|                       |                       | -- --------- ----- -- |
+|                       |                       | ----------------- --- |
+|                       |                       | -- ------------------ |
+|                       |                       | ---- ----- ---------- |
+|                       |                       | --------------------- |
+|                       |                       | ------- ----- ----- - |
+|                       |                       | ---- ----             |
++-----------------------+-----------------------+-----------------------+
 
 For more processor macros developed and/or contributed by users, visit:
 

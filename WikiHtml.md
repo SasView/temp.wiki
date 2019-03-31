@@ -23,11 +23,14 @@ How to use \#!html
 To inform the wiki engine that a block of text should be treated as
 HTML, use the *html* processor.
 
-Wiki Markup Display {{{ \#!html \<h1 style=\"text-align: right; color:
-blue\"\>HTML Test\</h1\> }}}
-
-HTML Test
-=========
++-----------------------------------+-----------------------------------+
+| Wiki Markup Display               | {{{ \#!html \<h1                  |
+|                                   | style=\"text-align: right; color: |
+|                                   | blue\"\>HTML Test\</h1\> }}}      |
+|                                   |                                   |
+|                                   | HTML Test                         |
+|                                   | =========                         |
++-----------------------------------+-----------------------------------+
 
 Note that Trac sanitizes your HTML code before displaying it. That means
 that if you try to use potentially dangerous constructs such as
@@ -43,35 +46,62 @@ arbitrary wiki text. The new way to wrap any wiki content inside a
 How to use \#!div and \#!span
 -----------------------------
 
-Wiki Markup Display {{{ \#!div class=\"important\" \*\*important\*\* is
-a predefined class. }}} {{{ \#!div style=\"border: 1pt dotted; margin:
-1em\" \*\*wikipage\*\* is another predefined class that will be used
-when no class is specified. }}} {{{ \#!div class=\"compact\"
-style=\"border: 1pt dotted; margin: 1em\" \*\*compact\*\* is another
-predefined class reducing the padding within the \`\<div\>\` to a
-minimum. }}} {{{ \#!div class=\"wikipage compact\" style=\"border: 1pt
-dotted\" Classes can be combined (here \*\*wikipage\*\* and
-\*\*compact\*\*) which results in this case in reduced //vertical//
-padding but there\'s still some horizontal space for coping with
-headings. }}} {{{ \#!div class=\"\" style=\"border: 1pt dotted; margin:
-1em\" Explicitly specifying no classes is //not// the same as specifying
-no class attribute, as this will remove the //wikipage// default class.
-}}}
-
-**important** is a predefined class.
-
-**wikipage** is another predefined class that will be used when no class
-is specified.
-
-**compact** is another predefined class reducing the padding within the
-\<div\> to a minimum.
-
-Classes can be combined (here **wikipage** and **compact** ) which
-results in this case in reduced *vertical* padding but there\'s still
-some horizontal space for coping with headings.
-
-Explicitly specifying no classes is *not* the same as specifying no
-class attribute, as this will remove the *wikipage* default class.
++-----------------------------------+-----------------------------------+
+| Wiki Markup Display               | {{{ \#!div class=\"important\"    |
+|                                   | \*\*important\*\* is a predefined |
+|                                   | class. }}} {{{ \#!div             |
+|                                   | style=\"border: 1pt dotted;       |
+|                                   | margin: 1em\" \*\*wikipage\*\* is |
+|                                   | another predefined class that     |
+|                                   | will be used when no class is     |
+|                                   | specified. }}} {{{ \#!div         |
+|                                   | class=\"compact\" style=\"border: |
+|                                   | 1pt dotted; margin: 1em\"         |
+|                                   | \*\*compact\*\* is another        |
+|                                   | predefined class reducing the     |
+|                                   | padding within the \`\<div\>\` to |
+|                                   | a minimum. }}} {{{ \#!div         |
+|                                   | class=\"wikipage compact\"        |
+|                                   | style=\"border: 1pt dotted\"      |
+|                                   | Classes can be combined (here     |
+|                                   | \*\*wikipage\*\* and              |
+|                                   | \*\*compact\*\*) which results in |
+|                                   | this case in reduced //vertical// |
+|                                   | padding but there\'s still some   |
+|                                   | horizontal space for coping with  |
+|                                   | headings. }}} {{{ \#!div          |
+|                                   | class=\"\" style=\"border: 1pt    |
+|                                   | dotted; margin: 1em\" Explicitly  |
+|                                   | specifying no classes is //not//  |
+|                                   | the same as specifying no class   |
+|                                   | attribute, as this will remove    |
+|                                   | the //wikipage// default class.   |
+|                                   | }}}                               |
+|                                   |                                   |
+|                                   | **important** is a predefined     |
+|                                   | class.                            |
+|                                   |                                   |
+|                                   | **wikipage** is another           |
+|                                   | predefined class that will be     |
+|                                   | used when no class is specified.  |
+|                                   |                                   |
+|                                   | **compact** is another predefined |
+|                                   | class reducing the padding within |
+|                                   | the \<div\> to a minimum.         |
+|                                   |                                   |
+|                                   | Classes can be combined (here     |
+|                                   | **wikipage** and **compact** )    |
+|                                   | which results in this case in     |
+|                                   | reduced *vertical* padding but    |
+|                                   | there\'s still some horizontal    |
+|                                   | space for coping with headings.   |
+|                                   |                                   |
+|                                   | Explicitly specifying no classes  |
+|                                   | is *not* the same as specifying   |
+|                                   | no class attribute, as this will  |
+|                                   | remove the *wikipage* default     |
+|                                   | class.                            |
++-----------------------------------+-----------------------------------+
 
 Note that the contents of a \#!div block are contained in one or more
 paragraphs, which have a non-zero top and bottom margin. This leads to
@@ -85,10 +115,19 @@ be defined via the site/style.css file for example, see
 
 For spans, you should rather use the Macro call syntax:
 
-Wiki Markup Hello \[\[span(\'\'WORLD\'\' (click \[\#anchor here\]),
-style=color: green; font-size: 120%, id=anchor)\]\]! Display
-
-Hello *WORLD* (click [here](WikiHtml#anchor) )!
++-----------------+-----------------+-----------------+-----------------+
+| Wiki Markup     | Hello           | Display         | Hello *WORLD*   |
+|                 | \[\[span(\'\'WO |                 | (click          |
+|                 | RLD\'\'         |                 | [here](WikiHtml |
+|                 | (click          |                 | #anchor)        |
+|                 | \[\#anchor      |                 | )!              |
+|                 | here\]),        |                 |                 |
+|                 | style=color:    |                 |                 |
+|                 | green;          |                 |                 |
+|                 | font-size:      |                 |                 |
+|                 | 120%,           |                 |                 |
+|                 | id=anchor)\]\]! |                 |                 |
++-----------------+-----------------+-----------------+-----------------+
 
 How to use \#!td and other table related processors
 ---------------------------------------------------
@@ -103,61 +142,98 @@ possibility to use an extra level of indentation. The main purpose of
 the \#!table and \#!tr is to give the possibility to specify HTML
 attributes, like *style* or *valign* to these elements.
 
-Wiki Markup Display Simple 2x2 table with rich content: {{{\#!th
-align=left - Left - Header }}} {{{\#!th align=left - Right - Header }}}
-\|\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\--
-{{{\#!td style=\"background: \#ffd\" - Left - Content }}} {{{\#!td
-style=\"vertical-align: top\" !RightContent }}}
-\|\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\--
-\|\| \... and this can be mixed\|\|\\ \|\|with pipe-based cells \|\|
-{{{\#!td colspan=2 Pick the style the more appropriate to your content
-See WikiFormatting\#Tables for details on the pipe-based table syntax.
-}}} If one needs to add some attributes to the table itself\... {{{
-\#!table style=\"border:none;text-align:center;margin:auto\" {{{\#!tr
-==================================== {{{\#!th style=\"border: none\"
-Left header }}} {{{\#!th style=\"border: none\" Right header }}} }}}
-{{{\#!tr ==== style=\"border: 1px dotted grey\" {{{\#!td style=\"border:
-none\" 1.1 }}} {{{\#!td style=\"border: none\" 1.2 }}} }}} {{{\#!tr
-==================================== {{{\#!td style=\"border: none\" 2.1
-}}} {{{\#!td 2.2 }}} }}} }}}
-
-Simple 2x2 table with rich content:
-
--   Left
--   Header
-
-<!-- -->
-
--   Right
--   Header
-
-<!-- -->
-
--   Left
--   Content
-
-RightContent
-
-\... and this can be mixed with pipe-based cells
-
-Pick the style the more appropriate to your content
-
-See [WikiFormatting\#Tables](WikiFormatting#Tables) for details on the
-pipe-based table syntax.
-
-If one needs to add some attributes to the table itself\...
-
-Left header
-
-Right header
-
-1.1
-
-1.2
-
-2.1
-
-2.2
++-----------------------------------+-----------------------------------+
+| Wiki Markup Display               | Simple 2x2 table with rich        |
+|                                   | content: {{{\#!th align=left -    |
+|                                   | Left - Header }}} {{{\#!th        |
+|                                   | align=left - Right - Header }}}   |
+|                                   | \|\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\ |
+|                                   | -\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\- |
+|                                   | \--                               |
+|                                   | {{{\#!td style=\"background:      |
+|                                   | \#ffd\" - Left - Content }}}      |
+|                                   | {{{\#!td style=\"vertical-align:  |
+|                                   | top\" !RightContent }}}           |
+|                                   | \|\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\ |
+|                                   | -\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\- |
+|                                   | \--                               |
+|                                   | \|\| \... and this can be         |
+|                                   | mixed\|\|\\ \|\|with pipe-based   |
+|                                   | cells \|\| {{{\#!td colspan=2     |
+|                                   | Pick the style the more           |
+|                                   | appropriate to your content See   |
+|                                   | WikiFormatting\#Tables for        |
+|                                   | details on the pipe-based table   |
+|                                   | syntax. }}} If one needs to add   |
+|                                   | some attributes to the table      |
+|                                   | itself\... {{{ \#!table           |
+|                                   | style=\"border:none;text-align:ce |
+|                                   | nter;margin:auto\"                |
+|                                   | {{{\#!tr                          |
+|                                   | ================================= |
+|                                   | ===                               |
+|                                   | {{{\#!th style=\"border: none\"   |
+|                                   | Left header }}} {{{\#!th          |
+|                                   | style=\"border: none\" Right      |
+|                                   | header }}} }}} {{{\#!tr ====      |
+|                                   | style=\"border: 1px dotted grey\" |
+|                                   | {{{\#!td style=\"border: none\"   |
+|                                   | 1.1 }}} {{{\#!td style=\"border:  |
+|                                   | none\" 1.2 }}} }}} {{{\#!tr       |
+|                                   | ================================= |
+|                                   | ===                               |
+|                                   | {{{\#!td style=\"border: none\"   |
+|                                   | 2.1 }}} {{{\#!td 2.2 }}} }}} }}}  |
+|                                   |                                   |
+|                                   | Simple 2x2 table with rich        |
+|                                   | content:                          |
+|                                   |                                   |
+|                                   | <table>                           |
+|                                   | <colgroup>                        |
+|                                   | <col style="width: 25%" />        |
+|                                   | <col style="width: 25%" />        |
+|                                   | <col style="width: 25%" />        |
+|                                   | <col style="width: 25%" />        |
+|                                   | </colgroup>                       |
+|                                   | <tbody>                           |
+|                                   | <tr class="odd">                  |
+|                                   | <td><ul>                          |
+|                                   | <li>Left</li>                     |
+|                                   | <li>Header</li>                   |
+|                                   | </ul>                             |
+|                                   | <ul>                              |
+|                                   | <li>Right</li>                    |
+|                                   | <li>Header</li>                   |
+|                                   | </ul></td>                        |
+|                                   | <td><ul>                          |
+|                                   | <li>Left</li>                     |
+|                                   | <li>Content</li>                  |
+|                                   | </ul>                             |
+|                                   | <p>RightContent</p></td>          |
+|                                   | <td>... and this can be mixed wit |
+|                                   | h pipe-based cells</td>           |
+|                                   | <td><p>Pick the style the more ap |
+|                                   | propriate to your content</p>     |
+|                                   | <p>See <a href="WikiFormatting#Ta |
+|                                   | bles">WikiFormatting#Tables</a> f |
+|                                   | or details on the pipe-based tabl |
+|                                   | e syntax.</p></td>                |
+|                                   | </tr>                             |
+|                                   | </tbody>                          |
+|                                   | </table>                          |
+|                                   |                                   |
+|                                   | If one needs to add some          |
+|                                   | attributes to the table           |
+|                                   | itself\...                        |
+|                                   |                                   |
+|                                   | +---------+---------+---------+   |
+|                                   | | Left    | 1.1     | 2.1     |   |
+|                                   | | header  |         |         |   |
+|                                   | |         | 1.2     | 2.2     |   |
+|                                   | | Right   |         |         |   |
+|                                   | | header  |         |         |   |
+|                                   | +---------+---------+---------+   |
++-----------------------------------+-----------------------------------+
 
 Note that by default tables are assigned the \"wiki\" CSS class, which
 gives a distinctive look to the header cells and a default border to the
@@ -168,21 +244,38 @@ nor the cells will have a border, so this is a more effective way to get
 such an effect than having to specify a style=\"border: no\" parameter
 everywhere.
 
-Wiki Markup Display {{{\#!table class=\"\" \|\| 0\|\| 1\|\| 2\|\| \|\|
-10\|\| 20\|\| 30\|\| \|\| 11\|\| 22\|\| 33\|\| \|\|\|\|\|\|= numbers
-=\|\| }}}
-
-0 1 2 10 20 30 11 22 33 numbers
++-----------------------------------+-----------------------------------+
+| Wiki Markup Display               | {{{\#!table class=\"\" \|\| 0\|\| |
+|                                   | 1\|\| 2\|\| \|\| 10\|\| 20\|\|    |
+|                                   | 30\|\| \|\| 11\|\| 22\|\| 33\|\|  |
+|                                   | \|\|\|\|\|\|= numbers =\|\| }}}   |
+|                                   |                                   |
+|                                   |   ------- ---------- ---------- - |
+|                                   | --------                          |
+|                                   |   0 1 2   10 20 30   11 22 33   n |
+|                                   | umbers                            |
+|                                   |   ------- ---------- ---------- - |
+|                                   | --------                          |
++-----------------------------------+-----------------------------------+
 
 Other classes can be specified as alternatives (remember that you can
 define your own in
 [site/style.css](TracInterfaceCustomization#SiteAppearance) ).
 
-Wiki Markup Display {{{\#!table class=\"listing\" \|\| 0\|\| 1\|\| 2\|\|
-\|\| 10\|\| 20\|\| 30\|\| \|\| 11\|\| 22\|\| 33\|\| \|\|\|\|\|\|=
-numbers =\|\| }}}
-
-0 1 2 10 20 30 11 22 33 numbers
++-----------------------------------+-----------------------------------+
+| Wiki Markup Display               | {{{\#!table class=\"listing\"     |
+|                                   | \|\| 0\|\| 1\|\| 2\|\| \|\|       |
+|                                   | 10\|\| 20\|\| 30\|\| \|\| 11\|\|  |
+|                                   | 22\|\| 33\|\| \|\|\|\|\|\|=       |
+|                                   | numbers =\|\| }}}                 |
+|                                   |                                   |
+|                                   |   ------- ---------- ---------- - |
+|                                   | --------                          |
+|                                   |   0 1 2   10 20 30   11 22 33   n |
+|                                   | umbers                            |
+|                                   |   ------- ---------- ---------- - |
+|                                   | --------                          |
++-----------------------------------+-----------------------------------+
 
 HTML comments
 -------------
@@ -191,11 +284,9 @@ HTML comments are stripped from the output of the html processor. To add
 an HTML comment to a wiki page, use the htmlcomment processor (available
 since 0.12). For example, the following code block:
 
-Wiki Markup {{{ \#!htmlcomment This block is translated to an HTML
-comment. It can contain \<tags\> and &entities; that will not be escaped
-in the output. }}} Display \<!\-- This block is translated to an HTML
-comment. It can contain \<tags\> and &entities; that will not be escaped
-in the output. \--\>
+  ------------- ---------------------------------------------------------------------------------------------------------------------------------------------------- --------- ------------------------------------------------------------------------------------------------------------------------------------------
+  Wiki Markup   {{{ \#!htmlcomment This block is translated to an HTML comment. It can contain \<tags\> and &entities; that will not be escaped in the output. }}}   Display   \<!\-- This block is translated to an HTML comment. It can contain \<tags\> and &entities; that will not be escaped in the output. \--\>
+  ------------- ---------------------------------------------------------------------------------------------------------------------------------------------------- --------- ------------------------------------------------------------------------------------------------------------------------------------------
 
 Please note that the character sequence \"\--\" is not allowed in HTML
 comments, and will generate a rendering error.

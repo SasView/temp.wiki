@@ -65,11 +65,9 @@ be reviewed and the tutorial documentation will begin to be redone.
 Participants
 ------------
 
-Paul Butler (NIST) Steve King (ISIS) Andrew Jackson (ESS) Jeff Krzywon
-(NIST) Richard Heenan (ISIS) Torben Nielsen (ESS) Paul Kienzle (NIST)
-Wim Bouwman (DUT) Piotr Rozyczko (ESS) Adam Washington (Sheffield)
-Jurrian Bakker (DUT) Wojciech Potrzebowski (ESS) Miguel Gonzales (ILL)
-Steven Parnell (DUT)
+  ----------------------------------------------------------- ---------------------------------------------------------------- ------------------------------------------------------------ ------------------------------------------------------------------------------ --------------------------------------------
+  Paul Butler (NIST) Steve King (ISIS) Andrew Jackson (ESS)   Jeff Krzywon (NIST) Richard Heenan (ISIS) Torben Nielsen (ESS)   Paul Kienzle (NIST) Wim Bouwman (DUT) Piotr Rozyczko (ESS)   Adam Washington (Sheffield) Jurrian Bakker (DUT) Wojciech Potrzebowski (ESS)   Miguel Gonzales (ILL) Steven Parnell (DUT)
+  ----------------------------------------------------------- ---------------------------------------------------------------- ------------------------------------------------------------ ------------------------------------------------------------------------------ --------------------------------------------
 
 Progress and Outcomes
 ---------------------
@@ -177,71 +175,6 @@ Ticket Summary
 Milestone: SasView 4.0.0 (30 matches)
 -------------------------------------
 
-[Ticket](http://trac.sasview.org/query?status=closed&changetime=2016-03-12..2016-03-25&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
-[Resolution](http://trac.sasview.org/query?status=closed&changetime=2016-03-12..2016-03-25&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=resolution "Sort by Resolution (ascending)")
-[Summary](http://trac.sasview.org/query?status=closed&changetime=2016-03-12..2016-03-25&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=summary "Sort by Summary (ascending)")
-[Owner](http://trac.sasview.org/query?status=closed&changetime=2016-03-12..2016-03-25&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=owner "Sort by Owner (ascending)")
-[Reporter](http://trac.sasview.org/query?status=closed&changetime=2016-03-12..2016-03-25&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
-[\#556](/ticket/556 "View ticket") fixed [4.0 Windows local build is
-broken](/ticket/556 "View ticket") smk78
-[\#547](/ticket/547 "View ticket") fixed [Selecting an S(Q) causes
-SasView 4.0-alpha to hang](/ticket/547 "View ticket") smk78
-[\#545](/ticket/545 "View ticket") fixed [Integrated documentation tocs
-need manual updating when new models are
-added](/ticket/545 "View ticket") smk78 smk78
-[\#544](/ticket/544 "View ticket") fixed [control order in which fit
-parameters appear in gui for user supplied
-models](/ticket/544 "View ticket") ajj
-[\#538](/ticket/538 "View ticket") fixed [Need to clean out old
-sasmodels infrastructure from SasView](/ticket/538 "View ticket")
-krzywon butler [\#533](/ticket/533 "View ticket") fixed [Make
-polydispersy work in sasview with sasmodels](/ticket/533 "View ticket")
-ajj [\#532](/ticket/532 "View ticket") fixed [Handling of custom models
-via sasmodels](/ticket/532 "View ticket") gonzalezm ajj
-[\#531](/ticket/531 "View ticket") invalid [What\'s going on with fit
-threads?](/ticket/531 "View ticket") piotr
-[\#515](/ticket/515 "View ticket") fixed [SasView Menu bar
-clarity](/ticket/515 "View ticket") butler
-[\#511](/ticket/511 "View ticket") fixed [Restructure Document tree in
-User Documentation](/ticket/511 "View ticket") butler
-[\#509](/ticket/509 "View ticket") fixed [Replace J1.c with cephes
-implementation](/ticket/509 "View ticket") wojciech wojciech
-[\#506](/ticket/506 "View ticket") fixed [Fix loading of models in
-models.py and autodiscovery](/ticket/506 "View ticket") ajj butler
-[\#505](/ticket/505 "View ticket") fixed [List modules needing changing
-to accommodate sasmodels new structure](/ticket/505 "View ticket")
-butler [\#498](/ticket/498 "View ticket") fixed [\$HOME/.matplotlib
-conflicts](/ticket/498 "View ticket") ajj pkienzle
-[\#484](/ticket/484 "View ticket") fixed [lamellarPC is precision
-limited](/ticket/484 "View ticket") richardh pkienzle
-[\#476](/ticket/476 "View ticket") fixed [autogenerate theory curves for
-sasmodels documentation](/ticket/476 "View ticket") pkienzle
-[\#471](/ticket/471 "View ticket") fixed [Remove welcome menu item from
-help menu](/ticket/471 "View ticket") butler butler
-[\#456](/ticket/456 "View ticket") fixed [Provide DREAM Results Panel
-with something to identify data and age of results
-shown](/ticket/456 "View ticket") smk78
-[\#439](/ticket/439 "View ticket") fixed [Hayter Penfold MSA code needs
-checking](/ticket/439 "View ticket") richardh butler
-[\#434](/ticket/434 "View ticket") fixed [Display which Fit Option
-(optimizer) is in use on the FitPage](/ticket/434 "View ticket") smk78
-[\#411](/ticket/411 "View ticket") fixed [No stop button on simultaneous
-fit](/ticket/411 "View ticket") piotr pkienzle
-[\#410](/ticket/410 "View ticket") fixed [error with raspberry
-model](/ticket/410 "View ticket") ajj butler
-[\#377](/ticket/377 "View ticket") fixed [HayterMSAsq erratic results at
-very small Q and needs test on Mac](/ticket/377 "View ticket") pkienzle
-richardh [\#364](/ticket/364 "View ticket") fixed [Possible
-inconsistency in Poly\_GaussCoil model](/ticket/364 "View ticket") smk78
-gonzalezm [\#361](/ticket/361 "View ticket") fixed [Check all models for
-order of parameters being passed](/ticket/361 "View ticket") richardh
-ajj [\#348](/ticket/348 "View ticket") fixed [control order in which fit
-parameters appear in gui](/ticket/348 "View ticket") richardh richardh
-[\#347](/ticket/347 "View ticket") fixed [lamellarFFHG investigate
-polydisp integration](/ticket/347 "View ticket") richardh richardh
-[\#319](/ticket/319 "View ticket") fixed [sasmodels unit
-testing](/ticket/319 "View ticket") ajj
-[\#318](/ticket/318 "View ticket") fixed [Integration of sasmodels
-documentation with SasView](/ticket/318 "View ticket") smk78 ajj
-[\#270](/ticket/270 "View ticket") wontfix [Verify that BUMPS is
-computing reduced chisq correctly](/ticket/270 "View ticket") smk78
+  [Ticket](http://trac.sasview.org/query?status=closed&changetime=2016-03-12..2016-03-25&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)") [Resolution](http://trac.sasview.org/query?status=closed&changetime=2016-03-12..2016-03-25&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=resolution "Sort by Resolution (ascending)") [Summary](http://trac.sasview.org/query?status=closed&changetime=2016-03-12..2016-03-25&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=summary "Sort by Summary (ascending)") [Owner](http://trac.sasview.org/query?status=closed&changetime=2016-03-12..2016-03-25&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=owner "Sort by Owner (ascending)") [Reporter](http://trac.sasview.org/query?status=closed&changetime=2016-03-12..2016-03-25&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
+  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  [\#556](/ticket/556 "View ticket") fixed [4.0 Windows local build is broken](/ticket/556 "View ticket") smk78

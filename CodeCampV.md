@@ -55,10 +55,9 @@ documentation and improved reliability.
 Participants
 ------------
 
-Mathieu Doucet (ORNL) Andrew Jackson (ESS) Paul Butler (NIST) Steve King
-(STFC) Ricardo Ferraz Leal (ORNL) Piotr Rozyczko (ESS) Jeff Krzywon
-(NIST) Richard Heenan (STFC) Wim Bouwman (Delft) Wojciech Potrzebowski
-(ESS) Dirk Honecker (ILL) David Mannicke (ANSTO) Jurrian Bakker (Delft)
+  --------------------------------------------------------------------------------- ------------------------------------------------------------------------------------------- -------------------------------------------------------------------------------------------- ------------------------
+  Mathieu Doucet (ORNL) Andrew Jackson (ESS) Paul Butler (NIST) Steve King (STFC)   Ricardo Ferraz Leal (ORNL) Piotr Rozyczko (ESS) Jeff Krzywon (NIST) Richard Heenan (STFC)   Wim Bouwman (Delft) Wojciech Potrzebowski (ESS) Dirk Honecker (ILL) David Mannicke (ANSTO)   Jurrian Bakker (Delft)
+  --------------------------------------------------------------------------------- ------------------------------------------------------------------------------------------- -------------------------------------------------------------------------------------------- ------------------------
 
 Progress and Outcomes
 ---------------------
@@ -196,212 +195,51 @@ Ticket Summary
 Milestone: SansView 2.1.1 (1 match)
 -----------------------------------
 
-[Ticket](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
-[Resolution](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=resolution "Sort by Resolution (ascending)")
-[Summary](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=summary "Sort by Summary (ascending)")
-[Owner](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=owner "Sort by Owner (ascending)")
-[Reporter](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
-[\#70](/ticket/70 "View ticket") fixed [Hayter Penfold model gives
-incorrect result](/ticket/70 "View ticket") butlerpd
-
-Milestone: SasView 4.0.0 (10 matches)
--------------------------------------
-
-[Ticket](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
-[Resolution](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=resolution "Sort by Resolution (ascending)")
-[Summary](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=summary "Sort by Summary (ascending)")
-[Owner](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=owner "Sort by Owner (ascending)")
-[Reporter](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
-[\#623](/ticket/623 "View ticket") fixed [Data Info should display shape
-of 2D data](/ticket/623 "View ticket") lewis
-[\#622](/ticket/622 "View ticket") obsolete [Data2D stores no
-information about the shape/dimensionality of the
-data](/ticket/622 "View ticket") lewis
-[\#615](/ticket/615 "View ticket") fixed [loading invariant analysis
-doesn\'t](/ticket/615 "View ticket") butler
-[\#585](/ticket/585 "View ticket") fixed [Need to develop
-\"marketplace\" for new models](/ticket/585 "View ticket") lewis butler
-[\#447](/ticket/447 "View ticket") fixed [Saving plot as Raw RGBA format
-generates an image-less file](/ticket/447 "View ticket") smk78 smk78
-[\#445](/ticket/445 "View ticket") fixed [Re-position of Add Text in a
-plot panel is not possible](/ticket/445 "View ticket") lewis butler
-[\#368](/ticket/368 "View ticket") fixed [clean up ImageViewer
-interface](/ticket/368 "View ticket") butler butler
-[\#293](/ticket/293 "View ticket") fixed [Add polymer micelle
-model](/ticket/293 "View ticket") butler
-[\#259](/ticket/259 "View ticket") fixed [Unselect all data does not
-include sub-datasets](/ticket/259 "View ticket") lewis ajj
-[\#245](/ticket/245 "View ticket") fixed [Allow user to set plot
-range](/ticket/245 "View ticket") lewis mathieu
-
-Milestone: SasView 4.1.0 (64 matches)
--------------------------------------
-
-[Ticket](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
-[Resolution](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=resolution "Sort by Resolution (ascending)")
-[Summary](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=summary "Sort by Summary (ascending)")
-[Owner](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=owner "Sort by Owner (ascending)")
-[Reporter](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
-[\#755](/ticket/755 "View ticket") duplicate [S(q) models should not
-have scale and background parameters added](/ticket/755 "View ticket")
-ajj ajj [\#752](/ticket/752 "View ticket") duplicate [\"compute\" button
-still not working](/ticket/752 "View ticket") richardh
-[\#751](/ticket/751 "View ticket") fixed [load\_models now ignores old
-sasview 3 custom models](/ticket/751 "View ticket") mathieu richardh
-[\#749](/ticket/749 "View ticket") fixed [Also allow the Python
-Shell/Editor to be invoked from the Fitting \> Edit Custom Models
-sub-menu](/ticket/749 "View ticket") smk78 richardh
-[\#748](/ticket/748 "View ticket") duplicate [plug-in model unit tests
-from python shell not always working?](/ticket/748 "View ticket")
-pkienzle richardh [\#744](/ticket/744 "View ticket") fixed [Old-style
-custom models don\'t load](/ticket/744 "View ticket") wojciech
-[\#739](/ticket/739 "View ticket") duplicate [Load project
-issues](/ticket/739 "View ticket") krzywon richardh
-[\#737](/ticket/737 "View ticket") fixed [Fix Report
-Results](/ticket/737 "View ticket") krzywon smk78
-[\#736](/ticket/736 "View ticket") fixed [Review new File Converter
-documentation](/ticket/736 "View ticket") smk78 smk78
-[\#734](/ticket/734 "View ticket") fixed [Review new GPU and OpenCL
-documentation](/ticket/734 "View ticket") smk78 smk78
-[\#733](/ticket/733 "View ticket") wontfix [Check orientational
-distribution](/ticket/733 "View ticket") dirk dirk
-[\#732](/ticket/732 "View ticket") fixed [Let a custom model class name
-differ from its model name](/ticket/732 "View ticket") mathieu mathieu
-[\#730](/ticket/730 "View ticket") fixed [Theories not deleted when
-before loading project file](/ticket/730 "View ticket") krzywon krzywon
-[\#722](/ticket/722 "View ticket") invalid [Fitting Range and Checked
-Fit Parameters Not Saved](/ticket/722 "View ticket") krzywon
-[\#720](/ticket/720 "View ticket") fixed [Incorporate instructions for
-running the SESANS GUI](/ticket/720 "View ticket") smk78 smk78
-[\#718](/ticket/718 "View ticket") fixed [Magentism crashes SasView on
-Mac](/ticket/718 "View ticket") wojciech wojciech
-[\#714](/ticket/714 "View ticket") fixed [cannot set custom smearing
-without data](/ticket/714 "View ticket") mathieu pkienzle
-[\#712](/ticket/712 "View ticket") fixed [Clean up test data
-folder](/ticket/712 "View ticket") smk78 smk78
-[\#710](/ticket/710 "View ticket") fixed [Update the test data
-documentation](/ticket/710 "View ticket") smk78 smk78
-[\#709](/ticket/709 "View ticket") fixed [Update data\_formats.rst when
-File Converter branch merged](/ticket/709 "View ticket") smk78 smk78
-[\#706](/ticket/706 "View ticket") fixed [testing custom models -
-issues?](/ticket/706 "View ticket") pkienzle richardh
-[\#705](/ticket/705 "View ticket") fixed [No about menu item on
-Mac](/ticket/705 "View ticket") ajj ajj
-[\#704](/ticket/704 "View ticket") fixed [Add documentation on Hankel
-transformation for SESANS](/ticket/704 "View ticket") wimbouwman
-wimbouwman [\#703](/ticket/703 "View ticket") fixed [Make the Python
-Shell Check Model error/info popup window
-bigger](/ticket/703 "View ticket") piotr smk78
-[\#701](/ticket/701 "View ticket") fixed [Update documentation of data
-formats to Include SESANS](/ticket/701 "View ticket") wimbouwman
-wimbouwman [\#700](/ticket/700 "View ticket") fixed [Add ANSTO logo to
-website footer](/ticket/700 "View ticket") smk78 smk78
-[\#698](/ticket/698 "View ticket") fixed [Remove Select All parameters
-checkbox from FitPage](/ticket/698 "View ticket") mathieu smk78
-[\#697](/ticket/697 "View ticket") fixed [Change default for parameter
-selection boxes on FitPage](/ticket/697 "View ticket") mathieu smk78
-[\#696](/ticket/696 "View ticket") fixed [Investigate core shell bicelle
-model](/ticket/696 "View ticket") butler richardh
-[\#694](/ticket/694 "View ticket") fixed [Compute button does nothing
-when there is data in the fit page](/ticket/694 "View ticket") ajj ajj
-[\#693](/ticket/693 "View ticket") fixed [Update Acknowledgement
-window](/ticket/693 "View ticket") smk78 smk78
-[\#692](/ticket/692 "View ticket") fixed [Update About
-window](/ticket/692 "View ticket") smk78 smk78
-[\#690](/ticket/690 "View ticket") fixed [Update acknowledgement text in
-local\_config.py when corfunc branch is
-merged](/ticket/690 "View ticket") smk78 smk78
-[\#689](/ticket/689 "View ticket") fixed [Generate Zenodo DOI\'s for
-4.0-beta and 4.0 release](/ticket/689 "View ticket") smk78
-[\#687](/ticket/687 "View ticket") fixed [Rescale smeared to unsmeared
-model](/ticket/687 "View ticket") mathieu mathieu
-[\#684](/ticket/684 "View ticket") fixed [Merge file converter
-branch](/ticket/684 "View ticket") ajj smk78
-[\#683](/ticket/683 "View ticket") fixed [Merge corfunc
-branch](/ticket/683 "View ticket") ajj smk78
-[\#682](/ticket/682 "View ticket") fixed [copy paste parameters should
-also copy constraints](/ticket/682 "View ticket") piotr butler
-[\#678](/ticket/678 "View ticket") wontfix [Hard crash when running
-complex model on GPU](/ticket/678 "View ticket") pkienzle
-[\#675](/ticket/675 "View ticket") fixed [Reparameterize
-hollow\_cylinder](/ticket/675 "View ticket") richardh butler
-[\#674](/ticket/674 "View ticket") fixed [custom model name and id must
-be the same](/ticket/674 "View ticket") mathieu pkienzle
-[\#673](/ticket/673 "View ticket") fixed [custom models override builtin
-models of the same name](/ticket/673 "View ticket") mathieu pkienzle
-[\#666](/ticket/666 "View ticket") fixed [OpenCL errors on
-exit](/ticket/666 "View ticket") wojciech pkienzle
-[\#664](/ticket/664 "View ticket") fixed [custom models not appearing
-with structure factor button](/ticket/664 "View ticket") mathieu
-pkienzle [\#662](/ticket/662 "View ticket") fixed [Allow editing of C
-models from SasView GUI tools](/ticket/662 "View ticket") piotr butler
-[\#656](/ticket/656 "View ticket") fixed [Add link to model marketplace
-in SasView](/ticket/656 "View ticket") mathieu lewis
-[\#652](/ticket/652 "View ticket") fixed [Logging is broken when \"error
-while determining build number\" is emitted](/ticket/652 "View ticket")
-wojciech smk78 [\#638](/ticket/638 "View ticket") fixed [Instrumental
-smearing not set automatically based on data](/ticket/638 "View ticket")
-mathieu ajj [\#637](/ticket/637 "View ticket") fixed [Add timestamp to
-console log entries](/ticket/637 "View ticket") piotr ajj
-[\#629](/ticket/629 "View ticket") fixed [Save Analysis option greyed
-out](/ticket/629 "View ticket") piotr lewis
-[\#624](/ticket/624 "View ticket") fixed [custom models reloaded too
-often](/ticket/624 "View ticket") wojciech pkienzle
-[\#616](/ticket/616 "View ticket") fixed [Problem with Generic
-Scattering Calculator buttons](/ticket/616 "View ticket") butler butler
-[\#581](/ticket/581 "View ticket") fixed [min value on flat background
-should not be zero but -inf](/ticket/581 "View ticket") richardh
-richardh [\#576](/ticket/576 "View ticket") fixed [updated custom models
-not being recompiled](/ticket/576 "View ticket") wojciech pkienzle
-[\#553](/ticket/553 "View ticket") fixed [be\_polyelectrolyte model
-docs](/ticket/553 "View ticket") richardh richardh
-[\#535](/ticket/535 "View ticket") fixed [Change category management to
-load from models rather than default json
-file](/ticket/535 "View ticket") mathieu ajj
-[\#512](/ticket/512 "View ticket") fixed [Add Menu Help to User
-Documentation](/ticket/512 "View ticket") smk78 butler
-[\#500](/ticket/500 "View ticket") fixed [Support loading of data files
-from Anton Parr SAXSess](/ticket/500 "View ticket") krzywon ajj
-[\#493](/ticket/493 "View ticket") fixed [Data Operations should allow
-for reasonable numerical fluctuations in q](/ticket/493 "View ticket")
-mathieu butler [\#419](/ticket/419 "View ticket") fixed [Move GIT
-revision number to build script](/ticket/419 "View ticket") wojciech
-krzywon [\#415](/ticket/415 "View ticket") duplicate [Save Project and
-Save Analysis don\'t open on double clicking](/ticket/415 "View ticket")
-krzywon krzywon [\#288](/ticket/288 "View ticket") fixed [Problem with
-multishell model - glitches at high Q](/ticket/288 "View ticket") ajj
-ajj [\#240](/ticket/240 "View ticket") fixed [Fix
-License.txt](/ticket/240 "View ticket") ajj butler
-[\#10](/ticket/10 "View ticket") fixed [Save Analysis doesn\'t work for
-combined models](/ticket/10 "View ticket") jhjcho ajjackson
-
-Milestone: Admin Tasks (2 matches)
-----------------------------------
-
-[Ticket](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
-[Resolution](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=resolution "Sort by Resolution (ascending)")
-[Summary](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=summary "Sort by Summary (ascending)")
-[Owner](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=owner "Sort by Owner (ascending)")
-[Reporter](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
-[\#711](/ticket/711 "View ticket") fixed [github integration not working
-on sasmodels](/ticket/711 "View ticket") ajj butler
-[\#699](/ticket/699 "View ticket") fixed [Push new documentation to the
-website](/ticket/699 "View ticket") ajj smk78
-
-Milestone: SasView Next Release +1 (4 matches)
-----------------------------------------------
-
-[Ticket](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
-[Resolution](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=resolution "Sort by Resolution (ascending)")
-[Summary](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=summary "Sort by Summary (ascending)")
-[Owner](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=owner "Sort by Owner (ascending)")
-[Reporter](http://trac.sasview.org/query?status=closed&changetime=2016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
-[\#605](/ticket/605 "View ticket") obsolete [swollen sphere
-parameterization](/ticket/605 "View ticket") pkienzle
-[\#503](/ticket/503 "View ticket") wontfix [Problems with Proxies OS X
-10.9](/ticket/503 "View ticket") ajj John White
-[\#412](/ticket/412 "View ticket") wontfix [Do we use
-libxml2?](/ticket/412 "View ticket") smk78
-[\#250](/ticket/250 "View ticket") wontfix [On Mac with WX 3.0 can kill
-fitting perspective and can\'t get it back](/ticket/250 "View ticket")
-ajj ajj
++-----------------------------------------------------------------------+
+| [Ticket](http://trac.sasview.org/query?status=closed&changetime=2016- |
+| 10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=sum |
+| mary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")    |
+| [Resolution](http://trac.sasview.org/query?status=closed&changetime=2 |
+| 016-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col |
+| =summary&col=owner&col=reporter&order=resolution "Sort by Resolution  |
+| (ascending)")                                                         |
+| [Summary](http://trac.sasview.org/query?status=closed&changetime=2016 |
+| -10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=su |
+| mmary&col=owner&col=reporter&order=summary "Sort by Summary (ascendin |
+| g)")                                                                  |
+| [Owner](http://trac.sasview.org/query?status=closed&changetime=2016-1 |
+| 0-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=summ |
+| ary&col=owner&col=reporter&order=owner "Sort by Owner (ascending)")   |
+| [Reporter](http://trac.sasview.org/query?status=closed&changetime=201 |
+| 6-10-03..2016-10-11&group=milestone&max=0&col=id&col=resolution&col=s |
+| ummary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascen |
+| ding)")                                                               |
++=======================================================================+
+| [\#70](/ticket/70 "View ticket") fixed [Hayter Penfold model gives    |
+| incorrect result](/ticket/70 "View ticket") butlerpd                  |
++-----------------------------------------------------------------------+
+| Milestone: SasView 4.0.0 (10 matches)                                 |
+| -------------------------------------                                 |
++-----------------------------------------------------------------------+
+| [\#623](/ticket/623 "View ticket") fixed [Data Info should display    |
+| shape of 2D data](/ticket/623 "View ticket") lewis                    |
++-----------------------------------------------------------------------+
+| Milestone: SasView 4.1.0 (64 matches)                                 |
+| -------------------------------------                                 |
++-----------------------------------------------------------------------+
+| [\#755](/ticket/755 "View ticket") duplicate [S(q) models should not  |
+| have scale and background parameters                                  |
+| added](/ticket/755 "View ticket") ajj ajj                             |
++-----------------------------------------------------------------------+
+| Milestone: Admin Tasks (2 matches)                                    |
+| ----------------------------------                                    |
++-----------------------------------------------------------------------+
+| [\#711](/ticket/711 "View ticket") fixed [github integration not      |
+| working on sasmodels](/ticket/711 "View ticket") ajj butler           |
++-----------------------------------------------------------------------+
+| Milestone: SasView Next Release +1 (4 matches)                        |
+| ----------------------------------------------                        |
++-----------------------------------------------------------------------+
+| [\#605](/ticket/605 "View ticket") obsolete [swollen sphere           |
+| parameterization](/ticket/605 "View ticket") pkienzle                 |
++-----------------------------------------------------------------------+

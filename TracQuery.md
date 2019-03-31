@@ -294,18 +294,9 @@ Results (1 - 3 of 780)
 [11](http://trac.sasview.org/query?status=closed&max=3&page=11&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Page 11")
 [→](/query?status=closed&max=3&page=2&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Next Page")
 
-[Ticket](http://trac.sasview.org/query?status=closed&max=3&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)")
-[Resolution](http://trac.sasview.org/query?status=closed&max=3&col=id&col=resolution&col=summary&col=owner&col=reporter&order=resolution "Sort by Resolution (ascending)")
-[Summary](http://trac.sasview.org/query?status=closed&max=3&col=id&col=resolution&col=summary&col=owner&col=reporter&order=summary "Sort by Summary (ascending)")
-[Owner](http://trac.sasview.org/query?status=closed&max=3&col=id&col=resolution&col=summary&col=owner&col=reporter&order=owner "Sort by Owner (ascending)")
-[Reporter](http://trac.sasview.org/query?status=closed&max=3&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
-[\#1262](/ticket/1262 "View ticket") fixed [Recreate missing mailing
-list archives from personal mailbox](/ticket/1262 "View ticket") ajj ajj
-[\#1261](/ticket/1261 "View ticket") duplicate [Default parameters for
-RPA model are generating an invalid example
-plot](/ticket/1261 "View ticket") smk78
-[\#1260](/ticket/1260 "View ticket") duplicate [Provide enhanced plugin
-testing in GUI](/ticket/1260 "View ticket") smk78
+  [Ticket](http://trac.sasview.org/query?status=closed&max=3&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id "Sort by Ticket (ascending)") [Resolution](http://trac.sasview.org/query?status=closed&max=3&col=id&col=resolution&col=summary&col=owner&col=reporter&order=resolution "Sort by Resolution (ascending)") [Summary](http://trac.sasview.org/query?status=closed&max=3&col=id&col=resolution&col=summary&col=owner&col=reporter&order=summary "Sort by Summary (ascending)") [Owner](http://trac.sasview.org/query?status=closed&max=3&col=id&col=resolution&col=summary&col=owner&col=reporter&order=owner "Sort by Owner (ascending)") [Reporter](http://trac.sasview.org/query?status=closed&max=3&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter "Sort by Reporter (ascending)")
+  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  [\#1262](/ticket/1262 "View ticket") fixed [Recreate missing mailing list archives from personal mailbox](/ticket/1262 "View ticket") ajj ajj
 
 1
 [2](http://trac.sasview.org/query?status=closed&max=3&page=2&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Page 2")
@@ -344,40 +335,16 @@ Results (1 - 3 of 780)
 [11](http://trac.sasview.org/query?status=closed&max=3&page=11&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 11")
 [→](/query?status=closed&max=3&page=2&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id "Next Page")
 
-[Ticket](http://trac.sasview.org/query?status=closed&max=3&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id&row=description "Sort by Ticket (ascending)")
-[Resolution](http://trac.sasview.org/query?status=closed&max=3&col=id&col=resolution&col=summary&col=owner&col=reporter&order=resolution&row=description "Sort by Resolution (ascending)")
-[Summary](http://trac.sasview.org/query?status=closed&max=3&col=id&col=resolution&col=summary&col=owner&col=reporter&order=summary&row=description "Sort by Summary (ascending)")
-[Owner](http://trac.sasview.org/query?status=closed&max=3&col=id&col=resolution&col=summary&col=owner&col=reporter&order=owner&row=description "Sort by Owner (ascending)")
-[Reporter](http://trac.sasview.org/query?status=closed&max=3&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter&row=description "Sort by Reporter (ascending)")
-[\#1262](/ticket/1262 "View ticket") fixed [Recreate missing mailing
-list archives from personal mailbox](/ticket/1262 "View ticket") ajj ajj
-Description
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  [Ticket](http://trac.sasview.org/query?status=closed&max=3&col=id&col=resolution&col=summary&col=owner&col=reporter&order=id&row=description "Sort by Ticket (ascending)")
+  [Resolution](http://trac.sasview.org/query?status=closed&max=3&col=id&col=resolution&col=summary&col=owner&col=reporter&order=resolution&row=description "Sort by Resolution (ascending)")
+  [Summary](http://trac.sasview.org/query?status=closed&max=3&col=id&col=resolution&col=summary&col=owner&col=reporter&order=summary&row=description "Sort by Summary (ascending)")
+  [Owner](http://trac.sasview.org/query?status=closed&max=3&col=id&col=resolution&col=summary&col=owner&col=reporter&order=owner&row=description "Sort by Owner (ascending)")
+  [Reporter](http://trac.sasview.org/query?status=closed&max=3&col=id&col=resolution&col=summary&col=owner&col=reporter&order=reporter&row=description "Sort by Reporter (ascending)")
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  [\#1262](/ticket/1262 "View ticket") fixed [Recreate missing mailing list archives from personal mailbox](/ticket/1262 "View ticket") ajj ajj
 
-Mail archives haven\'t been working since 2017. In order to recreate
-them, need to search/process personal mailbox to get all the messages
-into mbox format to then be uploaded and run through the mailman
-archiver.
-
-[\#1261](/ticket/1261 "View ticket") duplicate [Default parameters for
-RPA model are generating an invalid example
-plot](/ticket/1261 "View ticket") smk78 Description
-
-The default parameters for the RPA model are generating an invalid
-example 1D plot in the model documentation.
-
-[\#1260](/ticket/1260 "View ticket") duplicate [Provide enhanced plugin
-testing in GUI](/ticket/1260 "View ticket") smk78 Description
-
-Carried forward from
-[\#668](http://trac.sasview.org/ticket/668 "defect: Update plugin model documentation and testing (closed: fixed)")
-:
-
-The run\_one() and compare.main() functions are currently only
-implemented in the developer version of SasView.
-
-They could be implemented in the release version and provided as menu
-bar options (eg, \"Compare\", \"Compare Random\" and \"Show Help\") to
-augment the complicated command line usage described in the docs.
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 1
 [2](http://trac.sasview.org/query?status=closed&max=3&page=2&col=id&col=resolution&col=summary&col=owner&col=reporter&desc=1&order=id&row=description "Page 2")
@@ -404,17 +371,15 @@ character with a backslash (\\).
 
 The available operators are:
 
-**=** the field content exactly matches one of the values **\~=** the
-field content contains one or more of the values **\^=** the field
-content starts with one of the values **\$=** the field content ends
-with one of the values
+  ----------------------------------------------------------- -------------------------------------------------------------- --------------------------------------------------------- -------------------------------------------------------
+  **=** the field content exactly matches one of the values   **\~=** the field content contains one or more of the values   **\^=** the field content starts with one of the values   **\$=** the field content ends with one of the values
+  ----------------------------------------------------------- -------------------------------------------------------------- --------------------------------------------------------- -------------------------------------------------------
 
 All of these operators can also be negated:
 
-**!=** the field content matches none of the values **!\~=** the field
-content does not contain any of the values **!\^=** the field content
-does not start with any of the values **!\$=** the field content does
-not end with any of the values
+  ----------------------------------------------------- --------------------------------------------------------------- ------------------------------------------------------------------ ----------------------------------------------------------------
+  **!=** the field content matches none of the values   **!\~=** the field content does not contain any of the values   **!\^=** the field content does not start with any of the values   **!\$=** the field content does not end with any of the values
+  ----------------------------------------------------- --------------------------------------------------------------- ------------------------------------------------------------------ ----------------------------------------------------------------
 
 The date fields created and modified can be constrained by using the =
 operator and specifying a value containing two dates separated by two
@@ -426,11 +391,9 @@ and \"now\", as well as Bugzilla-style date specifications like \"1d\",
 respectively. Spaces in date specifications can be left out to avoid
 having to quote the query string.
 
-**created=2007-01-01..2008-01-01** query tickets created in 2007
-**created=lastmonth..thismonth** query tickets created during the
-previous month **modified=1weekago..** query tickets that have been
-modified in the last week **modified=..30daysago** query tickets that
-have been inactive for the last 30 days
+  ------------------------------------------------------------------ ---------------------------------------------------------------------------------- -------------------------------------------------------------------------------- -------------------------------------------------------------------------------------
+  **created=2007-01-01..2008-01-01** query tickets created in 2007   **created=lastmonth..thismonth** query tickets created during the previous month   **modified=1weekago..** query tickets that have been modified in the last week   **modified=..30daysago** query tickets that have been inactive for the last 30 days
+  ------------------------------------------------------------------ ---------------------------------------------------------------------------------- -------------------------------------------------------------------------------- -------------------------------------------------------------------------------------
 
 ------------------------------------------------------------------------
 

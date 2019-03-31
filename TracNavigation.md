@@ -46,8 +46,9 @@ is the page the user sees after hitting the logout button.
 
 Possible URL formats (for .href or .redirect):
 
-**config** **redirect to** wiki/Logout /projects/env/wiki/Logout
-http://hostname/ http://hostname/ /projects /projects
+  ---------------------------- --------------------------------------- ----------------------------------- ---------------------
+  **config** **redirect to**   wiki/Logout /projects/env/wiki/Logout   http://hostname/ http://hostname/   /projects /projects
+  ---------------------------- --------------------------------------- ----------------------------------- ---------------------
 
 ### \[trac\]
 

@@ -15,8 +15,9 @@ environment.
 List of Active [InterTrac](InterTrac) Prefixes
 ----------------------------------------------
 
-*Prefix* *Trac Site* [**trac**](http://trac.edgewall.org/timeline) [The
-Trac Project](http://trac.edgewall.org)
+  ---------------------- --------------------------------------------------------------------------------------------
+  *Prefix* *Trac Site*   [**trac**](http://trac.edgewall.org/timeline) [The Trac Project](http://trac.edgewall.org)
+  ---------------------- --------------------------------------------------------------------------------------------
 
 Link Syntax
 -----------

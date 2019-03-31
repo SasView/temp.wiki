@@ -53,22 +53,24 @@ Travel and Accommodation
 Contact Information
 -------------------
 
--   DMSC filial af European Spallation Source ESS AB, Sverige
--   Post address: Universitetsparken 5, 2100 København Ø
--   Visiting address: ESS Copenhagen, Universitetsparken 1, Syd 2 sal.
-    2100 København Ø
-
-<!-- -->
-
--   Torben Nieslen
--   Mobile: +46 72 179 2234
-
-<!-- -->
-
--   Thomas Larsen
--   Administrative Assistance
--   Mobile: +46 72 179 2268
--   Phone: +46 468883268
++-----------------------------------------------------------------------+
+| -   DMSC filial af European Spallation Source ESS AB, Sverige         |
+| -   Post address: Universitetsparken 5, 2100 København Ø              |
+| -   Visiting address: ESS Copenhagen, Universitetsparken 1, Syd 2     |
+|     sal. 2100 København Ø                                             |
+|                                                                       |
+| <!-- -->                                                              |
+|                                                                       |
+| -   Torben Nieslen                                                    |
+| -   Mobile: +46 72 179 2234                                           |
+|                                                                       |
+| <!-- -->                                                              |
+|                                                                       |
+| -   Thomas Larsen                                                     |
+| -   Administrative Assistance                                         |
+| -   Mobile: +46 72 179 2268                                           |
+| -   Phone: +46 468883268                                              |
++-----------------------------------------------------------------------+
 
 Confirmed participants
 ----------------------

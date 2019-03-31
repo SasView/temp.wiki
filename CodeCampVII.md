@@ -93,15 +93,6 @@ In the last column please indicate if you want to use an external screen
 during the code camp and what operating system you work on. I will do my
 best to supply them.
 
-ParticipantAffiliationArrivalDepartureHotel External Screen?/OS Notes
-Paul Butler NIST 22nd 30th Kong Arther No Andrew Jackson ESS 23rd 29th
-Kong Arthur No Will arrive a bit late on the 23rd - latest lunchtime.
-Will be in Lund all day 25th/26th for another meeting) Piotr Rozyczko
-ESS N/A N/A N/A Yes, Win Wojtek Potrzebowski ESS N/A N/A N/A Yes/OSX
-Celine Durniak ESS N/A N/A N/A Yes/OSX Torben Roland Nielsen ESS N/A N/A
-N?A Yes/OSX Richard Heenan ISIS 23rd, 12:40 CPH 29th (16:35 at cph) Kong
-Arthur (except will be in Lund night of 25th) Adam Washington ISIS 23rd
-29th (16:35 at cph) Kong Arthur Yes, Linux & Win Jeff Krzywon NIST 23rd,
-11:05 CPH 29th, 09:55 CPH Kong Arthur Yes, Win Tim Snow Diamond 22nd,
-09:43 CPH (BA812) 26th, 20:15 CPH (BA821) Kong Arthur Yes, Mac Dirk
-Honecker ILL 22nd 30th Kong Arthur No
+  ------------- --------------------------------------------------------------- ------------------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------- ----------------------------------------- --------------------------------------------- ---------------------------------------- ----------------------------------------------- ------------------------------------------------------------------------------------------------------------ ---------------------------------------------------------------------------- ------------------------------------------------------------------------ --------------------------------------------------------------------------------------- --------------------------------------------
+  Participant   Affiliation Arrival Departure Hotel External Screen?/OS Notes   Paul Butler NIST 22nd 30th Kong Arther No   Andrew Jackson ESS 23rd 29th Kong Arthur No Will arrive a bit late on the 23rd - latest lunchtime. Will be in Lund all day 25th/26th for another meeting)   Piotr Rozyczko ESS N/A N/A N/A Yes, Win   Wojtek Potrzebowski ESS N/A N/A N/A Yes/OSX   Celine Durniak ESS N/A N/A N/A Yes/OSX   Torben Roland Nielsen ESS N/A N/A N?A Yes/OSX   Richard Heenan ISIS 23rd, 12:40 CPH 29th (16:35 at cph) Kong Arthur (except will be in Lund night of 25th)   Adam Washington ISIS 23rd 29th (16:35 at cph) Kong Arthur Yes, Linux & Win   Jeff Krzywon NIST 23rd, 11:05 CPH 29th, 09:55 CPH Kong Arthur Yes, Win   Tim Snow Diamond 22nd, 09:43 CPH (BA812) 26th, 20:15 CPH (BA821) Kong Arthur Yes, Mac   Dirk Honecker ILL 22nd 30th Kong Arthur No
+  ------------- --------------------------------------------------------------- ------------------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------- ----------------------------------------- --------------------------------------------- ---------------------------------------- ----------------------------------------------- ------------------------------------------------------------------------------------------------------------ ---------------------------------------------------------------------------- ------------------------------------------------------------------------ --------------------------------------------------------------------------------------- --------------------------------------------

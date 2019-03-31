@@ -1,11 +1,9 @@
 KEMM37 Lab 1B - SANS Data Analysis using SasView
 ================================================
 
-**Table of Contents** [3. Fitting SANS data](KEMM37_Lab1B#section3) [3.1
-Background Information](KEMM37_Lab1B#section31) [3.2 Calculating
-Scattering Length Density](KEMM37_Lab1B#section32) [3.3 Loading and
-Plotting the data](KEMM37_Lab1B#section33) [3.4 Fitting the
-data](KEMM37_Lab1B#section34) [Resources](KEMM37_Lab1B#resources)
+  ----------------------- ----------------------------------------------- ------------------------------------------------------ --------------------------------------------------------------------- ------------------------------------------------------------- ------------------------------------------------ -------------------------------------
+  **Table of Contents**   [3. Fitting SANS data](KEMM37_Lab1B#section3)   [3.1 Background Information](KEMM37_Lab1B#section31)   [3.2 Calculating Scattering Length Density](KEMM37_Lab1B#section32)   [3.3 Loading and Plotting the data](KEMM37_Lab1B#section33)   [3.4 Fitting the data](KEMM37_Lab1B#section34)   [Resources](KEMM37_Lab1B#resources)
+  ----------------------- ----------------------------------------------- ------------------------------------------------------ --------------------------------------------------------------------- ------------------------------------------------------------- ------------------------------------------------ -------------------------------------
 
 3. Fitting SANS data
 --------------------
@@ -33,10 +31,9 @@ eutectic solvent formed from a 1:2 molar ratio mixture of [​choline
 chloride](https://en.wikipedia.org/wiki/Choline_chloride) and
 [​urea](https://en.wikipedia.org/wiki/Urea) .
 
-Sodium Dodecyl SulfateCholine ChlorideUrea
-[![](http://trac.sasview.org/raw-attachment/wiki/KEMM37/Lab1B/kemm37_sds.png)](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1B/kemm37_sds.png)
-[![](http://trac.sasview.org/raw-attachment/wiki/KEMM37/Lab1B/kemm37_choline.png)](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1B/kemm37_choline.png)
-[![](http://trac.sasview.org/raw-attachment/wiki/KEMM37/Lab1B/kemm37_urea.png)](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1B/kemm37_urea.png)
+  ---------------------------------------------- -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Sodium Dodecyl Sulfate Choline Chloride Urea   [![](http://trac.sasview.org/raw-attachment/wiki/KEMM37/Lab1B/kemm37_sds.png)](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1B/kemm37_sds.png) [![](http://trac.sasview.org/raw-attachment/wiki/KEMM37/Lab1B/kemm37_choline.png)](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1B/kemm37_choline.png) [![](http://trac.sasview.org/raw-attachment/wiki/KEMM37/Lab1B/kemm37_urea.png)](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1B/kemm37_urea.png)
+  ---------------------------------------------- -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 **TASK 11:** Download the SANS data :
 [KEMM37SasViewTutorialData.zip](http://trac.sasview.org/attachment/wiki/KEMM37/Lab1B/KEMM37SasViewTutorialData.zip "Attachment 'KEMM37SasViewTutorialData.zip' in KEMM37/Lab1B")
@@ -56,11 +53,9 @@ signal from incoherent scattering. There were 7 samples with 0.2 wt%,
 0.5 wt%, 1.0 wt%, 2.0 wt%, 5.0 wt%, 7.5 wt% and 10 wt% of SDS in the DES
 with the filenames corresponding to each sample given below:
 
-Surfactant Concentration (wt%) Data File 0.2
-0p2hSDS\_dChCldUrea\_sub.txt 0.5 0p5hSDS\_dChCldUrea\_sub.txt 1.0
-1hSDS\_dChCldUrea\_sub.txt 2.0 2hSDS\_dChCldUrea\_sub.txt 5.0
-5hSDS\_dChCldUrea\_sub.txt 7.5 7p5hSDS\_dChCldUrea\_sub.txt 10.0
-10hSDS\_dChCldUrea\_sub.txt
+  ------------------------------------------ ---------------------------------- ---------------------------------- -------------------------------- -------------------------------- -------------------------------- ---------------------------------- ----------------------------------
+  Surfactant Concentration (wt%) Data File   0.2 0p2hSDS\_dChCldUrea\_sub.txt   0.5 0p5hSDS\_dChCldUrea\_sub.txt   1.0 1hSDS\_dChCldUrea\_sub.txt   2.0 2hSDS\_dChCldUrea\_sub.txt   5.0 5hSDS\_dChCldUrea\_sub.txt   7.5 7p5hSDS\_dChCldUrea\_sub.txt   10.0 10hSDS\_dChCldUrea\_sub.txt
+  ------------------------------------------ ---------------------------------- ---------------------------------- -------------------------------- -------------------------------- -------------------------------- ---------------------------------- ----------------------------------
 
 All the data files have been processed to 1D scattering curves with the
 solvent background subtracted to leave only the coherent scattering
@@ -77,14 +72,15 @@ The scattering length density is given by
 
 Scattering lengths of relevant elements:
 
-**Element** **Scattering Length (fm)** C 6.646 H -3.739 D 6.671 N 9.36 O
-5.803 Cl 9.577
+  ---------------------------------------- --------- ---------- --------- -------- --------- ----------
+  **Element** **Scattering Length (fm)**   C 6.646   H -3.739   D 6.671   N 9.36   O 5.803   Cl 9.577
+  ---------------------------------------- --------- ---------- --------- -------- --------- ----------
 
 Physical properties of the DES components:
 
-**Component** **Chemical Formula** **Molecular Volume (Å3)** **Density
-(g/cm3)** d9-Choline Chloride C5H5D9NOCl 210.77 1.17 d4-Urea CD4N2O
-75.55 1.41
+  ---------------------------------------------------------------------------------- -------------------------------------------- ---------------------------
+  **Component** **Chemical Formula** **Molecular Volume (Å3)** **Density (g/cm3)**   d9-Choline Chloride C5H5D9NOCl 210.77 1.17   d4-Urea CD4N2O 75.55 1.41
+  ---------------------------------------------------------------------------------- -------------------------------------------- ---------------------------
 
 **TASK 12:** Calculate the scattering length density (SLD) of a 1:2 mole
 ratio mixture of choline chloride and urea.

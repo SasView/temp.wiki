@@ -56,20 +56,22 @@ buying single tickets.
 Contact Information
 -------------------
 
--   Reactor Instituut Delft
--   Mekelweg 15
--   2629 JB Delft
-
-<!-- -->
-
--   Wim Bouwman
--   Phone +31-15-27 85687
--   Jurrian Bakker
-
-<!-- -->
-
--   Secretaries: Ilse van der Kraaij, Trudy Beentjes and Nicole Banga
--   Phone: +31-15-27 86814
++-----------------------------------------------------------------------+
+| -   Reactor Instituut Delft                                           |
+| -   Mekelweg 15                                                       |
+| -   2629 JB Delft                                                     |
+|                                                                       |
+| <!-- -->                                                              |
+|                                                                       |
+| -   Wim Bouwman                                                       |
+| -   Phone +31-15-27 85687                                             |
+| -   Jurrian Bakker                                                    |
+|                                                                       |
+| <!-- -->                                                              |
+|                                                                       |
+| -   Secretaries: Ilse van der Kraaij, Trudy Beentjes and Nicole Banga |
+| -   Phone: +31-15-27 86814                                            |
++-----------------------------------------------------------------------+
 
 Confirmed participants
 ----------------------

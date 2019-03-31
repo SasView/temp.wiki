@@ -1,14 +1,9 @@
 Swedness SANS Course - SANS Data Analysis using SasView
 =======================================================
 
-**Table of Contents** [Introduction](Tutorials_Swedness_Lab1A#intro) [1.
-Familiarisation with SasView](Tutorials_Swedness_Lab1A#section1) [2.
-Exploring geometrical models](Tutorials_Swedness_Lab1A#section2) [2.1
-Spheres](Tutorials_Swedness_Lab1A#section21) [2.2
-Cylinders](Tutorials_Swedness_Lab1A#section22) [2.3
-Polydispersity](Tutorials_Swedness_Lab1A#section23) [2.4
-Resolution](Tutorials_Swedness_Lab1A#section24) [3. Handling SANS
-Data](Tutorials_Swedness_Lab1A#section3)
+  ----------------------- ------------------------------------------------ ---------------------------------------------------------------------- ---------------------------------------------------------------------- --------------------------------------------------- ----------------------------------------------------- ---------------------------------------------------------- ------------------------------------------------------ ------------------------------------------------------------
+  **Table of Contents**   [Introduction](Tutorials_Swedness_Lab1A#intro)   [1. Familiarisation with SasView](Tutorials_Swedness_Lab1A#section1)   [2. Exploring geometrical models](Tutorials_Swedness_Lab1A#section2)   [2.1 Spheres](Tutorials_Swedness_Lab1A#section21)   [2.2 Cylinders](Tutorials_Swedness_Lab1A#section22)   [2.3 Polydispersity](Tutorials_Swedness_Lab1A#section23)   [2.4 Resolution](Tutorials_Swedness_Lab1A#section24)   [3. Handling SANS Data](Tutorials_Swedness_Lab1A#section3)
+  ----------------------- ------------------------------------------------ ---------------------------------------------------------------------- ---------------------------------------------------------------------- --------------------------------------------------- ----------------------------------------------------- ---------------------------------------------------------- ------------------------------------------------------ ------------------------------------------------------------
 
 Introduction
 ------------
@@ -41,9 +36,9 @@ here: [KEMM37/InstallSasView](KEMM37_InstallSasView)
 **TASK 1:** Start SasView. The application should open and look
 something like the images below.
 
-[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_sasviewmac.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_sasviewmac.png)
-[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_sasviewwin.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_sasviewwin.png)
-SasView 4.1.2 on Mac OS SasView 4.1.2 on Windows 10
+  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- -----------------------------------------------------
+  [![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_sasviewmac.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_sasviewmac.png) [![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_sasviewwin.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_sasviewwin.png)   SasView 4.1.2 on Mac OS SasView 4.1.2 on Windows 10
+  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- -----------------------------------------------------
 
 The SasView user interface contains 4 main areas:
 
@@ -229,10 +224,9 @@ eutectic solvent formed from a 1:2 molar ratio mixture of [​choline
 chloride](https://en.wikipedia.org/wiki/Choline_chloride) and
 [​urea](https://en.wikipedia.org/wiki/Urea) .
 
-Sodium Dodecyl SulfateCholine ChlorideUrea
-[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_sds.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_sds.png)
-[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_choline.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_choline.png)
-[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_urea.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_urea.png)
+  ---------------------------------------------- -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Sodium Dodecyl Sulfate Choline Chloride Urea   [![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_sds.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_sds.png) [![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_choline.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_choline.png) [![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_urea.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/kemm37_urea.png)
+  ---------------------------------------------- -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 **TASK 11:** Download the SANS data :
 [SwednessSasViewTutorialData.zip](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1A/SwednessSasViewTutorialData.zip "Attachment 'SwednessSasViewTutorialData.zip' in Tutorials/Swedness/Lab1A")
@@ -252,11 +246,9 @@ signal from incoherent scattering. There were 7 samples with 0.2 wt%,
 0.5 wt%, 1.0 wt%, 2.0 wt%, 5.0 wt%, 7.5 wt% and 10 wt% of SDS in the DES
 with the filenames corresponding to each sample given below:
 
-Surfactant Concentration (wt%) Data File 0.2
-0p2hSDS\_dChCldUrea\_sub.txt 0.5 0p5hSDS\_dChCldUrea\_sub.txt 1.0
-1hSDS\_dChCldUrea\_sub.txt 2.0 2hSDS\_dChCldUrea\_sub.txt 5.0
-5hSDS\_dChCldUrea\_sub.txt 7.5 7p5hSDS\_dChCldUrea\_sub.txt 10.0
-10hSDS\_dChCldUrea\_sub.txt
+  ------------------------------------------ ---------------------------------- ---------------------------------- -------------------------------- -------------------------------- -------------------------------- ---------------------------------- ----------------------------------
+  Surfactant Concentration (wt%) Data File   0.2 0p2hSDS\_dChCldUrea\_sub.txt   0.5 0p5hSDS\_dChCldUrea\_sub.txt   1.0 1hSDS\_dChCldUrea\_sub.txt   2.0 2hSDS\_dChCldUrea\_sub.txt   5.0 5hSDS\_dChCldUrea\_sub.txt   7.5 7p5hSDS\_dChCldUrea\_sub.txt   10.0 10hSDS\_dChCldUrea\_sub.txt
+  ------------------------------------------ ---------------------------------- ---------------------------------- -------------------------------- -------------------------------- -------------------------------- ---------------------------------- ----------------------------------
 
 All the data files have been processed to 1D scattering curves with the
 solvent background subtracted to leave only the coherent scattering

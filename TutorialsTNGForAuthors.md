@@ -121,15 +121,6 @@ Tutorials & Authors
 The following table lists required and requested tutorials, their
 authors, and production status:
 
-**Tutorial** **Type** **Author** **Status** **Comment** Getting
-StartedrequiredSteveDone Simple 1D FittingrequiredSteveDone Simultaneous
-1D FittingrequiredSteveDone Batch & Chain 1D Fittingrequired Should
-include Combined Batch Fitting Using Constraintsrequired Working with
-Polydispersity Functionsrequired 2D Fittingrequired Fitting Magnetic
-SANSrequired Fitting SESANSrequired P(r) Analysisrequired Invariant
-Analysisrequired Correlation Function AnalysisrequiredSteveDone Writing
-a Simple Plug-in Modelrequired Using the Plug-in Model Editor Writing an
-Advanced Plug-in Modelrequired Using Python, etc Working with Image
-Datarequired Using the Image Viewer Tool Simulating 2D SANS Datarequired
-Using the Generic Scattering Calculator Tool Understanding Orientation
-Anglesrequired etc
+  --------------------------------------------------------- ------------------------------------- --------------------------------------- --------------------------------------------- ------------------------------------------------------------------------- ---------------------------- ------------------------------------------------ --------------------- -------------------------------- ------------------------- ------------------------ ----------------------------- --------------------------------------------------- ------------------------------------------------------------------------ -------------------------------------------------------------- -------------------------------------------------------------- ------------------------------------------------------------------------------- ------------------------------------------- -----
+  **Tutorial** **Type** **Author** **Status** **Comment**   Getting Started required Steve Done   Simple 1D Fitting required Steve Done   Simultaneous 1D Fitting required Steve Done   Batch & Chain 1D Fitting required Should include Combined Batch Fitting   Using Constraints required   Working with Polydispersity Functions required   2D Fitting required   Fitting Magnetic SANS required   Fitting SESANS required   P(r) Analysis required   Invariant Analysis required   Correlation Function Analysis required Steve Done   Writing a Simple Plug-in Model required Using the Plug-in Model Editor   Writing an Advanced Plug-in Model required Using Python, etc   Working with Image Data required Using the Image Viewer Tool   Simulating 2D SANS Data required Using the Generic Scattering Calculator Tool   Understanding Orientation Angles required   etc
+  --------------------------------------------------------- ------------------------------------- --------------------------------------- --------------------------------------------- ------------------------------------------------------------------------- ---------------------------- ------------------------------------------------ --------------------- -------------------------------- ------------------------- ------------------------ ----------------------------- --------------------------------------------------- ------------------------------------------------------------------------ -------------------------------------------------------------- -------------------------------------------------------------- ------------------------------------------------------------------------------- ------------------------------------------- -----

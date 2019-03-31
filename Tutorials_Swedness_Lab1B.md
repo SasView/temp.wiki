@@ -1,11 +1,9 @@
 Swedness SANS Course - SANS Data Analysis using SasView
 =======================================================
 
-**Table of Contents** [4. Rapid Evaluation of SANS
-data](Tutorials_Swedness_Lab1B#section4) [4.1 Background
-Information](Tutorials_Swedness_Lab1B#section41) [4.2 Evaluation of the
-SANS data](Tutorials_Swedness_Lab1B#section42) . [4.3 Guiner and Kratky
-Plots](Tutorials_Swedness_Lab1B#section43)
+  ----------------------- ----------------------------------------------------------------------- ------------------------------------------------------------------ ----------------------------------------------------------------------- ---------------------------------------------------------------------
+  **Table of Contents**   [4. Rapid Evaluation of SANS data](Tutorials_Swedness_Lab1B#section4)   [4.1 Background Information](Tutorials_Swedness_Lab1B#section41)   [4.2 Evaluation of the SANS data](Tutorials_Swedness_Lab1B#section42)   . [4.3 Guiner and Kratky Plots](Tutorials_Swedness_Lab1B#section43)
+  ----------------------- ----------------------------------------------------------------------- ------------------------------------------------------------------ ----------------------------------------------------------------------- ---------------------------------------------------------------------
 
 5. Rapid Evaluation of SANS data
 --------------------------------
@@ -38,10 +36,9 @@ eutectic solvent formed from a 1:2 molar ratio mixture of [​choline
 chloride](https://en.wikipedia.org/wiki/Choline_chloride) and
 [​urea](https://en.wikipedia.org/wiki/Urea) .
 
-Sodium Dodecyl SulfateCholine ChlorideUrea
-[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_sds.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_sds.png)
-[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_choline.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_choline.png)
-[![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_urea.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_urea.png)
+  ---------------------------------------------- -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Sodium Dodecyl Sulfate Choline Chloride Urea   [![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_sds.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_sds.png) [![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_choline.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_choline.png) [![](http://trac.sasview.org/raw-attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_urea.png)](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1B/kemm37_urea.png)
+  ---------------------------------------------- -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 **TASK 11:** If you haven\'t already done so, download the SANS data :
 [SwednessSasViewTutorialData.zip](http://trac.sasview.org/attachment/wiki/Tutorials/Swedness/Lab1B/SwednessSasViewTutorialData.zip "Attachment 'SwednessSasViewTutorialData.zip' in Tutorials/Swedness/Lab1B")
@@ -61,11 +58,9 @@ signal from incoherent scattering. There were 7 samples with 0.2 wt%,
 0.5 wt%, 1.0 wt%, 2.0 wt%, 5.0 wt%, 7.5 wt% and 10 wt% of SDS in the DES
 with the filenames corresponding to each sample given below:
 
-Surfactant Concentration (wt%) Data File 0.2
-0p2hSDS\_dChCldUrea\_sub.txt 0.5 0p5hSDS\_dChCldUrea\_sub.txt 1.0
-1hSDS\_dChCldUrea\_sub.txt 2.0 2hSDS\_dChCldUrea\_sub.txt 5.0
-5hSDS\_dChCldUrea\_sub.txt 7.5 7p5hSDS\_dChCldUrea\_sub.txt 10.0
-10hSDS\_dChCldUrea\_sub.txt
+  ------------------------------------------ ---------------------------------- ---------------------------------- -------------------------------- -------------------------------- -------------------------------- ---------------------------------- ----------------------------------
+  Surfactant Concentration (wt%) Data File   0.2 0p2hSDS\_dChCldUrea\_sub.txt   0.5 0p5hSDS\_dChCldUrea\_sub.txt   1.0 1hSDS\_dChCldUrea\_sub.txt   2.0 2hSDS\_dChCldUrea\_sub.txt   5.0 5hSDS\_dChCldUrea\_sub.txt   7.5 7p5hSDS\_dChCldUrea\_sub.txt   10.0 10hSDS\_dChCldUrea\_sub.txt
+  ------------------------------------------ ---------------------------------- ---------------------------------- -------------------------------- -------------------------------- -------------------------------- ---------------------------------- ----------------------------------
 
 All the data files have been processed to 1D scattering curves with the
 solvent background subtracted to leave only the coherent scattering

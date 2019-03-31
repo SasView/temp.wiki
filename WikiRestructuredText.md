@@ -49,20 +49,32 @@ To specify that a block of text should be parsed using RST, use the
 -   Trac provides a custom RST directive trac:: to allow
     [TracLinks](TracLinks) from within RST text.
 
-Wiki Markup Display {{{ \#!rst This is a reference to \|a ticket\| ..
-\|a ticket\| trac:: \#42 }}}
-
-This is a reference to [\#42](http://trac.sasview.org/ticket/42)
++-----------------------------------+-----------------------------------+
+| Wiki Markup Display               | {{{ \#!rst This is a reference to |
+|                                   | \|a ticket\| .. \|a ticket\|      |
+|                                   | trac:: \#42 }}}                   |
+|                                   |                                   |
+|                                   | This is a reference to            |
+|                                   | [\#42](http://trac.sasview.org/ti |
+|                                   | cket/42)                          |
++-----------------------------------+-----------------------------------+
 
 -   Trac allows an even easier way of creating [TracLinks](TracLinks) in
     RST, using the custom :trac: role.
 
-Wiki Markup Display {{{ \#!rst This is a reference to ticket
-\`\#12\`:trac: To learn how to use Trac, see \`TracGuide\`:trac: }}}
-
-This is a reference to ticket [\#12](http://trac.sasview.org/ticket/12)
-
-To learn how to use Trac, see [TracGuide](TracGuide)
++-----------------------------------+-----------------------------------+
+| Wiki Markup Display               | {{{ \#!rst This is a reference to |
+|                                   | ticket \`\#12\`:trac: To learn    |
+|                                   | how to use Trac, see              |
+|                                   | \`TracGuide\`:trac: }}}           |
+|                                   |                                   |
+|                                   | This is a reference to ticket     |
+|                                   | [\#12](http://trac.sasview.org/ti |
+|                                   | cket/12)                          |
+|                                   |                                   |
+|                                   | To learn how to use Trac, see     |
+|                                   | [TracGuide](TracGuide)            |
++-----------------------------------+-----------------------------------+
 
 For a complete example of all uses of the :trac: role, please see
 [WikiRestructuredTextLinks](WikiRestructuredTextLinks) .
@@ -72,8 +84,9 @@ For a complete example of all uses of the :trac: role, please see
 There is a directive for doing [TracSyntaxColoring](TracSyntaxColoring)
 in RST as well. The directive is called code-block
 
-Wiki Markup Display {{{ \#!rst .. code-block:: python class Test: def
-TestFunction(self): pass }}} class Test: def TestFunction(self): pass
+  --------------------- -------------------------------------------------------------------------------------------------------------------------
+  Wiki Markup Display   {{{ \#!rst .. code-block:: python class Test: def TestFunction(self): pass }}} class Test: def TestFunction(self): pass
+  --------------------- -------------------------------------------------------------------------------------------------------------------------
 
 Note the need to indent the code at least one character after the ..
 code-block directive.
@@ -83,62 +96,113 @@ code-block directive.
 For doing [Wiki Macros](WikiMacros) in RST you use the same directive as
 for syntax highlighting i.e code-block.
 
-Wiki Markup Display {{{ \#!rst .. code-block:: RecentChanges Trac,3 }}}
-
-### Oct 5, 2016
-
--   [TracNavigation](TracNavigation) (
-    [diff](http://trac.sasview.org/wiki/TracNavigation?action=diff&version=4)
-    )
--   [TracIni](TracIni) (
-    [diff](http://trac.sasview.org/wiki/TracIni?action=diff&version=4) )
--   [TracModPython](TracModPython) (
-    [diff](http://trac.sasview.org/wiki/TracModPython?action=diff&version=3)
-    )
++-----------------------------------+-----------------------------------+
+| Wiki Markup Display               | {{{ \#!rst .. code-block::        |
+|                                   | RecentChanges Trac,3 }}}          |
+|                                   |                                   |
+|                                   | ### Oct 5, 2016                   |
+|                                   |                                   |
+|                                   | -   [TracNavigation](TracNavigati |
+|                                   | on)                               |
+|                                   |     (                             |
+|                                   |     [diff](http://trac.sasview.or |
+|                                   | g/wiki/TracNavigation?action=diff |
+|                                   | &version=4)                       |
+|                                   |     )                             |
+|                                   | -   [TracIni](TracIni) (          |
+|                                   |     [diff](http://trac.sasview.or |
+|                                   | g/wiki/TracIni?action=diff&versio |
+|                                   | n=4)                              |
+|                                   |     )                             |
+|                                   | -   [TracModPython](TracModPython |
+|                                   | )                                 |
+|                                   |     (                             |
+|                                   |     [diff](http://trac.sasview.or |
+|                                   | g/wiki/TracModPython?action=diff& |
+|                                   | version=3)                        |
+|                                   |     )                             |
++-----------------------------------+-----------------------------------+
 
 Or a more concise Wiki Macro like syntax is also available, using the
 :code-block: role:
 
-Wiki Markup Display {{{ \#!rst :code-block:\`RecentChanges:Trac,3\` }}}
-
-### Oct 5, 2016
-
--   [TracNavigation](TracNavigation) (
-    [diff](http://trac.sasview.org/wiki/TracNavigation?action=diff&version=4)
-    )
--   [TracIni](TracIni) (
-    [diff](http://trac.sasview.org/wiki/TracIni?action=diff&version=4) )
--   [TracModPython](TracModPython) (
-    [diff](http://trac.sasview.org/wiki/TracModPython?action=diff&version=3)
-    )
++-----------------------------------+-----------------------------------+
+| Wiki Markup Display               | {{{ \#!rst                        |
+|                                   | :code-block:\`RecentChanges:Trac, |
+|                                   | 3\`                               |
+|                                   | }}}                               |
+|                                   |                                   |
+|                                   | ### Oct 5, 2016                   |
+|                                   |                                   |
+|                                   | -   [TracNavigation](TracNavigati |
+|                                   | on)                               |
+|                                   |     (                             |
+|                                   |     [diff](http://trac.sasview.or |
+|                                   | g/wiki/TracNavigation?action=diff |
+|                                   | &version=4)                       |
+|                                   |     )                             |
+|                                   | -   [TracIni](TracIni) (          |
+|                                   |     [diff](http://trac.sasview.or |
+|                                   | g/wiki/TracIni?action=diff&versio |
+|                                   | n=4)                              |
+|                                   |     )                             |
+|                                   | -   [TracModPython](TracModPython |
+|                                   | )                                 |
+|                                   |     (                             |
+|                                   |     [diff](http://trac.sasview.or |
+|                                   | g/wiki/TracModPython?action=diff& |
+|                                   | version=3)                        |
+|                                   |     )                             |
++-----------------------------------+-----------------------------------+
 
 ### Bigger RST Example
 
 The example below should be mostly self-explanatory:
 
-Wiki Markup Display {{{ \#!rst FooBar Header =============
-reStructuredText is \*\*nice\*\*. It has its own webpage\_. A table:
-===== ===== ====== Inputs Output \-\-\-\-\-\-\-\-\-\-\-- \-\-\-\-\-- A B
-A or B ===== ===== ====== False False False True False True False True
-True True True True ===== ===== ====== RST TracLinks
-\-\-\-\-\-\-\-\-\-\-\-\-- See also ticket \`\#42\`:trac:. .. \_webpage:
-http://docutils.sourceforge.net/rst.html }}}
-
-FooBar Header
-=============
-
-reStructuredText is **nice** . It has its own
-[webpage](http://docutils.sourceforge.net/rst.html) .
-
-A table:
-
-Inputs Output A B A or B False False False True False True False True
-True True True True
-
-RST TracLinks
-=============
-
-See also ticket [\#42](http://trac.sasview.org/ticket/42) .
++-----------------------------------+-----------------------------------+
+| Wiki Markup Display               | {{{ \#!rst FooBar Header          |
+|                                   | ============= reStructuredText is |
+|                                   | \*\*nice\*\*. It has its own      |
+|                                   | webpage\_. A table: ===== =====   |
+|                                   | ====== Inputs Output              |
+|                                   | \-\-\-\-\-\-\-\-\-\-\--           |
+|                                   | \-\-\-\-\-- A B A or B =====      |
+|                                   | ===== ====== False False False    |
+|                                   | True False True False True True   |
+|                                   | True True True ===== ===== ====== |
+|                                   | RST TracLinks                     |
+|                                   | \-\-\-\-\-\-\-\-\-\-\-\-- See     |
+|                                   | also ticket \`\#42\`:trac:. ..    |
+|                                   | \_webpage:                        |
+|                                   | http://docutils.sourceforge.net/r |
+|                                   | st.html                           |
+|                                   | }}}                               |
+|                                   |                                   |
+|                                   | FooBar Header                     |
+|                                   | =============                     |
+|                                   |                                   |
+|                                   | reStructuredText is **nice** . It |
+|                                   | has its own                       |
+|                                   | [webpage](http://docutils.sourcef |
+|                                   | orge.net/rst.html)                |
+|                                   | .                                 |
+|                                   |                                   |
+|                                   | A table:                          |
+|                                   |                                   |
+|                                   |   Inputs Output       A B A or B  |
+|                                   |   ------------------- ----------- |
+|                                   | ------                            |
+|                                   |   False False False   True False  |
+|                                   | True                              |
+|                                   |                                   |
+|                                   | RST TracLinks                     |
+|                                   | =============                     |
+|                                   |                                   |
+|                                   | See also ticket                   |
+|                                   | [\#42](http://trac.sasview.org/ti |
+|                                   | cket/42)                          |
+|                                   | .                                 |
++-----------------------------------+-----------------------------------+
 
 ------------------------------------------------------------------------
 

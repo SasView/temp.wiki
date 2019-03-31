@@ -53,46 +53,9 @@ and any other text fields explicitly marked as supporting
 Overview
 --------
 
-Wiki Markup Display Wiki pagesCamelCase or wiki:CamelCase Parent
-page\[..\] Tickets\#1 or ticket:1 Ticket commentscomment:1:ticket:2
-Reports{1} or report:1 Milestonesmilestone:1.0
-Attachmentattachment:example.tgz (for current page attachment),
-attachment:attachment.1073.diff:ticket:944 (absolute path) Changesetsr1,
-\[1\], changeset:1 or (restricted) \[1/trunk\], changeset:1/trunk
-Revision logr1:3, \[1:3\] or log:\@1:3, log:trunk\@1:3, \[2:5/trunk\]
-Diffsdiff:\@1:3, diff:plugins/0.12/mercurial-plugin\@9128:9953,
-diff:tags/trac-0.9.2/wiki-default//tags/trac-0.9.3/wiki-default or
-diff:trunk/trac\@3538//sandbox/vc-refactoring\@3539
-Filessource:trunk/COPYING, source:/trunk/COPYING\@200 (at version 200),
-source:/trunk/COPYING\@200\#L25 (at version 200, line 25) Wiki pages
-[CamelCase](CamelCase) or [wiki:CamelCase](CamelCase) Parent page
-[..](http://trac.sasview.org/wiki) Tickets
-[\#1](http://trac.sasview.org/ticket/1 "defect: fittingview: pdf should be disabled on linux (closed: fixed)")
-or
-[ticket:1](http://trac.sasview.org/ticket/1 "defect: fittingview: pdf should be disabled on linux (closed: fixed)")
-Ticket comments
-[comment:1:ticket:2](http://trac.sasview.org/ticket/2#comment:1 "Comment 1 for Ticket #2")
-Reports [{1}](http://trac.sasview.org/report/1) or
-[report:1](http://trac.sasview.org/report/1) Milestones
-[milestone:1.0](http://trac.sasview.org/milestone/1.0) Attachment
-attachment:example.tgz (for current page attachment),
-attachment:attachment.1073.diff:ticket:944 (absolute path) Changesets r1
-, \[1\] , changeset:1 or (restricted) \[1/trunk\] , changeset:1/trunk
-Revision log [r1:3](http://trac.sasview.org/log/sasview/?revs=1-3) ,
-[\[1:3\]](http://trac.sasview.org/log/sasview/?revs=1-3) or
-[log:\@1:3](http://trac.sasview.org/log/sasview/?revs=1-3) ,
-[log:trunk\@1:3](http://trac.sasview.org/log/sasview/trunk?revs=1-3) ,
-[\[2:5/trunk\]](http://trac.sasview.org/log/sasview/trunk?revs=2-5)
-Diffs
-[diff:\@1:3](http://trac.sasview.org/changeset?new=3&old=1 "Diff [1:3] for /")
-,
-[diff:plugins/0.12/mercurial-plugin\@9128:9953](http://trac.sasview.org/changeset?new=9953&new_path=plugins%2F0.12%2Fmercurial-plugin&old=9128&old_path=plugins%2F0.12%2Fmercurial-plugin "Diff [9128:9953] for plugins/0.12/mercurial-plugin")
-,
-[diff:tags/trac-0.9.2/wiki-default//tags/trac-0.9.3/wiki-default](http://trac.sasview.org/changeset?new_path=tags%2Ftrac-0.9.3%2Fwiki-default&old_path=tags%2Ftrac-0.9.2%2Fwiki-default "Diff from tags/trac-0.9.2/wiki-default@latest to tags/trac-0.9.3/wiki-default@latest")
-or
-[diff:trunk/trac\@3538//sandbox/vc-refactoring\@3539](http://trac.sasview.org/changeset?new=3539&new_path=sandbox%2Fvc-refactoring&old=3538&old_path=trunk%2Ftrac "Diff from trunk/trac@3538 to sandbox/vc-refactoring@3539")
-Files source:trunk/COPYING , source:/trunk/COPYING\@200 (at version
-200), source:/trunk/COPYING\@200\#L25 (at version 200, line 25)
+  --------------------- -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Wiki Markup Display   Wiki pagesCamelCase or wiki:CamelCase Parent page\[..\] Tickets\#1 or ticket:1 Ticket commentscomment:1:ticket:2 Reports{1} or report:1 Milestonesmilestone:1.0 Attachmentattachment:example.tgz (for current page attachment), attachment:attachment.1073.diff:ticket:944 (absolute path) Changesetsr1, \[1\], changeset:1 or (restricted) \[1/trunk\], changeset:1/trunk Revision logr1:3, \[1:3\] or log:\@1:3, log:trunk\@1:3, \[2:5/trunk\] Diffsdiff:\@1:3, diff:plugins/0.12/mercurial-plugin\@9128:9953, diff:tags/trac-0.9.2/wiki-default//tags/trac-0.9.3/wiki-default or diff:trunk/trac\@3538//sandbox/vc-refactoring\@3539 Filessource:trunk/COPYING, source:/trunk/COPYING\@200 (at version 200), source:/trunk/COPYING\@200\#L25 (at version 200, line 25) Wiki pages [CamelCase](CamelCase) or [wiki:CamelCase](CamelCase) Parent page [..](http://trac.sasview.org/wiki) Tickets [\#1](http://trac.sasview.org/ticket/1 "defect: fittingview: pdf should be disabled on linux (closed: fixed)") or [ticket:1](http://trac.sasview.org/ticket/1 "defect: fittingview: pdf should be disabled on linux (closed: fixed)") Ticket comments [comment:1:ticket:2](http://trac.sasview.org/ticket/2#comment:1 "Comment 1 for Ticket #2") Reports [{1}](http://trac.sasview.org/report/1) or [report:1](http://trac.sasview.org/report/1) Milestones [milestone:1.0](http://trac.sasview.org/milestone/1.0) Attachment attachment:example.tgz (for current page attachment), attachment:attachment.1073.diff:ticket:944 (absolute path) Changesets r1 , \[1\] , changeset:1 or (restricted) \[1/trunk\] , changeset:1/trunk Revision log [r1:3](http://trac.sasview.org/log/sasview/?revs=1-3) , [\[1:3\]](http://trac.sasview.org/log/sasview/?revs=1-3) or [log:\@1:3](http://trac.sasview.org/log/sasview/?revs=1-3) , [log:trunk\@1:3](http://trac.sasview.org/log/sasview/trunk?revs=1-3) , [\[2:5/trunk\]](http://trac.sasview.org/log/sasview/trunk?revs=2-5) Diffs [diff:\@1:3](http://trac.sasview.org/changeset?new=3&old=1 "Diff [1:3] for /") , [diff:plugins/0.12/mercurial-plugin\@9128:9953](http://trac.sasview.org/changeset?new=9953&new_path=plugins%2F0.12%2Fmercurial-plugin&old=9128&old_path=plugins%2F0.12%2Fmercurial-plugin "Diff [9128:9953] for plugins/0.12/mercurial-plugin") , [diff:tags/trac-0.9.2/wiki-default//tags/trac-0.9.3/wiki-default](http://trac.sasview.org/changeset?new_path=tags%2Ftrac-0.9.3%2Fwiki-default&old_path=tags%2Ftrac-0.9.2%2Fwiki-default "Diff from tags/trac-0.9.2/wiki-default@latest to tags/trac-0.9.3/wiki-default@latest") or [diff:trunk/trac\@3538//sandbox/vc-refactoring\@3539](http://trac.sasview.org/changeset?new=3539&new_path=sandbox%2Fvc-refactoring&old=3538&old_path=trunk%2Ftrac "Diff from trunk/trac@3538 to sandbox/vc-refactoring@3539") Files source:trunk/COPYING , source:/trunk/COPYING\@200 (at version 200), source:/trunk/COPYING\@200\#L25 (at version 200, line 25)
+  --------------------- -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 **Note:** The [wiki:CamelCase](CamelCase) form is rarely used, but it
 can be convenient to refer to pages whose names do not follow
@@ -100,36 +63,85 @@ can be convenient to refer to pages whose names do not follow
 characters, etc. See [WikiPageNames](WikiPageNames) for more about
 features specific to links to Wiki page names.
 
-Trac links using the full (non-shorthand) notation can also be given a
-custom link title like this: \[ticket:1 This is a link to ticket number
-one\] or \[\[ticket:1\|This is another link to ticket number one\]\].
-
-[This is a link to ticket number
-one](http://trac.sasview.org/ticket/1 "defect: fittingview: pdf should be disabled on linux (closed: fixed)")
-or [This is another link to ticket number
-one](http://trac.sasview.org/ticket/1 "defect: fittingview: pdf should be disabled on linux (closed: fixed)")
-.
-
-If the title is omitted, only the id (the part after the colon) is
-displayed: \[ticket:1\] or \[\[ticket:2\]\]
-
-[1](http://trac.sasview.org/ticket/1 "defect: fittingview: pdf should be disabled on linux (closed: fixed)")
-or
-[2](http://trac.sasview.org/ticket/2 "defect: Make egg distribution for SansView (closed: fixed)")
-
-wiki is the default if the namespace part of a full link is omitted:
-\[SandBox the sandbox\] or \[\[SandBox\|the sandbox\]\]
-
-[the sandbox](SandBox) or [the sandbox](SandBox)
-
-The short form *realm:target* can also be wrapped within a \<\...\>
-pair,\
-which allow for arbitrary characters (i.e. anything but \>)
-\<wiki:Strange(page@!)\>
-
-\<
-[wiki:Strange(page@!)?](http://trac.sasview.org/wiki/Strange(page?version=!))
-\>
++--------+--------+--------+--------+--------+--------+--------+--------+
+| Trac   | \[tick | If the | \[tick | wiki   | \[Sand | The    | \<wiki |
+| links  | et:1   | title  | et:1\] | is the | Box    | short  | :Stran |
+| using  | This   | is     | or     | defaul | the    | form   | ge(pag |
+| the    | is a   | omitte | \[\[ti | t      | sandbo | *realm | e@!)\> |
+| full   | link   | d,     | cket:2 | if the | x\]    | :targe |        |
+| (non-s | to     | only   | \]\]   | namesp | or     | t*     | \<     |
+| hortha | ticket | the id |        | ace    | \[\[Sa | can    | [wiki: |
+| nd)    | number | (the   | [1](ht | part   | ndBox\ | also   | Strang |
+| notati | one\]  | part   | tp://t | of a   | |the   | be     | e(page |
+| on     | or     | after  | rac.sa | full   | sandbo | wrappe | @!)?]( |
+| can    | \[\[ti | the    | sview. | link   | x\]\]  | d      | http:/ |
+| also   | cket:1 | colon) | org/ti | is     |        | within | /trac. |
+| be     | \|This | is     | cket/1 | omitte | [the   | a      | sasvie |
+| given  | is     | displa |  "defe | d:     | sandbo | \<\... | w.org/ |
+| a      | anothe | yed:   | ct: fi |        | x](San | \>     | wiki/S |
+| custom | r      |        | ttingv |        | dBox)  | pair,\ | trange |
+| link   | link   |        | iew: p |        | or     | which  | (page? |
+| title  | to     |        | df sho |        | [the   | allow  | versio |
+| like   | ticket |        | uld be |        | sandbo | for    | n=!))  |
+| this:  | number |        |  disab |        | x](San | arbitr | \>     |
+|        | one\]\ |        | led on |        | dBox)  | ary    |        |
+|        | ].     |        |  linux |        |        | charac |        |
+|        |        |        |  (clos |        |        | ters   |        |
+|        | [This  |        | ed: fi |        |        | (i.e.  |        |
+|        | is a   |        | xed)") |        |        | anythi |        |
+|        | link   |        | or     |        |        | ng     |        |
+|        | to     |        | [2](ht |        |        | but    |        |
+|        | ticket |        | tp://t |        |        | \>)    |        |
+|        | number |        | rac.sa |        |        |        |        |
+|        | one](h |        | sview. |        |        |        |        |
+|        | ttp:// |        | org/ti |        |        |        |        |
+|        | trac.s |        | cket/2 |        |        |        |        |
+|        | asview |        |  "defe |        |        |        |        |
+|        | .org/t |        | ct: Ma |        |        |        |        |
+|        | icket/ |        | ke egg |        |        |        |        |
+|        | 1 "def |        |  distr |        |        |        |        |
+|        | ect: f |        | ibutio |        |        |        |        |
+|        | itting |        | n for  |        |        |        |        |
+|        | view:  |        | SansVi |        |        |        |        |
+|        | pdf sh |        | ew (cl |        |        |        |        |
+|        | ould b |        | osed:  |        |        |        |        |
+|        | e disa |        | fixed) |        |        |        |        |
+|        | bled o |        | ")     |        |        |        |        |
+|        | n linu |        |        |        |        |        |        |
+|        | x (clo |        |        |        |        |        |        |
+|        | sed: f |        |        |        |        |        |        |
+|        | ixed)" |        |        |        |        |        |        |
+|        | )      |        |        |        |        |        |        |
+|        | or     |        |        |        |        |        |        |
+|        | [This  |        |        |        |        |        |        |
+|        | is     |        |        |        |        |        |        |
+|        | anothe |        |        |        |        |        |        |
+|        | r      |        |        |        |        |        |        |
+|        | link   |        |        |        |        |        |        |
+|        | to     |        |        |        |        |        |        |
+|        | ticket |        |        |        |        |        |        |
+|        | number |        |        |        |        |        |        |
+|        | one](h |        |        |        |        |        |        |
+|        | ttp:// |        |        |        |        |        |        |
+|        | trac.s |        |        |        |        |        |        |
+|        | asview |        |        |        |        |        |        |
+|        | .org/t |        |        |        |        |        |        |
+|        | icket/ |        |        |        |        |        |        |
+|        | 1 "def |        |        |        |        |        |        |
+|        | ect: f |        |        |        |        |        |        |
+|        | itting |        |        |        |        |        |        |
+|        | view:  |        |        |        |        |        |        |
+|        | pdf sh |        |        |        |        |        |        |
+|        | ould b |        |        |        |        |        |        |
+|        | e disa |        |        |        |        |        |        |
+|        | bled o |        |        |        |        |        |        |
+|        | n linu |        |        |        |        |        |        |
+|        | x (clo |        |        |        |        |        |        |
+|        | sed: f |        |        |        |        |        |        |
+|        | ixed)" |        |        |        |        |        |        |
+|        | )      |        |        |        |        |        |        |
+|        | .      |        |        |        |        |        |        |
++--------+--------+--------+--------+--------+--------+--------+--------+
 
 [TracLinks](TracLinks) are a very simple idea, but actually allow quite
 a complex network of information. In practice, it\'s very intuitive and

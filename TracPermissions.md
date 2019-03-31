@@ -93,78 +93,48 @@ names are case-sensitive** ):
 
 ### Repository Browser
 
-BROWSER\_VIEW View directory listings in the [repository
-browser](TracBrowser) LOG\_VIEW View revision logs of files and
-directories in the [repository browser](TracBrowser) FILE\_VIEW View
-files in the [repository browser](TracBrowser) CHANGESET\_VIEW View
-[repository check-ins](TracChangeset)
+  -------------------------------------------------------------------------------- ------------------------------------------------------------------------------------------------ ---------------------------------------------------------------- ------------------------------------------------------------
+  BROWSER\_VIEW View directory listings in the [repository browser](TracBrowser)   LOG\_VIEW View revision logs of files and directories in the [repository browser](TracBrowser)   FILE\_VIEW View files in the [repository browser](TracBrowser)   CHANGESET\_VIEW View [repository check-ins](TracChangeset)
+  -------------------------------------------------------------------------------- ------------------------------------------------------------------------------------------------ ---------------------------------------------------------------- ------------------------------------------------------------
 
 ### Ticket System
 
-TICKET\_VIEW View existing [tickets](TracTickets) and perform [ticket
-queries](TracQuery) TICKET\_CREATE Create new [tickets](TracTickets)
-TICKET\_APPEND Add comments or attachments to [tickets](TracTickets)
-TICKET\_CHGPROP Modify [ticket](TracTickets) properties (priority,
-assignment, keywords, etc.) with the following exceptions: edit
-description field, add/remove other users from cc field when logged in,
-and set email to pref TICKET\_MODIFY Includes both TICKET\_APPEND and
-TICKET\_CHGPROP, and in addition allows resolving [tickets](TracTickets)
-. Tickets can be assigned to users through a [drop-down
-list](http://trac.sasview.org/wiki/TracTickets#Assign-toasDrop-DownList)
-when the list of possible owners has been restricted. TICKET\_EDIT\_CC
-Full modify cc field TICKET\_EDIT\_DESCRIPTION Modify description field
-TICKET\_EDIT\_COMMENT Modify comments TICKET\_BATCH\_MODIFY [Batch
-modify](TracBatchModify) tickets TICKET\_ADMIN All TICKET\_\*
-permissions, plus the deletion of ticket attachments and modification of
-the reporter and description fields. It also allows managing ticket
-properties in the [WebAdmin?](WebAdmin) panel.
+  ------------------------------------------------------------------------------------------- -------------------------------------------------- ---------------------------------------------------------------------- ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- --------------------------------------- ---------------------------------------------------- --------------------------------------- --------------------------------------------------------------- --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  TICKET\_VIEW View existing [tickets](TracTickets) and perform [ticket queries](TracQuery)   TICKET\_CREATE Create new [tickets](TracTickets)   TICKET\_APPEND Add comments or attachments to [tickets](TracTickets)   TICKET\_CHGPROP Modify [ticket](TracTickets) properties (priority, assignment, keywords, etc.) with the following exceptions: edit description field, add/remove other users from cc field when logged in, and set email to pref   TICKET\_MODIFY Includes both TICKET\_APPEND and TICKET\_CHGPROP, and in addition allows resolving [tickets](TracTickets) . Tickets can be assigned to users through a [drop-down list](http://trac.sasview.org/wiki/TracTickets#Assign-toasDrop-DownList) when the list of possible owners has been restricted.   TICKET\_EDIT\_CC Full modify cc field   TICKET\_EDIT\_DESCRIPTION Modify description field   TICKET\_EDIT\_COMMENT Modify comments   TICKET\_BATCH\_MODIFY [Batch modify](TracBatchModify) tickets   TICKET\_ADMIN All TICKET\_\* permissions, plus the deletion of ticket attachments and modification of the reporter and description fields. It also allows managing ticket properties in the [WebAdmin?](WebAdmin) panel.
+  ------------------------------------------------------------------------------------------- -------------------------------------------------- ---------------------------------------------------------------------- ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- --------------------------------------- ---------------------------------------------------- --------------------------------------- --------------------------------------------------------------- --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Attention: the \"view tickets\" button appears with the REPORT\_VIEW
 permission.
 
 ### Roadmap
 
-MILESTONE\_VIEW View milestones and assign tickets to milestones.
-MILESTONE\_CREATE Create a new milestone MILESTONE\_MODIFY Modify
-existing milestones MILESTONE\_DELETE Delete milestones MILESTONE\_ADMIN
-All MILESTONE\_\* permissions ROADMAP\_VIEW View the
-[roadmap](TracRoadmap) page, is not (yet) the same as MILESTONE\_VIEW,
-see
-[​\#4292](http://trac.edgewall.org/intertrac/%234292 "#4292 in Trac project trac")
-ROADMAP\_ADMIN to be removed with
-[​\#3022](http://trac.edgewall.org/intertrac/%233022 "#3022 in Trac project trac")
-, replaced by MILESTONE\_ADMIN
+  ------------------------------------------------------------------- ------------------------------------------ ---------------------------------------------- ------------------------------------- ------------------------------------------------ -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- -----------------------------------------------------------------------------------------------------------------------------------------------------
+  MILESTONE\_VIEW View milestones and assign tickets to milestones.   MILESTONE\_CREATE Create a new milestone   MILESTONE\_MODIFY Modify existing milestones   MILESTONE\_DELETE Delete milestones   MILESTONE\_ADMIN All MILESTONE\_\* permissions   ROADMAP\_VIEW View the [roadmap](TracRoadmap) page, is not (yet) the same as MILESTONE\_VIEW, see [​\#4292](http://trac.edgewall.org/intertrac/%234292 "#4292 in Trac project trac")   ROADMAP\_ADMIN to be removed with [​\#3022](http://trac.edgewall.org/intertrac/%233022 "#3022 in Trac project trac") , replaced by MILESTONE\_ADMIN
+  ------------------------------------------------------------------- ------------------------------------------ ---------------------------------------------- ------------------------------------- ------------------------------------------------ -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- -----------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Reports
 
-REPORT\_VIEW View [reports](TracReports) , i.e. the \"view tickets\"
-link. REPORT\_SQL\_VIEW View the underlying SQL query of a
-[report](TracReports) REPORT\_CREATE Create new [reports](TracReports)
-REPORT\_MODIFY Modify existing [reports](TracReports) REPORT\_DELETE
-Delete [reports](TracReports) REPORT\_ADMIN All REPORT\_\* permissions
+  ---------------------------------------------------------------------------- ---------------------------------------------------------------------------- -------------------------------------------------- ------------------------------------------------------- ---------------------------------------------- ------------------------------------------
+  REPORT\_VIEW View [reports](TracReports) , i.e. the \"view tickets\" link.   REPORT\_SQL\_VIEW View the underlying SQL query of a [report](TracReports)   REPORT\_CREATE Create new [reports](TracReports)   REPORT\_MODIFY Modify existing [reports](TracReports)   REPORT\_DELETE Delete [reports](TracReports)   REPORT\_ADMIN All REPORT\_\* permissions
+  ---------------------------------------------------------------------------- ---------------------------------------------------------------------------- -------------------------------------------------- ------------------------------------------------------- ---------------------------------------------- ------------------------------------------
 
 ### Wiki System
 
-WIKI\_VIEW View existing [wiki](TracWiki) pages WIKI\_CREATE Create new
-[wiki](TracWiki) pages WIKI\_MODIFY Change [wiki](TracWiki) pages
-WIKI\_RENAME Rename [wiki](TracWiki) pages WIKI\_DELETE Delete
-[wiki](TracWiki) pages and attachments WIKI\_ADMIN All WIKI\_\*
-permissions, plus the management of *readonly* pages.
+  ------------------------------------------------- ------------------------------------------------ -------------------------------------------- -------------------------------------------- ------------------------------------------------------------ --------------------------------------------------------------------------------
+  WIKI\_VIEW View existing [wiki](TracWiki) pages   WIKI\_CREATE Create new [wiki](TracWiki) pages   WIKI\_MODIFY Change [wiki](TracWiki) pages   WIKI\_RENAME Rename [wiki](TracWiki) pages   WIKI\_DELETE Delete [wiki](TracWiki) pages and attachments   WIKI\_ADMIN All WIKI\_\* permissions, plus the management of *readonly* pages.
+  ------------------------------------------------- ------------------------------------------------ -------------------------------------------- -------------------------------------------- ------------------------------------------------------------ --------------------------------------------------------------------------------
 
 ### Permissions
 
-PERMISSION\_GRANT add/grant a permission PERMISSION\_REVOKE
-remove/revoke a permission PERMISSION\_ADMIN All PERMISSION\_\*
-permissions
+  ------------------------------------------ ----------------------------------------------- --------------------------------------------------
+  PERMISSION\_GRANT add/grant a permission   PERMISSION\_REVOKE remove/revoke a permission   PERMISSION\_ADMIN All PERMISSION\_\* permissions
+  ------------------------------------------ ----------------------------------------------- --------------------------------------------------
 
 ### Others
 
-TIMELINE\_VIEW View the [timeline](TracTimeline) page SEARCH\_VIEW View
-and execute [search](TracSearch) queries CONFIG\_VIEW Enables additional
-pages on *About Trac* that show the current configuration or the list of
-installed plugins EMAIL\_VIEW Shows email addresses even if [trac
-show\_email\_addresses](http://trac.sasview.org/wiki/TracIni#trac-section)
-configuration option is false
+  ------------------------------------------------------- ------------------------------------------------------------ ---------------------------------------------------------------------------------------------------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------
+  TIMELINE\_VIEW View the [timeline](TracTimeline) page   SEARCH\_VIEW View and execute [search](TracSearch) queries   CONFIG\_VIEW Enables additional pages on *About Trac* that show the current configuration or the list of installed plugins   EMAIL\_VIEW Shows email addresses even if [trac show\_email\_addresses](http://trac.sasview.org/wiki/TracIni#trac-section) configuration option is false
+  ------------------------------------------------------- ------------------------------------------------------------ ---------------------------------------------------------------------------------------------------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Creating New Privileges
 -----------------------

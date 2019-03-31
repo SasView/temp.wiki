@@ -1,19 +1,9 @@
 Exercise 9 - SANS Data Analysis using SasView
 =============================================
 
-**Table of Contents** [Introduction](TartuSchoolSasView#intro) [1.
-Familiarisation with SasView](TartuSchoolSasView#section1) [2. Exploring
-geometrical models](TartuSchoolSasView#section2) [2.1
-Spheres](TartuSchoolSasView#section21) [2.2
-Cylinders](TartuSchoolSasView#section22) [2.3
-Polydispersity](TartuSchoolSasView#section23) [3. Fitting SANS
-data](TartuSchoolSasView#section3) [3.1 Background
-Information](TartuSchoolSasView#section31) [3.2 Calculating Scattering
-Length Density](TartuSchoolSasView#section32) [3.3 Loading, Plotting,
-and Examining the data](TartuSchoolSasView#section33) [3.4 Guinier and
-Kratky Plots](TartuSchoolSasView#section34) [3.5 Fitting the
-data](TartuSchoolSasView#section35)
-[Resources](TartuSchoolSasView#resources)
+  ----------------------- ------------------------------------------ ---------------------------------------------------------------- ---------------------------------------------------------------- --------------------------------------------- ----------------------------------------------- ---------------------------------------------------- ----------------------------------------------------- ------------------------------------------------------------ --------------------------------------------------------------------------- ------------------------------------------------------------------------------- -------------------------------------------------------------- ------------------------------------------------------ -------------------------------------------
+  **Table of Contents**   [Introduction](TartuSchoolSasView#intro)   [1. Familiarisation with SasView](TartuSchoolSasView#section1)   [2. Exploring geometrical models](TartuSchoolSasView#section2)   [2.1 Spheres](TartuSchoolSasView#section21)   [2.2 Cylinders](TartuSchoolSasView#section22)   [2.3 Polydispersity](TartuSchoolSasView#section23)   [3. Fitting SANS data](TartuSchoolSasView#section3)   [3.1 Background Information](TartuSchoolSasView#section31)   [3.2 Calculating Scattering Length Density](TartuSchoolSasView#section32)   [3.3 Loading, Plotting, and Examining the data](TartuSchoolSasView#section33)   [3.4 Guinier and Kratky Plots](TartuSchoolSasView#section34)   [3.5 Fitting the data](TartuSchoolSasView#section35)   [Resources](TartuSchoolSasView#resources)
+  ----------------------- ------------------------------------------ ---------------------------------------------------------------- ---------------------------------------------------------------- --------------------------------------------- ----------------------------------------------- ---------------------------------------------------- ----------------------------------------------------- ------------------------------------------------------------ --------------------------------------------------------------------------- ------------------------------------------------------------------------------- -------------------------------------------------------------- ------------------------------------------------------ -------------------------------------------
 
 Introduction
 ------------
@@ -45,9 +35,9 @@ here: [TartuSchoolSasViewInstall](TartuSchoolSasViewInstall)
 **TASK 1:** Start SasView. The application should open and look
 something like the images below.
 
-[![](http://trac.sasview.org/raw-attachment/wiki/TartuSchoolSasView/tartu_sasviewmac.png)](http://trac.sasview.org/attachment/wiki/TartuSchoolSasView/tartu_sasviewmac.png)
-[![](http://trac.sasview.org/raw-attachment/wiki/TartuSchoolSasView/tartu_sasviewwin.png)](http://trac.sasview.org/attachment/wiki/TartuSchoolSasView/tartu_sasviewwin.png)
-SasView 4.1.2 on Mac OS SasView 4.1.2 on Windows 10
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- -----------------------------------------------------
+  [![](http://trac.sasview.org/raw-attachment/wiki/TartuSchoolSasView/tartu_sasviewmac.png)](http://trac.sasview.org/attachment/wiki/TartuSchoolSasView/tartu_sasviewmac.png) [![](http://trac.sasview.org/raw-attachment/wiki/TartuSchoolSasView/tartu_sasviewwin.png)](http://trac.sasview.org/attachment/wiki/TartuSchoolSasView/tartu_sasviewwin.png)   SasView 4.1.2 on Mac OS SasView 4.1.2 on Windows 10
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- -----------------------------------------------------
 
 The SasView user interface contains 4 main areas:
 
@@ -212,10 +202,9 @@ eutectic solvent formed from a 1:2 molar ratio mixture of [​choline
 chloride](https://en.wikipedia.org/wiki/Choline_chloride) and
 [​urea](https://en.wikipedia.org/wiki/Urea) .
 
-Sodium Dodecyl SulfateCholine ChlorideUrea
-[![](http://trac.sasview.org/raw-attachment/wiki/TartuSchoolSasView/tartu_sds.png)](http://trac.sasview.org/attachment/wiki/TartuSchoolSasView/tartu_sds.png)
-[![](http://trac.sasview.org/raw-attachment/wiki/TartuSchoolSasView/tartu_choline.png)](http://trac.sasview.org/attachment/wiki/TartuSchoolSasView/tartu_choline.png)
-[![](http://trac.sasview.org/raw-attachment/wiki/TartuSchoolSasView/tartu_urea.png)](http://trac.sasview.org/attachment/wiki/TartuSchoolSasView/tartu_urea.png)
+  ---------------------------------------------- -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Sodium Dodecyl Sulfate Choline Chloride Urea   [![](http://trac.sasview.org/raw-attachment/wiki/TartuSchoolSasView/tartu_sds.png)](http://trac.sasview.org/attachment/wiki/TartuSchoolSasView/tartu_sds.png) [![](http://trac.sasview.org/raw-attachment/wiki/TartuSchoolSasView/tartu_choline.png)](http://trac.sasview.org/attachment/wiki/TartuSchoolSasView/tartu_choline.png) [![](http://trac.sasview.org/raw-attachment/wiki/TartuSchoolSasView/tartu_urea.png)](http://trac.sasview.org/attachment/wiki/TartuSchoolSasView/tartu_urea.png)
+  ---------------------------------------------- -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 **TASK 10:** Download the SANS data :
 [TartuSasViewTutorialData.zip](http://trac.sasview.org/attachment/wiki/TartuSchoolSasView/TartuSasViewTutorialData.zip "Attachment 'TartuSasViewTutorialData.zip' in TartuSchoolSasView")
@@ -234,11 +223,9 @@ signal from incoherent scattering. There were 7 samples with 0.2 wt%,
 0.5 wt%, 1.0 wt%, 2.0 wt%, 5.0 wt%, 7.5 wt% and 10 wt% of SDS in the DES
 with the filenames corresponding to each sample given below:
 
-Surfactant Concentration (wt%) Data File 0.2
-0p2hSDS\_dChCldUrea\_sub.txt 0.5 0p5hSDS\_dChCldUrea\_sub.txt 1.0
-1hSDS\_dChCldUrea\_sub.txt 2.0 2hSDS\_dChCldUrea\_sub.txt 5.0
-5hSDS\_dChCldUrea\_sub.txt 7.5 7p5hSDS\_dChCldUrea\_sub.txt 10.0
-10hSDS\_dChCldUrea\_sub.txt
+  ------------------------------------------ ---------------------------------- ---------------------------------- -------------------------------- -------------------------------- -------------------------------- ---------------------------------- ----------------------------------
+  Surfactant Concentration (wt%) Data File   0.2 0p2hSDS\_dChCldUrea\_sub.txt   0.5 0p5hSDS\_dChCldUrea\_sub.txt   1.0 1hSDS\_dChCldUrea\_sub.txt   2.0 2hSDS\_dChCldUrea\_sub.txt   5.0 5hSDS\_dChCldUrea\_sub.txt   7.5 7p5hSDS\_dChCldUrea\_sub.txt   10.0 10hSDS\_dChCldUrea\_sub.txt
+  ------------------------------------------ ---------------------------------- ---------------------------------- -------------------------------- -------------------------------- -------------------------------- ---------------------------------- ----------------------------------
 
 All the data files have been processed to 1D scattering curves with the
 solvent background subtracted to leave only the coherent scattering
@@ -252,14 +239,15 @@ The scattering length density is given by
 
 Scattering lengths of relevant elements:
 
-**Element** **Scattering Length (fm)** C 6.646 H -3.739 D 6.671 N 9.36 O
-5.803 Cl 9.577
+  ---------------------------------------- --------- ---------- --------- -------- --------- ----------
+  **Element** **Scattering Length (fm)**   C 6.646   H -3.739   D 6.671   N 9.36   O 5.803   Cl 9.577
+  ---------------------------------------- --------- ---------- --------- -------- --------- ----------
 
 Physical properties of the DES components:
 
-**Component** **Chemical Formula** **Molecular Volume (Å3)** **Density
-(g/cm3)** d9-Choline Chloride C5H5D9NOCl 210.77 1.17 d4-Urea CD4N2O
-75.55 1.41
+  ---------------------------------------------------------------------------------- -------------------------------------------- ---------------------------
+  **Component** **Chemical Formula** **Molecular Volume (Å3)** **Density (g/cm3)**   d9-Choline Chloride C5H5D9NOCl 210.77 1.17   d4-Urea CD4N2O 75.55 1.41
+  ---------------------------------------------------------------------------------- -------------------------------------------- ---------------------------
 
 **TASK 11:** Calculate the scattering length density (SLD) of a 1:2 mole
 ratio mixture of choline chloride and urea.
