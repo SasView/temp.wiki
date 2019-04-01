@@ -51,17 +51,18 @@ With more than one project. (
 
 You can\'t have the last portion of the path identical between the
 projects since Trac uses that name to keep the URLs of the different
-projects unique. So if you use /project1/path/to and /project2/path/to,
-you will only see the second project.
+projects unique. So if you use `     /project1/path/to    ` and
+`     /project2/path/to    ` , you will only see the second project.
 
 An alternative way to serve multiple projects is to specify a parent
-directory in which each subdirectory is a Trac project, using the -e
-option. The example above could be rewritten:
+directory in which each subdirectory is a Trac project, using the
+`     -e    ` option. The example above could be rewritten:
 
      $ tracd -p 8080 -e /path/to
 
-To exit the server on Windows, be sure to use CTRL-BREAK --- using
-CTRL-C will leave a Python process running in the background.
+To exit the server on Windows, be sure to use `     CTRL-BREAK    ` ---
+using `     CTRL-C    ` will leave a Python process running in the
+background.
 
 Installing as a Windows Service
 -------------------------------
@@ -75,10 +76,11 @@ To install as a Windows service, get the
      reg add HKLM\SYSTEM\CurrentControlSet\Services\tracd\Parameters /v Application /d "\"C:\path\to\python.exe\" \"C:\path\to\python\scripts\tracd-script.py\" <your tracd parameters>"
      net start tracd
 
-**DO NOT** use tracd.exe. Instead register python.exe directly with
-tracd-script.py as a parameter. If you use tracd.exe, it will spawn the
-python process without SRVANY\'s knowledge. This python process will
-survive a net stop tracd.
+**DO NOT** use `     tracd.exe    ` . Instead register
+`     python.exe    ` directly with `     tracd-script.py    ` as a
+parameter. If you use `     tracd.exe    ` , it will spawn the python
+process without SRVANY\'s knowledge. This python process will survive a
+`     net stop tracd    ` .
 
 If you want tracd to start automatically when you boot Windows, do:
 
@@ -87,9 +89,9 @@ If you want tracd to start automatically when you boot Windows, do:
 The spacing here is important.
 
 Once the service is installed, it might be simpler to run the Registry
-Editor rather than use the reg add command documented above. Navigate
-to:\
-HKEY\_LOCAL\_MACHINE\\SYSTEM\\CurrentControlSet\\Services\\tracd\\Parameters
+Editor rather than use the `     reg add    ` command documented above.
+Navigate to:\
+`     HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\tracd\Parameters    `
 
 Three (string) parameters are provided:
 
@@ -141,7 +143,8 @@ htpasswd or htdigest; see below for alternatives)
 
 Tracd provides support for both Basic and Digest authentication. Digest
 is considered more secure. The examples below use Digest; to use Basic
-authentication, replace \--auth with \--basic-auth in the command line.
+authentication, replace `     --auth    ` with `     --basic-auth    `
+in the command line.
 
 The general format for using authentication is:
 
@@ -151,9 +154,10 @@ where:
 
 -   **base\_project\_dir** : the base directory of the project specified
     as follows:
-    -   when serving multiple projects: *relative* to the project\_path
-    -   when serving only a single project (-s): the name of the project
-        directory
+    -   when serving multiple projects: *relative* to the
+        `        project_path       `
+    -   when serving only a single project ( `        -s       ` ): the
+        name of the project directory
 
 > Don\'t use an absolute path here as this won\'t work. *Note:* This
 > parameter is case-sensitive even for environments on Windows.
@@ -164,8 +168,9 @@ where:
 
 <!-- -->
 
--   **\--auth** in the above means use Digest authentication, replace
-    \--auth with \--basic-auth if you want to use Basic auth. Although
+-   **`       --auth      `** in the above means use Digest
+    authentication, replace `      --auth     ` with
+    `      --basic-auth     ` if you want to use Basic auth. Although
     Basic authentication does not require a \"realm\", the command
     parser does, so the second comma is required, followed directly by
     the closing quote for an empty realm name.
@@ -192,16 +197,18 @@ project name:
 
 ### Basic Authorization: Using a htpasswd password file
 
-This section describes how to use tracd with Apache .htpasswd files.
+This section describes how to use `     tracd    ` with Apache .htpasswd
+files.
 
 > Note: It is necessary (at least with Python 2.6) to install the fcrypt
 > package in order to decode some htpasswd formats. Trac source code
-> attempt an import crypt first, but there is no such package for Python
-> 2.6. Only SHA-1 passwords (since Trac 1.0) work without this module.
+> attempt an `      import crypt     ` first, but there is no such
+> package for Python 2.6. Only `      SHA-1     ` passwords (since Trac
+> 1.0) work without this module.
 
-To create a .htpasswd file use Apache\'s htpasswd command (see
-[below](TracStandalone#GeneratingPasswordsWithoutApache) for a method to
-create these files without using Apache):
+To create a .htpasswd file use Apache\'s `     htpasswd    ` command
+(see [below](TracStandalone#GeneratingPasswordsWithoutApache) for a
+method to create these files without using Apache):
 
      $ sudo htpasswd -c /path/to/env/.htpasswd username
 
@@ -209,7 +216,7 @@ then for additional users:
 
      $ sudo htpasswd /path/to/env/.htpasswd username2
 
-Then to start tracd run something like this:
+Then to start `     tracd    ` run something like this:
 
      $ tracd -p 8080 --basic-auth="projectdirname,/fullpath/environmentname/.htpasswd,realmname" /fullpath/environmentname
 
@@ -229,21 +236,21 @@ page](http://httpd.apache.org/docs/2.0/programs/htdigest.html) from the
 Apache manual to get precise instructions. You\'ll be prompted for a
 password to enter for each user that you create. For the name of the
 password file, you can use whatever you like, but if you use something
-like users.htdigest it will remind you what the file contains. As a
-suggestion, put it in your \<projectname\>/conf folder along with the
-[trac.ini](TracIni) file.
+like `     users.htdigest    ` it will remind you what the file
+contains. As a suggestion, put it in your \<projectname\>/conf folder
+along with the [trac.ini](TracIni) file.
 
-Note that you can start tracd without the \--auth argument, but if you
-click on the *Login* link you will get an error.
+Note that you can start tracd without the `     --auth    ` argument,
+but if you click on the *Login* link you will get an error.
 
 ### Generating Passwords Without Apache
 
 Basic Authorization can be accomplished via this [​online HTTP Password
 generator](http://aspirine.org/htpasswd_en.html) which also supports
-SHA-1. Copy the generated password-hash line to the .htpasswd file on
-your system. Note that Windows Python lacks the \"crypt\" module that is
-the default hash type for htpasswd ; Windows Python can grok MD5
-password hashes just fine and you should use MD5.
+`     SHA-1    ` . Copy the generated password-hash line to the
+.htpasswd file on your system. Note that Windows Python lacks the
+\"crypt\" module that is the default hash type for htpasswd ; Windows
+Python can grok MD5 password hashes just fine and you should use MD5.
 
 You can use this simple Python script to generate a **digest** password
 file:
@@ -277,16 +284,17 @@ file:
     kd = lambda x: md5(':'.join(x)).hexdigest()
     print ':'.join((options.username, realm, kd([options.username, realm, options.password])))
 
-Note: If you use the above script you must set the realm in the \--auth
-argument to **trac** . Example usage (assuming you saved the script as
-trac-digest.py):
+Note: If you use the above script you must set the realm in the
+`     --auth    ` argument to **`      trac     `** . Example usage
+(assuming you saved the script as trac-digest.py):
 
      $ python trac-digest.py -u username -p password >> c:\digest.txt
      $ tracd --port 8000 --auth=proj_name,c:\digest.txt,trac c:\path\to\proj_name
 
-Using md5sum
+Using `    md5sum   `
 
-It is possible to use md5sum utility to generate digest-password file:
+It is possible to use `     md5sum    ` utility to generate
+digest-password file:
 
     user=
     realm=
@@ -297,7 +305,7 @@ It is possible to use md5sum utility to generate digest-password file:
 Reference
 ---------
 
-Here\'s the online help, as a reminder (tracd \--help):
+Here\'s the online help, as a reminder ( `     tracd --help    ` ):
 
     Usage: tracd [options] [projenv] ...
 
@@ -336,22 +344,24 @@ Tips
 
 ### Serving static content
 
-If tracd is the only web server used for the project, it can also be
-used to distribute static content (tarballs, Doxygen documentation,
-etc.)
+If `     tracd    ` is the only web server used for the project, it can
+also be used to distribute static content (tarballs, Doxygen
+documentation, etc.)
 
-This static content should be put in the \$TRAC\_ENV/htdocs folder, and
-is accessed by URLs like \<project\_URL\>/chrome/site/\....
+This static content should be put in the `     $TRAC_ENV/htdocs    `
+folder, and is accessed by URLs like
+`     <project_URL>/chrome/site/...    ` .
 
-Example: given a \$TRAC\_ENV/htdocs/software-0.1.tar.gz file, the
-corresponding relative URL would be
-/\<project\_name\>/chrome/site/software-0.1.tar.gz, which in turn can be
-written as htdocs:software-0.1.tar.gz ( [TracLinks](TracLinks) syntax)
-or \[/\<project\_name\>/chrome/site/software-0.1.tar.gz\] (relative link
-syntax).
+Example: given a `     $TRAC_ENV/htdocs/software-0.1.tar.gz    ` file,
+the corresponding relative URL would be
+`     /<project_name>/chrome/site/software-0.1.tar.gz    ` , which in
+turn can be written as `     htdocs:software-0.1.tar.gz    ` (
+[TracLinks](TracLinks) syntax) or
+`     [/<project_name>/chrome/site/software-0.1.tar.gz]    ` (relative
+link syntax).
 
-> *Support for htdocs: [TracLinks](TracLinks) syntax was added in
-> version 0.10*
+> *Support for `       htdocs:      ` [TracLinks](TracLinks) syntax was
+> added in version 0.10*
 
 ### Using tracd behind a proxy
 
@@ -360,13 +370,15 @@ web server.
 
 In this situation, you might experience issues with redirects, like
 being redirected to URLs with the wrong host or protocol. In this case
-(and only in this case), setting the \[trac\]
-use\_base\_url\_for\_redirect to true can help, as this will force Trac
-to use the value of \[trac\] base\_url for doing the redirects.
+(and only in this case), setting the
+`     [trac] use_base_url_for_redirect    ` to `     true    ` can help,
+as this will force Trac to use the value of `     [trac] base_url    `
+for doing the redirects.
 
-If you\'re using the AJP protocol to connect with tracd (which is
-possible if you have flup installed), then you might experience problems
-with double quoting. Consider adding the \--unquote parameter.
+If you\'re using the AJP protocol to connect with `     tracd    `
+(which is possible if you have flup installed), then you might
+experience problems with double quoting. Consider adding the
+`     --unquote    ` parameter.
 
 See also
 [​TracOnWindowsIisAjp](http://trac.edgewall.org/intertrac/TracOnWindowsIisAjp "TracOnWindowsIisAjp in Trac project trac")
@@ -377,8 +389,8 @@ See also
 ### Authentication for tracd behind a proxy
 
 It is convenient to provide central external authentication to your
-tracd instances, instead of using \--basic-auth. There is some
-discussion about this in \#9206 .
+tracd instances, instead of using `     --basic-auth    ` . There is
+some discussion about this in \#9206 .
 
 Below is example configuration based on Apache 2.2, mod\_proxy,
 mod\_authnz\_ldap.
@@ -432,7 +444,7 @@ Note that if you want to install this plugin for all projects, you have
 to put it in your [global plugins\_dir](TracPlugins#Plugindiscovery) and
 enable it in your global trac.ini.
 
-Global config (e.g. /srv/trac/conf/trac.ini):
+Global config (e.g. `     /srv/trac/conf/trac.ini    ` ):
 
     [components]
     remote-user-auth.* = enabled
@@ -441,7 +453,7 @@ Global config (e.g. /srv/trac/conf/trac.ini):
     [trac]
     obey_remote_user_header = true
 
-Environment config (e.g. /srv/trac/envs/myenv):
+Environment config (e.g. `     /srv/trac/envs/myenv    ` ):
 
     [inherit]
     file = /srv/trac/conf/trac.ini

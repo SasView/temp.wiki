@@ -43,7 +43,7 @@ table below:
 |                       |                       |                       |
 +-----------------------+-----------------------+-----------------------+
 
-At the November 13 meeting beautiful-jekyll was agreed as the choice,
-partly due to the need for lots of graphics work to make the
-minimal-mistakes theme work. Ricardo Leal agreed to take a first stab at
-conversion.
+At the November 13 meeting `     beautiful-jekyll    ` was agreed as the
+choice, partly due to the need for lots of graphics work to make the
+`     minimal-mistakes    ` theme work. Ricardo Leal agreed to take a
+first stab at conversion.

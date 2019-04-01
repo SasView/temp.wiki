@@ -121,12 +121,12 @@ A simple setup of Trac on mod\_python looks like this:
        Allow from all
     </Location>
 
-The option **TracUriRoot** may or may not be necessary in your setup.
-Try your configuration without it; if the URLs produced by Trac look
-wrong, if Trac does not seem to recognize URLs correctly, or you get an
-odd \"No handler matched request to...\" error, add the **TracUriRoot**
-option. You will notice that the Location and **TracUriRoot** have the
-same path.
+The option **`      TracUriRoot     `** may or may not be necessary in
+your setup. Try your configuration without it; if the URLs produced by
+Trac look wrong, if Trac does not seem to recognize URLs correctly, or
+you get an odd \"No handler matched request to...\" error, add the
+**`      TracUriRoot     `** option. You will notice that the
+`     Location    ` and **`      TracUriRoot     `** have the same path.
 
 The options available are
 
@@ -151,9 +151,9 @@ The options available are
 ### Python Egg Cache
 
 Compressed python eggs like Genshi are normally extracted into a
-directory named .python-eggs in the users home directory. Since
-apache\'s home usually is not writable an alternate egg cache directory
-can be specified like this:
+directory named `     .python-eggs    ` in the users home directory.
+Since apache\'s home usually is not writable an alternate egg cache
+directory can be specified like this:
 
     PythonOption PYTHON_EGG_CACHE /var/trac/myprojects/egg-cache
 
@@ -185,7 +185,7 @@ error* and/or a complaint in the syslog.
 
 If the Trac installation isn\'t installed in your Python path, you\'ll
 have to tell Apache where to find the Trac mod\_python handler using the
-PythonPath directive:
+`     PythonPath    ` directive:
 
     <Location /projects/myproject>
       ...
@@ -193,13 +193,14 @@ PythonPath directive:
       ...
     </Location>
 
-Be careful about using the PythonPath directive, and *not* SetEnv
-PYTHONPATH, as the latter won\'t work.
+Be careful about using the PythonPath directive, and *not*
+`     SetEnv PYTHONPATH    ` , as the latter won\'t work.
 
 ### Setting up multiple projects
 
 The Trac mod\_python handler supports a configuration option similar to
-Subversion\'s SvnParentPath, called TracEnvParentDir:
+Subversion\'s `     SvnParentPath    ` , called
+`     TracEnvParentDir    ` :
 
     <Location /projects>
       SetHandler mod_python
@@ -209,10 +210,11 @@ Subversion\'s SvnParentPath, called TracEnvParentDir:
       PythonOption TracUriRoot /projects
     </Location>
 
-When you request the /projects URL, you will get a listing of all
-subdirectories of the directory you set as TracEnvParentDir that look
-like Trac environment directories. Selecting any project in the list
-will bring you to the corresponding Trac environment.
+When you request the `     /projects    ` URL, you will get a listing of
+all subdirectories of the directory you set as
+`     TracEnvParentDir    ` that look like Trac environment directories.
+Selecting any project in the list will bring you to the corresponding
+Trac environment.
 
 If you don\'t want to have the subdirectory listing as your projects
 home page you can use a
@@ -224,7 +226,7 @@ from root while having the possibility of placing a custom home page for
 root in your DocumentRoot folder.
 
 You can also use the same authentication realm for all of the projects
-using a \<LocationMatch\> directive:
+using a `     <LocationMatch>    ` directive:
 
     <LocationMatch "/projects/[^/]+/login">
       AuthType Basic
@@ -259,7 +261,8 @@ http://trac.mycompany.com):
 
 This does not seem to work in all cases. What you can do if it does not:
 
--   Try using \<LocationMatch\> instead of \<Location\>
+-   Try using `      <LocationMatch>     ` instead of
+    `      <Location>     `
 -   \<Location /\> may, in your server setup, refer to the complete host
     instead of simple the root of the server. This means that everything
     (including the login directory referenced below) will be sent to
@@ -267,11 +270,13 @@ This does not seem to work in all cases. What you can do if it does not:
     Authentication information missing error). If this applies to you,
     try using a sub-directory for trac instead of the root (i.e. /web/
     and /web/login instead of / and /login).
--   Depending on apache\'s NameVirtualHost configuration, you may need
-    to use \<VirtualHost \*:80\> instead of \<VirtualHost \*\>.
+-   Depending on apache\'s `      NameVirtualHost     ` configuration,
+    you may need to use `      <VirtualHost *:80>     ` instead of
+    `      <VirtualHost *>     ` .
 
-For a virtual host that supports multiple projects replace \"TracEnv\"
-/var/trac/myproject with \"TracEnvParentDir\" /var/trac/
+For a virtual host that supports multiple projects replace \"
+`     TracEnv    ` \" /var/trac/myproject with \"
+`     TracEnvParentDir    ` \" /var/trac/
 
 Note: DocumentRoot should not point to your Trac project env. As Asmodai
 wrote on \#trac: \"suppose there\'s a webserver bug that allows
@@ -282,7 +287,7 @@ Troubleshooting
 ---------------
 
 In general, if you get server error pages, you can either check the
-Apache error log, or enable the PythonDebug option:
+Apache error log, or enable the `     PythonDebug    ` option:
 
     <Location /projects/myproject>
       ...
@@ -293,9 +298,10 @@ For multiple projects, try restarting the server as well.
 
 ### Login Not Working
 
-If you\'ve used \<Location /\> directive, it will override any other
-directives, as well as \<Location /login\>. The workaround is to use
-negation expression as follows (for multi project setups):
+If you\'ve used `     <Location />    ` directive, it will override any
+other directives, as well as `     <Location /login>    ` . The
+workaround is to use negation expression as follows (for multi project
+setups):
 
     #this one for other pages
     <Location ~ "/*(?!login)">
@@ -340,42 +346,44 @@ for the issue.
 
 If you\'re experiencing problems submitting some of the forms in Trac (a
 common problem is that you get redirected to the start page after
-submission), check whether your DocumentRoot contains a folder or file
-with the same path that you mapped the mod\_python handler to. For some
-reason, mod\_python gets confused when it is mapped to a location that
-also matches a static resource.
+submission), check whether your `     DocumentRoot    ` contains a
+folder or file with the same path that you mapped the mod\_python
+handler to. For some reason, mod\_python gets confused when it is mapped
+to a location that also matches a static resource.
 
 ### Problem with virtual host configuration
 
-If the \<Location /\> directive is used, setting the DocumentRoot may
-result in a *403 (Forbidden)* error. Either remove the DocumentRoot
-directive, or make sure that accessing the directory it points is
-allowed (in a corresponding \<Directory\> block).
+If the \<Location /\> directive is used, setting the
+`     DocumentRoot    ` may result in a *403 (Forbidden)* error. Either
+remove the `     DocumentRoot    ` directive, or make sure that
+accessing the directory it points is allowed (in a corresponding
+`     <Directory>    ` block).
 
-Using \<Location /\> together with SetHandler resulted in having
-everything handled by mod\_python, which leads to not being able
-download any CSS or images/icons. I used \<Location /trac\> SetHandler
-None \</Location\> to circumvent the problem, though I do not know if
-this is the most elegant solution.
+Using \<Location /\> together with `     SetHandler    ` resulted in
+having everything handled by mod\_python, which leads to not being able
+download any CSS or images/icons. I used \<Location /trac\>
+`     SetHandler None    ` \</Location\> to circumvent the problem,
+though I do not know if this is the most elegant solution.
 
 ### Problem with zipped egg
 
 It\'s possible that your version of mod\_python will not import modules
-from zipped eggs. If you encounter an ImportError: No module named trac
-in your Apache logs but you think everything is where it should be, this
-might be your problem. Look in your site-packages directory; if the Trac
-module appears as a *file* rather than a *directory* , then this might
-be your problem. To rectify, try installing Trac using the
-\--always-unzip option, like this:
+from zipped eggs. If you encounter an
+`     ImportError: No module named trac    ` in your Apache logs but you
+think everything is where it should be, this might be your problem. Look
+in your site-packages directory; if the Trac module appears as a *file*
+rather than a *directory* , then this might be your problem. To rectify,
+try installing Trac using the `     --always-unzip    ` option, like
+this:
 
     easy_install --always-unzip Trac-0.12b1.zip
 
 ### Using .htaccess
 
 Although it may seem trivial to rewrite the above configuration as a
-directory in your document root with a .htaccess file, this does not
-work. Apache will append a \"/\" to any Trac URLs, which interferes with
-its correct operation.
+directory in your document root with a `     .htaccess    ` file, this
+does not work. Apache will append a \"/\" to any Trac URLs, which
+interferes with its correct operation.
 
 It may be possible to work around this with mod\_rewrite, but I failed
 to get this working. In all, it is more hassle than it is worth. Stick
@@ -395,8 +403,8 @@ config:
     AuthUserFile /path/to/.htpasswd
     Require valid-user
 
-The TracUriRoot is obviously the path you need to enter to the browser
-to get to the trac (e.g. domain.tld/projects/trac)
+The `     TracUriRoot    ` is obviously the path you need to enter to
+the browser to get to the trac (e.g. domain.tld/projects/trac)
 
 ### Additional .htaccess help
 
@@ -419,9 +427,10 @@ attachments will **not** work. This problem is resolved in mod\_python
 OS X issues
 
 When using mod\_python on OS X you will not be able to restart Apache
-using apachectl restart. This is apparently fixed in mod\_python 3.2,
-but there\'s also a patch available for earlier versions
-[​here](http://www.dscpl.com.au/projects/vampire/patches.html) .
+using `     apachectl restart    ` . This is apparently fixed in
+mod\_python 3.2, but there\'s also a patch available for earlier
+versions [​here](http://www.dscpl.com.au/projects/vampire/patches.html)
+.
 
 SELinux issues
 
@@ -457,24 +466,27 @@ required for [TracModPython](TracModPython) but not for tracd
 
 ### Subversion issues
 
-If you get the following Trac Error Unsupported version control system
-\"svn\" only under mod\_python, though it works well on the command-line
-and even with [TracStandalone](TracStandalone) , chances are that you
-forgot to add the path to the Python bindings with the
+If you get the following Trac Error
+`     Unsupported version control system "svn"    ` only under
+mod\_python, though it works well on the command-line and even with
+[TracStandalone](TracStandalone) , chances are that you forgot to add
+the path to the Python bindings with the
 [PythonPath](TracModPython#ConfiguringPythonPath) directive. (The better
-way is to add a link to the bindings in the Python site-packages
-directory, or create a .pth file in that directory.)
+way is to add a link to the bindings in the Python
+`     site-packages    ` directory, or create a `     .pth    ` file in
+that directory.)
 
 If this is not the case, it\'s possible that you\'re using Subversion
 libraries that are binary incompatible with the apache ones (an
-incompatibility of the apr libraries is usually the cause). In that
-case, you also won\'t be able to use the svn modules for Apache
-(mod\_dav\_svn).
+incompatibility of the `     apr    ` libraries is usually the cause).
+In that case, you also won\'t be able to use the svn modules for Apache
+( `     mod_dav_svn    ` ).
 
-You also need a recent version of mod\_python in order to avoid a
-runtime error (argument number 2: a \'apr\_pool\_t \*\' is expected) due
-to the default usage of multiple sub-interpreters. 3.2.8 *should* work,
-though it\'s probably better to use the workaround described in
+You also need a recent version of `     mod_python    ` in order to
+avoid a runtime error (
+`     argument number 2: a 'apr_pool_t *' is expected    ` ) due to the
+default usage of multiple sub-interpreters. 3.2.8 *should* work, though
+it\'s probably better to use the workaround described in
 [​\#3371](http://trac.edgewall.org/intertrac/%233371 "#3371 in Trac project trac")
 , in order to force the use of the main interpreter:
 
@@ -501,13 +513,13 @@ web server. Try adding the following lines to your apache configuration:
     </Location>
 
 Note: For the above configuration to have any effect it must be put
-after the configuration of your project root location, i.e. \<Location
-/myproject /\>.
+after the configuration of your project root location, i.e.
+`     <Location /myproject />    ` .
 
-Also, setting PythonOptimize On seems to mess up the page headers and
-footers, in addition to hiding the documentation for macros and plugins
-(see \#Trac8956). Considering how little effect the option has, it is
-probably a good idea to leave it Off.
+Also, setting `     PythonOptimize On    ` seems to mess up the page
+headers and footers, in addition to hiding the documentation for macros
+and plugins (see \#Trac8956). Considering how little effect the option
+has, it is probably a good idea to leave it `     Off    ` .
 
 ### HTTPS issues
 

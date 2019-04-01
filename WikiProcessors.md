@@ -28,8 +28,8 @@ Wiki *code block* :
     that should be processed...
     }}}
 
-Immediately after the {{{ or on the line just below, add \#! followed by
-the *processor name* .
+Immediately after the `     {{{    ` or on the line just below, add
+`     #!    ` followed by the *processor name* .
 
     {{{
     #!processorname
@@ -40,10 +40,10 @@ the *processor name* .
 This is the \"shebang\" notation, familiar to most UNIX users.
 
 Besides their content, some Wiki processors can also accept *parameters*
-, which are then given as key=value pairs after the processor name, on
-the same line. If value has to contain space, as it\'s often the case
-for the style parameter, a quoted string can be used (key=\"value with
-space\").
+, which are then given as `     key=value    ` pairs after the processor
+name, on the same line. If `     value    ` has to contain space, as
+it\'s often the case for the style parameter, a quoted string can be
+used ( `     key="value with space"    ` ).
 
 As some processors are meant to process Wiki markup, it\'s quite
 possible to *nest* processor blocks. You may want to indent the content
@@ -122,12 +122,13 @@ Available Processors
 The following processors are included in the Trac distribution:
 
 +-----------------------------------+-----------------------------------+
-| **\#!default**                    | Present the text verbatim in a    |
+| **`        #!default       `**    | Present the text verbatim in a    |
 |                                   | preformatted text block. This is  |
 |                                   | the same as specifying *no*       |
-|                                   | processor name (and no \#!)       |
+|                                   | processor name (and no            |
+|                                   | `       #!      ` )               |
 +-----------------------------------+-----------------------------------+
-| **\#!comment**                    | Do not process the text in this   |
+| **`        #!comment       `**    | Do not process the text in this   |
 |                                   | section (i.e. contents exist only |
 |                                   | in the plain text - not in the    |
 |                                   | rendered page).                   |
@@ -136,38 +137,40 @@ The following processors are included in the Trac distribution:
 +-----------------------------------+-----------------------------------+
 | **HTML related**                  |                                   |
 +-----------------------------------+-----------------------------------+
-| **\#!html**                       | Insert custom HTML in a wiki      |
+| **`        #!html       `**       | Insert custom HTML in a wiki      |
 |                                   | page.                             |
 +-----------------------------------+-----------------------------------+
-| **\#!htmlcomment**                | Insert an HTML comment in a wiki  |
-|                                   | page ( *since 0.12* ).            |
+| **`        #!htmlcomment       `* | Insert an HTML comment in a wiki  |
+| *                                 | page ( *since 0.12* ).            |
 +-----------------------------------+-----------------------------------+
-|                                   | Note that \#!html blocks have to  |
-|                                   | be *self-contained* , i.e. you    |
+|                                   | Note that `       #!html      `   |
+|                                   | blocks have to be                 |
+|                                   | *self-contained* , i.e. you       |
 |                                   | can\'t start an HTML element in   |
 |                                   | one block and close it later in a |
 |                                   | second block. Use the following   |
 |                                   | processors for achieving a        |
 |                                   | similar effect.                   |
 +-----------------------------------+-----------------------------------+
-| **\#!div**                        | Wrap an arbitrary Wiki content    |
+| **`        #!div       `**        | Wrap an arbitrary Wiki content    |
 |                                   | inside a \<div\> element ( *since |
 |                                   | 0.11* ).                          |
 +-----------------------------------+-----------------------------------+
-| **\#!span**                       | Wrap an arbitrary Wiki content    |
+| **`        #!span       `**       | Wrap an arbitrary Wiki content    |
 |                                   | inside a \<span\> element (       |
 |                                   | *since 0.11* ).                   |
 +-----------------------------------+-----------------------------------+
-| **\#!td**                         | Wrap an arbitrary Wiki content    |
+| **`        #!td       `**         | Wrap an arbitrary Wiki content    |
 |                                   | inside a \<td\> element ( *since  |
 |                                   | 0.12* )                           |
 +-----------------------------------+-----------------------------------+
-| **\#!th**                         | Wrap an arbitrary Wiki content    |
+| **`        #!th       `**         | Wrap an arbitrary Wiki content    |
 |                                   | inside a \<th\> element ( *since  |
 |                                   | 0.12* )                           |
 +-----------------------------------+-----------------------------------+
-| **\#!tr**                         | Can optionally be used for        |
-|                                   | wrapping \#!td and \#!th blocks,  |
+| **`        #!tr       `**         | Can optionally be used for        |
+|                                   | wrapping `       #!td      ` and  |
+|                                   | `       #!th      ` blocks,       |
 |                                   | either for specifying row         |
 |                                   | attributes of better visual       |
 |                                   | grouping ( *since 0.12* )         |
@@ -180,13 +183,13 @@ The following processors are included in the Trac distribution:
 +-----------------------------------+-----------------------------------+
 | **Other Markups**                 |                                   |
 +-----------------------------------+-----------------------------------+
-| **\#!rst**                        | Trac support for Restructured     |
+| **`        #!rst       `**        | Trac support for Restructured     |
 |                                   | Text. See                         |
 |                                   | [WikiRestructuredText](WikiRestru |
 |                                   | cturedText)                       |
 |                                   | .                                 |
 +-----------------------------------+-----------------------------------+
-| **\#!textile**                    | Supported if                      |
+| **`        #!textile       `**    | Supported if                      |
 |                                   | [​Textile](http://cheeseshop.pyth |
 |                                   | on.org/pypi/textile)              |
 |                                   | is installed. See [​a Textile     |
@@ -198,22 +201,22 @@ The following processors are included in the Trac distribution:
 +-----------------------------------+-----------------------------------+
 | **Code Highlighting Support**     |                                   |
 +-----------------------------------+-----------------------------------+
-| **\#!c**\                         | Trac includes processors to       |
-| **\#!cpp** (C++)\                 | provide inline syntax             |
-| **\#!python**\                    | highlighting for source code in   |
-| **\#!perl**\                      | various languages.\               |
-| **\#!ruby**\                      | \                                 |
-| **\#!php**\                       | Trac relies on external software  |
-| **\#!asp**\                       | packages for syntax coloring,     |
-| **\#!java**\                      | like                              |
-| **\#!js** (Javascript)\           | [​Pygments](http://pygments.org)  |
-| **\#!sql**\                       | .\                                |
-| **\#!xml** (XML or HTML)\         | \                                 |
-| **\#!sh** (Bourne/Bash shell)\    | See                               |
-| **etc.**\                         | [TracSyntaxColoring](TracSyntaxCo |
-|                                   | loring)                           |
-|                                   | for information about which       |
-|                                   | languages are supported and how   |
+| **`        #!c       `**\         | Trac includes processors to       |
+| **`        #!cpp       `** (C++)\ | provide inline syntax             |
+| **`        #!python       `**\    | highlighting for source code in   |
+| **`        #!perl       `**\      | various languages.\               |
+| **`        #!ruby       `**\      | \                                 |
+| **`        #!php       `**\       | Trac relies on external software  |
+| **`        #!asp       `**\       | packages for syntax coloring,     |
+| **`        #!java       `**\      | like                              |
+| **`        #!js       `**         | [​Pygments](http://pygments.org)  |
+| (Javascript)\                     | .\                                |
+| **`        #!sql       `**\       | \                                 |
+| **`        #!xml       `** (XML   | See                               |
+| or HTML)\                         | [TracSyntaxColoring](TracSyntaxCo |
+| **`        #!sh       `**         | loring)                           |
+| (Bourne/Bash shell)\              | for information about which       |
+| **etc.**\                         | languages are supported and how   |
 |                                   | to enable support for more        |
 |                                   | languages.                        |
 +-----------------------------------+-----------------------------------+

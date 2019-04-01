@@ -32,8 +32,8 @@ The Trac reports module provides a simple, yet powerful reporting
 facility to present information about tickets in the Trac database.
 
 Rather than have its own report definition format,
-[TracReports](TracReports) relies on standard SQL SELECT statements for
-custom report definition.
+[TracReports](TracReports) relies on standard SQL `     SELECT    `
+statements for custom report definition.
 
 > **Note:** *The report module is being phased out in its current form
 > because it seriously limits the ability of the Trac team to make
@@ -277,23 +277,24 @@ for some example of creating reports for realms other than *ticket* .
 ### Custom formatting columns
 
 Columns whose names begin and end with 2 underscores (Example:
-**\_\_color\_\_** ) are assumed to be *formatting hints* , affecting the
-appearance of the row.
+**`      __color__     `** ) are assumed to be *formatting hints* ,
+affecting the appearance of the row.
 
--   **\_\_group\_\_** --- Group results based on values in this column.
-    Each group will have its own header and table.
--   **\_\_grouplink\_\_** --- Make the header of each group a link to
-    the specified URL. The URL is taken from the first row of each
-    group.
--   **\_\_color\_\_** --- Should be a numeric value ranging from 1 to 5
-    to select a pre-defined row color. Typically used to color rows by
-    issue priority. Defaults: Color 1 Color 2 Color 3 Color 4 Color 5
--   **\_\_style\_\_** --- A custom CSS style expression to use on the
-    \<tr\> element of the current row.
--   **\_\_class\_\_** --- Zero or more space-separated CSS class names
-    to be set on the \<tr\> element of the current row. These classes
-    are added to the class name derived from \_\_color\_\_ and the odd /
-    even indicator.
+-   **`       __group__      `** --- Group results based on values in
+    this column. Each group will have its own header and table.
+-   **`       __grouplink__      `** --- Make the header of each group a
+    link to the specified URL. The URL is taken from the first row of
+    each group.
+-   **`       __color__      `** --- Should be a numeric value ranging
+    from 1 to 5 to select a pre-defined row color. Typically used to
+    color rows by issue priority. Defaults: Color 1 Color 2 Color 3
+    Color 4 Color 5
+-   **`       __style__      `** --- A custom CSS style expression to
+    use on the `      <tr>     ` element of the current row.
+-   **`       __class__      `** --- Zero or more space-separated CSS
+    class names to be set on the `      <tr>     ` element of the
+    current row. These classes are added to the class name derived from
+    `      __color__     ` and the odd / even indicator.
 
 **Example:** *List active tickets, grouped by milestone, group header
 linked to milestone page, colored by priority*
@@ -317,25 +318,26 @@ By default, all columns on each row are display on a single row in the
 HTML report, possibly formatted according to the descriptions above.
 However, it\'s also possible to create multi-line report entries.
 
--   **column\_** --- *Break row after this* . By appending an underscore
-    (\'\_\') to the column name, the remaining columns will be continued
-    on a second line.
+-   **`       column_      `** --- *Break row after this* . By appending
+    an underscore (\'\_\') to the column name, the remaining columns
+    will be continued on a second line.
 
 <!-- -->
 
--   **\_column\_** --- *Full row* . By adding an underscore (\'\_\')
-    both at the beginning and the end of a column name, the data will be
-    shown on a separate row.
+-   **`       _column_      `** --- *Full row* . By adding an underscore
+    (\'\_\') both at the beginning and the end of a column name, the
+    data will be shown on a separate row.
 
 <!-- -->
 
--   **\_column** --- *Hide data* . Prepending an underscore (\'\_\') to
-    a column name instructs Trac to hide the contents from the HTML
-    output. This is useful for information to be visible only if
-    downloaded in other formats (like CSV or RSS/XML). This can be used
-    to hide any kind of column, even important ones required for
-    identifying the resource, e.g. id as \_id will hide the **Id**
-    column but the link to the ticket will be present.
+-   **`       _column      `** --- *Hide data* . Prepending an
+    underscore (\'\_\') to a column name instructs Trac to hide the
+    contents from the HTML output. This is useful for information to be
+    visible only if downloaded in other formats (like CSV or RSS/XML).
+    This can be used to hide any kind of column, even important ones
+    required for identifying the resource, e.g. `      id as _id     `
+    will hide the **Id** column but the link to the ticket will be
+    present.
 
 **Example:** *List active tickets, grouped by milestone, colored by
 priority, with description and multi-line layout*
@@ -380,21 +382,22 @@ query is also altered in order to support two features of the reports:
     displayed on each page)
 
 In order to support the first feature, the sort column is inserted in
-the ORDER BY clause in the first position or in the second position if a
-\_\_group\_\_ column is specified (an ORDER BY clause is created if
-needed). In order to support pagination, a LIMIT \... OFFSET \... clause
-is appended. The query might be too complex for the automatic rewrite to
-work correctly, resulting in an erroneous query. In this case you still
-have the possibility to control exactly how the rewrite is done by
-manually inserting the following tokens:
+the `     ORDER BY    ` clause in the first position or in the second
+position if a `     __group__    ` column is specified (an
+`     ORDER BY    ` clause is created if needed). In order to support
+pagination, a `     LIMIT ... OFFSET ...    ` clause is appended. The
+query might be too complex for the automatic rewrite to work correctly,
+resulting in an erroneous query. In this case you still have the
+possibility to control exactly how the rewrite is done by manually
+inserting the following tokens:
 
--   \@SORT\_COLUMN@, the place where the name of the selected sort
-    column will be inserted,
--   \@LIMIT\_OFFSET@, the place where the pagination support clause will
-    be added
+-   `      @SORT_COLUMN@     ` , the place where the name of the
+    selected sort column will be inserted,
+-   `      @LIMIT_OFFSET@     ` , the place where the pagination support
+    clause will be added
 
-Note that if you write them after an SQL comment, \--, you\'ll
-effectively disable rewriting if this is what you want!
+Note that if you write them after an SQL comment, `     --    ` ,
+you\'ll effectively disable rewriting if this is what you want!
 
 Let\'s take an example, consider the following SQL query:
 
@@ -415,7 +418,7 @@ Let\'s take an example, consider the following SQL query:
       ORDER BY __group__, p.value, severity, time
 
 The automatic rewrite will be the following (4 rows per page, page 2,
-sorted by component):
+sorted by `     component    ` ):
 
     SELECT p.value AS __color__,
        owner AS __group__,
@@ -442,7 +445,8 @@ The equivalent SQL query with the rewrite tokens would have been:
     @LIMIT_OFFSET@
 
 If you want to always sort first by priority and only then by the user
-selected sort column, simply use the following ORDER BY clause:
+selected sort column, simply use the following `     ORDER BY    `
+clause:
 
       ORDER BY __group__, p.value, @SORT_COLUMN@, severity, time
 

@@ -10,5 +10,5 @@ Developer Guides and SasView API
 -   [SasView Coding Rules](DevNotes_DevGuide_CodingRules)
 -   [How to create an installer for a Pull
     Request](DevNotes_DevGuide_BuildPullRequest)
--   [How to write Commit messages to integrate with
-    Trac](DevNotes_DevGuide_CommitMessage)
+-   [How to write Commit and pull request messages to ref and close
+    issues](DevNotes_DevGuide_CommitMessage)

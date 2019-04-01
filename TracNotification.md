@@ -56,113 +56,123 @@ To receive notification mails, you can either enter a full email address
 or your username. To get notified with a simple username or login, you
 need to specify a valid email address in the *Preferences* page.
 
-Alternatively, a default domain name ( **smtp\_default\_domain** ) can
-be set in the [TracIni](TracIni) file (see [Configuration
+Alternatively, a default domain name (
+**`      smtp_default_domain     `** ) can be set in the
+[TracIni](TracIni) file (see [Configuration
 Options](TracNotification#ConfigurationOptions) below). In this case,
 the default domain will be appended to the username, which can be useful
 for an \"Intranet\" kind of installation.
 
 When using apache and mod\_kerb for authentication against Kerberos /
-Active Directory, usernames take the form ( **username\@EXAMPLE.LOCAL**
-). To avoid this being interpreted as an email address, add the Kerberos
-domain to ( **ignore\_domains** ).
+Active Directory, usernames take the form (
+**`      username@EXAMPLE.LOCAL     `** ). To avoid this being
+interpreted as an email address, add the Kerberos domain to (
+**`      ignore_domains     `** ).
 
 Configuring SMTP Notification
 -----------------------------
 
 **Important:** For [TracNotification](TracNotification) to work
-correctly, the \[trac\] base\_url option must be set in
+correctly, the `     [trac] base_url    ` option must be set in
 [trac.ini](TracIni) .
 
 ### Configuration Options
 
-These are the available options for the \[notification\] section in
-trac.ini.
+These are the available options for the `     [notification]    `
+section in trac.ini.
 
--   **smtp\_enabled** : Enable email notification.
--   **smtp\_from** : Email address to use for *Sender* -headers in
-    notification emails.
--   **smtp\_from\_name** : Sender name to use for *Sender* -headers in
-    notification emails.
--   **smtp\_from\_author** : ( *since 1.0* ) Use the author of a change
-    (the reporter of a new ticket, or the author of a comment) as the
-    From: header value in notification e-mails (default: false). If the
-    author hasn\'t set an e-mail address, smtp\_from and
-    smtp\_from\_name are used instead.
--   **smtp\_replyto** : Email address to use for *Reply-To* -headers in
-    notification emails.
--   **smtp\_default\_domain** : ( *since 0.10* ) Append the specified
-    domain to addresses that do not contain one. Fully qualified
-    addresses are not modified. The default domain is appended to all
-    username/login for which an email address cannot be found from the
-    user settings.
--   **smtp\_always\_cc** : List of email addresses to always send
-    notifications to. *Typically used to post ticket changes to a
-    dedicated mailing list.*
--   **smtp\_always\_bcc** : ( *since 0.10* ) List of email addresses to
-    always send notifications to, but keeps addresses not visible from
-    other recipients of the notification email
--   **smtp\_subject\_prefix** : ( *since 0.10.1* ) Text that is inserted
-    before the subject of the email. Set to \"\_\_default\_\_\" by
-    default.
--   **always\_notify\_reporter** : Always send notifications to any
-    address in the reporter field (default: false).
--   **always\_notify\_owner** : ( *since 0.9* ) Always send
+-   **`       smtp_enabled      `** : Enable email notification.
+-   **`       smtp_from      `** : Email address to use for *Sender*
+    -headers in notification emails.
+-   **`       smtp_from_name      `** : Sender name to use for *Sender*
+    -headers in notification emails.
+-   **`       smtp_from_author      `** : ( *since 1.0* ) Use the author
+    of a change (the reporter of a new ticket, or the author of a
+    comment) as the `      From:     ` header value in notification
+    e-mails (default: false). If the author hasn\'t set an e-mail
+    address, `      smtp_from     ` and `      smtp_from_name     ` are
+    used instead.
+-   **`       smtp_replyto      `** : Email address to use for
+    *Reply-To* -headers in notification emails.
+-   **`       smtp_default_domain      `** : ( *since 0.10* ) Append the
+    specified domain to addresses that do not contain one. Fully
+    qualified addresses are not modified. The default domain is appended
+    to all username/login for which an email address cannot be found
+    from the user settings.
+-   **`       smtp_always_cc      `** : List of email addresses to
+    always send notifications to. *Typically used to post ticket changes
+    to a dedicated mailing list.*
+-   **`       smtp_always_bcc      `** : ( *since 0.10* ) List of email
+    addresses to always send notifications to, but keeps addresses not
+    visible from other recipients of the notification email
+-   **`       smtp_subject_prefix      `** : ( *since 0.10.1* ) Text
+    that is inserted before the subject of the email. Set to
+    \"\_\_default\_\_\" by default.
+-   **`       always_notify_reporter      `** : Always send
+    notifications to any address in the reporter field (default: false).
+-   **`       always_notify_owner      `** : ( *since 0.9* ) Always send
     notifications to the address in the owner field (default: false).
--   **always\_notify\_updater** : ( *since 0.10* ) Always send a
-    notification to the updater of a ticket (default: true).
--   **use\_public\_cc** : ( *since 0.10* ) Addresses in To: (owner,
-    reporter) and Cc: lists are visible by all recipients (default is
-    *Bcc:* - hidden copy).
--   **use\_short\_addr** : ( *since 0.10* ) Enable delivery of
-    notifications to addresses that do not contain a domain (i.e. do not
-    end with *@\<domain.com\>* ).This option is useful for intranets,
-    where the SMTP server can handle local addresses and map the
-    username/login to a local mailbox. See also smtp\_default\_domain.
-    Do not use this option with a public SMTP server.
--   **ignore\_domains** : Comma-separated list of domains that should
-    not be considered part of email addresses (for usernames with
-    Kerberos domains).
--   **mime\_encoding** : ( *since 0.10* ) This option allows selecting
-    the MIME encoding scheme. Supported values:
-    -   none: default value, uses 7bit encoding if the text is plain
-        ASCII, or 8bit otherwise.
-    -   base64: works with any kind of content. May cause some issues
-        with touchy anti-spam/anti-virus engines.
-    -   qp or quoted-printable: best for european languages (more
-        compact than base64) if 8bit encoding cannot be used.
--   **ticket\_subject\_template** : ( *since 0.11* ) A [​Genshi text
+-   **`       always_notify_updater      `** : ( *since 0.10* ) Always
+    send a notification to the updater of a ticket (default: true).
+-   **`       use_public_cc      `** : ( *since 0.10* ) Addresses in To:
+    (owner, reporter) and Cc: lists are visible by all recipients
+    (default is *Bcc:* - hidden copy).
+-   **`       use_short_addr      `** : ( *since 0.10* ) Enable delivery
+    of notifications to addresses that do not contain a domain (i.e. do
+    not end with *@\<domain.com\>* ).This option is useful for
+    intranets, where the SMTP server can handle local addresses and map
+    the username/login to a local mailbox. See also
+    `      smtp_default_domain     ` . Do not use this option with a
+    public SMTP server.
+-   **`       ignore_domains      `** : Comma-separated list of domains
+    that should not be considered part of email addresses (for usernames
+    with Kerberos domains).
+-   **`       mime_encoding      `** : ( *since 0.10* ) This option
+    allows selecting the MIME encoding scheme. Supported values:
+    -   `        none       ` : default value, uses 7bit encoding if the
+        text is plain ASCII, or 8bit otherwise.
+    -   `        base64       ` : works with any kind of content. May
+        cause some issues with touchy anti-spam/anti-virus engines.
+    -   `        qp       ` or `        quoted-printable       ` : best
+        for european languages (more compact than base64) if 8bit
+        encoding cannot be used.
+-   **`       ticket_subject_template      `** : ( *since 0.11* ) A
+    [​Genshi text
     template](http://genshi.edgewall.org/wiki/Documentation/text-templates.html)
     snippet used to get the notification subject.
--   **email\_sender** : ( *since 0.12* ) Name of the component
-    implementing IEmailSender. This component is used by the
-    notification system to send emails. Trac currently provides the
-    following components:
-    -   SmtpEmailSender: connects to an SMTP server (default).
-    -   SendmailEmailSender: runs a sendmail-compatible executable.
+-   **`       email_sender      `** : ( *since 0.12* ) Name of the
+    component implementing `      IEmailSender     ` . This component is
+    used by the notification system to send emails. Trac currently
+    provides the following components:
+    -   `        SmtpEmailSender       ` : connects to an SMTP server
+        (default).
+    -   `        SendmailEmailSender       ` : runs a
+        `        sendmail       ` -compatible executable.
 
-Either **smtp\_from** or **smtp\_replyto** (or both) *must* be set,
-otherwise Trac refuses to send notification mails.
+Either **`      smtp_from     `** or **`      smtp_replyto     `** (or
+both) *must* be set, otherwise Trac refuses to send notification mails.
 
 The following options are specific to email delivery through SMTP.
 
--   **smtp\_server** : SMTP server used for notification messages.
--   **smtp\_port** : ( *since 0.9* ) Port used to contact the SMTP
-    server.
--   **smtp\_user** : ( *since 0.9* ) User name for authentication SMTP
-    account.
--   **smtp\_password** : ( *since 0.9* ) Password for authentication
-    SMTP account.
--   **use\_tls** : ( *since 0.10* ) Toggle to send notifications via a
-    SMTP server using
+-   **`       smtp_server      `** : SMTP server used for notification
+    messages.
+-   **`       smtp_port      `** : ( *since 0.9* ) Port used to contact
+    the SMTP server.
+-   **`       smtp_user      `** : ( *since 0.9* ) User name for
+    authentication SMTP account.
+-   **`       smtp_password      `** : ( *since 0.9* ) Password for
+    authentication SMTP account.
+-   **`       use_tls      `** : ( *since 0.10* ) Toggle to send
+    notifications via a SMTP server using
     [​TLS](http://en.wikipedia.org/wiki/Transport_Layer_Security) , such
     as GMail.
 
 The following option is specific to email delivery through a
-sendmail-compatible executable.
+`     sendmail    ` -compatible executable.
 
--   **sendmail\_path** : ( *since 0.12* ) Path to the sendmail
-    executable. The sendmail program must accept the -i and -f options.
+-   **`       sendmail_path      `** : ( *since 0.12* ) Path to the
+    sendmail executable. The sendmail program must accept the
+    `      -i     ` and `      -f     ` options.
 
 ### Example Configuration (SMTP)
 
@@ -173,7 +183,7 @@ sendmail-compatible executable.
     smtp_replyto = myproj@projects.example.com
     smtp_always_cc = ticketmaster@example.com, theboss+myproj@example.com
 
-### Example Configuration (sendmail)
+### Example Configuration ( `     sendmail    ` )
 
     [notification]
     smtp_enabled = true
@@ -185,8 +195,9 @@ sendmail-compatible executable.
 
 ### Customizing the e-mail subject
 
-The e-mail subject can be customized with the ticket\_subject\_template
-option, which contains a [​Genshi text
+The e-mail subject can be customized with the
+`     ticket_subject_template    ` option, which contains a [​Genshi
+text
 template](http://genshi.edgewall.org/wiki/Documentation/text-templates.html)
 snippet. The default value is:
 
@@ -194,23 +205,25 @@ snippet. The default value is:
 
 The following variables are available in the template:
 
--   env: The project environment (see
+-   `      env     ` : The project environment (see
     [​env.py](http://trac.edgewall.org/intertrac/source%3A/trunk/trac/env.py "source:/trunk/trac/env.py in Trac project trac")
     ).
--   prefix: The prefix defined in smtp\_subject\_prefix.
--   summary: The ticket summary, with the old value if the summary was
-    edited.
--   ticket: The ticket model object (see
+-   `      prefix     ` : The prefix defined in
+    `      smtp_subject_prefix     ` .
+-   `      summary     ` : The ticket summary, with the old value if the
+    summary was edited.
+-   `      ticket     ` : The ticket model object (see
     [​model.py](http://trac.edgewall.org/intertrac/source%3A/trunk/trac/ticket/model.py "source:/trunk/trac/ticket/model.py in Trac project trac")
     ). Individual ticket fields can be addressed by appending the field
-    name separated by a dot, e.g. \$ticket.milestone.
+    name separated by a dot, e.g. `      $ticket.milestone     ` .
 
 ### Customizing the e-mail content
 
 The notification e-mail content is generated based on
-ticket\_notify\_email.txt in trac/templates. You can add your own
-version of this template by adding a ticket\_notify\_email.txt to the
-templates directory of your environment. The default looks like this:
+`     ticket_notify_email.txt    ` in `     trac/templates    ` . You
+can add your own version of this template by adding a
+`     ticket_notify_email.txt    ` to the templates directory of your
+environment. The default looks like this:
 
     $ticket_body_hdr
     $ticket_props
@@ -345,9 +358,10 @@ I\'m interested too!\
 Ticket URL: \<http://example.com/trac/ticket/42\>\
 My Project \<http://myproj.example.com/\>\
 
-**Important** : Only those ticket fields that are listed in sel are part
-of the HTML mail. If you have defined custom ticket fields which shall
-be part of the mail they have to be added to sel, example:
+**Important** : Only those ticket fields that are listed in
+`     sel    ` are part of the HTML mail. If you have defined custom
+ticket fields which shall be part of the mail they have to be added to
+`     sel    ` , example:
 
        sel = ['Reporter', ..., 'Keywords', 'Custom1', 'Custom2']
 
@@ -372,10 +386,10 @@ Use the following configuration snippet
 where *user* and *password* match an existing GMail account, *i.e.* the
 ones you use to log in on [​http://gmail.com](http://gmail.com)
 
-Alternatively, you can use smtp\_port = 25.\
-You should not use smtp\_port = 465. It will not work and your ticket
-submission may deadlock. Port 465 is reserved for the SMTPS protocol,
-which is not supported by Trac. See
+Alternatively, you can use `     smtp_port = 25    ` .\
+You should not use `     smtp_port = 465    ` . It will not work and
+your ticket submission may deadlock. Port 465 is reserved for the SMTPS
+protocol, which is not supported by Trac. See
 [\#7107](http://trac.sasview.org/ticket/7107#comment:2 "Comment 2 for Ticket #7107")
 for details.
 
@@ -463,7 +477,7 @@ The default Trac configuration uses Base64 encoding to send emails to
 the recipients. The whole body of the email is encoded, which sometimes
 trigger *false positive* SPAM detection on sensitive email servers. In
 such an event, it is recommended to change the default encoding to
-\"quoted-printable\" using the mime\_encoding option.
+\"quoted-printable\" using the `     mime_encoding    ` option.
 
 Quoted printable encoding works better with languages that use one of
 the Latin charsets. For Asian charsets, it is recommended to stick with

@@ -1,7 +1,7 @@
 [TracLinks](TracLinks) in reStructuredText
 ==========================================
 
-This document illustrates how to use the :trac: role in
+This document illustrates how to use the `     :trac:    ` role in
 reStructuredText. The page is written like:
 
     {{{
@@ -65,7 +65,7 @@ An explicit label can be specified, separated from the link by a space:
 ------------------------------------------------------------------------
 
 Note also that any of the above could have been written using
-substitution references and the trac:: directive:
+substitution references and the `     trac::    ` directive:
 
     {{{
     #!rst

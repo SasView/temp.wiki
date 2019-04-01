@@ -8,10 +8,11 @@ provides very good performances.
 
 Overview
 
-1.  [The trac.wsgi script](#Thetrac.wsgiscript)
+1.  [The `       trac.wsgi      ` script](#Thetrac.wsgiscript)
     1.  [A very basic script](#Averybasicscript)
     2.  [A more elaborate script](#Amoreelaboratescript)
-    3.  [Recommended trac.wsgi script](#Recommendedtrac.wsgiscript)
+    3.  [Recommended `         trac.wsgi        `
+        script](#Recommendedtrac.wsgiscript)
 2.  [Mapping requests to the script](#Mappingrequeststothescript)
 3.  [Configuring Authentication](#ConfiguringAuthentication)
     1.  [Using Basic Authentication](#UsingBasicAuthentication)
@@ -31,12 +32,12 @@ Overview
     3.  [Trac with PostgreSQL](#TracwithPostgreSQL)
     4.  [Other resources](#Otherresources)
 
-The trac.wsgi script
---------------------
+The `     trac.wsgi    ` script
+-------------------------------
 
 Trac can be run on top of mod\_wsgi with the help of the following
 application script, which is just a Python file, though usually saved
-with a .wsgi extension).
+with a `     .wsgi    ` extension).
 
 ### A very basic script
 
@@ -50,21 +51,21 @@ In its simplest form, the script could be:
     import trac.web.main
     application = trac.web.main.dispatch_request
 
-The TRAC\_ENV variable should naturally be the directory for your Trac
-environment (if you have several Trac environments in a directory, you
-can also use TRAC\_ENV\_PARENT\_DIR instead), while the
-PYTHON\_EGG\_CACHE should be a directory where Python can temporarily
-extract Python eggs.
+The `     TRAC_ENV    ` variable should naturally be the directory for
+your Trac environment (if you have several Trac environments in a
+directory, you can also use `     TRAC_ENV_PARENT_DIR    ` instead),
+while the `     PYTHON_EGG_CACHE    ` should be a directory where Python
+can temporarily extract Python eggs.
 
 ### A more elaborate script
 
-If you\'re using multiple .wsgi files (for example one per Trac
-environment) you must *not* use os.environ\[\'TRAC\_ENV\'\] to set the
-path to the Trac environment. Using this method may lead to Trac
-delivering the content of another Trac environment, as the variable may
-be filled with the path of a previously viewed Trac environment.
+If you\'re using multiple `     .wsgi    ` files (for example one per
+Trac environment) you must *not* use `     os.environ['TRAC_ENV']    `
+to set the path to the Trac environment. Using this method may lead to
+Trac delivering the content of another Trac environment, as the variable
+may be filled with the path of a previously viewed Trac environment.
 
-To solve this problem, use the following .wsgi file instead:
+To solve this problem, use the following `     .wsgi    ` file instead:
 
     import os
 
@@ -75,9 +76,9 @@ To solve this problem, use the following .wsgi file instead:
       environ['trac.env_path'] = '/usr/local/trac/mysite' 
       return trac.web.main.dispatch_request(environ, start_response)
 
-For clarity, you should give this file a .wsgi extension. You should
-probably put the file in its own directory, since you will expose it to
-Apache.
+For clarity, you should give this file a `     .wsgi    ` extension. You
+should probably put the file in its own directory, since you will expose
+it to Apache.
 
 If you have installed Trac and eggs in a path different from the
 standard one you should add that path by adding the following code at
@@ -88,10 +89,10 @@ the top of the wsgi script:
 
 Change it according to the path you installed the Trac libs at.
 
-### Recommended trac.wsgi script
+### Recommended `     trac.wsgi    ` script
 
 A somewhat robust and generic version of this file can be created using
-the trac-admin \<env\> deploy \<dir\> command which automatically
+the `     trac-admin <env> deploy <dir>    ` command which automatically
 substitutes the required paths (see
 [TracInstall\#cgi-bin](http://trac.sasview.org/wiki/TracInstall#cgi-bin)
 ).
@@ -100,7 +101,7 @@ Mapping requests to the script
 ------------------------------
 
 After you\'ve done preparing your .wsgi script, add the following to
-your Apache configuration file (httpd.conf for example).
+your Apache configuration file ( `     httpd.conf    ` for example).
 
     WSGIScriptAlias /trac /usr/local/trac/mysite/apache/mysite.wsgi
 
@@ -126,17 +127,17 @@ Apache configuration file should look like following:
 
 In order to let Apache run the script, access to the directory in which
 the script resides is opened up to all of Apache. Additionally, the
-WSGIApplicationGroup directive ensures that Trac is always run in the
-first Python interpreter created by mod\_wsgi; this is necessary because
-the Subversion Python bindings, which are used by Trac, don\'t always
-work in other sub-interpreters and may cause requests to hang or cause
-Apache to crash as a result. After adding this configuration, restart
-Apache, and then it should work.
+`     WSGIApplicationGroup    ` directive ensures that Trac is always
+run in the first Python interpreter created by mod\_wsgi; this is
+necessary because the Subversion Python bindings, which are used by
+Trac, don\'t always work in other sub-interpreters and may cause
+requests to hang or cause Apache to crash as a result. After adding this
+configuration, restart Apache, and then it should work.
 
 To test the setup of Apache, mod\_wsgi and Python itself (ie. without
 involving Trac and dependencies), this simple wsgi application can be
 used to make sure that requests gets served (use as only content in your
-.wsgi script):
+`     .wsgi    ` script):
 
     def application(environ, start_response):
             start_response('200 OK',[('Content-type','text/html')])
@@ -161,7 +162,8 @@ guide.
 ### Using Basic Authentication
 
 The simplest way to enable authentication with Apache is to create a
-password file. Use the htpasswd program to create the password file:
+password file. Use the `     htpasswd    ` program to create the
+password file:
 
     $ htpasswd -c /somewhere/trac.htpasswd admin
     New password: <type password>
@@ -175,7 +177,7 @@ After the first user, you dont need the \"-c\" option anymore:
     Re-type new password: <type password again>
     Adding password for user john
 
-> *See the man page for htpasswd for full documentation.*
+> *See the man page for `       htpasswd      ` for full documentation.*
 
 After you\'ve created the users, you can set their permissions using
 [TracPermissions](TracPermissions) .
@@ -211,8 +213,8 @@ documentation.
 For better security, it is recommended that you either enable SSL or at
 least use the "digest" authentication scheme instead of "Basic".
 
-You\'ll have to create your .htpasswd file with the htdigest command
-instead of htpasswd, as follows:
+You\'ll have to create your `     .htpasswd    ` file with the
+`     htdigest    ` command instead of `     htpasswd    ` , as follows:
 
     # htdigest -c /somewhere/trac.htpasswd trac admin
 
@@ -228,8 +230,8 @@ reused in the Apache configuration in the AuthName directive:
         Require valid-user
     </Location>
 
-For multiple environments, you can use the same LocationMatch as
-described with the previous method.
+For multiple environments, you can use the same `     LocationMatch    `
+as described with the previous method.
 
 Don\'t forget to activate the mod\_auth\_digest. For example, on a
 Debian 4.0r1 (etch) system:
@@ -346,9 +348,10 @@ and then add the following to your VirtualHost:
             Require valid-user
         </Location>
 
-Using the above, usernames in Trac will be of the form DOMAIN\\username,
-so you may have to re-add permissions and such. If you do not want the
-domain to be part of the username, set SSPIOmitDomain On instead.
+Using the above, usernames in Trac will be of the form
+`     DOMAIN\username    ` , so you may have to re-add permissions and
+such. If you do not want the domain to be part of the username, set
+`     SSPIOmitDomain On    ` instead.
 
 Some common problems with SSPI authentication:
 [​\#1055](http://trac.edgewall.org/intertrac/%231055 "#1055 in Trac project trac")
@@ -406,9 +409,11 @@ authentication.
 
 If you want your Trac to be served from e.g.
 http://trac.my-proj.my-site.org, then from the folder e.g.
-/home/trac-for-my-proj, if you used the command trac-admin the-env
-initenv to create a folder the-env, and you used trac-admin the-env
-deploy the-deploy to create a folder the-deploy, then first:
+`     /home/trac-for-my-proj    ` , if you used the command
+`     trac-admin the-env initenv    ` to create a folder
+`     the-env    ` , and you used
+`     trac-admin the-env deploy the-deploy    ` to create a folder
+`     the-deploy    ` , then first:
 
 Create the htpasswd file:
 
@@ -420,8 +425,8 @@ Create the htpasswd file:
 (keep the file above your document root for security reasons)
 
 Create this file e.g. (ubuntu)
-/etc/apache2/sites-enabled/trac.my-proj.my-site.org.conf with the
-following contents:
+`     /etc/apache2/sites-enabled/trac.my-proj.my-site.org.conf    ` with
+the following contents:
 
     <Directory /home/trac-for-my-proj/the-deploy/cgi-bin/trac.wsgi>
       WSGIApplicationGroup %{GLOBAL}
@@ -442,21 +447,21 @@ following contents:
     </VirtualHost>
 
 Note: for subdomains to work you would probably also need to alter
-/etc/hosts and add A-Records to your host\'s DNS.
+`     /etc/hosts    ` and add A-Records to your host\'s DNS.
 
 Troubleshooting
 ---------------
 
 ### Use a recent version
 
-Please use either version 1.6, 2.4 or later of mod\_wsgi. Versions prior
-to 2.4 in the 2.X branch have problems with some Apache configurations
-that use WSGI file wrapper extension. This extension is used in Trac to
-serve up attachments and static media files such as style sheets. If you
-are affected by this problem attachments will appear to be empty and
-formatting of HTML pages will appear not to work due to style sheet
-files not loading properly. Another frequent symptom is that binary
-attachment downloads are truncated. See mod\_wsgi tickets
+Please use either version 1.6, 2.4 or later of `     mod_wsgi    ` .
+Versions prior to 2.4 in the 2.X branch have problems with some Apache
+configurations that use WSGI file wrapper extension. This extension is
+used in Trac to serve up attachments and static media files such as
+style sheets. If you are affected by this problem attachments will
+appear to be empty and formatting of HTML pages will appear not to work
+due to style sheet files not loading properly. Another frequent symptom
+is that binary attachment downloads are truncated. See mod\_wsgi tickets
 [​\#100](http://code.google.com/p/modwsgi/issues/detail?id=100) and
 [​\#132](http://code.google.com/p/modwsgi/issues/detail?id=132) .
 
@@ -467,8 +472,9 @@ Python 2.6.2 (as suggested
 ) solved this for me\
 --- Graham Shanks*
 
-If you plan to use mod\_wsgi in embedded mode on Windows or with the MPM
-worker on Linux, then you\'ll even need version 0.3.4 or greater (see
+If you plan to use `     mod_wsgi    ` in embedded mode on Windows or
+with the MPM worker on Linux, then you\'ll even need version 0.3.4 or
+greater (see
 [​\#10675](http://trac.edgewall.org/intertrac/%2310675 "#10675 in Trac project trac")
 for details).
 
@@ -500,11 +506,12 @@ PostgreSQL (or MySQL?) as a database back-end, the server *may* create a
 lot of open database connections and thus PostgreSQL processes.
 
 A somewhat brutal workaround is to disabled connection pooling in Trac.
-This is done by setting poolable = False in trac.db.postgres\_backend on
-the PostgreSQLConnection class.
+This is done by setting `     poolable = False    ` in
+`     trac.db.postgres_backend    ` on the
+`     PostgreSQLConnection    ` class.
 
 But it\'s not necessary to edit the source of Trac, the following lines
-in trac.wsgi will also work:
+in `     trac.wsgi    ` will also work:
 
     import trac.db.postgres_backend
     trac.db.postgres_backend.PostgreSQLConnection.poolable = False

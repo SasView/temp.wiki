@@ -6,6 +6,9 @@
 ### Apr 1, 2019
 
 -   [DevNotes/DevGuide/CommitMessage](http://trac.sasview.org/wiki/DevNotes/DevGuide/CommitMessage)
+    ([diff](http://trac.sasview.org/wiki/DevNotes/DevGuide/CommitMessage?action=diff&version=2))
+-   [DevNotes/DevGuide](http://trac.sasview.org/wiki/DevNotes/DevGuide)
+    ([diff](http://trac.sasview.org/wiki/DevNotes/DevGuide?action=diff&version=14))
 -   [DevNotes/Obsolete](http://trac.sasview.org/wiki/DevNotes/Obsolete)
     ([diff](http://trac.sasview.org/wiki/DevNotes/Obsolete?action=diff&version=24))
 
@@ -44,8 +47,6 @@
 
 ### Mar 19, 2019
 
--   [DevNotes/DevGuide](http://trac.sasview.org/wiki/DevNotes/DevGuide)
-    ([diff](http://trac.sasview.org/wiki/DevNotes/DevGuide?action=diff&version=13))
 -   [DevNotes/DevGuide/CondaDevSetup4.x](http://trac.sasview.org/wiki/DevNotes/DevGuide/CondaDevSetup4.x)
 
 ### Mar 14, 2019

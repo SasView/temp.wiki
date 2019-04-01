@@ -22,10 +22,10 @@ Since 0.11, there\'s a general mechanism in place that allows custom
 Trac resources, even at the level of specific versions of such
 resources.
 
-Note that for Trac 0.12, authz\_policy has been integrated as an
-optional module (in tracopt.perm.authz\_policy.\*), so it\'s installed
-by default and can simply be activated via the *Plugins* panel in the
-Trac administration module.
+Note that for Trac 0.12, `     authz_policy    ` has been integrated as
+an optional module (in `     tracopt.perm.authz_policy.*    ` ), so
+it\'s installed by default and can simply be activated via the *Plugins*
+panel in the Trac administration module.
 
 Permission Policies
 -------------------
@@ -75,23 +75,23 @@ Configuration
     file somewhere, preferably on a secured location on the server, not
     readable for others than the webuser. If the file contains non-ASCII
     characters, the UTF-8 encoding should be used.
--   Update your trac.ini:
+-   Update your `      trac.ini     ` :
     1.  modify the
         [permission\_policies](http://trac.sasview.org/wiki/TracIni#trac-section)
-        entry in the \[trac\] section
+        entry in the `        [trac]       ` section
 
             [trac]
             ...
             permission_policies = AuthzPolicy, DefaultPermissionPolicy, LegacyAttachmentPolicy
 
-    2.  add a new \[authz\_policy\] section
+    2.  add a new `        [authz_policy]       ` section
 
             [authz_policy]
             authz_file = /some/trac/env/conf/authzpolicy.conf
 
     3.  enable the plugin through
         [WebAdmin](http://trac.sasview.org/admin/general/plugin) or by
-        editing the \[components\] section
+        editing the `        [components]       ` section
 
             [components]
             ...
@@ -105,17 +105,20 @@ Usage Notes
 Note that the order in which permission policies are specified is quite
 critical, as policies will be examined in the sequence provided.
 
-A policy will return either True, False or None for a given permission
-check. True is returned if the policy explicitly grants the permission.
-False is returned if the policy explicitly denies the permission. None
-is returned if the policy is unable to either grant or deny the
-permission.
+A policy will return either `     True    ` , `     False    ` or
+`     None    ` for a given permission check. `     True    ` is
+returned if the policy explicitly grants the permission.
+`     False    ` is returned if the policy explicitly denies the
+permission. `     None    ` is returned if the policy is unable to
+either grant or deny the permission.
 
-NOTE: Only if the return value is None will the *next* permission policy
-be consulted. If none of the policies explicitly grants the permission,
-the final result will be False (i.e. permission denied).
+NOTE: Only if the return value is `     None    ` will the *next*
+permission policy be consulted. If none of the policies explicitly
+grants the permission, the final result will be `     False    ` (i.e.
+permission denied).
 
-The authzpolicy.conf file is a .ini style configuration file:
+The `     authzpolicy.conf    ` file is a `     .ini    ` style
+configuration file:
 
     [wiki:PrivatePage@*]
     john = WIKI_VIEW, !WIKI_MODIFY
@@ -128,8 +131,9 @@ The authzpolicy.conf file is a .ini style configuration file:
         <realm>:<id>@<version>[/<realm>:<id>@<version> ...]
 
     Resources are ordered left to right, from parent to child. If any
-    component is inapplicable, \* is substituted. If the version pattern
-    is not specified explicitely, all versions (@\*) is added implicitly
+    component is inapplicable, `      *     ` is substituted. If the
+    version pattern is not specified explicitely, all versions (
+    `      @*     ` ) is added implicitly
 
 > Example: Match the [WikiStart](WikiStart) page
 >
@@ -139,7 +143,8 @@ The authzpolicy.conf file is a .ini style configuration file:
 >     [wiki:WikiStart]
 
 > Example: Match the attachment
-> wiki:WikiStart\@117/attachment/FOO.JPG@\* on [WikiStart](WikiStart)
+> `      wiki:WikiStart@117/attachment/FOO.JPG@*     ` on
+> [WikiStart](WikiStart)
 >
 >     [wiki:*]
 >     [wiki:WikiStart*]
@@ -155,10 +160,10 @@ The authzpolicy.conf file is a .ini style configuration file:
 
 -   Once a section matches, the current username is matched against the
     keys (usernames) of the section, **IN ORDER** .
-    -   If a key (username) is prefixed with a @, it is treated as a
-        group.
-    -   If a value (permission) is prefixed with a !, the permission is
-        denied rather than granted.
+    -   If a key (username) is prefixed with a `        @       ` , it
+        is treated as a group.
+    -   If a value (permission) is prefixed with a `        !       ` ,
+        the permission is denied rather than granted.
 
 > The username will match any of \'anonymous\', \'authenticated\',
 > \<username\> or \'\*\', using normal Trac permission rules.
@@ -172,7 +177,7 @@ The authzpolicy.conf file is a .ini style configuration file:
 > | for details about this missing feature                                |
 > +-----------------------------------------------------------------------+
 >
-For example, if the authz\_file contains:
+For example, if the `     authz_file    ` contains:
 
     [wiki:WikiStart@*]
     * = WIKI_VIEW
@@ -315,22 +320,25 @@ Example:
 
 Trac Configuration
 
-To activate fine grained permissions you must specify the authz\_file
-option in the \[trac\] section of trac.ini. If this option is set to
-null or not specified the permissions will not be used.
+To activate fine grained permissions you must specify the
+`     authz_file    ` option in the `     [trac]    ` section of
+trac.ini. If this option is set to null or not specified the permissions
+will not be used.
 
     [trac]
     authz_file = /path/to/svnaccessfile
 
-If you want to support the use of the \[ *modulename* :/ *some* / *path*
-\] syntax within the authz\_file, add
+If you want to support the use of the `     [    ` *modulename*
+`     :/    ` *some* `     /    ` *path* `     ]    ` syntax within the
+`     authz_file    ` , add
 
     authz_module_name = modulename
 
 where *modulename* refers to the same repository indicated by the
-repository\_dir entry in the \[trac\] section. As an example, if the
-repository\_dir entry in the \[trac\] section is
-/srv/active/svn/blahblah, that would yield the following:
+`     repository_dir    ` entry in the `     [trac]    ` section. As an
+example, if the `     repository_dir    ` entry in the `     [trac]    `
+section is `     /srv/active/svn/blahblah    ` , that would yield the
+following:
 
     [trac]
     authz_file = /path/to/svnaccessfile
@@ -338,8 +346,8 @@ repository\_dir entry in the \[trac\] section is
     ...
     repository_dir = /srv/active/svn/blahblah 
 
-where the svn access file, /path/to/svnaccessfile, contains entries such
-as \[blahblah:/some/path\].
+where the svn access file, `     /path/to/svnaccessfile    ` , contains
+entries such as `     [blahblah:/some/path]    ` .
 
 **Note:** Usernames inside the Authz file must be the same as those used
 inside trac.

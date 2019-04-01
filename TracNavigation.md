@@ -4,15 +4,16 @@ Trac Navigation
 Starting with Trac 0.11, it is now possible to customize the main and
 meta navigation entries in some basic ways.
 
-The new \[mainnav\] and \[metanav\] configuration sections can now be
-used to customize the text and link used for the navigation items, or
-even to disable them. The mainnav and metanav options in the \[trac\]
-configuration section can also be used to change the order.
+The new `     [mainnav]    ` and `     [metanav]    ` configuration
+sections can now be used to customize the text and link used for the
+navigation items, or even to disable them. The `     mainnav    ` and
+`     metanav    ` options in the `     [trac]    ` configuration
+section can also be used to change the order.
 
-### \[mainnav\]
+### `     [mainnav]    `
 
-\[mainnav\] corresponds to the **main navigation bar** , the one
-containing entries such as *Wiki* , *Timeline* , *Roadmap* , *Browse
+`     [mainnav]    ` corresponds to the **main navigation bar** , the
+one containing entries such as *Wiki* , *Timeline* , *Roadmap* , *Browse
 Source* and so on. This navigation bar is meant to access the default
 page of the main modules enabled in Trac that are accessible for the
 current user.
@@ -29,16 +30,17 @@ Relevant excerpt from the [TracIni](TracIni) :
     wiki.label = Home
     tickets.href = /report/24
 
-### \[metanav\]
+### `     [metanav]    `
 
-\[metanav\] corresponds to the **meta navigation bar** , by default
-positioned above the main navigation bar and below the *Search* box. It
-contains the *Log in* , *Logout* , *Help/Guide* etc. entries. This
-navigation bar is meant to access some global information about the Trac
-project and the current user.
+`     [metanav]    ` corresponds to the **meta navigation bar** , by
+default positioned above the main navigation bar and below the *Search*
+box. It contains the *Log in* , *Logout* , *Help/Guide* etc. entries.
+This navigation bar is meant to access some global information about the
+Trac project and the current user.
 
-There is one special entry in the \[metanav\] section: logout.redirect
-is the page the user sees after hitting the logout button.
+There is one special entry in the `     [metanav]    ` section:
+`     logout.redirect    ` is the page the user sees after hitting the
+logout button.
 
 **Example**
 
@@ -48,23 +50,24 @@ is the page the user sees after hitting the logout button.
 
 ### Notes
 
-Possible URL formats (for .href or .redirect):
+Possible URL formats (for `     .href    ` or `     .redirect    ` ):
 
-+------------------+---------------------------+
-| **config**       | **redirect to**           |
-+------------------+---------------------------+
-| wiki/Logout      | /projects/env/wiki/Logout |
-+------------------+---------------------------+
-| http://hostname/ | http://hostname/          |
-+------------------+---------------------------+
-| /projects        | /projects                 |
-+------------------+---------------------------+
++---------------------------------+------------------------------------------+
+| **config**                      | **redirect to**                          |
++---------------------------------+------------------------------------------+
+| `       wiki/Logout      `      | `       /projects/env/wiki/Logout      ` |
++---------------------------------+------------------------------------------+
+| `       http://hostname/      ` | `       http://hostname/      `          |
++---------------------------------+------------------------------------------+
+| `       /projects      `        | `       /projects      `                 |
++---------------------------------+------------------------------------------+
 
-### \[trac\]
+### `     [trac]    `
 
-The mainnav and metanav options in the \[trac\] configuration section
-control the order in which the navigation items are displayed (left to
-right). This can be useful with plugins that add navigation items.
+The `     mainnav    ` and `     metanav    ` options in the
+`     [trac]    ` configuration section control the order in which the
+navigation items are displayed (left to right). This can be useful with
+plugins that add navigation items.
 
 **Example**
 

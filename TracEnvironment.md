@@ -12,8 +12,8 @@ initenv](TracAdmin#initenv) :
 
     $ trac-admin /path/to/myproject initenv
 
-trac-admin will ask you for the name of the project and the database
-connection string (explained below).
+`     trac-admin    ` will ask you for the name of the project and the
+database connection string (explained below).
 
 ### Some Useful Tips
 
@@ -27,12 +27,14 @@ connection string (explained below).
 
 <!-- -->
 
--   initenv, when using an svn repository, does not imply that
-    trac-admin will perform svnadmin create for the specified repository
-    path. You need to perform the svnadmin create prior to trac-admin
-    initenv if you\'re creating a new svn repository altogether with a
-    new trac environment, otherwise you will see a message \"Warning:
-    couldn\'t index the repository\" when initializing the environment.
+-   `      initenv     ` , when using an svn repository, does not imply
+    that trac-admin will perform `      svnadmin create     ` for the
+    specified repository path. You need to perform the
+    `      svnadmin create     ` prior to
+    `      trac-admin initenv     ` if you\'re creating a new svn
+    repository altogether with a new trac environment, otherwise you
+    will see a message \"Warning: couldn\'t index the repository\" when
+    initializing the environment.
 
 <!-- -->
 
@@ -73,15 +75,16 @@ The connection string for an SQLite database is:
 
     sqlite:db/trac.db
 
-where db/trac.db is the path to the database file within the Trac
-environment.
+where `     db/trac.db    ` is the path to the database file within the
+Trac environment.
 
 ### PostgreSQL Connection String
 
 If you want to use PostgreSQL or MySQL instead, you\'ll have to use a
 different connection string. For example, to connect to a PostgreSQL
-database on the same machine called trac, that allows access to the user
-johndoe with the password letmein, use:
+database on the same machine called `     trac    ` , that allows access
+to the user `     johndoe    ` with the password `     letmein    ` ,
+use:
 
     postgres://johndoe:letmein@localhost/trac
 
@@ -102,34 +105,36 @@ or a specific one:
     postgres://user:password@/database?host=/path/to/socket/dir
 
 Note that with PostgreSQL you will have to create the database before
-running trac-admin initenv.
+running `     trac-admin initenv    ` .
 
 See the [​PostgreSQL documentation](http://www.postgresql.org/docs/) for
 detailed instructions on how to administer
 [​PostgreSQL](http://postgresql.org) . Generally, the following is
-sufficient to create a database user named tracuser, and a database
-named trac.
+sufficient to create a database user named `     tracuser    ` , and a
+database named `     trac    ` .
 
     createuser -U postgres -E -P tracuser
     createdb -U postgres -O tracuser -E UTF8 trac
 
-When running createuser you will be prompted for the password for the
-user \'tracuser\'. This new user will not be a superuser, will not be
-allowed to create other databases and will not be allowed to create
-other roles. These privileges are not needed to run a trac instance. If
-no password is desired for the user, simply remove the -P and -E options
-from the createuser command. Also note that the database should be
-created as UTF8. LATIN1 encoding causes errors trac\'s use of unicode in
-trac. SQL\_ASCII also seems to work.
+When running `     createuser    ` you will be prompted for the password
+for the user \'tracuser\'. This new user will not be a superuser, will
+not be allowed to create other databases and will not be allowed to
+create other roles. These privileges are not needed to run a trac
+instance. If no password is desired for the user, simply remove the
+`     -P    ` and `     -E    ` options from the `     createuser    `
+command. Also note that the database should be created as UTF8. LATIN1
+encoding causes errors trac\'s use of unicode in trac. SQL\_ASCII also
+seems to work.
 
 Under some default configurations (debian) one will have run the
-createuser and createdb scripts as the postgres user. For example:
+`     createuser    ` and `     createdb    ` scripts as the
+`     postgres    ` user. For example:
 
     sudo su - postgres -c 'createuser -U postgres -S -D -R -E -P tracuser'
     sudo su - postgres -c 'createdb -U postgres -O tracuser -E UTF8 trac'
 
-Trac uses the public schema by default but you can specify a different
-schema in the connection string:
+Trac uses the `     public    ` schema by default but you can specify a
+different schema in the connection string:
 
     postgres://user:pass@server/database?schema=yourschemaname
 
@@ -137,8 +142,9 @@ schema in the connection string:
 
 If you want to use MySQL instead, you\'ll have to use a different
 connection string. For example, to connect to a MySQL database on the
-same machine called trac, that allows access to the user johndoe with
-the password letmein, the mysql connection string is:
+same machine called `     trac    ` , that allows access to the user
+`     johndoe    ` with the password `     letmein    ` , the mysql
+connection string is:
 
     mysql://johndoe:letmein@localhost:3306/trac
 
@@ -149,14 +155,15 @@ Since version 0.12, a single Trac environment can be connected to more
 than one repository. There are many different ways to connect
 repositories to an environment, see
 [TracRepositoryAdmin](TracRepositoryAdmin) . This page also details the
-various attributes that can be set for a repository (like type, url,
-description).
+various attributes that can be set for a repository (like
+`     type    ` , `     url    ` , `     description    ` ).
 
-In Trac 0.12 trac-admin no longer asks questions related to
+In Trac 0.12 `     trac-admin    ` no longer asks questions related to
 repositories. Therefore, by default Trac is not connected to any source
 code repository, and the *Browse Source* toolbar item will not be
-displayed. You can also explicitly disable the trac.versioncontrol.\*
-components (which are otherwise still loaded)
+displayed. You can also explicitly disable the
+`     trac.versioncontrol.*    ` components (which are otherwise still
+loaded)
 
     [components]
     trac.versioncontrol.* = disabled
@@ -186,25 +193,29 @@ Directory Structure
 An environment directory will usually consist of the following files and
 directories:
 
--   README - Brief description of the environment.
--   VERSION - Contains the environment version identifier.
--   attachments - Attachments to wiki pages and tickets are stored here.
--   conf
-    -   trac.ini - Main configuration file. See [TracIni](TracIni) .
--   db
-    -   trac.db - The SQLite database (if you\'re using SQLite).
--   htdocs - directory containing web resources, which can be referenced
-    in Genshi templates using /htdocs/site/\... URLs. *(since 0.11)*
--   log - default directory for log files, if logging is turned on and a
-    relative path is given.
--   plugins - Environment-specific [plugins](TracPlugins) (Python eggs
-    or single file plugins, since
+-   `      README     ` - Brief description of the environment.
+-   `      VERSION     ` - Contains the environment version identifier.
+-   `      attachments     ` - Attachments to wiki pages and tickets are
+    stored here.
+-   `      conf     `
+    -   `        trac.ini       ` - Main configuration file. See
+        [TracIni](TracIni) .
+-   `      db     `
+    -   `        trac.db       ` - The SQLite database (if you\'re using
+        SQLite).
+-   `      htdocs     ` - directory containing web resources, which can
+    be referenced in Genshi templates using
+    `      /htdocs/site/...     ` URLs. *(since 0.11)*
+-   `      log     ` - default directory for log files, if logging is
+    turned on and a relative path is given.
+-   `      plugins     ` - Environment-specific [plugins](TracPlugins)
+    (Python eggs or single file plugins, since
     [​0.10](http://trac.edgewall.org/intertrac/milestone%3A0.10 "milestone:0.10 in Trac project trac")
     )
--   templates - Custom Genshi environment-specific templates. *(since
-    0.11)*
-    -   site.html - method to customize header, footer, and style,
-        described in
+-   `      templates     ` - Custom Genshi environment-specific
+    templates. *(since 0.11)*
+    -   `        site.html       ` - method to customize header, footer,
+        and style, described in
         [TracInterfaceCustomization\#SiteAppearance](TracInterfaceCustomization#SiteAppearance)
 
 ### Caveat: don\'t confuse a *Trac environment directory* with the *source code repository directory*

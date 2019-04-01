@@ -70,7 +70,7 @@ Roadmap Administration
 
 With appropriate permissions it is possible to add, modify and remove
 milestones using either the web interface (roadmap and milestone pages),
-web administration interface or by using trac-admin.
+web administration interface or by using `     trac-admin    ` .
 
 **Note:** Milestone descriptions can not currently be edited using
 \'trac-admin\'.

@@ -31,10 +31,10 @@ Table of Contents
 Since Trac uses a database backend, some extra care is required to
 safely create a backup of a [project environment](TracEnvironment) .
 Luckily, [trac-admin](TracAdmin) has a command to make backups easier:
-hotcopy.
+`     hotcopy    ` .
 
-> *Note: Trac uses the hotcopy nomenclature to match that of
-> [​Subversion](http://subversion.tigris.org/) , to make it easier to
+> *Note: Trac uses the `       hotcopy      ` nomenclature to match that
+> of [​Subversion](http://subversion.tigris.org/) , to make it easier to
 > remember when managing both Trac and Subversion servers.*
 
 Creating a Backup
@@ -48,11 +48,12 @@ run:
 [trac-admin](TracAdmin) will lock the database while copying.
 
 The resulting backup directory is safe to handle using standard
-file-based backup tools like tar or dump/restore.
+file-based backup tools like `     tar    ` or `     dump    ` /
+`     restore    ` .
 
 Please, note, that hotcopy command does not overwrite target directory
-and when such exists, hotcopy ends with error: Command failed: \[Errno
-17\] File exists: This is discussed in
+and when such exists, hotcopy ends with error:
+`     Command failed: [Errno 17] File exists:    ` This is discussed in
 [​\#3198](http://trac.edgewall.org/intertrac/ticket%3A3198 "ticket:3198 in Trac project trac")
 .
 

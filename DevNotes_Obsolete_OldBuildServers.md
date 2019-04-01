@@ -43,11 +43,11 @@ Set up an ssh tunnel to the server. The command line approach is
 
     $ ssh -LXXXX:danse2.chem.utk.edu:3389 username@danse.chem.utk.edu
 
-where XXXX is the local port you wish to use (e.g. 3389) and username is
-your username.
+where `     XXXX    ` is the local port you wish to use (e.g. 3389) and
+`     username    ` is your username.
 
-Then connect your RDP client (Remote Desktop) to localhost on the port
-you chose (e.g. 3389).
+Then connect your RDP client (Remote Desktop) to `     localhost    ` on
+the port you chose (e.g. 3389).
 
 Future Plans
 ------------

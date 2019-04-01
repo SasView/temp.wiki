@@ -49,12 +49,12 @@ using the link to sourceforge at the top of the page. Assuming you
 install it into your home directory \~/ (which in practice is a bad
 idea), check the project builds okay by running
 
-> \~/\$ sudo python setup.py install
+> `      ~/$ sudo python setup.py install     `
 
 To check this has worked worked, or indeed at any time run your own
 version of sansview do
 
-> \~/\$ python sansview/sansview.py
+> `      ~/$ python sansview/sansview.py     `
 
 Our C++ model takes the form of a class that naturally has a a header
 file and body. Here we call our model testModel that correspondingly has
@@ -66,7 +66,7 @@ We begin with the preprocessor directives for *testModel.h* . The usual
 \#ifndef....\#define....\#endif are of course required as usual for
 header files.
 
-\#include \"parameters.hh\"
+`     #include "parameters.hh"    `
 
 Parameters.hh holds the class definition for the Parameter class, the
 basic representation of any parameter in your form factor. We then fill

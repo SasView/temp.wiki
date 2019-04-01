@@ -15,7 +15,7 @@ Some people dislike linking by [CamelCase](CamelCase) . While Trac
 remains faithful to the original Wiki style, it provides a number of
 ways to accomodate users with different preferences:
 
--   There\'s an option (ignore\_missing\_pages in the
+-   There\'s an option ( `      ignore_missing_pages     ` in the
     [\[wiki\]](http://trac.sasview.org/wiki/TracIni#wiki-section)
     section of [TracIni](TracIni) ) to simply ignore links to missing
     pages when the link is written using the [CamelCase](CamelCase)
@@ -24,7 +24,7 @@ ways to accomodate users with different preferences:
     That can be useful when [CamelCase](CamelCase) style is used to name
     code artifacts like class names and there\'s no corresponding page
     for them.
--   There\'s an option (split\_page\_names in the
+-   There\'s an option ( `      split_page_names     ` in the
     [\[wiki\]](http://trac.sasview.org/wiki/TracIni#wiki-section)
     section of [TracIni](TracIni) ) to automatically insert space
     characters between the words of a [CamelCase](CamelCase) link when
@@ -33,7 +33,7 @@ ways to accomodate users with different preferences:
     [WikiPageNames](WikiPageNames) for details.
 -   In addition, Wiki formatting can be disabled completely in some
     places (e.g. when rendering commit log messages). See
-    wiki\_format\_messages in the
+    `      wiki_format_messages     ` in the
     [\[changeset\]](http://trac.sasview.org/wiki/TracIni#changeset-section)
     section of [TracIni](TracIni) .
 

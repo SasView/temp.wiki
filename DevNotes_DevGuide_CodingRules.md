@@ -60,8 +60,8 @@ Docstring
     by the module, with a one-line summary of each. (These summaries
     generally give less detail than the summary line in the object\'s
     docstring.) The docstring for a package (i.e., the docstring of the
-    package\'s \_\_init\_\_.py module) should also list the modules and
-    subpackages exported by the package.
+    package\'s `      __init__.py     ` module) should also list the
+    modules and subpackages exported by the package.
 -   The docstring for a function or method should summarize its behavior
     and document its arguments, return value(s), side effects,
     exceptions raised, and restrictions on when it can be called (all if
@@ -72,8 +72,8 @@ Docstring
     be subclassed, and has an additional interface for subclasses, this
     interface should be listed separately (in the docstring). The class
     constructor should be documented in the docstring for its
-    \_\_init\_\_ method. Individual methods should be documented by
-    their own docstring.
+    `      __init__     ` method. Individual methods should be
+    documented by their own docstring.
 -   Docstrings are processed by sphinx, and should use ReStructuredText
     formatting conventions.
 
@@ -101,9 +101,10 @@ Naming
 -   Use box\_car with underscores separating words for variable and
     method names.
 -   Use box\_car with underscores for namespaces & directories
--   Use \_box\_car with a leading underscore for non-public methods and
-    \_CamelCase with a leading underscore for non-public classes.
--   Never use \_\_box\_car\_\_ with leading and trailing double
+-   Use `      _box_car     ` with a leading underscore for non-public
+    methods and \_CamelCase with a leading underscore for non-public
+    classes.
+-   Never use `      __box_car__     ` with leading and trailing double
     underscores
 -   Avoid one-letter variable names (unless is acceptable one letter
     variable name or it is justified by the math in the paper)
@@ -149,8 +150,9 @@ Imports
     same file and then decide to reorder them. It also makes for harder
     to understand code since you don\'t know where the symbols are
     coming from.
--   from module import \* is acceptable in \_\_init\_\_.py if
-    module.\_\_all\_\_ defines the set of names being exported.
+-   `      from module import *     ` is acceptable in
+    `      __init__.py     ` if `      module.__all__     ` defines the
+    set of names being exported.
 
 <!-- -->
 
@@ -189,7 +191,7 @@ Spaces in Expressions & Statements
 -   Do not put spaces before commas, colons, or semicolons.
 -   Put one space around operators.
 -   However one can use no spaces with operators of higher priority,
-    e.g., y = a\*x\*\*2 + b\*x + c.
+    e.g., `      y = a*x**2 + b*x + c     ` .
 
 Miscellaneous
 
@@ -313,8 +315,8 @@ API
 The proposed access to the core functionality should be consistent for
 all perspectives and straightforward to use.
 
--   All known input arguments should be set in \_\_init\_\_, during
-    instantiation, with proper checks
+-   All known input arguments should be set in `      __init__     ` ,
+    during instantiation, with proper checks
 -   Additional input data can be set directly through the \@property
     decorator
 
@@ -331,7 +333,8 @@ Setters:
         self.wave.set_intensity(intensity)
 
 -   All user accessible input/output data should be available through
-    getters \_\_getattr\_\_ and \_\_setattr\_\_ should be avoided.
+    getters `      __getattr__     ` and `      __setattr__     ` should
+    be avoided.
 -   Main functionality should be exposed as a method with easy to
     understand name, e.g. calculate() and should return the results
     object/structure

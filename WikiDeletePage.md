@@ -3,7 +3,8 @@ Deleting a Wiki Page
 
 Existing wiki pages can be completely deleted using the *Delete Page* or
 the *Delete this Version* buttons at the bottom of the wiki page. These
-buttons are only visible for users with WIKI\_DELETE permissions.
+buttons are only visible for users with `     WIKI_DELETE    `
+permissions.
 
 **Note:** Deleting a wiki page is an irreversible operation.
 

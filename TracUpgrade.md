@@ -73,9 +73,9 @@ errors](TracUpgrade#ZipImportError) .
 Get the new version as described in [TracInstall](TracInstall) , or your
 operating system specific procedure.
 
-If you already have a 0.11 version of Trac installed via easy\_install,
-it might be easiest to also use easy\_install to upgrade your Trac
-installation:
+If you already have a 0.11 version of Trac installed via
+`     easy_install    ` , it might be easiest to also use
+`     easy_install    ` to upgrade your Trac installation:
 
     # easy_install --upgrade Trac==0.12
 
@@ -86,18 +86,20 @@ also stop any running Trac servers before the installation. Doing
 ).
 
 You may also want to remove the pre-existing Trac code by deleting the
-trac directory from the Python lib/site-packages directory, or remove
-Trac .egg files from former versions. The location of the site-packages
-directory depends on the operating system and the location in which
-Python was installed. However, the following locations are typical:
+`     trac    ` directory from the Python `     lib/site-packages    `
+directory, or remove Trac `     .egg    ` files from former versions.
+The location of the site-packages directory depends on the operating
+system and the location in which Python was installed. However, the
+following locations are typical:
 
--   on Linux: /usr/lib/python2.X/site-packages
--   on Windows: C:\\Python2.X\\lib\\site-packages
--   on MacOSX: /Library/Python/2.X/site-packages
+-   on Linux: `      /usr/lib/python2.X/site-packages     `
+-   on Windows: `      C:\Python2.X\lib\site-packages     `
+-   on MacOSX: `      /Library/Python/2.X/site-packages     `
 
-You may also want to remove the Trac cgi-bin, htdocs, templates and
-wiki-default directories that are commonly found in a directory called
-share/trac. (The exact location depends on your platform.)
+You may also want to remove the Trac `     cgi-bin    ` ,
+`     htdocs    ` , `     templates    ` and `     wiki-default    `
+directories that are commonly found in a directory called
+`     share/trac    ` . (The exact location depends on your platform.)
 
 This cleanup is not mandatory, but makes it easier to troubleshoot
 issues later on, as you won\'t waste your time looking at code or
@@ -133,23 +135,25 @@ the included documentation in sync with the installed version of Trac,
 
     trac-admin /path/to/projenv wiki upgrade
 
-Note that this procedure will leave your WikiStart page intact.
+Note that this procedure will leave your `     WikiStart    ` page
+intact.
 
 ### 5. Refresh static resources
 
 If you have set up a web server to give out static resources directly
-(accessed using the /chrome/ URL) then you will need to refresh them
-using the same command:
+(accessed using the `     /chrome/    ` URL) then you will need to
+refresh them using the same command:
 
     trac-admin /path/to/env deploy /deploy/path
 
-this will extract static resources and CGI scripts (trac.wsgi, etc) from
-new Trac version and its plugins into /deploy/path.
+this will extract static resources and CGI scripts (
+`     trac.wsgi    ` , etc) from new Trac version and its plugins into
+`     /deploy/path    ` .
 
 Some web browsers (IE, Opera) cache CSS and Javascript files
 aggressively, so you may need to instruct your users to manually erase
-the contents of their browser\'s cache, a forced refreshed (\<F5\>)
-should be enough.
+the contents of their browser\'s cache, a forced refreshed (
+`     <F5>    ` ) should be enough.
 
 ### 6. Steps specific to a given Trac version
 
@@ -157,8 +161,8 @@ Upgrading from Trac 0.12 to Trac 1.0
 
 The Trac components for Subversion support are no longer enabled by
 default. To enable the svn support, you need to make sure the
-tracopt.versioncontrol.svn components are enabled, for example by
-setting the following in the [TracIni](TracIni) :
+`     tracopt.versioncontrol.svn    ` components are enabled, for
+example by setting the following in the [TracIni](TracIni) :
 
     [components]
     tracopt.versioncontrol.svn.* = enabled
@@ -169,16 +173,17 @@ components explicitly disabled.
 
 Another step in the automatic upgrade will change the way the
 attachments are stored. If you\'re a bit paranoid, you might want to
-take a backup of the attachments directory before upgrading (but if you
-are, you already did a full copy of the environment, no?). In case the
-attachments directory contains some files which are *not* attachments,
-the last step of the migration to the new layout will fail: the deletion
-of the now unused attachments directory can\'t be done if there are
-still files and folders in it. You may ignore this error, but better go
-have a look to these files, move them elsewhere and remove the
-attachments directory manually to cleanup the environment. The
-attachments themselves are now all located in your environment below the
-files/attachments directory.
+take a backup of the `     attachments    ` directory before upgrading
+(but if you are, you already did a full copy of the environment, no?).
+In case the `     attachments    ` directory contains some files which
+are *not* attachments, the last step of the migration to the new layout
+will fail: the deletion of the now unused `     attachments    `
+directory can\'t be done if there are still files and folders in it. You
+may ignore this error, but better go have a look to these files, move
+them elsewhere and remove the `     attachments    ` directory manually
+to cleanup the environment. The attachments themselves are now all
+located in your environment below the `     files/attachments    `
+directory.
 
 Upgrading from Trac 0.11 to Trac 0.12 Python 2.3 no longer supported
 
@@ -229,9 +234,9 @@ and
 will allow more efficient synchronization and is more or less required
 for multiple repositories.
 
-Note that if you were using the trac-post-commit-hook, *you\'re strongly
-advised to upgrade it* to the new hook documented in the above
-references and
+Note that if you were using the `     trac-post-commit-hook    ` ,
+*you\'re strongly advised to upgrade it* to the new hook documented in
+the above references and
 [here](http://trac.sasview.org/wiki/TracWorkflow#Howtocombinethetracopt.ticket.commit_updaterwiththetestingworkflow)
 , as the old hook will not work with anything else than the default
 repository and even for this case, it won\'t trigger the appropriate
@@ -240,25 +245,27 @@ notifications.
 Authz permission checking
 
 The authz permission checking has been migrated to a fine-grained
-permission policy. If you use authz permissions (aka \[trac\]
-authz\_file and authz\_module\_name), you must add AuthzSourcePolicy in
-front of your permission policies in \[trac\] permission\_policies. You
-must also remove BROWSER\_VIEW, CHANGESET\_VIEW, FILE\_VIEW and
-LOG\_VIEW from your global permissions (with trac-admin \$ENV permission
-remove or the \"Permissions\" admin panel).
+permission policy. If you use authz permissions (aka
+`     [trac] authz_file    ` and `     authz_module_name    ` ), you
+must add `     AuthzSourcePolicy    ` in front of your permission
+policies in `     [trac] permission_policies    ` . You must also remove
+`     BROWSER_VIEW    ` , `     CHANGESET_VIEW    ` ,
+`     FILE_VIEW    ` and `     LOG_VIEW    ` from your global
+permissions (with `     trac-admin $ENV permission remove    ` or the
+\"Permissions\" admin panel).
 
 Microsecond timestamps
 
-All timestamps in database tables (except the session table) have been
-changed from \"seconds since epoch\" to \"microseconds since epoch\"
-values. This change should be transparent to most users, except for
-custom reports. If any of your reports use date/time columns in
-calculations (e.g. to pass them to datetime()), you must divide the
-values retrieved from the database by 1\'000\'000. Similarly, if a
-report provides a calculated value to be displayed as a date/time (i.e.
-with a column named \"time\", \"datetime\", \"changetime\", \"date\",
-\"created\" or \"modified\"), you must provide a microsecond timestamp,
-that is, multiply your previous calculation with 1\'000\'000.
+All timestamps in database tables (except the `     session    ` table)
+have been changed from \"seconds since epoch\" to \"microseconds since
+epoch\" values. This change should be transparent to most users, except
+for custom reports. If any of your reports use date/time columns in
+calculations (e.g. to pass them to `     datetime()    ` ), you must
+divide the values retrieved from the database by 1\'000\'000. Similarly,
+if a report provides a calculated value to be displayed as a date/time
+(i.e. with a column named \"time\", \"datetime\", \"changetime\",
+\"date\", \"created\" or \"modified\"), you must provide a microsecond
+timestamp, that is, multiply your previous calculation with 1\'000\'000.
 
 Upgrading from Trac 0.10 to Trac 0.11 Site Templates and Styles
 
@@ -267,9 +274,9 @@ The templating engine has changed in 0.11 to Genshi, please look at
 information.
 
 If you are using custom CSS styles or modified templates in the
-templates directory of the [TracEnvironment](TracEnvironment) , you will
-need to convert them to the Genshi way of doing things. To continue to
-use your style sheet, follow the instructions at
+`     templates    ` directory of the [TracEnvironment](TracEnvironment)
+, you will need to convert them to the Genshi way of doing things. To
+continue to use your style sheet, follow the instructions at
 [TracInterfaceCustomization\#SiteAppearance](TracInterfaceCustomization#SiteAppearance)
 .
 
@@ -291,9 +298,9 @@ order to obtain the trac.\*gi file:
     trac-admin /path/to/env deploy /deploy/directory/path
 
 This will create a deploy directory with the following two
-subdirectories: cgi-bin and htdocs. Then update your Apache
-configuration file httpd.conf with this new trac.cgi location and htdocs
-location.
+subdirectories: `     cgi-bin    ` and `     htdocs    ` . Then update
+your Apache configuration file `     httpd.conf    ` with this new
+`     trac.cgi    ` location and `     htdocs    ` location.
 
 Web Admin plugin integrated
 
@@ -313,7 +320,7 @@ Things you should pay attention to, while upgrading.
 ### Customized Templates
 
 Trac supports customization of its Genshi templates by placing copies of
-the templates in the \<env\>/templates folder of your
+the templates in the `     <env>/templates    ` folder of your
 [environment](TracEnvironment) or in a common location specified in the
 [\[inherit\] templates\_dir](TracIni#GlobalConfiguration) configuration
 setting. If you choose to do so, be wary that you will need to repeat
@@ -323,10 +330,11 @@ evolve. So keep a diff around
 
 The preferred way to perform
 [TracInterfaceCustomization](TracInterfaceCustomization) is to write a
-custom plugin doing an appropriate ITemplateStreamFilter transformation,
-as this is more robust in case of changes: we usually won\'t modify
-element ids or change CSS classes, and if we have to do so, this will be
-documented in the [TracDev/ApiChanges?](TracDev_ApiChanges) pages.
+custom plugin doing an appropriate `     ITemplateStreamFilter    `
+transformation, as this is more robust in case of changes: we usually
+won\'t modify element `     id    ` s or change CSS `     class    ` es,
+and if we have to do so, this will be documented in the
+[TracDev/ApiChanges?](TracDev_ApiChanges) pages.
 
 ### ZipImportError
 
@@ -339,8 +347,8 @@ for details.
 
 ### Wiki Upgrade
 
-trac-admin will not delete or remove default wiki pages that were
-present in a previous version but are no longer in the new version.
+`     trac-admin    ` will not delete or remove default wiki pages that
+were present in a previous version but are no longer in the new version.
 
 ### Trac database upgrade
 

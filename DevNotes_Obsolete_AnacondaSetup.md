@@ -41,7 +41,7 @@ Add the channel containing extra dependencies needed by SasView:
 
 If you are behind a proxy, you need to tell Conda about it. Add the
 following to your .condarc file which is at
-C:/Users/YourUserName/.condarc:
+`     C:/Users/YourUserName/.condarc    ` :
 
     # This example should work for the proxy at RAL:
     proxy_servers:
@@ -199,17 +199,18 @@ Compile the code:
 
     python setup.py disable_openmp build -cmingw32
 
-This may end up failing with a large, obscure-looking \"\...failed with
-exit status 1\" error, which when you scroll up actually ends up being
-\"The command line is too long.\"
+This may end up failing with a large, obscure-looking \"
+`     ...failed with exit status 1    ` \" error, which when you scroll
+up actually ends up being \" `     The command line is too long.    ` \"
 
 If so, there are a couple of things you can try. First, make sure the
-C:/AnacondaInstallDir/MinGW/bin folder is at the beginning of your Path
-environment variable. If that doesn\'t cure the problem you will need to
-shorten folder path names (by actually renaming your working folders, or
-even by moving MinGW out of the Anaconda tree altogether - in which case
-remember to change your Path environment variable accordingly).
-Alternatively try adding the command switch -t t after the -cmingw32.
+`     C:/AnacondaInstallDir/MinGW/bin    ` folder is at the beginning of
+your Path environment variable. If that doesn\'t cure the problem you
+will need to shorten folder path names (by actually renaming your
+working folders, or even by moving MinGW out of the Anaconda tree
+altogether - in which case remember to change your Path environment
+variable accordingly). Alternatively try adding the command switch -t t
+after the -cmingw32.
 
 Step 9 - Run SasView from the Code
 ----------------------------------

@@ -14,8 +14,8 @@ From the reStucturedText webpage:
 > application domains.* \"
 
 If you want a file from your Subversion repository be displayed as
-reStructuredText in Trac\'s source browser, set text/x-rst as value for
-the Subversion property svn:mime-type. See [​this
+reStructuredText in Trac\'s source browser, set `     text/x-rst    ` as
+value for the Subversion property `     svn:mime-type    ` . See [​this
 example](http://trac.edgewall.org/intertrac/source%3A/trunk/INSTALL "source:/trunk/INSTALL in Trac project trac")
 .
 
@@ -26,9 +26,10 @@ must be installed. If not already available on your operating system,
 you can download it at the [​RST
 Website](http://docutils.sourceforge.net/rst.html) .
 
-Install docutils using easy\_install docutils. Do not use the package
-manager of your OS (e.g. apt-get install python-docutils), because Trac
-will not find docutils then.
+Install docutils using `     easy_install docutils    ` . Do not use the
+package manager of your OS (e.g.
+`     apt-get install python-docutils    ` ), because Trac will not find
+docutils then.
 
 ### More information on RST
 
@@ -47,7 +48,7 @@ To specify that a block of text should be parsed using RST, use the
 
 ### [TracLinks](TracLinks) in reStructuredText
 
--   Trac provides a custom RST directive trac:: to allow
+-   Trac provides a custom RST directive `      trac::     ` to allow
     [TracLinks](TracLinks) from within RST text.
 
 +-----------------------------------+-----------------------------------+
@@ -63,7 +64,7 @@ To specify that a block of text should be parsed using RST, use the
 +-----------------------------------+-----------------------------------+
 
 -   Trac allows an even easier way of creating [TracLinks](TracLinks) in
-    RST, using the custom :trac: role.
+    RST, using the custom `      :trac:     ` role.
 
 +-----------------------------------+-----------------------------------+
 | Wiki Markup                       | Display                           |
@@ -78,8 +79,8 @@ To specify that a block of text should be parsed using RST, use the
 |     }}}                           |                                   |
 +-----------------------------------+-----------------------------------+
 
-> For a complete example of all uses of the :trac: role, please see
-> [WikiRestructuredTextLinks](WikiRestructuredTextLinks) .
+> For a complete example of all uses of the `      :trac:     ` role,
+> please see [WikiRestructuredTextLinks](WikiRestructuredTextLinks) .
 
 ### Syntax highlighting in reStructuredText
 
@@ -103,8 +104,8 @@ in RST as well. The directive is called code-block
 |     }}}                           |                                   |
 +-----------------------------------+-----------------------------------+
 
-Note the need to indent the code at least one character after the ..
-code-block directive.
+Note the need to indent the code at least one character after the
+`     .. code-block    ` directive.
 
 ### Wiki Macros in reStructuredText
 
@@ -138,7 +139,7 @@ for syntax highlighting i.e code-block.
 +-----------------------------------+-----------------------------------+
 
 Or a more concise Wiki Macro like syntax is also available, using the
-:code-block: role:
+`     :code-block:    ` role:
 
 +-----------------------------------+-----------------------------------+
 | Wiki Markup                       | Display                           |

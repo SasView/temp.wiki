@@ -75,10 +75,12 @@ A ticket contains the following information attributes:
 -   **Cc** --- A comma-separated list of other users or E-Mail addresses
     to notify. *Note that this does not imply responsiblity or any other
     policy.*
--   **Resolution** --- Reason for why a ticket was closed. One of fixed,
-    invalid, wontfix, duplicate, worksforme.
--   **Status** --- What is the current status? One of new, assigned,
-    closed, reopened.
+-   **Resolution** --- Reason for why a ticket was closed. One of
+    `      fixed     ` , `      invalid     ` , `      wontfix     ` ,
+    `      duplicate     ` , `      worksforme     ` .
+-   **Status** --- What is the current status? One of `      new     ` ,
+    `      assigned     ` , `      closed     ` , `      reopened     `
+    .
 -   **Summary** --- A brief description summarizing the problem or
     issue. Simple text without [WikiFormatting](WikiFormatting) .
 -   **Description** --- The body of the ticket. A good description
@@ -157,16 +159,18 @@ Default Values for Drop-Down Fields
 -----------------------------------
 
 The option selected by default for the various drop-down fields can be
-set in [trac.ini](TracIni) , in the \[ticket\] section:
+set in [trac.ini](TracIni) , in the `     [ticket]    ` section:
 
--   default\_component: Name of the component selected by default
--   default\_milestone: Name of the default milestone
--   default\_priority: Default priority value
--   default\_severity: Default severity value
--   default\_type: Default ticket type
--   default\_version: Name of the default version
--   default\_owner: Name of the default owner. If set to the text \"\<
-    default \>\" (the default value), the component owner is used.
+-   `      default_component     ` : Name of the component selected by
+    default
+-   `      default_milestone     ` : Name of the default milestone
+-   `      default_priority     ` : Default priority value
+-   `      default_severity     ` : Default severity value
+-   `      default_type     ` : Default ticket type
+-   `      default_version     ` : Name of the default version
+-   `      default_owner     ` : Name of the default owner. If set to
+    the text \"\< default \>\" (the default value), the component owner
+    is used.
 
 If any of these options are omitted, the default value will either be
 the first in the list, or an empty value, depending on whether the field
@@ -175,7 +179,7 @@ the
 [​WebAdmin](http://trac.edgewall.org/intertrac/WebAdmin "WebAdmin in Trac project trac")
 plugin in the \"Ticket System\" section (others in the
 [\[ticket\]](http://trac.sasview.org/wiki/TracIni#ticket-section)
-section in trac.ini).
+section in `     trac.ini    ` ).
 
 Hiding Fields and Adding Custom Fields
 --------------------------------------
@@ -194,16 +198,17 @@ Assign-to as Drop-Down List
 
 If the list of possible ticket owners is finite, you can change the
 *assign-to* ticket field from a text input to a drop-down list. This is
-done by setting the restrict\_owner option of the \[ticket\] section in
-[trac.ini](TracIni) to "true". In that case, Trac will use the list of
-all users who have accessed the project to populate the drop-down field.
+done by setting the `     restrict_owner    ` option of the
+`     [ticket]    ` section in [trac.ini](TracIni) to "true". In that
+case, Trac will use the list of all users who have accessed the project
+to populate the drop-down field.
 
 To appear in the dropdown list, a user needs be registered with the
 project, *i.e.* a user session should exist in the database. Such an
 entry is automatically created in the database the first time the user
 submits a change in the project, for example when editing the user\'s
 details in the *Settings* page, or simply by authenticating if the user
-has a login. Also, the user must have TICKET\_MODIFY
+has a login. Also, the user must have `     TICKET_MODIFY    `
 [permissions](TracPermissions) .
 
 **Notes:**
@@ -230,7 +235,8 @@ Preset Values for New Tickets
 -----------------------------
 
 To create a link to the new-ticket form filled with preset values, you
-need to call the /newticket? URL with variable=value separated by &.
+need to call the `     /newticket?    ` URL with
+`     variable=value    ` separated by `     &    ` .
 
 Possible variables are :
 
@@ -248,7 +254,7 @@ Possible variables are :
 -   **cc** --- The list of emails for notifying about the ticket change
 
 Example:
-*\[/newticket?summary=Compile%20Error&version=1.0&component=gui\]*\
+*`      [/newticket?summary=Compile%20Error&version=1.0&component=gui]     `*\
 
 ------------------------------------------------------------------------
 

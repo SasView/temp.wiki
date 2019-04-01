@@ -11,5 +11,5 @@ Developer Guides and SasView API {#DeveloperGuidesandSasViewAPI}
     Rules](http://trac.sasview.org/wiki/DevNotes/DevGuide/CodingRules){.wiki}
 -   [How to create an installer for a Pull
     Request](http://trac.sasview.org/wiki/DevNotes/DevGuide/BuildPullRequest){.wiki}
--   [How to write Commit messages to integrate with
-    Trac](http://trac.sasview.org/wiki/DevNotes/DevGuide/CommitMessage){.wiki}
+-   [How to write Commit and pull request messages to ref and close
+    issues](http://trac.sasview.org/wiki/DevNotes/DevGuide/CommitMessage){.wiki}

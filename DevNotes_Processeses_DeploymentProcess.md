@@ -24,8 +24,8 @@ Planning a new major release
     branches till after the release.
 -   Completed approved changes should be reviewed and then merged to
     master. NOTE: don\'t forget to close the relevant tickets upon
-    merging either with the closes \#ticketno key phrase in the merge
-    notes or manually.
+    merging either with the `      closes #ticketno     ` key phrase in
+    the merge notes or manually.
 -   Once all approved changes have been merged into master (or is
     clearly imminent), the release should be discussed at the following
     conference call.
@@ -62,24 +62,26 @@ Penultimate release steps performed by the release manager
 -   Update the /sasview/docs/sphinx-docs/source/user/RELEASE.rst with
     the latest version of the release notes
 -   Obtain the Zenodo DOI
--   Update src/sas/sasview/\_init\_.py with
+-   Update `      src/sas/sasview/_init_.py     ` with
     -   The Zenodo link
     -   The new version number
     -   The year of the release (used in various copyright notices)
 -   Currently we also need to manually update the current year string in
     two places:
-    -   LICENSE.TXT
-    -   /installers/license.txt
+    -   `        LICENSE.TXT       `
+    -   `        /installers/license.txt       `
 -   When branch changes (mainly release notes) are approved merge the
     proposed release branch into master - then delete the branch.
 -   Tag HEAD or the appropriate SasView commit point for the release.
     This can be done either by:
-    -   Use git to tag HEAD or a commit \$ git tag -a vx.y.z -m
-        \"SasView version x.y.z\"or
+    -   Use git to tag HEAD or a commit
+        `        $ git tag -a vx.y.z -m "SasView version x.y.z"       `
+        or
     -   create a pre-release from github following instructions
         published on GitHub
         [​https://help.github.com/articles/creating-releases/](https://help.github.com/articles/creating-releases/)
-        . NOTE: creating a Draft release will **NOT** create a tag
+        . NOTE: creating a `        Draft release       ` will **NOT**
+        create a tag
         -   **NOTE** 1: It is impotant at this point to label as
             pre-release so that the link from the webpage continues to
             send people to the old version as there is no executable yet
@@ -99,16 +101,18 @@ unless there is a compelling reason to release from the current
 sasmodels HEAD. Assuming this release is against a **NEW** version of
 sasmodels
 
--   Make sure to update sasmodels.\_\_init\_\_.py to the correct version
-    number
+-   Make sure to update `      sasmodels.__init__.py     ` to the
+    correct version number
 -   Tag HEAD, or the appropriate commit with the release number. To do
     so one can either:
-    -   Use git to tag HEAD or a commit \$ git tag -a vx.y.z -m
-        \"sasmodels version x.y.z\"or
+    -   Use git to tag HEAD or a commit
+        `        $ git tag -a vx.y.z -m "sasmodels version x.y.z"       `
+        or
     -   Create a release from github following instructions published at
         GitHub
         [​https://help.github.com/articles/creating-releases/](https://help.github.com/articles/creating-releases/)
-        . NOTE: creating a Draft release will **NOT** create a tag
+        . NOTE: creating a `        Draft release       ` will **NOT**
+        create a tag
 
 ### Create the Jenkins release builds
 
@@ -124,8 +128,8 @@ sasmodels
     builds from the Jenkins release build tab and upload the binaries to
     the releases page. Note that the mac and windows builds will need to
     be renamed appropriately. Current naming convention is:
-    -   Windows: setupSasView-V.v.v-x64.exe
-    -   mac: SasView-V.v.v-MacOSX.dmg
+    -   Windows: `        setupSasView-V.v.v-x64.exe       `
+    -   mac: `        SasView-V.v.v-MacOSX.dmg       `
 -   The portion of the release notes in the RELEASE.rst for this new
     release version should be entered in the Release Description section
     (i.e do not copy the full release notes which includes notes for ALL
@@ -145,9 +149,9 @@ Final release steps
     have been propagated over to the release server so some rudimentary
     testing should be done to double check that all is well.
 -   Once final approval is given
-    -   Update the github release page to remove the pre-release tag
-        which will make this now the current release found by SasView
-        web pages.
+    -   Update the github release page to remove the
+        `        pre-release       ` tag which will make this now the
+        current release found by SasView web pages.
     -   The release number should be updated in latestversion.json on
         the SasView website repo which will alert all SasView users that
         a new version is available.
@@ -167,10 +171,10 @@ HTML version
     -   **NOTE:** this is **no longer** in the sasview.github.io website
         repository. It is in its own separate repository called docs
 -   The first step it to git create a new folder (docs\_x.y.z) under
-    docs/old\_docs where x.y.z is the version number being superseded
-    (i.e. the version of the docs currently in the repo).
+    `      docs/old_docs     ` where x.y.z is the version number being
+    superseded (i.e. the version of the docs currently in the repo).
 -   Git move all the folders and files currently under docs to
-    old\_docs/docs\_x.y.z
+    `      old_docs/docs_x.y.z     `
 -   Git copy the new html docs (all folders and files) to the docs
     repository
     -   **NOTE:** While the docs could be built locally, for consistency
@@ -215,9 +219,9 @@ Post release steps
 ------------------
 
 Once the release is completely done and out, it is recommended that the
-version numbers in src/sas/sasview/\_init\_.py of master get updated to
-the next planned release version number so that developers testing can
-easily tell they are running a post release version.
+version numbers in `     src/sas/sasview/_init_.py    ` of master get
+updated to the next planned release version number so that developers
+testing can easily tell they are running a post release version.
 
 Patch releases
 --------------

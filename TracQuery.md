@@ -117,7 +117,7 @@ This uses a very simple query language to specify the criteria (see
 [Query Language](TracQuery#QueryLanguage) ).
 
 Alternatively, you can copy the query string of a query and paste that
-into the Wiki link, including the leading ? character:
+into the Wiki link, including the leading `     ?    ` character:
 
     [query:?status=new&status=assigned&status=reopened&group=owner Assigned tickets by owner]
 
@@ -126,7 +126,7 @@ Which is displayed as:
 > [Assigned tickets by
 > owner](http://trac.sasview.org/query?status=new&status=assigned&status=reopened&group=owner)
 
-### Using the \[\[TicketQuery\]\] Macro
+### Using the `     [[TicketQuery]]    ` Macro
 
 The
 [​TicketQuery](http://trac.edgewall.org/intertrac/TicketQuery "TicketQuery in Trac project trac")
@@ -260,7 +260,7 @@ This is displayed as:
 > [\#1261](/ticket/1261 "Default parameters for RPA model are generating an invalid example plot")
 
 Finally, if you wish to receive only the number of defects that match
-the query, use the count parameter.
+the query, use the `    ` count `    ` parameter.
 
     [[TicketQuery(version=0.6|0.7&resolution=duplicate, count)]]
 
@@ -272,8 +272,8 @@ This is displayed as:
 
 You can also customize the columns displayed in the table format (
 *format=table* ) by using *col≤field\>* - you can specify multiple
-fields and what order they are displayed by placing pipes (|) between
-the columns like below:
+fields and what order they are displayed by placing pipes ( `     |    `
+) between the columns like below:
 
     [[TicketQuery(max=3,status=closed,order=id,desc=1,format=table,col=resolution|summary|owner|reporter)]]
 
@@ -541,60 +541,70 @@ Results (1 - 3 of 780)
 
 ### Query Language
 
-query: [TracLinks](TracLinks) and the \[\[TicketQuery\]\] macro both use
-a mini "query language" for specifying query filters. Basically, the
-filters are separated by ampersands (&). Each filter then consists of
-the ticket field name, an operator, and one or more values. More than
-one value are separated by a pipe (|), meaning that the filter matches
-any of the values. To include a literal & or | in a value, escape the
-character with a backslash (\\).
+`     query:    ` [TracLinks](TracLinks) and the
+`     [[TicketQuery]]    ` macro both use a mini "query language" for
+specifying query filters. Basically, the filters are separated by
+ampersands ( `     &    ` ). Each filter then consists of the ticket
+field name, an operator, and one or more values. More than one value are
+separated by a pipe ( `     |    ` ), meaning that the filter matches
+any of the values. To include a literal `     &    ` or `     |    ` in
+a value, escape the character with a backslash ( `     \    ` ).
 
 The available operators are:
 
-+---------+------------------------------------------------------+
-| **=**   | the field content exactly matches one of the values  |
-+---------+------------------------------------------------------+
-| **\~=** | the field content contains one or more of the values |
-+---------+------------------------------------------------------+
-| **\^=** | the field content starts with one of the values      |
-+---------+------------------------------------------------------+
-| **\$=** | the field content ends with one of the values        |
-+---------+------------------------------------------------------+
++-----------------------------------+-----------------------------------+
+| **`        =       `**            | the field content exactly matches |
+|                                   | one of the values                 |
++-----------------------------------+-----------------------------------+
+| **`        ~=       `**           | the field content contains one or |
+|                                   | more of the values                |
++-----------------------------------+-----------------------------------+
+| **`        ^=       `**           | the field content starts with one |
+|                                   | of the values                     |
++-----------------------------------+-----------------------------------+
+| **`        $=       `**           | the field content ends with one   |
+|                                   | of the values                     |
++-----------------------------------+-----------------------------------+
 
 All of these operators can also be negated:
 
-+----------+---------------------------------------------------------+
-| **!=**   | the field content matches none of the values            |
-+----------+---------------------------------------------------------+
-| **!\~=** | the field content does not contain any of the values    |
-+----------+---------------------------------------------------------+
-| **!\^=** | the field content does not start with any of the values |
-+----------+---------------------------------------------------------+
-| **!\$=** | the field content does not end with any of the values   |
-+----------+---------------------------------------------------------+
++-----------------------------------+-----------------------------------+
+| **`        !=       `**           | the field content matches none of |
+|                                   | the values                        |
++-----------------------------------+-----------------------------------+
+| **`        !~=       `**          | the field content does not        |
+|                                   | contain any of the values         |
++-----------------------------------+-----------------------------------+
+| **`        !^=       `**          | the field content does not start  |
+|                                   | with any of the values            |
++-----------------------------------+-----------------------------------+
+| **`        !$=       `**          | the field content does not end    |
+|                                   | with any of the values            |
++-----------------------------------+-----------------------------------+
 
-The date fields created and modified can be constrained by using the =
-operator and specifying a value containing two dates separated by two
-dots (..). Either end of the date range can be left empty, meaning that
-the corresponding end of the range is open. The date parser understands
-a few natural date specifications like \"3 weeks ago\", \"last month\"
-and \"now\", as well as Bugzilla-style date specifications like \"1d\",
-\"2w\", \"3m\" or \"4y\" for 1 day, 2 weeks, 3 months and 4 years,
-respectively. Spaces in date specifications can be left out to avoid
-having to quote the query string.
+The date fields `     created    ` and `     modified    ` can be
+constrained by using the `     =    ` operator and specifying a value
+containing two dates separated by two dots ( `     ..    ` ). Either end
+of the date range can be left empty, meaning that the corresponding end
+of the range is open. The date parser understands a few natural date
+specifications like \"3 weeks ago\", \"last month\" and \"now\", as well
+as Bugzilla-style date specifications like \"1d\", \"2w\", \"3m\" or
+\"4y\" for 1 day, 2 weeks, 3 months and 4 years, respectively. Spaces in
+date specifications can be left out to avoid having to quote the query
+string.
 
 +-----------------------------------+-----------------------------------+
-| **created=2007-01-01..2008-01-01* | query tickets created in 2007     |
-| *                                 |                                   |
+| **`        created=2007-01-01..20 | query tickets created in 2007     |
+| 08-01-01       `**                |                                   |
 +-----------------------------------+-----------------------------------+
-| **created=lastmonth..thismonth**  | query tickets created during the  |
-|                                   | previous month                    |
+| **`        created=lastmonth..thi | query tickets created during the  |
+| smonth       `**                  | previous month                    |
 +-----------------------------------+-----------------------------------+
-| **modified=1weekago..**           | query tickets that have been      |
-|                                   | modified in the last week         |
+| **`        modified=1weekago..    | query tickets that have been      |
+|     `**                           | modified in the last week         |
 +-----------------------------------+-----------------------------------+
-| **modified=..30daysago**          | query tickets that have been      |
-|                                   | inactive for the last 30 days     |
+| **`        modified=..30daysago   | query tickets that have been      |
+|      `**                          | inactive for the last 30 days     |
 +-----------------------------------+-----------------------------------+
 
 ------------------------------------------------------------------------

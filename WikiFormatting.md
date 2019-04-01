@@ -62,19 +62,27 @@ Cheat sheet
 +-----------------------+-----------------------+-----------------------+
 | **Category**          | **Wiki Markup**       | **Display**           |
 +=======================+=======================+=======================+
-| [Font                 | \'\'\'bold\'\'\',     | **bold** , *italic* , |
-| Styles](WikiFormattin | \'\'italic\'\',       | ***Wikipedia style*** |
-| g#FontStyles)         | \'\'\'\'\'Wikipedia   |                       |
-|                       | style\'\'\'\'\'       |                       |
+| [Font                 | `       '''bold'''    | **bold** , *italic* , |
+| Styles](WikiFormattin |    `                  | ***Wikipedia style*** |
+| g#FontStyles)         | ,                     |                       |
+|                       | `       ''italic''    |                       |
+|                       |    `                  |                       |
+|                       | ,                     |                       |
+|                       | `       '''''Wikipedi |                       |
+|                       | a style'''''      `   |                       |
 +-----------------------+-----------------------+-----------------------+
-| \`monospaced          | monospaced (\'\'other |                       |
-| (\'\'other markup     | markup ignored\'\')   |                       |
-| ignored\'\')\`        |                       |                       |
+| ``        `monospaced | `       monospaced (' |                       |
+|  (''other markup igno | 'other markup ignored |                       |
+| red'')`       ``      | '')      `            |                       |
 +-----------------------+-----------------------+-----------------------+
-| \*\*bold\*\*,         | **bold** , *italic* , |                       |
-| //italic//,           | ***WikiCreole         |                       |
-| \*\*//!WikiCreole     | style***              |                       |
-| style//\*\*           |                       |                       |
+| `       **bold**      | **bold** , *italic* , |                       |
+|  `                    | ***WikiCreole         |                       |
+| ,                     | style***              |                       |
+| `       //italic//    |                       |                       |
+|    `                  |                       |                       |
+| ,                     |                       |                       |
+| `       **//!WikiCreo |                       |                       |
+| le style//**      `   |                       |                       |
 +-----------------------+-----------------------+-----------------------+
 | [Headings](WikiFormat |     == Level 2 ==     | Level 2               |
 | ting#Headings)        |     === Level 3 ^([#h | -------               |
@@ -130,38 +138,38 @@ Cheat sheet
 |                       |                       | +-----------------+-- |
 |                       |                       | ----+                 |
 +-----------------------+-----------------------+-----------------------+
-| [Links](WikiFormattin | http://trac.edgewall. | [​http://trac.edgewal |
-| g#Links)              | org                   | l.org](http://trac.ed |
+| [Links](WikiFormattin | `       http://trac.e | [​http://trac.edgewal |
+| g#Links)              | dgewall.org      `    | l.org](http://trac.ed |
 |                       |                       | gewall.org)           |
 +-----------------------+-----------------------+-----------------------+
-| WikiFormatting        | [WikiFormatting](Wiki |                       |
-| (CamelCase)           | Formatting)           |                       |
+| `       WikiFormattin | [WikiFormatting](Wiki |                       |
+| g (CamelCase)      `  | Formatting)           |                       |
 |                       | (                     |                       |
 |                       | [CamelCase](CamelCase |                       |
 |                       | )                     |                       |
 |                       | )                     |                       |
 +-----------------------+-----------------------+-----------------------+
-| [TracLinks](WikiForma | wiki:WikiFormatting,  | [wiki:WikiFormatting] |
-| tting#TracLinks)      | wiki:\"WikiFormatting | (WikiFormatting)      |
-|                       | \"                    | ,                     |
-|                       |                       | [wiki:\"WikiFormattin |
-|                       |                       | g\"](WikiFormatting)  |
+| [TracLinks](WikiForma | `       wiki:WikiForm | [wiki:WikiFormatting] |
+| tting#TracLinks)      | atting      `         | (WikiFormatting)      |
+|                       | ,                     | ,                     |
+|                       | `       wiki:"WikiFor | [wiki:\"WikiFormattin |
+|                       | matting"      `       | g\"](WikiFormatting)  |
 +-----------------------+-----------------------+-----------------------+
-| \#1 (ticket), \[1\]   | [\#1](http://trac.sas |                       |
-| (changeset), {1}      | view.org/ticket/1 "de |                       |
-| (report)              | fect: fittingview: pd |                       |
-|                       | f should be disabled  |                       |
-|                       | on linux (closed: fix |                       |
-|                       | ed)")                 |                       |
-|                       | (ticket), \[1\]       |                       |
-|                       | (changeset),          |                       |
+| `       #1 (ticket)   | [\#1](http://trac.sas |                       |
+|     `                 | view.org/ticket/1 "de |                       |
+| ,                     | fect: fittingview: pd |                       |
+| `       [1] (changese | f should be disabled  |                       |
+| t)      `             | on linux (closed: fix |                       |
+| ,                     | ed)")                 |                       |
+| `       {1} (report)  | (ticket), \[1\]       |                       |
+|      `                | (changeset),          |                       |
 |                       | [{1}](http://trac.sas |                       |
 |                       | view.org/report/1)    |                       |
 |                       | (report)              |                       |
 +-----------------------+-----------------------+-----------------------+
-| ticket:1,             | [ticket:1](http://tra |                       |
-| ticket:1\#comment:1   | c.sasview.org/ticket/ |                       |
-|                       | 1 "defect: fittingvie |                       |
+| `       ticket:1, tic | [ticket:1](http://tra |                       |
+| ket:1#comment:1       | c.sasview.org/ticket/ |                       |
+| `                     | 1 "defect: fittingvie |                       |
 |                       | w: pdf should be disa |                       |
 |                       | bled on linux (closed |                       |
 |                       | : fixed)")            |                       |
@@ -174,11 +182,11 @@ Cheat sheet
 |                       | bled on linux (closed |                       |
 |                       | : fixed)")            |                       |
 +-----------------------+-----------------------+-----------------------+
-| Ticket \[ticket:1\],  | Ticket                |                       |
-| \[ticket:1 ticket one | [1](http://trac.sasvi |                       |
-| \]                    | ew.org/ticket/1 "defe |                       |
-|                       | ct: fittingview: pdf  |                       |
-|                       | should be disabled on |                       |
+| `       Ticket [ticke | Ticket                |                       |
+| t:1]      `           | [1](http://trac.sasvi |                       |
+| ,                     | ew.org/ticket/1 "defe |                       |
+| `       [ticket:1 tic | ct: fittingview: pdf  |                       |
+| ket one]      `       | should be disabled on |                       |
 |                       |  linux (closed: fixed |                       |
 |                       | )")                   |                       |
 |                       | ,                     |                       |
@@ -189,11 +197,11 @@ Cheat sheet
 |                       | sabled on linux (clos |                       |
 |                       | ed: fixed)")          |                       |
 +-----------------------+-----------------------+-----------------------+
-| Ticket                | Ticket                |                       |
-| \[\[ticket:1\]\],     | [1](http://trac.sasvi |                       |
-| \[\[ticket:1|ticket o | ew.org/ticket/1 "defe |                       |
-| ne\]\]                | ct: fittingview: pdf  |                       |
-|                       | should be disabled on |                       |
+| `       Ticket [[tick | Ticket                |                       |
+| et:1]]      `         | [1](http://trac.sasvi |                       |
+| ,                     | ew.org/ticket/1 "defe |                       |
+| `       [[ticket:1|ti | ct: fittingview: pdf  |                       |
+| cket one]]      `     | should be disabled on |                       |
 |                       |  linux (closed: fixed |                       |
 |                       | )")                   |                       |
 |                       | ,                     |                       |
@@ -204,34 +212,41 @@ Cheat sheet
 |                       | sabled on linux (clos |                       |
 |                       | ed: fixed)")          |                       |
 +-----------------------+-----------------------+-----------------------+
-| [Setting              | \[=\#point1 (1)\]     | \(1) First...         |
-| Anchors](WikiFormatti | First\...             |                       |
+| [Setting              | `       [=#point1 (1) | \(1) First...         |
+| Anchors](WikiFormatti | ] First...      `     |                       |
 | ng#SettingAnchors)    |                       |                       |
 +-----------------------+-----------------------+-----------------------+
-| see \[\#point1 (1)\]  | see                   |                       |
-|                       | [(1)](WikiFormatting# |                       |
+| `       see [#point1  | see                   |                       |
+| (1)]      `           | [(1)](WikiFormatting# |                       |
 |                       | point1)               |                       |
 +-----------------------+-----------------------+-----------------------+
-| [Escaping             | !\'\' doubled quotes  | \'\' doubled quotes   |
-| Markup](WikiFormattin |                       |                       |
+| [Escaping             | `       !'' doubled q | \'\' doubled quotes   |
+| Markup](WikiFormattin | uotes      `          |                       |
 | g#Escaping)           |                       |                       |
 +-----------------------+-----------------------+-----------------------+
-| !wiki:WikiFormatting, | wiki:WikiFormatting,  |                       |
-| !WikiFormatting       | WikiFormatting        |                       |
+| `       !wiki:WikiFor | wiki:WikiFormatting,  |                       |
+| matting      `        | WikiFormatting        |                       |
+| ,                     |                       |                       |
+| `       !WikiFormatti |                       |                       |
+| ng      `             |                       |                       |
 +-----------------------+-----------------------+-----------------------+
-| \`{{{-}}}\` triple    | {{{-}}} triple curly  |                       |
-| curly brackets        | brackets              |                       |
+| ``        `       ``  | `       {{{-}}}       |                       |
+| `       {{{-}}}       | `                     |                       |
+| `                     | triple curly brackets |                       |
+| ``        `       ``  |                       |                       |
+| `       triple curly  |                       |                       |
+| brackets      `       |                       |                       |
 +-----------------------+-----------------------+-----------------------+
-| [Images](WikiFormatti | \[\[Image( *link*     | [](http://trac.sasvie |
-| ng#Images)            | )\]\]                 | w.org/chrome/site/../ |
-|                       |                       | common/trac_logo_mini |
-|                       |                       | .png)                 |
+| [Images](WikiFormatti | `       [[Image(      | [](http://trac.sasvie |
+| ng#Images)            |  `                    | w.org/chrome/site/../ |
+|                       | *link*                | common/trac_logo_mini |
+|                       | `       )]]      `    | .png)                 |
 +-----------------------+-----------------------+-----------------------+
-| [Macros](WikiFormatti | \[\[MacroList(\*)\]\] | *(short list of all   |
-| ng#Macros)            |                       | available macros)*    |
+| [Macros](WikiFormatti | `       [[MacroList(* | *(short list of all   |
+| ng#Macros)            | )]]      `            | available macros)*    |
 +-----------------------+-----------------------+-----------------------+
-| \[\[Image?\]\]        | *(help for the Image  |                       |
-|                       | macro)*               |                       |
+| `       [[Image?]]    | *(help for the Image  |                       |
+|    `                  | macro)*               |                       |
 +-----------------------+-----------------------+-----------------------+
 | [Processors](WikiForm |     {{{               | Code highlighting:    |
 | atting#Processors)    |     #!div style="font |                       |
@@ -271,32 +286,33 @@ The Trac wiki supports the following font styles:
 |      * ''italic''                 | -   ***bold italic*** or *italic  |
 |      * '''''bold italic''''' or ' |     and **italic bold***          |
 | 'italic and                       | -   underline                     |
-|        ''' italic bold ''' ''     | -   monospace or monospace (hence |
-|      * __underline__              |     {{{ or \` quoting)            |
-|      * {{{monospace}}} or `monosp | -   strike-through                |
-| ace`                              | -   ^superscript^                 |
-|        (hence `{{{` or {{{`}}} qu | -   ~subscript~                   |
-| oting)                            | -   **also bold** , *italic as    |
-|      * ~~strike-through~~         |     well* , and ***bold italic*** |
-|      * ^superscript^              |     *(since 0.12)*                |
-|      * ,,subscript,,              |                                   |
-|      * **also bold**, //italic as |                                   |
-|  well//,                          |                                   |
-|        and **'' bold italic **''  |                                   |
+|        ''' italic bold ''' ''     | -   `         monospace        `  |
+|      * __underline__              |     or                            |
+|      * {{{monospace}}} or `monosp |     `         monospace        `  |
+| ace`                              |     (hence `         {{{        ` |
+|        (hence `{{{` or {{{`}}} qu |     or ``          `         ``   |
+| oting)                            |     quoting)                      |
+|      * ~~strike-through~~         | -   strike-through                |
+|      * ^superscript^              | -   ^superscript^                 |
+|      * ,,subscript,,              | -   ~subscript~                   |
+|      * **also bold**, //italic as | -   **also bold** , *italic as    |
+|  well//,                          |     well* , and ***bold italic*** |
+|        and **'' bold italic **''  |     *(since 0.12)*                |
 | //(since 0.12)//                  |                                   |
 +-----------------------------------+-----------------------------------+
 
 Notes:
 
--   {{{\...}}} and \`\...\` commands not only select a monospace font,
-    but also treat their content as verbatim text, meaning that no
-    further wiki processing is done on this text.
--   ! tells wiki parser to not take the following characters as wiki
-    format, so pay attention to put a space after !, e.g. when ending
-    bold.
+-   `      {{{...}}}     ` and ``       `...`      `` commands not only
+    select a monospace font, but also treat their content as verbatim
+    text, meaning that no further wiki processing is done on this text.
+-   `      !     ` tells wiki parser to not take the following
+    characters as wiki format, so pay attention to put a space after !,
+    e.g. when ending bold.
 -   all the font styles marks have to be used in opening/closing pairs,
-    and they must nest properly (in particular, an \'\' italic can\'t be
-    paired with a // one, and \'\'\' can\'t be paired with \*\*)
+    and they must nest properly (in particular, an `      ''     `
+    italic can\'t be paired with a `      //     ` one, and
+    `      '''     ` can\'t be paired with `      **     ` )
 
 Headings
 --------
@@ -543,9 +559,9 @@ and only one, then the text will be aligned on that side. Example:
 
 If contrary to the example above, the cells in your table contain more
 text, it might be convenient to spread a table row over multiple lines
-of markup. The \\ character placed at the end of a line after a cell
-separator tells Trac to not start a new row for the cells on the next
-line.
+of markup. The `     \    ` character placed at the end of a line after
+a cell separator tells Trac to not start a new row for the cells on the
+next line.
 
 +-----------------------------------------------------------------------+
 | Wiki Markup                                                           |
@@ -580,7 +596,7 @@ Links
 
 Hyperlinks are automatically created for [WikiPageNames](WikiPageNames)
 and URLs. WikiPageLinks can be disabled by prepending an exclamation
-mark \"!\" character, such as !WikiPageLink.
+mark \"!\" character, such as `     !WikiPageLink    ` .
 
 +-----------------------------------+-----------------------------------+
 | Wiki Markup                       | Display                           |
@@ -635,8 +651,8 @@ conflicts with the syntax for [macros](WikiFormatting#Macros) . So in
 the rare case when you need to refer to a page which is named after a
 macro (typical examples being [TitleIndex](TitleIndex) ,
 [InterTrac](InterTrac) and [InterWiki](InterWiki) ), by writing
-\[\[TitleIndex\]\] you will actually call the macro instead of linking
-to the page.
+`     [[TitleIndex]]    ` you will actually call the macro instead of
+linking to the page.
 
 Trac Links
 ----------
@@ -716,8 +732,8 @@ Optionally, a label can be given to the anchor:
 +-----------------------------------+-----------------------------------+
 
 For more complex anchors (e.g. when a custom title is wanted), one can
-use the Span macro, e.g. \[\[span(id=point2, class=wikianchor,
-title=Point 2, \^(2)\^)\]\].
+use the Span macro, e.g.
+`     [[span(id=point2, class=wikianchor, title=Point 2, ^(2)^)]]    ` .
 
 Escaping Links, [WikiPageNames](WikiPageNames) and other Markup
 ---------------------------------------------------------------
@@ -733,32 +749,36 @@ preceding an expression with a single \"!\" (exclamation mark).
 |                                   | Various forms of escaping for     |
 |     Various forms of escaping for | list markup:                      |
 |  list markup:                     |                                   |
-|      `-` escaped minus sign \\    | > \- escaped minus sign\          |
-|      ``1. escaped number  \\      | > 1. escaped number\              |
-|      {{{*}}} escaped asterisk sig | > \* escaped asterisk sign        |
-| n                                 |                                   |
+|      `-` escaped minus sign \\    | > `         -        ` escaped    |
+|      ``1. escaped number  \\      | > minus sign\                     |
+|      {{{*}}} escaped asterisk sig | > `        ` 1. escaped number\   |
+| n                                 | > `         *        ` escaped    |
+|                                   | > asterisk sign                   |
 +-----------------------------------+-----------------------------------+
 
 Images
 ------
 
-Urls ending with .png, .gif or .jpg are no longer automatically
-interpreted as image links, and converted to \<img\> tags.
+Urls ending with `     .png    ` , `     .gif    ` or `     .jpg    `
+are no longer automatically interpreted as image links, and converted to
+`     <img>    ` tags.
 
 You now have to use the \[\[Image\]\] macro. The simplest way to include
 an image is to upload it as attachment to the current page, and put the
-filename in a macro call like \[\[Image(picture.gif)\]\].
+filename in a macro call like `     [[Image(picture.gif)]]    ` .
 
 In addition to the current page, it is possible to refer to other
 resources:
 
--   \[\[Image(wiki:WikiFormatting:picture.gif)\]\] (referring to
-    attachment on another page)
--   \[\[Image(ticket:1:picture.gif)\]\] (file attached to a ticket)
--   \[\[Image(htdocs:picture.gif)\]\] (referring to a file inside the
-    [environment](TracEnvironment) htdocs directory)
--   \[\[Image(source:/trunk/trac/htdocs/trac\_logo\_mini.png)\]\] (a
-    file in repository)
+-   `      [[Image(wiki:WikiFormatting:picture.gif)]]     ` (referring
+    to attachment on another page)
+-   `      [[Image(ticket:1:picture.gif)]]     ` (file attached to a
+    ticket)
+-   `      [[Image(htdocs:picture.gif)]]     ` (referring to a file
+    inside the [environment](TracEnvironment) `      htdocs     `
+    directory)
+-   `      [[Image(source:/trunk/trac/htdocs/trac_logo_mini.png)]]     `
+    (a file in repository)
 
 +-----------------------------------+-----------------------------------+
 | Wiki Markup                       | Display                           |
@@ -769,8 +789,8 @@ resources:
 +-----------------------------------+-----------------------------------+
 
 See [WikiMacros](WikiMacros) for further documentation on the
-\[\[Image()\]\] macro, which has several useful options (title=, link=,
-etc.)
+`     [[Image()]]    ` macro, which has several useful options (
+`     title=    ` , `     link=    ` , etc.)
 
 Macros
 ------
@@ -827,7 +847,8 @@ directly by appending a \"?\" to the macro name.
 |                                   |                                   |
 |                                   | Note that this macro will not be  |
 |                                   | able to display the documentation |
-|                                   | of macros if the PythonOptimize   |
+|                                   | of macros if the                  |
+|                                   | `        PythonOptimize       `   |
 |                                   | option is enabled for             |
 |                                   | mod\_python!                      |
 +-----------------------------------+-----------------------------------+
@@ -868,38 +889,38 @@ write pages in [reStructuredText](WikiRestructuredText) or
 | > Example 3: Complex Tables       |                                   |
 +-----------------------------------+-----------------------------------+
 |     {{{#!th rowspan=4 align=justi | +------------------------------+  |
-| fy                                | | With the \#td and \#th       |  |
-|     With the `#td` and `#th` proc | | processors, table cells can  |  |
-| essors,                           | | contain any content:         |  |
-|     table cells can contain any c | +==============================+  |
-| ontent:                           | | -   lists                    |  |
-|     }}}                           | | -   embedded tables          |  |
-|     |----------------             | | -   simple multiline content |  |
-|     {{{#!td                       | +------------------------------+  |
-|       - lists                     | | As processors can be easily  |  |
-|       - embedded tables           | | nested, so can be tables:    |  |
-|       - simple multiline content  | |                              |  |
-|     }}}                           | | +------------+------------+  |  |
-|     |----------------             | | | Example:   | +-------+  |  |  |
-|     {{{#!td                       | | |            | | must  |  |  |  |
-|     As processors can be easily n | | |            | | be at |  |  |  |
-| ested,                            | | |            | | the   |  |  |  |
-|     so can be tables:             | | |            | | third |  |  |  |
-|       {{{#!th                     | | |            | | level |  |  |  |
-|       Example:                    | | |            | | now.. |  |  |  |
-|       }}}                         | | |            | | .     |  |  |  |
-|       {{{#!td style="background:  | | |            | +-------+  |  |  |
-| #eef"                             | | +------------+------------+  |  |
-|       || must be at the third lev | +------------------------------+  |
-| el now... ||                      | | Even when you don\'t have    |  |
-|       }}}                         | | complex markup, this form of |  |
-|     }}}                           | | table cells can be           |  |
-|     |----------------             | | convenient to write content  |  |
-|     {{{#!td                       | | on multiple lines.           |  |
-|     Even when you don't have comp | +------------------------------+  |
-| lex markup,                       |                                   |
-|     this form of table cells can  |                                   |
-| be convenient                     |                                   |
+| fy                                | | With the                     |  |
+|     With the `#td` and `#th` proc | | `           #td          `   |  |
+| essors,                           | | and                          |  |
+|     table cells can contain any c | | `           #th          `   |  |
+| ontent:                           | | processors, table cells can  |  |
+|     }}}                           | | contain any content:         |  |
+|     |----------------             | +==============================+  |
+|     {{{#!td                       | | -   lists                    |  |
+|       - lists                     | | -   embedded tables          |  |
+|       - embedded tables           | | -   simple multiline content |  |
+|       - simple multiline content  | +------------------------------+  |
+|     }}}                           | | As processors can be easily  |  |
+|     |----------------             | | nested, so can be tables:    |  |
+|     {{{#!td                       | |                              |  |
+|     As processors can be easily n | | +------------+------------+  |  |
+| ested,                            | | | Example:   | +-------+  |  |  |
+|     so can be tables:             | | |            | | must  |  |  |  |
+|       {{{#!th                     | | |            | | be at |  |  |  |
+|       Example:                    | | |            | | the   |  |  |  |
+|       }}}                         | | |            | | third |  |  |  |
+|       {{{#!td style="background:  | | |            | | level |  |  |  |
+| #eef"                             | | |            | | now.. |  |  |  |
+|       || must be at the third lev | | |            | | .     |  |  |  |
+| el now... ||                      | | |            | +-------+  |  |  |
+|       }}}                         | | +------------+------------+  |  |
+|     }}}                           | +------------------------------+  |
+|     |----------------             | | Even when you don\'t have    |  |
+|     {{{#!td                       | | complex markup, this form of |  |
+|     Even when you don't have comp | | table cells can be           |  |
+| lex markup,                       | | convenient to write content  |  |
+|     this form of table cells can  | | on multiple lines.           |  |
+| be convenient                     | +------------------------------+  |
 |     to write content on multiple  |                                   |
 | lines.                            |                                   |
 |     }}}                           |                                   |

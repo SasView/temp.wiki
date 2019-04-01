@@ -16,11 +16,11 @@ interpreted as a list of InterWiki specifications:
 
     prefix <space> URL [<space> # comment]
 
-By using \$1, \$2, etc. within the URL, it is possible to create
-[InterWiki](InterWiki) links which support multiple arguments, e.g.
-Trac:ticket:40. The URL itself can be optionally followed by a comment,
-which will subsequently be used for decorating the links using that
-prefix.
+By using `     $1    ` , `     $2    ` , etc. within the URL, it is
+possible to create [InterWiki](InterWiki) links which support multiple
+arguments, e.g. Trac:ticket:40. The URL itself can be optionally
+followed by a comment, which will subsequently be used for decorating
+the links using that prefix.
 
 New InterWiki links can be created by adding to that list, in real time.
 Note however that *deletions* are also taken into account immediately,

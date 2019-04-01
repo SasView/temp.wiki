@@ -75,8 +75,8 @@ example branches or tags. This is sometimes referred to as the *browser
 quickjump* facility. The precise meaning and content of this menu
 depends on your repository backend. For Subversion, this list contains
 by default the top-level trunk directory and sub-directories of the
-top-level branches and tags directories (/trunk, /branches/\*, and
-/tags/\*). This can be
+top-level branches and tags directories ( `     /trunk    ` ,
+`     /branches/*    ` , and `     /tags/*    ` ). This can be
 [configured](http://trac.sasview.org/wiki/TracIni#svn-section) for more
 advanced cases.
 
@@ -86,36 +86,41 @@ right side of a directory. Alternatively, the
 [​keyboard](http://trac.edgewall.org/intertrac/TracKeys "TracKeys in Trac project trac")
 can also be used for this:
 
--   use \'j\' and \'k\' to select the next or previous entry, starting
-    with the first
--   \'o\' (open) to toggle between expanded and collapsed state of the
-    selected directory or for visiting the selected file
--   \'v\' (view, visit) and \'\<Enter\>\', same as above
--   \'r\' can be used to force the reload of an already expanded
-    directory
--   \'A\' can be used to directly visit a file in annotate (blame) mode
--   \'L\' to view the log for the selected entry
+-   use `      'j'     ` and `      'k'     ` to select the next or
+    previous entry, starting with the first
+-   `      'o'     ` (open) to toggle between expanded and collapsed
+    state of the selected directory or for visiting the selected file
+-   `      'v'     ` (view, visit) and `      '<Enter>'     ` , same as
+    above
+-   `      'r'     ` can be used to force the reload of an already
+    expanded directory
+-   `      'A'     ` can be used to directly visit a file in annotate
+    (blame) mode
+-   `      'L'     ` to view the log for the selected entry
 
-If no row has been selected using \'j\' or \'k\' these keys will operate
-on the entry under the mouse.
+If no row has been selected using `     'j'    ` or `     'k'    ` these
+keys will operate on the entry under the mouse.
 
 For the Subversion backend, some advanced additional features are
 available:
 
--   The svn:needs-lock property will be displayed
--   Support for the svn:mergeinfo property showing the merged and
-    eligible information
--   Support for browsing the svn:externals property (which can be
+-   The `      svn:needs-lock     ` property will be displayed
+-   Support for the `      svn:mergeinfo     ` property showing the
+    merged and eligible information
+-   Support for browsing the `      svn:externals     ` property (which
+    can be
     [configured](http://trac.sasview.org/wiki/TracIni#svn:externals-section)
     )
--   The svn:mime-type property is used to select the syntax highlighter
-    for rendering the file. For example, setting svn:mime-type to
-    text/html will ensure the file is highlighted as HTML, regardless of
-    the file extension. It also allows selecting the character encoding
-    used in the file content. For example, if the file content is
-    encoded in UTF-8, set svn:mime-type to text/html;charset=utf-8. The
-    charset= specification overrides the default encoding defined in the
-    default\_charset option of the \[trac\] section of
+-   The `      svn:mime-type     ` property is used to select the syntax
+    highlighter for rendering the file. For example, setting
+    `      svn:mime-type     ` to `      text/html     ` will ensure the
+    file is highlighted as HTML, regardless of the file extension. It
+    also allows selecting the character encoding used in the file
+    content. For example, if the file content is encoded in UTF-8, set
+    `      svn:mime-type     ` to `      text/html;charset=utf-8     ` .
+    The `      charset=     ` specification overrides the default
+    encoding defined in the `      default_charset     ` option of the
+    `      [trac]     ` section of
     [trac.ini](http://trac.sasview.org/wiki/TracIni#trac-section) .
 
 ------------------------------------------------------------------------
