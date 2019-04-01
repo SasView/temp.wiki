@@ -37,21 +37,56 @@ Supported Logging Methods
 
 The log method is set using the `     log_type    ` option in [trac.ini](http://trac.sasview.org/wiki/TracIni#logging-section) , which takes any of the following values:
 
-**none ** Suppress all log messages. **file** Log messages to a file, specified with the `    log_file   ` option in [trac.ini](http://trac.sasview.org/wiki/TracIni#logging-section) . Relative paths in `    log_file   ` are resolved relative to the `    log   ` directory of the environment. **stderr** Output all log entries to console ( [tracd](TracStandalone) only). **syslog** (UNIX) Send all log messages to the local syslogd via named pipe `    /dev/log   ` . By default, syslog will write them to the file /var/log/messages. **eventlog** (Windows) Use the system\'s NT Event Log for Trac logging.
+ **none ** 
+:   Suppress all log messages.
+
+ **file** 
+:   Log messages to a file, specified with the `      log_file     ` option in [trac.ini](http://trac.sasview.org/wiki/TracIni#logging-section) . Relative paths in `      log_file     ` are resolved relative to the `      log     ` directory of the environment.
+
+ **stderr** 
+:   Output all log entries to console ( [tracd](TracStandalone) only).
+
+ **syslog** 
+:   (UNIX) Send all log messages to the local syslogd via named pipe `      /dev/log     ` . By default, syslog will write them to the file /var/log/messages.
+
+ **eventlog** 
+:   (Windows) Use the system\'s NT Event Log for Trac logging.
 
 Log Levels
 ----------
 
 The verbosity level of logged messages can be set using the `     log_level    ` option in [trac.ini](http://trac.sasview.org/wiki/TracIni#logging-section) . The log level defines the minimum level of urgency required for a message to be logged, and those levels are:
 
-**CRITICAL** Log only the most critical (typically fatal) errors. **ERROR** Log failures, bugs and errors. **WARN** Log warnings, non-interrupting events. **INFO** Diagnostic information, log information about all processing. **DEBUG** Trace messages, profiling, etc.
+ **CRITICAL** 
+:   Log only the most critical (typically fatal) errors.
+
+ **ERROR** 
+:   Log failures, bugs and errors.
+
+ **WARN** 
+:   Log warnings, non-interrupting events.
+
+ **INFO** 
+:   Diagnostic information, log information about all processing.
+
+ **DEBUG** 
+:   Trace messages, profiling, etc.
 
 Note that starting with Trac 0.11.5 you can in addition enable logging of SQL statements, at debug level. This is turned off by default, as it\'s very verbose (set `     [trac] debug_sql = yes    ` in [TracIni](TracIni) to activate).
 
 Log Format
 ----------
 
-Starting with Trac 0.10.4 (see [​\#2844](http://trac.edgewall.org/intertrac/%232844 "#2844 in Trac project trac") ), it is possible to set the output format for log entries. This can be done through the `     log_format    ` option in [trac.ini](http://trac.sasview.org/wiki/TracIni#logging-section) . The format is a string which can contain any of the [​Python logging Formatter variables](http://docs.python.org/library/logging.html#logrecord-attributes) . Additonally, the following Trac-specific variables can be used: **\$(basename)s** The last path component of the current environment. **\$(path)s** The absolute path for the current environment. **\$(project)s** The originating project\'s name.
+Starting with Trac 0.10.4 (see [​\#2844](http://trac.edgewall.org/intertrac/%232844 "#2844 in Trac project trac") ), it is possible to set the output format for log entries. This can be done through the `     log_format    ` option in [trac.ini](http://trac.sasview.org/wiki/TracIni#logging-section) . The format is a string which can contain any of the [​Python logging Formatter variables](http://docs.python.org/library/logging.html#logrecord-attributes) . Additonally, the following Trac-specific variables can be used:
+
+ **\$(basename)s** 
+:   The last path component of the current environment.
+
+ **\$(path)s** 
+:   The absolute path for the current environment.
+
+ **\$(project)s** 
+:   The originating project\'s name.
 
 Note that variables are identified using a dollar sign ( `     $(...)s    ` ) instead of percent sign ( `     %(...)s    ` ).
 

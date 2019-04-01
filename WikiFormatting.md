@@ -55,7 +55,7 @@ Second paragraph.</code></pre></td><td><p>First paragraph on multiple lines.</p>
   1. nested list
     a. different numbering 
        styles</code></pre></td><td><ul><li>bullets list on multiple lines<ol><li>nested list<ol><li>different numbering styles</li></ol></li></ol></li></ul></td></tr><tr class="odd"><td><p><a href="WikiFormatting#DefinitionLists">Definition Lists</a></p></td><td><pre><code> term:: definition on
-        multiple lines</code></pre></td><td>termdefinition on multiple lines</td></tr><tr class="even"><td><a href="WikiFormatting#PreformattedText">Preformatted Text</a></td><td><pre><code>{{{
+        multiple lines</code></pre></td><td><dl><dt> term </dt><dd>definition on multiple lines</dd></dl></td></tr><tr class="even"><td><a href="WikiFormatting#PreformattedText">Preformatted Text</a></td><td><pre><code>{{{
 multiple lines, &#39;&#39;no wiki&#39;&#39;
       white space respected
 }}}</code></pre></td><td><pre><code>multiple lines, &#39;&#39;no wiki&#39;&#39;
@@ -170,7 +170,7 @@ The wiki also supports definition lists.
    some kind of mammal, with hair
  ppython::
    some kind of reptile, without hair
-   (can you spot the typo?)</code></pre></td><td>llama some kind of mammal, with hair ppython some kind of reptile, without hair (can you spot the typo?)</td></tr></tbody></table>
+   (can you spot the typo?)</code></pre></td><td><dl><dt> llama </dt><dd>some kind of mammal, with hair</dd><dt> ppython </dt><dd>some kind of reptile, without hair (can you spot the typo?)</dd></dl></td></tr></tbody></table>
 
 Note that you need a space in front of the defined term.
 

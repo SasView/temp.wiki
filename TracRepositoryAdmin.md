@@ -44,7 +44,8 @@ A repository `     name    ` and one of `     alias    ` or `     dir    ` attri
 
 After adding a repository, the cache for that repository must be re-synchronized once with the `     trac-admin $ENV repository resync    ` command.
 
-`    repository resync <repos>   ` Re-synchronize Trac with a repository.
+ `      repository resync <repos>     ` 
+:   Re-synchronize Trac with a repository.
 
 ### In `     trac.ini    `
 
@@ -78,7 +79,23 @@ The admin panel shows the list of all repositories defined in the Trac environme
 
 The following [trac-admin](TracAdmin) commands can be used to perform repository operations from the command line.
 
-`    repository add <repos> <dir> [type]   ` Add a repository `    <repos>   ` located at `    <dir>   ` , and optionally specify its type. `    repository alias <name> <target>   ` Create an alias `    <name>   ` for the repository `    <target>   ` . `    repository remove <repos>   ` Remove the repository `    <repos>   ` . `    repository set <repos> <key> <value>   ` Set the attribute `    <key>   ` to `    <value>   ` for the repository `    <repos>   ` .
+ `      repository add <repos> <dir> [type]     ` 
+:   Add a repository `      <repos>     ` located at `      <dir>     ` , and optionally specify its type.
+
+<!-- -->
+
+ `      repository alias <name> <target>     ` 
+:   Create an alias `      <name>     ` for the repository `      <target>     ` .
+
+<!-- -->
+
+ `      repository remove <repos>     ` 
+:   Remove the repository `      <repos>     ` .
+
+<!-- -->
+
+ `      repository set <repos> <key> <value>     ` 
+:   Set the attribute `      <key>     ` to `      <value>     ` for the repository `      <repos>     ` .
 
 Note that the default repository has an empty name, so it will likely need to be quoted when running `     trac-admin    ` from a shell. Alternatively, the name \" `     (default)    ` \" can be used instead, for example when running `     trac-admin    ` in interactive mode.
 
@@ -97,7 +114,13 @@ Please note that at the time of writing, no initial resynchronization or any hoo
 
 This is the preferred method of repository synchronization. It requires setting the `     [trac]  repository_sync_per_request    ` option in [trac.ini](http://trac.sasview.org/wiki/TracIni#trac-section) to an empty value, and adding a call to `     trac-admin    ` in the post-commit hook of each repository. Additionally, if a repository allows changing revision metadata, a call to `     trac-admin    ` must be added to the post-revprop-change hook as well.
 
-`    changeset added <repos> <rev> […]   ` Notify Trac that one or more changesets have been added to a repository. `    changeset modified <repos> <rev> […]   ` Notify Trac that metadata on one or more changesets in a repository has been modified.
+ `      changeset added <repos> <rev> […]     ` 
+:   Notify Trac that one or more changesets have been added to a repository.
+
+<!-- -->
+
+ `      changeset modified <repos> <rev> […]     ` 
+:   Notify Trac that metadata on one or more changesets in a repository has been modified.
 
 The `     <repos>    ` argument can be either a repository name (use \" `     (default)    ` \" for the default repository) or the path to the repository.
 

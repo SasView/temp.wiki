@@ -10,7 +10,14 @@ Installation & Setup
 
 Download & install the Eclipse SDK (eg, eclipse-SDK-4.3.2-win32) to a folder of your choice Eclipse name their versions:
 
-4.3.1Ganymede 4.3.2Kepler 4.4Luna
+ 4.3.1 
+:   Ganymede
+
+ 4.3.2 
+:   Kepler
+
+ 4.4 
+:   Luna
 
 Do not install a version of Eclipse earlier than 4.3.1 Note that there are some subtle variations in the menu trees between versions! Most of this document was originally written whilst using Ganymede.
 
@@ -267,7 +274,19 @@ Click on a failed test link to see more detail about why a test failed
 
 Long-term code development projects, or modifications carrying a significant risk of breaking the code, should not be committed to the trunk, but conducted in a branch of the trunk instead Note that a branch is not simply a sub-folder of trunk
 
-The top-level of the SasView code repository contains: Webthe sasview.org web pages Trunkthe code in the current development build Releasesthe code in the current official release build Branchescopies of trunk being used for special development projects
+The top-level of the SasView code repository contains:
+
+ Web 
+:   the sasview.org web pages
+
+ Trunk 
+:   the code in the current development build
+
+ Releases 
+:   the code in the current official release build
+
+ Branches 
+:   copies of trunk being used for special development projects
 
 Only when branches are debugged, working and tested should they be merged back into the trunk.
 

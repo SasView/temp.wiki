@@ -544,23 +544,6 @@ The following parameters are also accepted:
 
 See also the `box`, `rbox` and `newsbox` macros (processors).
 
-### `[[latex]]` {#latex-macro}
-
-> This plugin allows embedded equations in Trac markup. Basically a port of [[​]{.icon}http://www.amk.ca/python/code/mt-math](http://www.amk.ca/python/code/mt-math){.ext-link} to Trac.
-
-> Simply use
->
-> ``` {.wiki}
->   {{{
->   #!latex
->   [latex code]
->   }}}
-> ```
->
-> for a block of LaTeX code.
-
-> If `use_dollars` is enabled in `trac.ini`, then you can also use `$[latex formula]$` for inline math or `$$[latex formula]$$` for display math.
-
 ### `[[lbox]]` {#lbox-macro}
 
 View a left-aligned box. (This is a shorthand for `box align=left`)

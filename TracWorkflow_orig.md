@@ -41,7 +41,7 @@ When you run `trac-admin <env> upgrade`, your `trac.ini` will be modified to inc
 
 Graphically, that looks like this:
 
-::: {#trac-workflow-graph-7fc40dec1e88 .trac-workflow-graph .system-message}
+::: {#trac-workflow-graph-7fc4119e1280 .trac-workflow-graph .system-message}
 Enable JavaScript to display the workflow graph.
 :::
 
@@ -53,7 +53,7 @@ When a new environment is created, a default workflow is configured in your trac
 
 Graphically, it looks like this:
 
-::: {#trac-workflow-graph-7fc40dfb8d70 .trac-workflow-graph .system-message}
+::: {#trac-workflow-graph-7fc4119e1910 .trac-workflow-graph .system-message}
 Enable JavaScript to display the workflow graph.
 :::
 

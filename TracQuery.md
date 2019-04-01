@@ -95,7 +95,104 @@ Example:
 
 This is displayed as:
 
-> [\#69](/ticket/69 "Add orientation to 1D plots") Add orientation to 1D plots [\#202](/ticket/202 "Fix auto build of sphinx documentation") Fix auto build of sphinx documentation [\#207](/ticket/207 "Batch fitting does not display the correct data") Batch fitting does not display the correct data [\#258](/ticket/258 "Windows installer problems when previous versions are not uninstalled") Windows installer problems when previous versions are not uninstalled [\#343](/ticket/343 "SESANS data loader") SESANS data loader [\#369](/ticket/369 "clean up ImageViewer interface") clean up ImageViewer interface [\#380](/ticket/380 "Build number is still 1 in installer version") Build number is still 1 in installer version [\#388](/ticket/388 "Need BUMPS usage documentation") Need BUMPS usage documentation [\#403](/ticket/403 "Two "Fitting" menus") Two \"Fitting\" menus [\#415](/ticket/415 "Save Project and Save Analysis don't open on double clicking") Save Project and Save Analysis don\'t open on double clicking [\#537](/ticket/537 "Magnetic sld not implemented for python models") Magnetic sld not implemented for python models [\#630](/ticket/630 "rev-parse problem when running from non-git/unitilized directory") rev-parse problem when running from non-git/unitilized directory [\#655](/ticket/655 "Polydispersity array doesn't work") Polydispersity array doesn\'t work [\#739](/ticket/739 "Load project issues") Load project issues [\#748](/ticket/748 "plug-in model unit tests from python shell not always working?") plug-in model unit tests from python shell not always working? [\#752](/ticket/752 ""compute" button still not working") \"compute\" button still not working [\#755](/ticket/755 "S(q) models should not have scale and background parameters added") S(q) models should not have scale and background parameters added [\#781](/ticket/781 "blank fit page when selecting old style plugin after reload") blank fit page when selecting old style plugin after reload [\#831](/ticket/831 "only process ticket updates from checkin messages when merged to master") only process ticket updates from checkin messages when merged to master [\#863](/ticket/863 "Load Plugin error") Load Plugin error [\#899](/ticket/899 "Igor Reader q calculation") Igor Reader q calculation [\#904](/ticket/904 "Separated P(Q) and S(Q) not updated when model changes") Separated P(Q) and S(Q) not updated when model changes [\#944](/ticket/944 "non fitting or derived parameters in models") non fitting or derived parameters in models [\#954](/ticket/954 "cross check dll/opencl/python polydispersity and orientation results") cross check dll/opencl/python polydispersity and orientation results [\#964](/ticket/964 "use Si from cephes") use Si from cephes [\#1101](/ticket/1101 "Batch results page not displaying polydispersity values") Batch results page not displaying polydispersity values [\#1119](/ticket/1119 "external calls to sasmodels needing beta(Q)") external calls to sasmodels needing beta(Q) [\#1127](/ticket/1127 "File Loader is not loading valid NXcanSAS") File Loader is not loading valid NXcanSAS [\#1168](/ticket/1168 "Create a separate Teixeira Fractal Structure Factor") Create a separate Teixeira Fractal Structure Factor [\#1181](/ticket/1181 "Add FitPage name to Graph Title") Add FitPage name to Graph Title [\#1189](/ticket/1189 "some magnetic parameters need to be hidden for multiplicity models") some magnetic parameters need to be hidden for multiplicity models [\#1260](/ticket/1260 "Provide enhanced plugin testing in GUI") Provide enhanced plugin testing in GUI [\#1261](/ticket/1261 "Default parameters for RPA model are generating an invalid example plot") Default parameters for RPA model are generating an invalid example plot
+>  [\#69](/ticket/69 "Add orientation to 1D plots") 
+> :   Add orientation to 1D plots
+>
+>  [\#202](/ticket/202 "Fix auto build of sphinx documentation") 
+> :   Fix auto build of sphinx documentation
+>
+>  [\#207](/ticket/207 "Batch fitting does not display the correct data") 
+> :   Batch fitting does not display the correct data
+>
+>  [\#258](/ticket/258 "Windows installer problems when previous versions are not uninstalled") 
+> :   Windows installer problems when previous versions are not uninstalled
+>
+>  [\#343](/ticket/343 "SESANS data loader") 
+> :   SESANS data loader
+>
+>  [\#369](/ticket/369 "clean up ImageViewer interface") 
+> :   clean up ImageViewer interface
+>
+>  [\#380](/ticket/380 "Build number is still 1 in installer version") 
+> :   Build number is still 1 in installer version
+>
+>  [\#388](/ticket/388 "Need BUMPS usage documentation") 
+> :   Need BUMPS usage documentation
+>
+>  [\#403](/ticket/403 "Two "Fitting" menus") 
+> :   Two \"Fitting\" menus
+>
+>  [\#415](/ticket/415 "Save Project and Save Analysis don't open on double clicking") 
+> :   Save Project and Save Analysis don\'t open on double clicking
+>
+>  [\#537](/ticket/537 "Magnetic sld not implemented for python models") 
+> :   Magnetic sld not implemented for python models
+>
+>  [\#630](/ticket/630 "rev-parse problem when running from non-git/unitilized directory") 
+> :   rev-parse problem when running from non-git/unitilized directory
+>
+>  [\#655](/ticket/655 "Polydispersity array doesn't work") 
+> :   Polydispersity array doesn\'t work
+>
+>  [\#739](/ticket/739 "Load project issues") 
+> :   Load project issues
+>
+>  [\#748](/ticket/748 "plug-in model unit tests from python shell not always working?") 
+> :   plug-in model unit tests from python shell not always working?
+>
+>  [\#752](/ticket/752 ""compute" button still not working") 
+> :   \"compute\" button still not working
+>
+>  [\#755](/ticket/755 "S(q) models should not have scale and background parameters added") 
+> :   S(q) models should not have scale and background parameters added
+>
+>  [\#781](/ticket/781 "blank fit page when selecting old style plugin after reload") 
+> :   blank fit page when selecting old style plugin after reload
+>
+>  [\#831](/ticket/831 "only process ticket updates from checkin messages when merged to master") 
+> :   only process ticket updates from checkin messages when merged to master
+>
+>  [\#863](/ticket/863 "Load Plugin error") 
+> :   Load Plugin error
+>
+>  [\#899](/ticket/899 "Igor Reader q calculation") 
+> :   Igor Reader q calculation
+>
+>  [\#904](/ticket/904 "Separated P(Q) and S(Q) not updated when model changes") 
+> :   Separated P(Q) and S(Q) not updated when model changes
+>
+>  [\#944](/ticket/944 "non fitting or derived parameters in models") 
+> :   non fitting or derived parameters in models
+>
+>  [\#954](/ticket/954 "cross check dll/opencl/python polydispersity and orientation results") 
+> :   cross check dll/opencl/python polydispersity and orientation results
+>
+>  [\#964](/ticket/964 "use Si from cephes") 
+> :   use Si from cephes
+>
+>  [\#1101](/ticket/1101 "Batch results page not displaying polydispersity values") 
+> :   Batch results page not displaying polydispersity values
+>
+>  [\#1119](/ticket/1119 "external calls to sasmodels needing beta(Q)") 
+> :   external calls to sasmodels needing beta(Q)
+>
+>  [\#1127](/ticket/1127 "File Loader is not loading valid NXcanSAS") 
+> :   File Loader is not loading valid NXcanSAS
+>
+>  [\#1168](/ticket/1168 "Create a separate Teixeira Fractal Structure Factor") 
+> :   Create a separate Teixeira Fractal Structure Factor
+>
+>  [\#1181](/ticket/1181 "Add FitPage name to Graph Title") 
+> :   Add FitPage name to Graph Title
+>
+>  [\#1189](/ticket/1189 "some magnetic parameters need to be hidden for multiplicity models") 
+> :   some magnetic parameters need to be hidden for multiplicity models
+>
+>  [\#1260](/ticket/1260 "Provide enhanced plugin testing in GUI") 
+> :   Provide enhanced plugin testing in GUI
+>
+>  [\#1261](/ticket/1261 "Default parameters for RPA model are generating an invalid example plot") 
+> :   Default parameters for RPA model are generating an invalid example plot
 
 Just like the [query: wiki links](TracQuery#UsingTracLinks) , the parameter of this macro expects a query string formatted according to the rules of the simple [ticket query language](TracQuery#QueryLanguage) . This also allows displaying the link and description of a single ticket:
 

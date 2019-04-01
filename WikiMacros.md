@@ -32,7 +32,7 @@ Detailed help on a specific macro can be obtained by passing it as an argument t
 
 A list of 3 most recently changed wiki pages starting with \'Trac\':
 
-<table><colgroup><col style="width: 50%" /><col style="width: 50%" /></colgroup><thead><tr class="header"><th>Wiki Markup</th><th>Display</th></tr></thead><tbody><tr class="odd"><td><pre><code>[[RecentChanges(Trac,3)]]</code></pre></td><td><h3 id="oct-5-2016">Oct 5, 2016</h3><ul><li><a href="TracNavigation">TracNavigation</a> ( <a href="http://trac.sasview.org/wiki/TracNavigation?action=diff&amp;version=4">diff</a> )</li><li><a href="TracIni">TracIni</a> ( <a href="http://trac.sasview.org/wiki/TracIni?action=diff&amp;version=4">diff</a> )</li><li><a href="TracModPython">TracModPython</a> ( <a href="http://trac.sasview.org/wiki/TracModPython?action=diff&amp;version=3">diff</a> )</li></ul></td></tr><tr class="even"><td><pre><code>[[RecentChanges?(Trac,3)]]</code></pre></td><td><h3 id="recentchanges"><code>        [[RecentChanges]]       </code></h3><p>List all pages that have recently been modified, ordered by the time they were last modified.</p><p>This macro accepts two ordered arguments and a named argument. The named argument can be placed in any position within the argument list.</p><p>The first parameter is a prefix string: if provided, only pages with names that start with the prefix are included in the resulting list. If this parameter is omitted, all pages are included in the list.</p><p>The second parameter is the maximum number of pages to include in the list.</p><p>The <code>        group       </code> parameter determines how the list is presented: <code>        group=date       </code> The pages are presented in bulleted lists that are grouped by date (default). <code>        group=none       </code> The pages are presented in a single bulleted list.</p><p>Tip: if you only want to specify a maximum number of entries and don't want to filter by prefix, specify an empty first parameter, e.g. <code>        [[RecentChanges(,10,group=none)]]       </code> .</p></td></tr><tr class="odd"><td><pre><code>[[?]]</code></pre></td><td><h3 id="image"><code>        [[Image]]       </code></h3>Embed an image in wiki-formatted text. The first argument is the file …<h3 id="intertrac"><code>        [[InterTrac]]       </code></h3>Provide a list of known <a href="/wiki/InterTrac">InterTrac</a> prefixes.<h3 id="interwiki"><code>        [[InterWiki]]       </code></h3>Provide a description list for the known <a href="/wiki/InterWiki">InterWiki</a> prefixes.<h3 id="knownmimetypes"><code>        [[KnownMimeTypes]]       </code></h3>List all known mime-types which can be used as <a href="/wiki/WikiProcessors">WikiProcessors</a> . Can be …<p>etc.</p></td></tr></tbody></table>
+<table><colgroup><col style="width: 50%" /><col style="width: 50%" /></colgroup><thead><tr class="header"><th>Wiki Markup</th><th>Display</th></tr></thead><tbody><tr class="odd"><td><pre><code>[[RecentChanges(Trac,3)]]</code></pre></td><td><h3 id="oct-5-2016">Oct 5, 2016</h3><ul><li><a href="TracNavigation">TracNavigation</a> ( <a href="http://trac.sasview.org/wiki/TracNavigation?action=diff&amp;version=4">diff</a> )</li><li><a href="TracIni">TracIni</a> ( <a href="http://trac.sasview.org/wiki/TracIni?action=diff&amp;version=4">diff</a> )</li><li><a href="TracModPython">TracModPython</a> ( <a href="http://trac.sasview.org/wiki/TracModPython?action=diff&amp;version=3">diff</a> )</li></ul></td></tr><tr class="even"><td><pre><code>[[RecentChanges?(Trac,3)]]</code></pre></td><td><h3 id="recentchanges"><code>        [[RecentChanges]]       </code></h3><p>List all pages that have recently been modified, ordered by the time they were last modified.</p><p>This macro accepts two ordered arguments and a named argument. The named argument can be placed in any position within the argument list.</p><p>The first parameter is a prefix string: if provided, only pages with names that start with the prefix are included in the resulting list. If this parameter is omitted, all pages are included in the list.</p><p>The second parameter is the maximum number of pages to include in the list.</p><p>The <code>        group       </code> parameter determines how the list is presented:</p><dl><dt> <code>         group=date        </code> </dt><dd>The pages are presented in bulleted lists that are grouped by date (default).</dd><dt> <code>         group=none        </code> </dt><dd>The pages are presented in a single bulleted list.</dd></dl><p>Tip: if you only want to specify a maximum number of entries and don't want to filter by prefix, specify an empty first parameter, e.g. <code>        [[RecentChanges(,10,group=none)]]       </code> .</p></td></tr><tr class="odd"><td><pre><code>[[?]]</code></pre></td><td><h3 id="image"><code>        [[Image]]       </code></h3>Embed an image in wiki-formatted text. The first argument is the file …<h3 id="intertrac"><code>        [[InterTrac]]       </code></h3>Provide a list of known <a href="/wiki/InterTrac">InterTrac</a> prefixes.<h3 id="interwiki"><code>        [[InterWiki]]       </code></h3>Provide a description list for the known <a href="/wiki/InterWiki">InterWiki</a> prefixes.<h3 id="knownmimetypes"><code>        [[KnownMimeTypes]]       </code></h3>List all known mime-types which can be used as <a href="/wiki/WikiProcessors">WikiProcessors</a> . Can be …<p>etc.</p></td></tr></tbody></table>
 
 Available Macros
 ----------------
@@ -221,7 +221,13 @@ The first parameter is a prefix string: if provided, only pages with names that 
 
 The second parameter is the maximum number of pages to include in the list.
 
-The `     group    ` parameter determines how the list is presented: `     group=date    ` The pages are presented in bulleted lists that are grouped by date (default). `     group=none    ` The pages are presented in a single bulleted list.
+The `     group    ` parameter determines how the list is presented:
+
+ `      group=date     ` 
+:   The pages are presented in bulleted lists that are grouped by date (default).
+
+ `      group=none     ` 
+:   The pages are presented in a single bulleted list.
 
 Tip: if you only want to specify a maximum number of entries and don\'t want to filter by prefix, specify an empty first parameter, e.g. `     [[RecentChanges(,10,group=none)]]    ` .
 
@@ -231,13 +237,20 @@ Display the list of available repositories.
 
 Can be given the following named arguments:
 
-*format* Select the rendering format:
+ *format* 
+:   Select the rendering format:
+    -   *compact* produces a comma-separated list of repository prefix names (default)
+    -   *list* produces a description list of repository prefix names
+    -   *table* produces a table view, similar to the one visible in the *Browse View* page
 
--   *compact* produces a comma-separated list of repository prefix names (default)
--   *list* produces a description list of repository prefix names
--   *table* produces a table view, similar to the one visible in the *Browse View* page
+ *glob* 
+:   Do a glob-style filtering on the repository names (defaults to \'\*\')
 
-*glob* Do a glob-style filtering on the repository names (defaults to \'\*\') *order* Order repositories by the given column (one of \"name\", \"date\" or \"author\") *desc* When set to 1, order by descending order
+ *order* 
+:   Order repositories by the given column (one of \"name\", \"date\" or \"author\")
+
+ *desc* 
+:   When set to 1, order by descending order
 
 ( *since 0.12* )
 
@@ -297,7 +310,11 @@ Display a tag cloud.
 
     [[TagCloud(query,caseless_sort=<bool>,mincount=<n>)]]
 
-caseless\_sort Whether the tag cloud should be sorted case-sensitive. mincount Optional integer threshold to hide tags with smaller count.
+ caseless\_sort 
+:   Whether the tag cloud should be sorted case-sensitive.
+
+ mincount 
+:   Optional integer threshold to hide tags with smaller count.
 
 > See tags documentation for the query syntax.
 
@@ -483,21 +500,6 @@ The following parameters are also accepted:
 -   `      style     ` --- Custom styling of the box.
 
 See also the `     box    ` , `     rbox    ` and `     newsbox    ` macros (processors).
-
-### `     [[latex]]    `
-
-> This plugin allows embedded equations in Trac markup. Basically a port of [​http://www.amk.ca/python/code/mt-math](http://www.amk.ca/python/code/mt-math) to Trac.
-
-> Simply use
->
->       {{{
->       #!latex
->       [latex code]
->       }}}
->
-> for a block of LaTeX code.
-
-> If `      use_dollars     ` is enabled in `      trac.ini     ` , then you can also use `      $[latex formula]$     ` for inline math or `      $$[latex formula]$$     ` for display math.
 
 ### `     [[lbox]]    `
 

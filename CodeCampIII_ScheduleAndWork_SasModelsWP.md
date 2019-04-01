@@ -1,7 +1,149 @@
 SasModels Redesign Tasks
 ------------------------
 
-[\#90](/ticket/90 "Provide a way for plugin models to use the built-in polydispersity ...") Provide a way for plugin models to use the built-in polydispersity functions [\#91](/ticket/91 "Port models to C++ from python") Port models to C++ from python [\#251](/ticket/251 "Create new default category list") Create new default category list [\#294](/ticket/294 "Refactor Model Interface") Refactor Model Interface [\#312](/ticket/312 "Problem with slit smearing") Problem with slit smearing [\#313](/ticket/313 "Python polydispersity") Python polydispersity [\#314](/ticket/314 "Default to GPU when using OpenCL") Default to GPU when using OpenCL [\#315](/ticket/315 "Be able to set choice of device for OpenCL") Be able to set choice of device for OpenCL [\#316](/ticket/316 "Autogenerate sasmodel "shims"") Autogenerate sasmodel \"shims\" [\#317](/ticket/317 "Packaging of sasmodels (build scripts etc)") Packaging of sasmodels (build scripts etc) [\#319](/ticket/319 "sasmodels unit testing") sasmodels unit testing [\#330](/ticket/330 "allow inf/-inf for model limits") allow inf/-inf for model limits [\#359](/ticket/359 "Be able to use new models from sasmodels alongside sas.models models") Be able to use new models from sasmodels alongside sas.models models [\#361](/ticket/361 "Check all models for order of parameters being passed") Check all models for order of parameters being passed [\#363](/ticket/363 "break OpenCL calculations into smaller chunks.") break OpenCL calculations into smaller chunks. [\#399](/ticket/399 "GelFit model presents an erroneous parameter") GelFit model presents an erroneous parameter [\#400](/ticket/400 "DAB model equation in model function help file is wrong!") DAB model equation in model function help file is wrong! [\#406](/ticket/406 "Porod model equation in model function help file is wrong!") Porod model equation in model function help file is wrong! [\#472](/ticket/472 "reparameterize Teubner-Strey") reparameterize Teubner-Strey [\#476](/ticket/476 "autogenerate theory curves for sasmodels documentation") autogenerate theory curves for sasmodels documentation [\#484](/ticket/484 "lamellarPC is precision limited") lamellarPC is precision limited [\#499](/ticket/499 "create sin(x)/x, 2*J1(x)/x and 3*j1(x)/x functions") create sin(x)/x, 2\*J1(x)/x and 3\*j1(x)/x functions [\#504](/ticket/504 "Convert model editors to support sasmodels") Convert model editors to support sasmodels [\#505](/ticket/505 "List modules needing changing to accommodate sasmodels new structure") List modules needing changing to accommodate sasmodels new structure [\#506](/ticket/506 "Fix loading of models in models.py and autodiscovery") Fix loading of models in models.py and autodiscovery [\#524](/ticket/524 "category handling needs updating for sasmodels") category handling needs updating for sasmodels [\#525](/ticket/525 "Add GUI category defaults to models in sasmodels") Add GUI category defaults to models in sasmodels [\#530](/ticket/530 "Numerical instabilities in Teubner Strey model") Numerical instabilities in Teubner Strey model [\#532](/ticket/532 "Handling of custom models via sasmodels") Handling of custom models via sasmodels [\#533](/ticket/533 "Make polydispersy work in sasview with sasmodels") Make polydispersy work in sasview with sasmodels [\#534](/ticket/534 "Fitting not working in sasview with sasmodels") Fitting not working in sasview with sasmodels [\#536](/ticket/536 "Add multiplicity model infrastructure to sasmodels") Add multiplicity model infrastructure to sasmodels [\#537](/ticket/537 "Magnetic sld not implemented for python models") Magnetic sld not implemented for python models [\#538](/ticket/538 "Need to clean out old sasmodels infrastructure from SasView") Need to clean out old sasmodels infrastructure from SasView [\#539](/ticket/539 "build servers to build working windows exe") build servers to build working windows exe [\#540](/ticket/540 "build servers to build working mac SasView 4.0 dmg") build servers to build working mac SasView 4.0 dmg [\#543](/ticket/543 "control order in which fit parameters appear in gui for easy sum/multi ...") control order in which fit parameters appear in gui for easy sum/multi models [\#544](/ticket/544 "control order in which fit parameters appear in gui for user supplied ...") control order in which fit parameters appear in gui for user supplied models [\#548](/ticket/548 "Remove MutiplicationModel.py once replacement from Sasmodels is available") Remove MutiplicationModel.py once replacement from Sasmodels is available [\#650](/ticket/650 "Standardize C model names") Standardize C model names [\#675](/ticket/675 "Reparameterize hollow_cylinder") Reparameterize hollow\_cylinder [\#695](/ticket/695 "linear slope in onion model") linear slope in onion model [\#775](/ticket/775 "Orientation of stacked_discs model does not work") Orientation of stacked\_discs model does not work [\#776](/ticket/776 "angular dispersity") angular dispersity [\#890](/ticket/890 "use new orientation definition for asymmetric shapes") use new orientation definition for asymmetric shapes [\#891](/ticket/891 "update docs for oriented shapes with new orientation definition") update docs for oriented shapes with new orientation definition [\#896](/ticket/896 "equations in core shell parallelepiped docs do not match code") equations in core shell parallelepiped docs do not match code [\#1046](/ticket/1046 "convert non builtin models in the marketplace to new API") convert non builtin models in the marketplace to new API
+ [\#90](/ticket/90 "Provide a way for plugin models to use the built-in polydispersity ...") 
+:   Provide a way for plugin models to use the built-in polydispersity functions
+
+ [\#91](/ticket/91 "Port models to C++ from python") 
+:   Port models to C++ from python
+
+ [\#251](/ticket/251 "Create new default category list") 
+:   Create new default category list
+
+ [\#294](/ticket/294 "Refactor Model Interface") 
+:   Refactor Model Interface
+
+ [\#312](/ticket/312 "Problem with slit smearing") 
+:   Problem with slit smearing
+
+ [\#313](/ticket/313 "Python polydispersity") 
+:   Python polydispersity
+
+ [\#314](/ticket/314 "Default to GPU when using OpenCL") 
+:   Default to GPU when using OpenCL
+
+ [\#315](/ticket/315 "Be able to set choice of device for OpenCL") 
+:   Be able to set choice of device for OpenCL
+
+ [\#316](/ticket/316 "Autogenerate sasmodel "shims"") 
+:   Autogenerate sasmodel \"shims\"
+
+ [\#317](/ticket/317 "Packaging of sasmodels (build scripts etc)") 
+:   Packaging of sasmodels (build scripts etc)
+
+ [\#319](/ticket/319 "sasmodels unit testing") 
+:   sasmodels unit testing
+
+ [\#330](/ticket/330 "allow inf/-inf for model limits") 
+:   allow inf/-inf for model limits
+
+ [\#359](/ticket/359 "Be able to use new models from sasmodels alongside sas.models models") 
+:   Be able to use new models from sasmodels alongside sas.models models
+
+ [\#361](/ticket/361 "Check all models for order of parameters being passed") 
+:   Check all models for order of parameters being passed
+
+ [\#363](/ticket/363 "break OpenCL calculations into smaller chunks.") 
+:   break OpenCL calculations into smaller chunks.
+
+ [\#399](/ticket/399 "GelFit model presents an erroneous parameter") 
+:   GelFit model presents an erroneous parameter
+
+ [\#400](/ticket/400 "DAB model equation in model function help file is wrong!") 
+:   DAB model equation in model function help file is wrong!
+
+ [\#406](/ticket/406 "Porod model equation in model function help file is wrong!") 
+:   Porod model equation in model function help file is wrong!
+
+ [\#472](/ticket/472 "reparameterize Teubner-Strey") 
+:   reparameterize Teubner-Strey
+
+ [\#476](/ticket/476 "autogenerate theory curves for sasmodels documentation") 
+:   autogenerate theory curves for sasmodels documentation
+
+ [\#484](/ticket/484 "lamellarPC is precision limited") 
+:   lamellarPC is precision limited
+
+ [\#499](/ticket/499 "create sin(x)/x, 2*J1(x)/x and 3*j1(x)/x functions") 
+:   create sin(x)/x, 2\*J1(x)/x and 3\*j1(x)/x functions
+
+ [\#504](/ticket/504 "Convert model editors to support sasmodels") 
+:   Convert model editors to support sasmodels
+
+ [\#505](/ticket/505 "List modules needing changing to accommodate sasmodels new structure") 
+:   List modules needing changing to accommodate sasmodels new structure
+
+ [\#506](/ticket/506 "Fix loading of models in models.py and autodiscovery") 
+:   Fix loading of models in models.py and autodiscovery
+
+ [\#524](/ticket/524 "category handling needs updating for sasmodels") 
+:   category handling needs updating for sasmodels
+
+ [\#525](/ticket/525 "Add GUI category defaults to models in sasmodels") 
+:   Add GUI category defaults to models in sasmodels
+
+ [\#530](/ticket/530 "Numerical instabilities in Teubner Strey model") 
+:   Numerical instabilities in Teubner Strey model
+
+ [\#532](/ticket/532 "Handling of custom models via sasmodels") 
+:   Handling of custom models via sasmodels
+
+ [\#533](/ticket/533 "Make polydispersy work in sasview with sasmodels") 
+:   Make polydispersy work in sasview with sasmodels
+
+ [\#534](/ticket/534 "Fitting not working in sasview with sasmodels") 
+:   Fitting not working in sasview with sasmodels
+
+ [\#536](/ticket/536 "Add multiplicity model infrastructure to sasmodels") 
+:   Add multiplicity model infrastructure to sasmodels
+
+ [\#537](/ticket/537 "Magnetic sld not implemented for python models") 
+:   Magnetic sld not implemented for python models
+
+ [\#538](/ticket/538 "Need to clean out old sasmodels infrastructure from SasView") 
+:   Need to clean out old sasmodels infrastructure from SasView
+
+ [\#539](/ticket/539 "build servers to build working windows exe") 
+:   build servers to build working windows exe
+
+ [\#540](/ticket/540 "build servers to build working mac SasView 4.0 dmg") 
+:   build servers to build working mac SasView 4.0 dmg
+
+ [\#543](/ticket/543 "control order in which fit parameters appear in gui for easy sum/multi ...") 
+:   control order in which fit parameters appear in gui for easy sum/multi models
+
+ [\#544](/ticket/544 "control order in which fit parameters appear in gui for user supplied ...") 
+:   control order in which fit parameters appear in gui for user supplied models
+
+ [\#548](/ticket/548 "Remove MutiplicationModel.py once replacement from Sasmodels is available") 
+:   Remove MutiplicationModel.py once replacement from Sasmodels is available
+
+ [\#650](/ticket/650 "Standardize C model names") 
+:   Standardize C model names
+
+ [\#675](/ticket/675 "Reparameterize hollow_cylinder") 
+:   Reparameterize hollow\_cylinder
+
+ [\#695](/ticket/695 "linear slope in onion model") 
+:   linear slope in onion model
+
+ [\#775](/ticket/775 "Orientation of stacked_discs model does not work") 
+:   Orientation of stacked\_discs model does not work
+
+ [\#776](/ticket/776 "angular dispersity") 
+:   angular dispersity
+
+ [\#890](/ticket/890 "use new orientation definition for asymmetric shapes") 
+:   use new orientation definition for asymmetric shapes
+
+ [\#891](/ticket/891 "update docs for oriented shapes with new orientation definition") 
+:   update docs for oriented shapes with new orientation definition
+
+ [\#896](/ticket/896 "equations in core shell parallelepiped docs do not match code") 
+:   equations in core shell parallelepiped docs do not match code
+
+ [\#1046](/ticket/1046 "convert non builtin models in the marketplace to new API") 
+:   convert non builtin models in the marketplace to new API
 
 Practicalities
 --------------
