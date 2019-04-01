@@ -1456,8 +1456,8 @@ src/sas/perspectives/fitting/models.py
 </tbody>
 </table>
 
-Using taylor expansion near 0 for `fq = 3 (sin(qr)/qr - cos(qr))/qr
-^2` ; using quad precision as a cross check, this is more accurate than
+^\*^ using taylor expansion near 0 for fq = 3 (sin(qr)/qr - cos(qr))/qr
+^2^ ; using quad precision as a cross check, this is more accurate than
 computing the direct expression for qr \< 0.1 in double precision, and
 so the values will differ from those in sasview. It is much more
 accurate in single precision. This affects many models, including sphere

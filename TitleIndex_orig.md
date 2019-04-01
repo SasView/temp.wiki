@@ -72,6 +72,7 @@ Date](http://trac.sasview.org/wiki/RecentChanges){.wiki}**
             -   [DevNotes/Obsolete](http://trac.sasview.org/wiki/DevNotes/Obsolete)
             -   [DevNotes/Obsolete/AnacondaSetup](http://trac.sasview.org/wiki/DevNotes/Obsolete/AnacondaSetup)
             -   [DevNotes/Obsolete/CodeRefactoring](http://trac.sasview.org/wiki/DevNotes/Obsolete/CodeRefactoring)
+            -   [DevNotes/Obsolete/CommitMessage](http://trac.sasview.org/wiki/DevNotes/Obsolete/CommitMessage)
             -   [DevNotes/Obsolete/Development](http://trac.sasview.org/wiki/DevNotes/Obsolete/Development)
             -   [DevNotes/Obsolete/OldBuildServers](http://trac.sasview.org/wiki/DevNotes/Obsolete/OldBuildServers)
             -   [DevNotes/Obsolete/OldWebPageInstructions](http://trac.sasview.org/wiki/DevNotes/Obsolete/OldWebPageInstructions)

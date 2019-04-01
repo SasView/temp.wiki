@@ -70,6 +70,7 @@
             -   [DevNotes/Obsolete](DevNotes_Obsolete)
             -   [DevNotes/Obsolete/AnacondaSetup](DevNotes_Obsolete_AnacondaSetup)
             -   [DevNotes/Obsolete/CodeRefactoring](DevNotes_Obsolete_CodeRefactoring)
+            -   [DevNotes/Obsolete/CommitMessage](DevNotes_Obsolete_CommitMessage)
             -   [DevNotes/Obsolete/Development](DevNotes_Obsolete_Development)
             -   [DevNotes/Obsolete/OldBuildServers](DevNotes_Obsolete_OldBuildServers)
             -   [DevNotes/Obsolete/OldWebPageInstructions](DevNotes_Obsolete_OldWebPageInstructions)

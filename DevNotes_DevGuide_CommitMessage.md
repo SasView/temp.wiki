@@ -1,30 +1,32 @@
-How to link commits with Trac ticket actions
-============================================
+How to link commits and pull requests with GitHub issue actions
+===============================================================
 
-To refer to trac tickets in commit messages the basic syntax is of the
-form \[command\] \[ticketreference\]. A colon between the command and
-the ticket reference is allowed. The ticketreference also allows to list
-multiple ticket numbers separated by spaces and/or comma. The word
-\'and\' is also allowed between ticket numbers. The allowed syntaxes are
-given below.
+Issues being addressed by a commit or pull request should be referred to
+in that commit or pull request. Most often you will be closing the issue
+with the pull request. To do so use one of the magic words below in the
+commit message or the pull request.
 
-To close a ticket from a commit message:
+To refer to issues in commit messages simply type the issue ref such as
+[\#10](http://trac.sasview.org/ticket/10 "defect: Save Analysis doesn't work for combined models (closed: fixed)")
+. In order to have the issue be closed whenever the change is merged
+into master, the syntax is of the form \[command\] \[issueno\]. A colon
+between the command and the issue reference is allowed as is
+capitalization of the command. The allowed commands are given below:
 
-    closes #ticketno
-    fixes #ticketno
-    e.g. this closes #10
+    close
+    closes
+    closed
+    fix
+    fixes
+    fixed
+    resolve
+    resolves
+    resolved
 
-To reference a ticket in a commit message:
+**NOTE** : unlike with track each issue to be closed **must** be
+**individually** prefaced by the command.for example:
 
-    addresses #ticketno
-    re #ticketno
-    references #ticketno
-    refs #ticketno
-    see #ticketno
-    e.g. this addresses #10 and #25
+    closes #10 and will also Close #11
 
-A bare reference to a ticket (e.g. \#48) will not trigger a ticket
-update on trac.
-
-More info on how to use is in the docs: ​
-[​https://trac.edgewall.org/wiki/CommitTicketUpdater\#Usage](https://trac.edgewall.org/wiki/CommitTicketUpdater#Usage)
+The full documentation is available on github: ​​
+[​https://help.github.com/en/articles/closing-issues-using-keywords](https://help.github.com/en/articles/closing-issues-using-keywords)

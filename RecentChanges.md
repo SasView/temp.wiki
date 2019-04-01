@@ -1,5 +1,12 @@
 **[Index by Title](TitleIndex)** | **Index by Date**
 
+### Apr 1, 2019
+
+-   [DevNotes/DevGuide/CommitMessage](DevNotes_DevGuide_CommitMessage)
+-   [DevNotes/Obsolete](DevNotes_Obsolete) (
+    [diff](http://trac.sasview.org/wiki/DevNotes/Obsolete?action=diff&version=24)
+    )
+
 ### Mar 31, 2019
 
 -   [CodeCampIX/BreakOut1](CodeCampIX_BreakOut1) (
@@ -69,9 +76,6 @@
 -   [SESANSAnalysis](SESANSAnalysis)
 -   [DevNotes](DevNotes) (
     [diff](http://trac.sasview.org/wiki/DevNotes?action=diff&version=67)
-    )
--   [DevNotes/Obsolete](DevNotes_Obsolete) (
-    [diff](http://trac.sasview.org/wiki/DevNotes/Obsolete?action=diff&version=23)
     )
 -   [CondaDevSetup5.0](http://trac.sasview.org/wiki/CondaDevSetup5.0)
 -   [DevNotes/CondaDevSetup](DevNotes_CondaDevSetup)
@@ -257,8 +261,8 @@
 -   [DevNotes/Processeses/OnBoarding](DevNotes_Processeses_OnBoarding) (
     [diff](http://trac.sasview.org/wiki/DevNotes/Processeses/OnBoarding?action=diff&version=14)
     )
--   [DevNotes/DevGuide/CommitMessage](DevNotes_DevGuide_CommitMessage) (
-    [diff](http://trac.sasview.org/wiki/DevNotes/DevGuide/CommitMessage?action=diff&version=3)
+-   [DevNotes/Obsolete/CommitMessage](DevNotes_Obsolete_CommitMessage) (
+    [diff](http://trac.sasview.org/wiki/DevNotes/Obsolete/CommitMessage?action=diff&version=3)
     )
 -   [DevNotes/DevGuide/CodingRules](DevNotes_DevGuide_CodingRules) (
     [diff](http://trac.sasview.org/wiki/DevNotes/DevGuide/CodingRules?action=diff&version=31)

@@ -7,6 +7,9 @@ which may be useful some day in trying to figure out something that we
 vaguely remember happened in the dim past. This page then is a place to
 store rather than destroy such historical information
 
+-   [How to write Commit messages to integrate with
+    Trac](http://trac.sasview.org/wiki/DevNotes/Obsolete/CommitMessage){.wiki}
+    **OBSOLETE**
 -   [Use cases and ideas for new gui, plotting
     etc.](http://trac.sasview.org/wiki/IdeasNewGui){.wiki} **OBSOLETE**
 -   [Web Page Update
