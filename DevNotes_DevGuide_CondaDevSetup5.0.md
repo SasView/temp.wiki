@@ -110,14 +110,15 @@ to be run from top-level not within a conda virtual environment)
 ### Other dependencies
 
 Note that in order to build the documentation, you will require a
-version of GNU Make (the make command). On Linux, you can obtain this
-with your package manager. On Windows 7, activate your new conda
-environment and run the following:
+version of GNU Make (the `     make    ` command). On Linux, you can
+obtain this with your package manager. On Windows 7, activate your new
+conda environment and run the following:
 
     conda install -c conda-forge make
 
-On Windows 10, you may find that the make command does not work with the
-above method. You can find a Windows-compatible build of GNU Make here:
+On Windows 10, you may find that the `     make    ` command does not
+work with the above method. You can find a Windows-compatible build of
+GNU Make here:
 [​http://gnuwin32.sourceforge.net/packages/make.htm](http://gnuwin32.sourceforge.net/packages/make.htm)
 Ensure that you add the install directory to your PATH.
 

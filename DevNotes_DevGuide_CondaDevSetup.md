@@ -68,15 +68,15 @@ to be run from top-level not within a conda virtual environment)
 ### Other dependencies
 
 Note that in order to build the documentation, you will require a
-version of GNU Make (the make command). On Linux, you can obtain this
-with your package manager. On Windows 7, activate your new conda
-environment and run the following:
+version of GNU Make (the `     make    ` command). On Linux, you can
+obtain this with your package manager. On Windows 7, activate your new
+conda environment and run the following:
 
     conda install -c conda-forge make
 
-On Windows 10, you may find that the make command does not work with the
-above method, type *make* to see if it is a recognised command. You can
-find a Windows-compatible build of GNU Make here:
+On Windows 10, you may find that the `     make    ` command does not
+work with the above method, type *make* to see if it is a recognised
+command. You can find a Windows-compatible build of GNU Make here:
 [​http://gnuwin32.sourceforge.net/packages/make.htm](http://gnuwin32.sourceforge.net/packages/make.htm)
 Ensure that you add the install directory to your PATH.
 
@@ -144,7 +144,7 @@ for the GUI. Please note that this branch uses **exclusively Python 3**
 . There is no need to install Anaconda again, because the environment
 YAML file (see below) will ensure that Python 3 is installed.
 
-Using Git Bash, cd to your sasview directory and run:
+Using Git Bash, `     cd    ` to your sasview directory and run:
 
     git checkout ESS_GUI
 
@@ -176,7 +176,8 @@ Download the installer and run it. Find \"Visual Studio Build Tools
 toolset for desktop\" and a relevant Windows SDK (e.g. Windows 10 SDK,
 if you are using Windows 10) are selected. Finally, click Install.
 
-You can now run python run.py as usual to start the application.
+You can now run `     python run.py    ` as usual to start the
+application.
 
 *If you then get a* fatal error LNK1158: cannot run rc.exe *, then
 following some advice found on web, try copying files* rc.exe *and*
@@ -193,20 +194,21 @@ in Windows) and then run the latest \*release\* version of sasview. This
 will automatically generate the correct categories.json file.*
 
 *If qt5 sasview does not run the first time through, try going back to
-the normal sasview master (git checkout master), then repeat the steps
-above once more (trust me it may then work!). Else, perhaps even better,
-force a complete rebuild by deleting the* sasview\\build *directory*
+the normal sasview master ( `      git checkout master     ` ), then
+repeat the steps above once more (trust me it may then work!). Else,
+perhaps even better, force a complete rebuild by deleting the*
+sasview\\build *directory*
 
 ### Other useful conda commands
 
-conda info \--envs This will show that you now have both sasview and qt5
-environments.
+`     conda info --envs    ` This will show that you now have both
+sasview and qt5 environments.
 
 ------------------------------------------------------------------------
 
-conda env remove \--name qt5 This will remove the qt5 environment,
-though the files involved seem to stay on your hard drive so a new conda
-env create is much faster than the first time.
+`     conda env remove --name qt5    ` This will remove the qt5
+environment, though the files involved seem to stay on your hard drive
+so a new `     conda env create    ` is much faster than the first time.
 
 ------------------------------------------------------------------------
 
@@ -215,7 +217,7 @@ removing the pip install for sasview & sasmodels, then \"update\" will
 be faster (though is not generally recommended, stick to \"create\")
 e.g.
 
-conda env update -f=/path to file/conda\_py3\_qt5\_env.yml \--name qt5
+`     conda env update -f=/path to file/conda_py3_qt5_env.yml --name qt5    `
 
 ------------------------------------------------------------------------
 
