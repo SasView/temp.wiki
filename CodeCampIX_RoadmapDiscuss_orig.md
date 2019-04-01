@@ -1,12 +1,10 @@
 Code Camp IX Future and Roadmap Discussion {#CodeCampIXFutureandRoadmapDiscussion}
 ==========================================
 
--   Brief reminder of SasView history, background and overall status -
-    *Butler*
+-   Brief reminder of SasView history, background and overall status - *Butler*
 -   Presentation of Roadmap aspirations for mid 2019 - *Butler*
 -   Status of progress against Roadmap
-    -   Status of 5.0 and transition from SINE2020 to community -
-        *Wojciech*
+    -   Status of 5.0 and transition from SINE2020 to community - *Wojciech*
     -   Developing community interactions
         -   Welcoming new contributors - *Jackson*
         -   New website and cleanup of twitter feed - *Jackson*
@@ -19,8 +17,7 @@ Code Camp IX Future and Roadmap Discussion {#CodeCampIXFutureandRoadmapDiscussio
         -   Model reparameterization
         -   1D oriented models
         -   Crystal structures (a la scatter)
-        -   Beta approximation, Amplitudes and more complex structure
-            factors
+        -   Beta approximation, Amplitudes and more complex structure factors
         -   Different integration methods
 -   Presentation of Current Priorities as set out on Roadmap - *King*
 -   DISCUSS

@@ -15,11 +15,9 @@
 -   [Logging](http://trac.sasview.org/wiki/TracLogging){.False}
 -   [Permissions](http://trac.sasview.org/wiki/TracPermissions){.False}
 -   [The Wiki](http://trac.sasview.org/wiki/TracWiki){.False}
--   [Wiki
-    Formatting](http://trac.sasview.org/wiki/WikiFormatting){.False}
+-   [Wiki Formatting](http://trac.sasview.org/wiki/WikiFormatting){.False}
 -   [Timeline](http://trac.sasview.org/wiki/TracTimeline){.False}
--   [Repository
-    Browser](http://trac.sasview.org/wiki/TracBrowser){.False}
+-   [Repository Browser](http://trac.sasview.org/wiki/TracBrowser){.False}
 -   [Revision Log](http://trac.sasview.org/wiki/TracRevisionLog){.False}
 -   [Changesets](http://trac.sasview.org/wiki/TracChangeset){.False}
 -   [Tickets](http://trac.sasview.org/wiki/TracTickets){.False}
@@ -32,42 +30,28 @@
 -   [Notification](http://trac.sasview.org/wiki/TracNotification){.False}
 :::
 
-Trac is distributed with a powerful command-line configuration tool.
-This tool can be used to configure and customize your Trac-installation
-to better fit your needs.
+Trac is distributed with a powerful command-line configuration tool. This tool can be used to configure and customize your Trac-installation to better fit your needs.
 
-Some of those operations can also be performed via the *Admin* web
-interface, an updated version of the
-[[​]{.icon}WebAdmin](http://trac.edgewall.org/intertrac/WebAdmin "WebAdmin in Trac project trac"){.ext-link}
-plugin now integrated within Trac (since version 0.11).
+Some of those operations can also be performed via the *Admin* web interface, an updated version of the [[​]{.icon}WebAdmin](http://trac.edgewall.org/intertrac/WebAdmin "WebAdmin in Trac project trac"){.ext-link} plugin now integrated within Trac (since version 0.11).
 
 Usage {#Usage}
 -----
 
-For nearly every `trac-admin` command, you\'ll need to specify the path
-to the
-[TracEnvironment](http://trac.sasview.org/wiki/TracEnvironment){.wiki}
-that you want to administer as the first argument, for example:
+For nearly every `trac-admin` command, you\'ll need to specify the path to the [TracEnvironment](http://trac.sasview.org/wiki/TracEnvironment){.wiki} that you want to administer as the first argument, for example:
 
 ``` {.wiki}
 trac-admin /path/to/projenv wiki list
 ```
 
-The only exception is for the `help` command, but even in this case if
-you omit the environment, you\'ll only get a very succinct list of
-commands (`help` and `initenv`), the same list you\'d get when invoking
-`trac-admin` alone. Also, `trac-admin --version` will tell you about the
-Trac version (e.g. 0.12) corresponding to the program.
+The only exception is for the `help` command, but even in this case if you omit the environment, you\'ll only get a very succinct list of commands (`help` and `initenv`), the same list you\'d get when invoking `trac-admin` alone. Also, `trac-admin --version` will tell you about the Trac version (e.g. 0.12) corresponding to the program.
 
-If you want to get a comprehensive list of the available commands and
-sub-commands, you need to specify an existing environment:
+If you want to get a comprehensive list of the available commands and sub-commands, you need to specify an existing environment:
 
 ``` {.wiki}
 trac-admin /path/to/projenv help
 ```
 
-Some commands have a more detailed help, which you can access by
-specifying the command\'s name as a subcommand for `help`:
+Some commands have a more detailed help, which you can access by specifying the command\'s name as a subcommand for `help`:
 
 ``` {.wiki}
 trac-admin /path/to/projenv help <command>
@@ -75,10 +59,7 @@ trac-admin /path/to/projenv help <command>
 
 ### `trac-admin <targetdir> initenv` {#initenv}
 
-This subcommand is very important as it\'s the one used to create a
-[TracEnvironment](http://trac.sasview.org/wiki/TracEnvironment){.wiki}
-in the specified `<targetdir>`. That directory must not exist prior to
-the call.
+This subcommand is very important as it\'s the one used to create a [TracEnvironment](http://trac.sasview.org/wiki/TracEnvironment){.wiki} in the specified `<targetdir>`. That directory must not exist prior to the call.
 
 ``` {.wiki}
 initenv [<projectname> <db> [<repostype> <repospath>]]
@@ -96,36 +77,16 @@ initenv [<projectname> <db> [<repostype> <repospath>]]
     environment.
 ```
 
-It supports an extra `--inherit` option, which can be used to specify a
-global configuration file which can be used share settings between
-several environments. You can also inherit from a shared configuration
-afterwards, by setting the `[inherit] file` option in the
-`conf/trac.ini` file in your newly created environment, but the
-advantage of specifying the inherited configuration file at environment
-creation time is that only the options *not* already specified in the
-global configuration file will be written in the created environment\'s
-`conf/trac.ini` file. See
-[TracIni\#GlobalConfiguration](http://trac.sasview.org/wiki/TracIni#GlobalConfiguration){.wiki}.
+It supports an extra `--inherit` option, which can be used to specify a global configuration file which can be used share settings between several environments. You can also inherit from a shared configuration afterwards, by setting the `[inherit] file` option in the `conf/trac.ini` file in your newly created environment, but the advantage of specifying the inherited configuration file at environment creation time is that only the options *not* already specified in the global configuration file will be written in the created environment\'s `conf/trac.ini` file. See [TracIni\#GlobalConfiguration](http://trac.sasview.org/wiki/TracIni#GlobalConfiguration){.wiki}.
 
-Note that in version 0.11 of Trac, `initenv` lost an extra last argument
-`<templatepath>`, which was used in previous versions to point to the
-`templates` folder. If you are using the one-liner
-\'`trac-admin /path/to/trac/ initenv <projectname> <db> <repostype> <repospath>`\'
-in the above and getting an error that reads
-**\'`Wrong number of arguments to initenv: 4`**\', then this is because
-you\'re using a `trac-admin` script from an **older** version of Trac.
+Note that in version 0.11 of Trac, `initenv` lost an extra last argument `<templatepath>`, which was used in previous versions to point to the `templates` folder. If you are using the one-liner \'`trac-admin /path/to/trac/ initenv <projectname> <db> <repostype> <repospath>`\' in the above and getting an error that reads **\'`Wrong number of arguments to initenv: 4`**\', then this is because you\'re using a `trac-admin` script from an **older** version of Trac.
 
 Interactive Mode {#InteractiveMode}
 ----------------
 
-When passing the environment path as the only argument, `trac-admin`
-starts in interactive mode. Commands can then be executed on the
-selected environment using the prompt, which offers tab-completion (on
-non-Windows environments, and when the Python `readline` module is
-available) and automatic repetition of the last command issued.
+When passing the environment path as the only argument, `trac-admin` starts in interactive mode. Commands can then be executed on the selected environment using the prompt, which offers tab-completion (on non-Windows environments, and when the Python `readline` module is available) and automatic repetition of the last command issued.
 
-Once you\'re in interactive mode, you can also get help on specific
-commands or subsets of commands:
+Once you\'re in interactive mode, you can also get help on specific commands or subsets of commands:
 
 For example, to get an explanation of the `resync` command, run:
 
@@ -142,11 +103,7 @@ To get help on all the Wiki-related commands, run:
 Full Command Reference {#FullCommandReference}
 ----------------------
 
-You\'ll find below the detailed help for all the commands available by
-default in `trac-admin`. Note that this may not match the list given by
-`trac-admin <yourenv> help`, as the commands pertaining to components
-disabled in that environment won\'t be available and conversely some
-plugins activated in the environment can add their own commands.
+You\'ll find below the detailed help for all the commands available by default in `trac-admin`. Note that this may not match the list given by `trac-admin <yourenv> help`, as the commands pertaining to components disabled in that environment won\'t be available and conversely some plugins activated in the environment can add their own commands.
 
 ``` {.wiki}
 help 
@@ -558,11 +515,6 @@ wiki upgrade
     Upgrade default wiki pages to current version
 ```
 
-------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-See also: [TracGuide](http://trac.sasview.org/wiki/TracGuide){.wiki},
-[TracBackup](http://trac.sasview.org/wiki/TracBackup){.wiki},
-[TracPermissions](http://trac.sasview.org/wiki/TracPermissions){.wiki},
-[TracEnvironment](http://trac.sasview.org/wiki/TracEnvironment){.wiki},
-[TracIni](http://trac.sasview.org/wiki/TracIni){.wiki},
-[[​]{.icon}TracMigrate](http://trac.edgewall.org/intertrac/TracMigrate "TracMigrate in Trac project trac"){.ext-link}
+See also: [TracGuide](http://trac.sasview.org/wiki/TracGuide){.wiki}, [TracBackup](http://trac.sasview.org/wiki/TracBackup){.wiki}, [TracPermissions](http://trac.sasview.org/wiki/TracPermissions){.wiki}, [TracEnvironment](http://trac.sasview.org/wiki/TracEnvironment){.wiki}, [TracIni](http://trac.sasview.org/wiki/TracIni){.wiki}, [[​]{.icon}TracMigrate](http://trac.edgewall.org/intertrac/TracMigrate "TracMigrate in Trac project trac"){.ext-link}

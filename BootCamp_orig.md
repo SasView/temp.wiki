@@ -1,25 +1,14 @@
 ### GOAL {#GOAL}
 
-Lower entry barrier for new developers. Teach python basics, introduce
-to sasview code base, familiarize with github and other developers
-tools, write up a simple plugin model. This training will be recommended
-before joining a code camp. Boot camps are supposed to be held regularly
-and both in Europe and US. The boot camp will most likely take two days.
-First day will be mostly introduction to python. Day 2 dedicated to
-specifically to
-[SasView?](http://trac.sasview.org/wiki/SasView){.missing .wiki}.
-Experienced python programmers will skip Day 1. Target group: students,
-graduate students, postdocs.
+Lower entry barrier for new developers. Teach python basics, introduce to sasview code base, familiarize with github and other developers tools, write up a simple plugin model. This training will be recommended before joining a code camp. Boot camps are supposed to be held regularly and both in Europe and US. The boot camp will most likely take two days. First day will be mostly introduction to python. Day 2 dedicated to specifically to [SasView?](http://trac.sasview.org/wiki/SasView){.missing .wiki}. Experienced python programmers will skip Day 1. Target group: students, graduate students, postdocs.
 
 ### AGENDA (tentative) {#AGENDAtentative}
 
 -   Day 1 (optional)
-    -   Introduction to python (basics, jupyter notebook, math libraries
-        (numpy), plotting) 4h
+    -   Introduction to python (basics, jupyter notebook, math libraries (numpy), plotting) 4h
     -   Lunch
     -   Exercises 2-4h:
-        -   Implement your own sphere model using numpy and compute Iq
-            (plot)
+        -   Implement your own sphere model using numpy and compute Iq (plot)
         -   Implement sphere model using sasmodels
         -   Compare solutions from exercise 1 and 2
 

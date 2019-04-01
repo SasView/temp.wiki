@@ -1,27 +1,21 @@
 SansView Trac Site
 ==================
 
-The following are the SasView dependencies currently installed on our
-Mac OS X 10.6 build machine:
+The following are the SasView dependencies currently installed on our Mac OS X 10.6 build machine:
 
 -   Python 2.7
 
 <!-- -->
 
--   wxPython 3.0.2
-    [​https://sourceforge.net/projects/wxpython/files](https://sourceforge.net/projects/wxpython/files)
+-   wxPython 3.0.2 [​https://sourceforge.net/projects/wxpython/files](https://sourceforge.net/projects/wxpython/files)
 
 <!-- -->
 
--   matplotlib 1.1.0
-    [​https://sourceforge.net/projects/matplotlib/files](https://sourceforge.net/projects/matplotlib/files)
+-   matplotlib 1.1.0 [​https://sourceforge.net/projects/matplotlib/files](https://sourceforge.net/projects/matplotlib/files)
 
-(Read the following for [​OSX
-installation](http://matplotlib.sourceforge.net/faq/installing_faq.html#install-osx-binaries)
-)
+(Read the following for [​OSX installation](http://matplotlib.sourceforge.net/faq/installing_faq.html#install-osx-binaries) )
 
--   SciPy 0.10.0
-    [​https://sourceforge.net/projects/scipy/files/](https://sourceforge.net/projects/scipy/files/)
+-   SciPy 0.10.0 [​https://sourceforge.net/projects/scipy/files/](https://sourceforge.net/projects/scipy/files/)
 
 <!-- -->
 
@@ -45,8 +39,7 @@ installation](http://matplotlib.sourceforge.net/faq/installing_faq.html#install-
 
 <!-- -->
 
--   PIL 1.1.7 (optional by pisa and reportlab; For handling of different
-    image formats like GIF and PNG)
+-   PIL 1.1.7 (optional by pisa and reportlab; For handling of different image formats like GIF and PNG)
 
 <!-- -->
 

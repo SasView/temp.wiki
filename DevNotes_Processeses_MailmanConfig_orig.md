@@ -6,20 +6,13 @@ Postfix {#Postfix}
 
 -   Some grimness here
 
-In order to allow mail forwarding, SRS is required to rewrite the
-headers properly when the receiving mail server is doing SPF checks.
-Useful links:
+In order to allow mail forwarding, SRS is required to rewrite the headers properly when the receiving mail server is doing SPF checks. Useful links:
 
 -   [[​]{.icon}https://www.mind-it.info/2014/02/22/forward-postfix-spf-srs/](https://www.mind-it.info/2014/02/22/forward-postfix-spf-srs/){.ext-link}
 -   [[​]{.icon}https://serverfault.com/questions/635293/postfix-as-email-forwarder-to-gmail-spf-problems](https://serverfault.com/questions/635293/postfix-as-email-forwarder-to-gmail-spf-problems){.ext-link}
 -   [[​]{.icon}https://seasonofcode.com/posts/setting-up-dkim-and-srs-in-postfix.html](https://seasonofcode.com/posts/setting-up-dkim-and-srs-in-postfix.html){.ext-link}
 
-Install PostSRSd
-([[​]{.icon}https://github.com/roehling/postsrsd](https://github.com/roehling/postsrsd){.ext-link})
-from
-[GitHub?](http://trac.sasview.org/wiki/DevNotes/Processeses/GitHub){.missing
-.wiki} (instructions from
-[[​]{.icon}https://www.mind-it.info/2014/02/22/forward-postfix-spf-srs/](https://www.mind-it.info/2014/02/22/forward-postfix-spf-srs/){.ext-link})
+Install PostSRSd ([[​]{.icon}https://github.com/roehling/postsrsd](https://github.com/roehling/postsrsd){.ext-link}) from [GitHub?](http://trac.sasview.org/wiki/DevNotes/Processeses/GitHub){.missing .wiki} (instructions from [[​]{.icon}https://www.mind-it.info/2014/02/22/forward-postfix-spf-srs/](https://www.mind-it.info/2014/02/22/forward-postfix-spf-srs/){.ext-link})
 
 ``` {.wiki}
 # download and compile the software:
@@ -51,17 +44,9 @@ $ sudo service postfix reload
 Mailman {#Mailman}
 -------
 
-The default mailman does not properly support multiple domains. On the
-UTK server we need to have separate instances of mailman for each domain
-so as to have different admins and main lists etc.
+The default mailman does not properly support multiple domains. On the UTK server we need to have separate instances of mailman for each domain so as to have different admins and main lists etc.
 
-Installed multiple copies of mailman using the script and instructions
-from
-[[​]{.icon}https://github.com/dpocock/mailmen](https://github.com/dpocock/mailmen){.ext-link}
-- a tarball of the code is attached to this page for posterity, and the
-instructions are as follows (copied from
-[GitHub?](http://trac.sasview.org/wiki/DevNotes/Processeses/GitHub){.missing
-.wiki} and modified based on experience):
+Installed multiple copies of mailman using the script and instructions from [[​]{.icon}https://github.com/dpocock/mailmen](https://github.com/dpocock/mailmen){.ext-link} - a tarball of the code is attached to this page for posterity, and the instructions are as follows (copied from [GitHub?](http://trac.sasview.org/wiki/DevNotes/Processeses/GitHub){.missing .wiki} and modified based on experience):
 
 ``` {.wiki}
 The aim of this script is to rapidly deploy multiple copies

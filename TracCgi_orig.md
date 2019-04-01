@@ -2,41 +2,26 @@ Installing Trac as CGI {#InstallingTracasCGI}
 ======================
 
 ::: {.important}
-> *Please note that using Trac via CGI is the slowest deployment method
-> available. It is slower than
-> [mod\_python](http://trac.sasview.org/wiki/TracModPython){.wiki},
-> [FastCGI](http://trac.sasview.org/wiki/TracFastCgi){.wiki} and even
-> [[​]{.icon}IIS/AJP](http://trac.edgewall.org/intertrac/TracOnWindowsIisAjp "TracOnWindowsIisAjp in Trac project trac"){.ext-link}
-> on Windows.*
+> *Please note that using Trac via CGI is the slowest deployment method available. It is slower than [mod\_python](http://trac.sasview.org/wiki/TracModPython){.wiki}, [FastCGI](http://trac.sasview.org/wiki/TracFastCgi){.wiki} and even [[​]{.icon}IIS/AJP](http://trac.edgewall.org/intertrac/TracOnWindowsIisAjp "TracOnWindowsIisAjp in Trac project trac"){.ext-link} on Windows.*
 :::
 
-CGI script is the entrypoint that web-server calls when a web-request to
-an application is made. To generate the `trac.cgi` script run:
+CGI script is the entrypoint that web-server calls when a web-request to an application is made. To generate the `trac.cgi` script run:
 
 ``` {.wiki}
 trac-admin /path/to/env deploy /path/to/www/trac
 ```
 
-`trac.cgi` will be in the `cgi-bin` folder inside the given path. *Make
-sure it is executable by your web server*. This command also copies
-`static resource` files to a `htdocs` directory of a given destination.
+`trac.cgi` will be in the `cgi-bin` folder inside the given path. *Make sure it is executable by your web server*. This command also copies `static resource` files to a `htdocs` directory of a given destination.
 
 Apache web-server configuration {#Apacheweb-serverconfiguration}
 -------------------------------
 
-In [[​]{.icon}Apache](http://httpd.apache.org/){.ext-link} there are two
-ways to run Trac as CGI:
+In [[​]{.icon}Apache](http://httpd.apache.org/){.ext-link} there are two ways to run Trac as CGI:
 
-1.  Use a `ScriptAlias` directive that maps an URL to the `trac.cgi`
-    script (recommended)
-2.  Copy the `trac.cgi` file into the directory for CGI executables used
-    by your web server (commonly named `cgi-bin`). You can also create a
-    symbolic link, but in that case make sure that the `FollowSymLinks`
-    option is enabled for the `cgi-bin` directory.
+1.  Use a `ScriptAlias` directive that maps an URL to the `trac.cgi` script (recommended)
+2.  Copy the `trac.cgi` file into the directory for CGI executables used by your web server (commonly named `cgi-bin`). You can also create a symbolic link, but in that case make sure that the `FollowSymLinks` option is enabled for the `cgi-bin` directory.
 
-To make Trac available at `http://yourhost.example.org/trac` add
-`ScriptAlias` directive to Apache configuration file, changing
-`trac.cgi` path to match your installation:
+To make Trac available at `http://yourhost.example.org/trac` add `ScriptAlias` directive to Apache configuration file, changing `trac.cgi` path to match your installation:
 
 ``` {.wiki}
 ScriptAlias /trac /path/to/www/trac/cgi-bin/trac.cgi
@@ -44,8 +29,7 @@ ScriptAlias /trac /path/to/www/trac/cgi-bin/trac.cgi
 
 > *Note that this directive requires enabled `mod_alias` module.*
 
-If you\'re using Trac with a single project you need to set its location
-using the `TRAC_ENV` environment variable:
+If you\'re using Trac with a single project you need to set its location using the `TRAC_ENV` environment variable:
 
 ``` {.wiki}
 <Location "/trac">
@@ -53,8 +37,7 @@ using the `TRAC_ENV` environment variable:
 </Location>
 ```
 
-Or to use multiple projects you can specify their common parent
-directory using the `TRAC_ENV_PARENT_DIR` variable:
+Or to use multiple projects you can specify their common parent directory using the `TRAC_ENV_PARENT_DIR` variable:
 
 ``` {.wiki}
 <Location "/trac">
@@ -62,9 +45,7 @@ directory using the `TRAC_ENV_PARENT_DIR` variable:
 </Location>
 ```
 
-> *Note that the `SetEnv` directive requires enabled `mod_env` module.
-> It is also possible to set TRAC\_ENV in trac.cgi. Just add the
-> following code between \"try:\" and \"from trac.web ...\":*
+> *Note that the `SetEnv` directive requires enabled `mod_env` module. It is also possible to set TRAC\_ENV in trac.cgi. Just add the following code between \"try:\" and \"from trac.web ...\":*
 
 ``` {.wiki}
     import os
@@ -78,42 +59,24 @@ directory using the `TRAC_ENV_PARENT_DIR` variable:
     os.environ['TRAC_ENV_PARENT_DIR'] = "/path/to/project/parent/dir"
 ```
 
-If you are using the [[​]{.icon}Apache
-suEXEC](http://httpd.apache.org/docs/suexec.html){.ext-link} feature
-please see
-[[​]{.icon}http://trac.edgewall.org/wiki/ApacheSuexec](http://trac.edgewall.org/wiki/ApacheSuexec){.ext-link}.
+If you are using the [[​]{.icon}Apache suEXEC](http://httpd.apache.org/docs/suexec.html){.ext-link} feature please see [[​]{.icon}http://trac.edgewall.org/wiki/ApacheSuexec](http://trac.edgewall.org/wiki/ApacheSuexec){.ext-link}.
 
-On some systems, you *may* need to edit the shebang line in the
-`trac.cgi` file to point to your real Python installation path. On a
-Windows system you may need to configure Windows to know how to execute
-a .cgi file (Explorer → Tools → Folder Options → File Types → CGI).
+On some systems, you *may* need to edit the shebang line in the `trac.cgi` file to point to your real Python installation path. On a Windows system you may need to configure Windows to know how to execute a .cgi file (Explorer → Tools → Folder Options → File Types → CGI).
 
 ### Using WSGI {#UsingWSGI}
 
-You can run a [[​]{.icon}WSGI
-handler](http://henry.precheur.org/python/how_to_serve_cgi){.ext-link}
-[[​]{.icon}under
-CGI](http://pythonweb.org/projects/webmodules/doc/0.5.3/html_multipage/lib/example-webserver-web-wsgi-simple-cgi.html){.ext-link}.
-You can [write your own application
-function](http://trac.sasview.org/wiki/TracModWSGI#Thetrac.wsgiscript){.wiki},
-or use the deployed trac.wsgi\'s application.
+You can run a [[​]{.icon}WSGI handler](http://henry.precheur.org/python/how_to_serve_cgi){.ext-link} [[​]{.icon}under CGI](http://pythonweb.org/projects/webmodules/doc/0.5.3/html_multipage/lib/example-webserver-web-wsgi-simple-cgi.html){.ext-link}. You can [write your own application function](http://trac.sasview.org/wiki/TracModWSGI#Thetrac.wsgiscript){.wiki}, or use the deployed trac.wsgi\'s application.
 
 Mapping Static Resources {#MappingStaticResources}
 ------------------------
 
-See
-[TracInstall\#MappingStaticResources](http://trac.sasview.org/wiki/TracInstall#MappingStaticResources){.wiki}.
+See [TracInstall\#MappingStaticResources](http://trac.sasview.org/wiki/TracInstall#MappingStaticResources){.wiki}.
 
 Adding Authentication {#AddingAuthentication}
 ---------------------
 
-See
-[TracInstall\#ConfiguringAuthentication](http://trac.sasview.org/wiki/TracInstall#ConfiguringAuthentication){.wiki}.
+See [TracInstall\#ConfiguringAuthentication](http://trac.sasview.org/wiki/TracInstall#ConfiguringAuthentication){.wiki}.
 
-------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-See also: [TracGuide](http://trac.sasview.org/wiki/TracGuide){.wiki},
-[TracInstall](http://trac.sasview.org/wiki/TracInstall){.wiki},
-[TracModWSGI](http://trac.sasview.org/wiki/TracModWSGI){.wiki},
-[TracFastCgi](http://trac.sasview.org/wiki/TracFastCgi){.wiki},
-[TracModPython](http://trac.sasview.org/wiki/TracModPython){.wiki}
+See also: [TracGuide](http://trac.sasview.org/wiki/TracGuide){.wiki}, [TracInstall](http://trac.sasview.org/wiki/TracInstall){.wiki}, [TracModWSGI](http://trac.sasview.org/wiki/TracModWSGI){.wiki}, [TracFastCgi](http://trac.sasview.org/wiki/TracFastCgi){.wiki}, [TracModPython](http://trac.sasview.org/wiki/TracModPython){.wiki}

@@ -1,9 +1,7 @@
 SansView Trac Site
 ==================
 
-The following are the SasView dependencies installed on Ubuntu 14.04.
-They can be obtained from Ubuntu repository or via pip, see for details
-on installation [LinuxBuild](LinuxBuild) :
+The following are the SasView dependencies installed on Ubuntu 14.04. They can be obtained from Ubuntu repository or via pip, see for details on installation [LinuxBuild](LinuxBuild) :
 
 -   Python 2.7
 

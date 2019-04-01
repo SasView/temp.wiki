@@ -15,11 +15,9 @@ Unicode Support in Trac {#UnicodeSupportinTrac}
 -   [Logging](http://trac.sasview.org/wiki/TracLogging){.False}
 -   [Permissions](http://trac.sasview.org/wiki/TracPermissions){.False}
 -   [The Wiki](http://trac.sasview.org/wiki/TracWiki){.False}
--   [Wiki
-    Formatting](http://trac.sasview.org/wiki/WikiFormatting){.False}
+-   [Wiki Formatting](http://trac.sasview.org/wiki/WikiFormatting){.False}
 -   [Timeline](http://trac.sasview.org/wiki/TracTimeline){.False}
--   [Repository
-    Browser](http://trac.sasview.org/wiki/TracBrowser){.False}
+-   [Repository Browser](http://trac.sasview.org/wiki/TracBrowser){.False}
 -   [Revision Log](http://trac.sasview.org/wiki/TracRevisionLog){.False}
 -   [Changesets](http://trac.sasview.org/wiki/TracChangeset){.False}
 -   [Tickets](http://trac.sasview.org/wiki/TracTickets){.False}
@@ -32,39 +30,27 @@ Unicode Support in Trac {#UnicodeSupportinTrac}
 -   [Notification](http://trac.sasview.org/wiki/TracNotification){.False}
 :::
 
-Trac stores all text using UTF-8 encoding, including text in tickets and
-wiki pages. Internal processing of text uses true Unicode
-representations.
+Trac stores all text using UTF-8 encoding, including text in tickets and wiki pages. Internal processing of text uses true Unicode representations.
 
 As such, it supports most (all?) commonly used character encodings.
 
-If the default encoding in your source code repository is not UTF-8, you
-can specify it in the
-[trac.ini](http://trac.sasview.org/wiki/TracIni#trac-section){.wiki},
-for example:
+If the default encoding in your source code repository is not UTF-8, you can specify it in the [trac.ini](http://trac.sasview.org/wiki/TracIni#trac-section){.wiki}, for example:
 
 ``` {.wiki}
 default_charset = gbk
 ```
 
-You also must make sure that your [[​]{.icon}database
-backend](http://trac.edgewall.org/intertrac/DatabaseBackend "DatabaseBackend in Trac project trac"){.ext-link}
-stores its data in UTF-8; otherwise strange things will happen.
+You also must make sure that your [[​]{.icon}database backend](http://trac.edgewall.org/intertrac/DatabaseBackend "DatabaseBackend in Trac project trac"){.ext-link} stores its data in UTF-8; otherwise strange things will happen.
 
-To convert your database to UTF-8, the easiest way is to dump the
-database, convert the dump into UTF-8 and then import the converted dump
-back into the database.\
-You can use
-[[​]{.icon}iconv](http://www.gnu.org/software/libiconv/documentation/libiconv/iconv.1.html){.ext-link}
-to convert the dump.
+To convert your database to UTF-8, the easiest way is to dump the database, convert the dump into UTF-8 and then import the converted dump back into the database.\
+You can use [[​]{.icon}iconv](http://www.gnu.org/software/libiconv/documentation/libiconv/iconv.1.html){.ext-link} to convert the dump.
 
 Examples {#Examples}
 --------
 
 ### Arabic {#Arabic}
 
-تراك يقوم بحفظ كل الكلمات باستخدام صيغة UTF-8، بما في ذلك الكلمات
-المستخدمة في صفحات التيكت والويكي.
+تراك يقوم بحفظ كل الكلمات باستخدام صيغة UTF-8، بما في ذلك الكلمات المستخدمة في صفحات التيكت والويكي.
 
 ### Bulgarian {#Bulgarian}
 
@@ -92,8 +78,7 @@ Il est possible d\'écrire en Français : à, ç, û, ...
 
 ### German {#German}
 
-Trac-Wiki muß auch deutsche Umlaute richtig anzeigen: ö, ä, ü, Ä, Ö, Ü;
-und das scharfe ß
+Trac-Wiki muß auch deutsche Umlaute richtig anzeigen: ö, ä, ü, Ä, Ö, Ü; und das scharfe ß
 
 ### Greek {#Greek}
 
@@ -129,33 +114,24 @@ Latviešu valoda arī strādā!
 
 ### Lithuanian {#Lithuanian}
 
-Sudalyvaukime ir mes. Ar veikia lietuviškos raidės? ąčęėįšųūž ĄČĘĖĮŠŲŪŽ
-Žinoma, kad veikia
-![:)](http://trac.sasview.org/chrome/wikiextras-icons-16/smiley.png) Kas
-tie mes?
+Sudalyvaukime ir mes. Ar veikia lietuviškos raidės? ąčęėįšųūž ĄČĘĖĮŠŲŪŽ Žinoma, kad veikia ![:)](http://trac.sasview.org/chrome/wikiextras-icons-16/smiley.png) Kas tie mes?
 
 ### Persian (Farsi) {#PersianFarsi}
 
-این یک متن فارسی است ولی امکان نوشتن مستقیم فارسی نیست چون حالت متن از
-راست به چپ و جود ندارد برای فارسی نوشتن باید از HTML استفاده کنید.
+این یک متن فارسی است ولی امکان نوشتن مستقیم فارسی نیست چون حالت متن از راست به چپ و جود ندارد برای فارسی نوشتن باید از HTML استفاده کنید.
 
 ::: {dir="rtl"}
 :::
 
-این نمونه یک متن از راست به چپ فارسی است که در HTML نوشته شده تا اعداد
-12345 و حروف لاتین ABCDEF در محل خودشان نمایش داده شوند.
+این نمونه یک متن از راست به چپ فارسی است که در HTML نوشته شده تا اعداد 12345 و حروف لاتین ABCDEF در محل خودشان نمایش داده شوند.
 
 ### Polish {#Polish}
 
-Pchnąć w tę łódź jeża lub osiem skrzyń fig; Nocna gżegżółka zawsze
-dzienną przekuka.
+Pchnąć w tę łódź jeża lub osiem skrzyń fig; Nocna gżegżółka zawsze dzienną przekuka.
 
 ### Portuguese {#Portuguese}
 
-É possível guardar caracteres especias da língua portuguesa, incluindo o
-símbolo da moeda européia \'€\', trema \'ü\', crase \'à\', agudos
-\'áéíóú\', circunflexos \'âêô\', til \'ãõ\', cedilha \'ç\', ordinais
-\'ªº\', grau \'°¹²³\'.
+É possível guardar caracteres especias da língua portuguesa, incluindo o símbolo da moeda européia \'€\', trema \'ü\', crase \'à\', agudos \'áéíóú\', circunflexos \'âêô\', til \'ãõ\', cedilha \'ç\', ordinais \'ªº\', grau \'°¹²³\'.
 
 ### Russian {#Russian}
 
@@ -163,8 +139,7 @@ símbolo da moeda européia \'€\', trema \'ü\', crase \'à\', agudos
 
 ### Serbian {#Serbian}
 
-Podržan, uprkos činjenici da se za njegovo pisanje koriste чак два
-алфабета.
+Podržan, uprkos činjenici da se za njegovo pisanje koriste чак два алфабета.
 
 ### Slovenian {#Slovenian}
 
@@ -172,8 +147,7 @@ Ta suhi škafec pušča vodo že od nekdaj!
 
 ### Spanish {#Spanish}
 
-Esto es un pequeño texto en Español, donde el veloz murciélago hindú
-comía cardlllo y kiwi
+Esto es un pequeño texto en Español, donde el veloz murciélago hindú comía cardlllo y kiwi
 
 ### Swedish {#Swedish}
 

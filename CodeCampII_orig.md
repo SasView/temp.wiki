@@ -7,17 +7,9 @@ SasView Code Camp-II {#SasViewCodeCamp-II}
 
 **Introduction**
 
-Code Camp-II was held at the [[​]{.icon}Rutherford Appleton
-Laboratory](http://www.stfc.ac.uk/2489.aspx){.ext-link} (RAL), UK, home
-to [[​]{.icon}ISIS](http://www.isis.stfc.ac.uk/){.ext-link} & the
-[[​]{.icon}Diamond Light Source](http://www.diamond.ac.uk/){.ext-link}.
-The Camp ran from the morning of Monday 31 March until lunchtime on
-Sunday 6 April 2014 with a \'meet-and-greet\' over dinner on the evening
-of Sunday 30 March.
+Code Camp-II was held at the [[​]{.icon}Rutherford Appleton Laboratory](http://www.stfc.ac.uk/2489.aspx){.ext-link} (RAL), UK, home to [[​]{.icon}ISIS](http://www.isis.stfc.ac.uk/){.ext-link} & the [[​]{.icon}Diamond Light Source](http://www.diamond.ac.uk/){.ext-link}. The Camp ran from the morning of Monday 31 March until lunchtime on Sunday 6 April 2014 with a \'meet-and-greet\' over dinner on the evening of Sunday 30 March.
 
-The local arrangements were kindly made by Steve King (ISIS) with
-details on the [planning
-page](http://trac.sasview.org/wiki/CodeCampII/Proposal){.wiki}
+The local arrangements were kindly made by Steve King (ISIS) with details on the [planning page](http://trac.sasview.org/wiki/CodeCampII/Proposal){.wiki}
 
 \
 
@@ -26,20 +18,15 @@ page](http://trac.sasview.org/wiki/CodeCampII/Proposal){.wiki}
 The high level objectives of the Code Camp were:
 
 -   To learn about the SasView development environment
--   To progress and complete tickets in an encouraging and nurturing
-    expert environment
+-   To progress and complete tickets in an encouraging and nurturing expert environment
 -   To shape the future development of SasView
 
 In addition, on the first day, a series of specific objectives were set:
 
--   Address admin issues (Such as build server configuration, ensuring
-    the right people have access to UTK server etc)
--   Work on large key tasks (integration of bumps, restructuring of
-    documentation, compatibility with wx 3.0, refactoring of C models)
--   Address all tickets needed for Release and have the code in a
-    release build state.
--   Address tasks that participants have brought (requests from home
-    institution and personal pet projects)
+-   Address admin issues (Such as build server configuration, ensuring the right people have access to UTK server etc)
+-   Work on large key tasks (integration of bumps, restructuring of documentation, compatibility with wx 3.0, refactoring of C models)
+-   Address all tickets needed for Release and have the code in a release build state.
+-   Address tasks that participants have brought (requests from home institution and personal pet projects)
 -   Address tickets on the wish list as time/skill/interest allow
 
 \
@@ -62,62 +49,23 @@ In addition, on the first day, a series of specific objectives were set:
 
 **Photos**
 
-Photos from the code camp can be found at:
-[[​]{.icon}https://flic.kr/s/aHsjWgHg7G](https://flic.kr/s/aHsjWgHg7G){.ext-link}
+Photos from the code camp can be found at: [[​]{.icon}https://flic.kr/s/aHsjWgHg7G](https://flic.kr/s/aHsjWgHg7G){.ext-link}
 
 \
 
 **Progress/Outcomes**
 
-There were over 100 commits to the SasView code repository, and over 50
-tickets were addressed, created or updated during the week.
+There were over 100 commits to the SasView code repository, and over 50 tickets were addressed, created or updated during the week.
 
-A survey of which versions of packages were being used was made (ticket
-[\#213](http://trac.sasview.org/ticket/213 "task: Determine which versions of packages are being used vs nominal ... (closed: fixed)"){.closed
-.ticket}) and a table of results is available [in
-pdf](http://trac.sasview.org/raw-attachment/ticket/213/sasview-dependencies-survey.pdf "Attachment 'sasview-dependencies-survey.pdf' in Ticket #213"){.attachment}.
-Excellent progress was made on migrating to wx 3.0 (ticket
-[\#216](http://trac.sasview.org/ticket/216 "enhancement: Update trunk to wx 3.0 (closed: fixed)"){.closed
-.ticket}) but was deemed too large a change to risk on a relase
-anticipated by the end of the month and so will be actually implemented
-once the release is made. Likewise, the change to the repository
-structure to remove the last vestiges of the name \*sans\* and make the
-code layout in the development environment more closely match that in
-the deployed environement (ticket
-[\#218](http://trac.sasview.org/ticket/218 "defect: Finish code reorg including removal of all mention of sans (closed: fixed)"){.closed
-.ticket}) was ready to push but deemed to risky so close to a release.
-It too will be done after this release. Finally the project to replace
-the optimizer (ticket
-[\#214](http://trac.sasview.org/ticket/214 "enhancement: Integrate BUMPS as new optimization engine (closed: fixed)"){.closed
-.ticket}) is mostly complete but again is viewed as too risky to deploy
-for this release.
+A survey of which versions of packages were being used was made (ticket [\#213](http://trac.sasview.org/ticket/213 "task: Determine which versions of packages are being used vs nominal ... (closed: fixed)"){.closed .ticket}) and a table of results is available [in pdf](http://trac.sasview.org/raw-attachment/ticket/213/sasview-dependencies-survey.pdf "Attachment 'sasview-dependencies-survey.pdf' in Ticket #213"){.attachment}. Excellent progress was made on migrating to wx 3.0 (ticket [\#216](http://trac.sasview.org/ticket/216 "enhancement: Update trunk to wx 3.0 (closed: fixed)"){.closed .ticket}) but was deemed too large a change to risk on a relase anticipated by the end of the month and so will be actually implemented once the release is made. Likewise, the change to the repository structure to remove the last vestiges of the name \*sans\* and make the code layout in the development environment more closely match that in the deployed environement (ticket [\#218](http://trac.sasview.org/ticket/218 "defect: Finish code reorg including removal of all mention of sans (closed: fixed)"){.closed .ticket}) was ready to push but deemed to risky so close to a release. It too will be done after this release. Finally the project to replace the optimizer (ticket [\#214](http://trac.sasview.org/ticket/214 "enhancement: Integrate BUMPS as new optimization engine (closed: fixed)"){.closed .ticket}) is mostly complete but again is viewed as too risky to deploy for this release.
 
-Aside from these, work covering a lot of ground was done during the code
-camp, including a new release of Refl1D. Much of this is documented to
-some extent in the commits made this week and in the tickets below.
+Aside from these, work covering a lot of ground was done during the code camp, including a new release of Refl1D. Much of this is documented to some extent in the commits made this week and in the tickets below.
 
-Importantly, several new developers (Torben Nielsen (ESS), Tobias
-Richter (Diamond) and Richard Heenan (ISIS)) were introduced to the code
-and have begun to make contributions. The existing developers made good
-use of the week to make progress on existing tasks and to address new
-ones.
+Importantly, several new developers (Torben Nielsen (ESS), Tobias Richter (Diamond) and Richard Heenan (ISIS)) were introduced to the code and have begun to make contributions. The existing developers made good use of the week to make progress on existing tasks and to address new ones.
 
-There was discussion of the direction that SasView should head in, with
-a presentation from Mathieu Doucet of his web-based data reduction using
-Mantid. He proposed a similar approach for SasView and it was agreed
-that he and Torben would work on some technology demonstrations using
-the existing SasView code as a backend in order to allow the larger
-group to make a decision later this year on the way forward. A number of
-the long-term changes planned for SasView (for example using Bumps as
-the fitting engine, re-working the data structures to include
-constraints information, and changing the way that models are
-interfaced) are also required to enable the development of a web-based
-system with access to a HPC backend.
+There was discussion of the direction that SasView should head in, with a presentation from Mathieu Doucet of his web-based data reduction using Mantid. He proposed a similar approach for SasView and it was agreed that he and Torben would work on some technology demonstrations using the existing SasView code as a backend in order to allow the larger group to make a decision later this year on the way forward. A number of the long-term changes planned for SasView (for example using Bumps as the fitting engine, re-working the data structures to include constraints information, and changing the way that models are interfaced) are also required to enable the development of a web-based system with access to a HPC backend.
 
-The general conclusion was that all participants had had a fruitful week
-and look forward to the next Code Camp. It has been suggested that we
-might increase the frequency to every 6 months, but we should at least
-plan to meet next spring.
+The general conclusion was that all participants had had a fruitful week and look forward to the next Code Camp. It has been suggested that we might increase the frequency to every 6 months, but we should at least plan to meet next spring.
 
 \
 
@@ -162,8 +110,7 @@ Gonzales
 
 fixed
 
-[Remove the dataset drop down on single fit
-pages](/ticket/235 "View ticket")
+[Remove the dataset drop down on single fit pages](/ticket/235 "View ticket")
 
 ajj
 
@@ -173,8 +120,7 @@ smk78
 
 fixed
 
-[Fits saved in Cansas format do not fit the cansas format so they cannot
-be reloaded](/ticket/233 "View ticket")
+[Fits saved in Cansas format do not fit the cansas format so they cannot be reloaded](/ticket/233 "View ticket")
 
 krzywon
 
@@ -184,8 +130,7 @@ krzywon
 
 fixed
 
-[Should be able to copy parameters in a way that is pasteable to excel
-etc](/ticket/232 "View ticket")
+[Should be able to copy parameters in a way that is pasteable to excel etc](/ticket/232 "View ticket")
 
 ajj
 
@@ -221,8 +166,7 @@ smk78
 
 fixed
 
-[Determine which versions of packages are being used vs nominal
-requirements](/ticket/213 "View ticket")
+[Determine which versions of packages are being used vs nominal requirements](/ticket/213 "View ticket")
 
 ajj
 
@@ -232,8 +176,7 @@ ajj
 
 fixed
 
-[Clicking close button on main window raises
-exception](/ticket/212 "View ticket")
+[Clicking close button on main window raises exception](/ticket/212 "View ticket")
 
 mathieu
 
@@ -253,8 +196,7 @@ butler
 
 fixed
 
-[SasView no longer writing CanSAS XML files compliant with the
-schema](/ticket/204 "View ticket")
+[SasView no longer writing CanSAS XML files compliant with the schema](/ticket/204 "View ticket")
 
 King
 
@@ -287,8 +229,7 @@ Milestone: SasView 3.1.0 [(9 matches)]{.numrows} {#milestone-sasview-3.1.0-9-mat
 
 wontfix
 
-[Simultaneous Fit panel \"easy setup\" visually broken with wx
-3.0](/ticket/241 "View ticket")
+[Simultaneous Fit panel \"easy setup\" visually broken with wx 3.0](/ticket/241 "View ticket")
 
 ajj
 
@@ -298,8 +239,7 @@ ajj
 
 fixed
 
-[Add warning about using the dataset drop down on Batch
-page](/ticket/234 "View ticket")
+[Add warning about using the dataset drop down on Batch page](/ticket/234 "View ticket")
 
 smk78
 
@@ -307,8 +247,7 @@ smk78
 
 fixed
 
-[Provide description of NIST 2D formats read by
-SasView](/ticket/226 "View ticket")
+[Provide description of NIST 2D formats read by SasView](/ticket/226 "View ticket")
 
 butler
 
@@ -318,8 +257,7 @@ smk78
 
 fixed
 
-[Restructure documentation infrastructure -
-implement](/ticket/221 "View ticket")
+[Restructure documentation infrastructure - implement](/ticket/221 "View ticket")
 
 King/Parker
 
@@ -329,8 +267,7 @@ butler
 
 fixed
 
-[Restructure documentation infrastructure - agree
-technology/plan](/ticket/220 "View ticket")
+[Restructure documentation infrastructure - agree technology/plan](/ticket/220 "View ticket")
 
 Parker/Jackson/King/Butler
 
@@ -340,8 +277,7 @@ butler
 
 fixed
 
-[Finish code reorg including removal of all mention of
-sans](/ticket/218 "View ticket")
+[Finish code reorg including removal of all mention of sans](/ticket/218 "View ticket")
 
 krzywon
 
@@ -455,8 +391,7 @@ Milestone: Admin Tasks [(10 matches)]{.numrows} {#milestone-admin-tasks-10-match
 
 [\#239](/ticket/239 "View ticket")
 
-[Need to verify UTK vs. Caltech License
-ownership](/ticket/239 "View ticket")
+[Need to verify UTK vs. Caltech License ownership](/ticket/239 "View ticket")
 
 butler
 
@@ -476,8 +411,7 @@ butler
 
 fixed
 
-[Build System consistency and robustness - scripts in
-repo](/ticket/224 "View ticket")
+[Build System consistency and robustness - scripts in repo](/ticket/224 "View ticket")
 
 Tobias Richter
 
@@ -487,8 +421,7 @@ butler
 
 obsolete
 
-[Build System consistency and robustness -
-packages](/ticket/223 "View ticket")
+[Build System consistency and robustness - packages](/ticket/223 "View ticket")
 
 Jackson/Krzywon/Doucet/Torben
 
@@ -498,8 +431,7 @@ butler
 
 fixed
 
-[Build System consistency and robustness- wiki
-pages](/ticket/222 "View ticket")
+[Build System consistency and robustness- wiki pages](/ticket/222 "View ticket")
 
 Jackson
 
@@ -519,8 +451,7 @@ butler
 
 invalid
 
-[Verify Correctness of Shulz Zimm
-Distribution](/ticket/217 "View ticket")
+[Verify Correctness of Shulz Zimm Distribution](/ticket/217 "View ticket")
 
 gonzales/butler/ajj/heenan
 
@@ -569,8 +500,7 @@ Milestone: SasView 5.1.0 [(1 match)]{.numrows} {#milestone-sasview-5.1.0-1-match
 
 [\#231](/ticket/231 "View ticket")
 
-[Option to send data to fit panel cloned from existing
-one](/ticket/231 "View ticket")
+[Option to send data to fit panel cloned from existing one](/ticket/231 "View ticket")
 
 ajj
 
@@ -599,8 +529,7 @@ butler
 
 invalid
 
-[Add Method to Save and Load Fitting Parameters When Saving/Loading
-Fits](/ticket/236 "View ticket")
+[Add Method to Save and Load Fitting Parameters When Saving/Loading Fits](/ticket/236 "View ticket")
 
 krzywon
 
@@ -610,7 +539,6 @@ krzywon
 
 fixed
 
-[Default \"load data\" directory to the last one
-used](/ticket/230 "View ticket")
+[Default \"load data\" directory to the last one used](/ticket/230 "View ticket")
 
 ajj

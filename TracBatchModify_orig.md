@@ -15,11 +15,9 @@ Trac Ticket Batch Modification {#TracTicketBatchModification}
 -   [Logging](http://trac.sasview.org/wiki/TracLogging){.False}
 -   [Permissions](http://trac.sasview.org/wiki/TracPermissions){.False}
 -   [The Wiki](http://trac.sasview.org/wiki/TracWiki){.False}
--   [Wiki
-    Formatting](http://trac.sasview.org/wiki/WikiFormatting){.False}
+-   [Wiki Formatting](http://trac.sasview.org/wiki/WikiFormatting){.False}
 -   [Timeline](http://trac.sasview.org/wiki/TracTimeline){.False}
--   [Repository
-    Browser](http://trac.sasview.org/wiki/TracBrowser){.False}
+-   [Repository Browser](http://trac.sasview.org/wiki/TracBrowser){.False}
 -   [Revision Log](http://trac.sasview.org/wiki/TracRevisionLog){.False}
 -   [Changesets](http://trac.sasview.org/wiki/TracChangeset){.False}
 -   [Tickets](http://trac.sasview.org/wiki/TracTickets){.False}
@@ -32,18 +30,11 @@ Trac Ticket Batch Modification {#TracTicketBatchModification}
 -   [Notification](http://trac.sasview.org/wiki/TracNotification){.False}
 :::
 
-From [custom query](http://trac.sasview.org/wiki/TracQuery){.wiki}
-results Trac provides support for modifying a batch of tickets in one
-request.
+From [custom query](http://trac.sasview.org/wiki/TracQuery){.wiki} results Trac provides support for modifying a batch of tickets in one request.
 
-To perform a batch modification select the tickets you wish to modify
-and set the new field values using the section underneath the query
-results.
+To perform a batch modification select the tickets you wish to modify and set the new field values using the section underneath the query results.
 
 List fields {#Listfields}
 -----------
 
-The `Keywords` and `Cc` fields are treated as lists, where list items
-can be added and/or removed in addition of replacing the entire list
-value. All list field controls accept multiple items (i.e. multiple
-keywords or cc addresses).
+The `Keywords` and `Cc` fields are treated as lists, where list items can be added and/or removed in addition of replacing the entire list value. All list field controls accept multiple items (i.e. multiple keywords or cc addresses).

@@ -7,12 +7,10 @@ Administrative Tasks {#AdministrativeTasks}
 :   Provide ability to submit bug report directly from SasView
 
 [\#44](/ticket/44 "Need to review all uses of pop-up information and the information bar"){.new}
-:   Need to review all uses of pop-up information and the information
-    bar
+:   Need to review all uses of pop-up information and the information bar
 
 [\#74](/ticket/74 "Verify that constrained simultaneous fitting provides FISH level ..."){.closed}
-:   Verify that constrained simultaneous fitting provides FISH level
-    constraint options
+:   Verify that constrained simultaneous fitting provides FISH level constraint options
 
 [\#92](/ticket/92 "auto builds (win, osx10.4) at NIST"){.closed}
 :   auto builds (win, osx10.4) at NIST
@@ -111,8 +109,7 @@ Administrative Tasks {#AdministrativeTasks}
 :   Generate Zenodo DOI\'s for 4.0-beta and 4.0 release
 
 [\#690](/ticket/690 "Update acknowledgement text in local_config.py when corfunc branch is ..."){.closed}
-:   Update acknowledgement text in local\_config.py when corfunc branch
-    is merged
+:   Update acknowledgement text in local\_config.py when corfunc branch is merged
 
 [\#691](/ticket/691 "Generate Zenodo DOI for 4.1 release when ready"){.closed}
 :   Generate Zenodo DOI for 4.1 release when ready
@@ -145,8 +142,7 @@ Administrative Tasks {#AdministrativeTasks}
 :   Provide information on supported platforms
 
 [\#831](/ticket/831 "only process ticket updates from checkin messages when merged to master"){.closed}
-:   only process ticket updates from checkin messages when merged to
-    master
+:   only process ticket updates from checkin messages when merged to master
 
 [\#840](/ticket/840 "update version number"){.closed}
 :   update version number
@@ -167,8 +163,7 @@ Administrative Tasks {#AdministrativeTasks}
 :   About box points to misleading contributors page on Github
 
 [\#914](/ticket/914 "Update install instructions / release notes for users who have Xcode ..."){.new}
-:   Update install instructions / release notes for users who have Xcode
-    installed but haven\'t authorised command line tools
+:   Update install instructions / release notes for users who have Xcode installed but haven\'t authorised command line tools
 
 [\#921](/ticket/921 "Improve developer communication methods"){.closed}
 :   Improve developer communication methods

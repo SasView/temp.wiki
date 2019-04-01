@@ -71,11 +71,9 @@ Documentation & Training
 -   Richard Heenan
 -   Paul Butler
 
-Documentation [Rework
-Proposal](http://trac.sasview.org/wiki/Rework%20Proposal)
+Documentation [Rework Proposal](http://trac.sasview.org/wiki/Rework%20Proposal)
 
-Model [Documentation
-Checks](http://trac.sasview.org/wiki/Documentation%20Checks)
+Model [Documentation Checks](http://trac.sasview.org/wiki/Documentation%20Checks)
 
 SESANS
 ------

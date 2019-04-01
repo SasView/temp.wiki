@@ -22,11 +22,9 @@ Sasmodels {#Sasmodels}
 -   Miguel Gonzales
 -   Richard Heenan
 
-[Sasmodel
-minutes](http://trac.sasview.org/wiki/CodeCampIV/Planning/WorkingGroups/SasmodelsMinutes){.wiki}
+[Sasmodel minutes](http://trac.sasview.org/wiki/CodeCampIV/Planning/WorkingGroups/SasmodelsMinutes){.wiki}
 
-[ListofModels](http://trac.sasview.org/wiki/ListofModels){.wiki} for
-conversion (& status)
+[ListofModels](http://trac.sasview.org/wiki/ListofModels){.wiki} for conversion (& status)
 
 Sasmodels integration / build {#Sasmodelsintegrationbuild}
 -----------------------------
@@ -34,8 +32,7 @@ Sasmodels integration / build {#Sasmodelsintegrationbuild}
 -   Andrew Jackson
 -   Torben Nielsen
 
-[Build System
-Minutes](http://trac.sasview.org/wiki/CodeCampIV/Planning/WorkingGroups/Build_Minutes_CC4){.wiki}
+[Build System Minutes](http://trac.sasview.org/wiki/CodeCampIV/Planning/WorkingGroups/Build_Minutes_CC4){.wiki}
 
 Documentation & Training {#DocumentationTraining}
 ------------------------
@@ -43,8 +40,6 @@ Documentation & Training {#DocumentationTraining}
 -   Steve King
 -   Paul Butler
 
-Documentation [Rework
-Proposal](http://trac.sasview.org/wiki/Rework%20Proposal){.wiki}
+Documentation [Rework Proposal](http://trac.sasview.org/wiki/Rework%20Proposal){.wiki}
 
-Model [Documentation
-Checks](http://trac.sasview.org/wiki/Documentation%20Checks){.wiki}
+Model [Documentation Checks](http://trac.sasview.org/wiki/Documentation%20Checks){.wiki}

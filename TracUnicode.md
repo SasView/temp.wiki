@@ -28,37 +28,25 @@ Table of Contents
 -   [RSS Support](TracRss)
 -   [Notification](TracNotification)
 
-Trac stores all text using UTF-8 encoding, including text in tickets and
-wiki pages. Internal processing of text uses true Unicode
-representations.
+Trac stores all text using UTF-8 encoding, including text in tickets and wiki pages. Internal processing of text uses true Unicode representations.
 
 As such, it supports most (all?) commonly used character encodings.
 
-If the default encoding in your source code repository is not UTF-8, you
-can specify it in the
-[trac.ini](http://trac.sasview.org/wiki/TracIni#trac-section) , for
-example:
+If the default encoding in your source code repository is not UTF-8, you can specify it in the [trac.ini](http://trac.sasview.org/wiki/TracIni#trac-section) , for example:
 
     default_charset = gbk
 
-You also must make sure that your [​database
-backend](http://trac.edgewall.org/intertrac/DatabaseBackend "DatabaseBackend in Trac project trac")
-stores its data in UTF-8; otherwise strange things will happen.
+You also must make sure that your [​database backend](http://trac.edgewall.org/intertrac/DatabaseBackend "DatabaseBackend in Trac project trac") stores its data in UTF-8; otherwise strange things will happen.
 
-To convert your database to UTF-8, the easiest way is to dump the
-database, convert the dump into UTF-8 and then import the converted dump
-back into the database.\
-You can use
-[​iconv](http://www.gnu.org/software/libiconv/documentation/libiconv/iconv.1.html)
-to convert the dump.
+To convert your database to UTF-8, the easiest way is to dump the database, convert the dump into UTF-8 and then import the converted dump back into the database.\
+You can use [​iconv](http://www.gnu.org/software/libiconv/documentation/libiconv/iconv.1.html) to convert the dump.
 
 Examples
 --------
 
 ### Arabic
 
-تراك يقوم بحفظ كل الكلمات باستخدام صيغة UTF-8، بما في ذلك الكلمات
-المستخدمة في صفحات التيكت والويكي.
+تراك يقوم بحفظ كل الكلمات باستخدام صيغة UTF-8، بما في ذلك الكلمات المستخدمة في صفحات التيكت والويكي.
 
 ### Bulgarian
 
@@ -86,8 +74,7 @@ Il est possible d\'écrire en Français : à, ç, û, ...
 
 ### German
 
-Trac-Wiki muß auch deutsche Umlaute richtig anzeigen: ö, ä, ü, Ä, Ö, Ü;
-und das scharfe ß
+Trac-Wiki muß auch deutsche Umlaute richtig anzeigen: ö, ä, ü, Ä, Ö, Ü; und das scharfe ß
 
 ### Greek
 
@@ -123,28 +110,21 @@ Latviešu valoda arī strādā!
 
 ### Lithuanian
 
-Sudalyvaukime ir mes. Ar veikia lietuviškos raidės? ąčęėįšųūž ĄČĘĖĮŠŲŪŽ
-Žinoma, kad veikia Kas tie mes?
+Sudalyvaukime ir mes. Ar veikia lietuviškos raidės? ąčęėįšųūž ĄČĘĖĮŠŲŪŽ Žinoma, kad veikia Kas tie mes?
 
 ### Persian (Farsi)
 
-این یک متن فارسی است ولی امکان نوشتن مستقیم فارسی نیست چون حالت متن از
-راست به چپ و جود ندارد برای فارسی نوشتن باید از HTML استفاده کنید.
+این یک متن فارسی است ولی امکان نوشتن مستقیم فارسی نیست چون حالت متن از راست به چپ و جود ندارد برای فارسی نوشتن باید از HTML استفاده کنید.
 
-این نمونه یک متن از راست به چپ فارسی است که در HTML نوشته شده تا اعداد
-12345 و حروف لاتین ABCDEF در محل خودشان نمایش داده شوند.
+این نمونه یک متن از راست به چپ فارسی است که در HTML نوشته شده تا اعداد 12345 و حروف لاتین ABCDEF در محل خودشان نمایش داده شوند.
 
 ### Polish
 
-Pchnąć w tę łódź jeża lub osiem skrzyń fig; Nocna gżegżółka zawsze
-dzienną przekuka.
+Pchnąć w tę łódź jeża lub osiem skrzyń fig; Nocna gżegżółka zawsze dzienną przekuka.
 
 ### Portuguese
 
-É possível guardar caracteres especias da língua portuguesa, incluindo o
-símbolo da moeda européia \'€\', trema \'ü\', crase \'à\', agudos
-\'áéíóú\', circunflexos \'âêô\', til \'ãõ\', cedilha \'ç\', ordinais
-\'ªº\', grau \'°¹²³\'.
+É possível guardar caracteres especias da língua portuguesa, incluindo o símbolo da moeda européia \'€\', trema \'ü\', crase \'à\', agudos \'áéíóú\', circunflexos \'âêô\', til \'ãõ\', cedilha \'ç\', ordinais \'ªº\', grau \'°¹²³\'.
 
 ### Russian
 
@@ -152,8 +132,7 @@ símbolo da moeda européia \'€\', trema \'ü\', crase \'à\', agudos
 
 ### Serbian
 
-Podržan, uprkos činjenici da se za njegovo pisanje koriste чак два
-алфабета.
+Podržan, uprkos činjenici da se za njegovo pisanje koriste чак два алфабета.
 
 ### Slovenian
 
@@ -161,8 +140,7 @@ Ta suhi škafec pušča vodo že od nekdaj!
 
 ### Spanish
 
-Esto es un pequeño texto en Español, donde el veloz murciélago hindú
-comía cardlllo y kiwi
+Esto es un pequeño texto en Español, donde el veloz murciélago hindú comía cardlllo y kiwi
 
 ### Swedish
 

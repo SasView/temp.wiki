@@ -51,8 +51,7 @@ lewis
 
 obsolete
 
-[Data2D stores no information about the shape/dimensionality of the
-data](/ticket/622 "View ticket")
+[Data2D stores no information about the shape/dimensionality of the data](/ticket/622 "View ticket")
 
 lewis
 
@@ -68,8 +67,7 @@ butler
 
 fixed
 
-[Need to develop \"marketplace\" for new
-models](/ticket/585 "View ticket")
+[Need to develop \"marketplace\" for new models](/ticket/585 "View ticket")
 
 lewis
 
@@ -79,8 +77,7 @@ butler
 
 fixed
 
-[Saving plot as Raw RGBA format generates an image-less
-file](/ticket/447 "View ticket")
+[Saving plot as Raw RGBA format generates an image-less file](/ticket/447 "View ticket")
 
 smk78
 
@@ -90,8 +87,7 @@ smk78
 
 fixed
 
-[Re-position of Add Text in a plot panel is not
-possible](/ticket/445 "View ticket")
+[Re-position of Add Text in a plot panel is not possible](/ticket/445 "View ticket")
 
 lewis
 
@@ -119,8 +115,7 @@ butler
 
 fixed
 
-[Unselect all data does not include
-sub-datasets](/ticket/259 "View ticket")
+[Unselect all data does not include sub-datasets](/ticket/259 "View ticket")
 
 lewis
 
@@ -153,8 +148,7 @@ Milestone: SasView 4.1.0 [(91 matches)]{.numrows} {#milestone-sasview-4.1.0-91-m
 
 duplicate
 
-[blank fit page when selecting old style plugin after
-reload](/ticket/781 "View ticket")
+[blank fit page when selecting old style plugin after reload](/ticket/781 "View ticket")
 
 butler
 
@@ -164,8 +158,7 @@ pkienzle
 
 fixed
 
-[GUI warning about P(r) not using multiple data
-sets](/ticket/779 "View ticket")
+[GUI warning about P(r) not using multiple data sets](/ticket/779 "View ticket")
 
 piotr
 
@@ -175,8 +168,7 @@ wojciech
 
 fixed
 
-[\_handle error at non-opencl platform when data is
-loaded](/ticket/778 "View ticket")
+[\_handle error at non-opencl platform when data is loaded](/ticket/778 "View ticket")
 
 wojciech
 
@@ -186,8 +178,7 @@ wojciech
 
 fixed
 
-[Verify if ESS 4.1 builds are properly linking to page anchors in help
-documentation](/ticket/777 "View ticket")
+[Verify if ESS 4.1 builds are properly linking to page anchors in help documentation](/ticket/777 "View ticket")
 
 wojciech
 
@@ -197,8 +188,7 @@ smk78
 
 fixed
 
-[Link to documentation on available library
-routines](/ticket/772 "View ticket")
+[Link to documentation on available library routines](/ticket/772 "View ticket")
 
 wojciech
 
@@ -208,8 +198,7 @@ butler
 
 fixed
 
-[Raise an error if function name is blank for New Plugin
-Model](/ticket/770 "View ticket")
+[Raise an error if function name is blank for New Plugin Model](/ticket/770 "View ticket")
 
 piotr
 
@@ -239,8 +228,7 @@ richardh
 
 wontfix
 
-[Allow adding multiple c files into
-sasmodels-marketplace](/ticket/765 "View ticket")
+[Allow adding multiple c files into sasmodels-marketplace](/ticket/765 "View ticket")
 
 wojciech
 
@@ -248,8 +236,7 @@ wojciech
 
 fixed
 
-[(Simple) New Plugin Model editor creates files even if it doesn\'t
-compile/pass testing](/ticket/762 "View ticket")
+[(Simple) New Plugin Model editor creates files even if it doesn\'t compile/pass testing](/ticket/762 "View ticket")
 
 smk78
 
@@ -259,8 +246,7 @@ smk78
 
 fixed
 
-[Deleting all data when a constrained fit page is open leaves only the
-constrained fit page left](/ticket/761 "View ticket")
+[Deleting all data when a constrained fit page is open leaves only the constrained fit page left](/ticket/761 "View ticket")
 
 krzywon
 
@@ -270,8 +256,7 @@ krzywon
 
 fixed
 
-[ordering of parameters in multiplication model
-P(Q)S(Q)](/ticket/760 "View ticket")
+[ordering of parameters in multiplication model P(Q)S(Q)](/ticket/760 "View ticket")
 
 Paul Kienzle \<pkienzle\@gmail.com
 
@@ -281,8 +266,7 @@ richardh
 
 fixed
 
-[selecting params to fit before sending data to fit gives access
-violation](/ticket/758 "View ticket")
+[selecting params to fit before sending data to fit gives access violation](/ticket/758 "View ticket")
 
 richardh
 
@@ -290,8 +274,7 @@ richardh
 
 fixed
 
-[Change category \"Customized Models\" to \"Plugin
-Models\"](/ticket/756 "View ticket")
+[Change category \"Customized Models\" to \"Plugin Models\"](/ticket/756 "View ticket")
 
 butler
 
@@ -301,8 +284,7 @@ smk78
 
 duplicate
 
-[S(q) models should not have scale and background parameters
-added](/ticket/755 "View ticket")
+[S(q) models should not have scale and background parameters added](/ticket/755 "View ticket")
 
 ajj
 
@@ -330,8 +312,7 @@ richardh
 
 fixed
 
-[load\_models now ignores old sasview 3 custom
-models](/ticket/751 "View ticket")
+[load\_models now ignores old sasview 3 custom models](/ticket/751 "View ticket")
 
 mathieu
 
@@ -351,8 +332,7 @@ ajj
 
 fixed
 
-[Also allow the Python Shell/Editor to be invoked from the Fitting \>
-Edit Custom Models sub-menu](/ticket/749 "View ticket")
+[Also allow the Python Shell/Editor to be invoked from the Fitting \> Edit Custom Models sub-menu](/ticket/749 "View ticket")
 
 smk78
 
@@ -362,8 +342,7 @@ richardh
 
 duplicate
 
-[plug-in model unit tests from python shell not always
-working?](/ticket/748 "View ticket")
+[plug-in model unit tests from python shell not always working?](/ticket/748 "View ticket")
 
 pkienzle
 
@@ -381,8 +360,7 @@ wojciech
 
 fixed
 
-[Consider revising the SESANS data format read by
-SasView](/ticket/743 "View ticket")
+[Consider revising the SESANS data format read by SasView](/ticket/743 "View ticket")
 
 wimbouwman
 
@@ -392,8 +370,7 @@ wimbouwman
 
 fixed
 
-[after copy & paste parameters, \"please select parameters to
-fit\"](/ticket/742 "View ticket")
+[after copy & paste parameters, \"please select parameters to fit\"](/ticket/742 "View ticket")
 
 piotr
 
@@ -463,8 +440,7 @@ dirk
 
 fixed
 
-[Let a custom model class name differ from its model
-name](/ticket/732 "View ticket")
+[Let a custom model class name differ from its model name](/ticket/732 "View ticket")
 
 mathieu
 
@@ -474,8 +450,7 @@ mathieu
 
 fixed
 
-[Theories not deleted when before loading project
-file](/ticket/730 "View ticket")
+[Theories not deleted when before loading project file](/ticket/730 "View ticket")
 
 krzywon
 
@@ -495,8 +470,7 @@ wimbouwman
 
 invalid
 
-[Fitting Range and Checked Fit Parameters Not
-Saved](/ticket/722 "View ticket")
+[Fitting Range and Checked Fit Parameters Not Saved](/ticket/722 "View ticket")
 
 krzywon
 
@@ -504,8 +478,7 @@ krzywon
 
 fixed
 
-[Incorporate instructions for running the SESANS
-GUI](/ticket/720 "View ticket")
+[Incorporate instructions for running the SESANS GUI](/ticket/720 "View ticket")
 
 smk78
 
@@ -555,8 +528,7 @@ smk78
 
 fixed
 
-[Update data\_formats.rst when File Converter branch
-merged](/ticket/709 "View ticket")
+[Update data\_formats.rst when File Converter branch merged](/ticket/709 "View ticket")
 
 smk78
 
@@ -586,8 +558,7 @@ ajj
 
 fixed
 
-[Add documentation on Hankel transformation for
-SESANS](/ticket/704 "View ticket")
+[Add documentation on Hankel transformation for SESANS](/ticket/704 "View ticket")
 
 wimbouwman
 
@@ -597,8 +568,7 @@ wimbouwman
 
 fixed
 
-[Make the Python Shell Check Model error/info popup window
-bigger](/ticket/703 "View ticket")
+[Make the Python Shell Check Model error/info popup window bigger](/ticket/703 "View ticket")
 
 piotr
 
@@ -608,8 +578,7 @@ smk78
 
 fixed
 
-[Update documentation of data formats to Include
-SESANS](/ticket/701 "View ticket")
+[Update documentation of data formats to Include SESANS](/ticket/701 "View ticket")
 
 wimbouwman
 
@@ -629,8 +598,7 @@ smk78
 
 fixed
 
-[Remove Select All parameters checkbox from
-FitPage](/ticket/698 "View ticket")
+[Remove Select All parameters checkbox from FitPage](/ticket/698 "View ticket")
 
 mathieu
 
@@ -640,8 +608,7 @@ smk78
 
 fixed
 
-[Change default for parameter selection boxes on
-FitPage](/ticket/697 "View ticket")
+[Change default for parameter selection boxes on FitPage](/ticket/697 "View ticket")
 
 mathieu
 
@@ -661,8 +628,7 @@ richardh
 
 fixed
 
-[Compute button does nothing when there is data in the fit
-page](/ticket/694 "View ticket")
+[Compute button does nothing when there is data in the fit page](/ticket/694 "View ticket")
 
 ajj
 
@@ -692,8 +658,7 @@ smk78
 
 fixed
 
-[Generate Zenodo DOI for 4.1 release when
-ready](/ticket/691 "View ticket")
+[Generate Zenodo DOI for 4.1 release when ready](/ticket/691 "View ticket")
 
 ajj
 
@@ -703,8 +668,7 @@ smk78
 
 fixed
 
-[Update acknowledgement text in local\_config.py when corfunc branch is
-merged](/ticket/690 "View ticket")
+[Update acknowledgement text in local\_config.py when corfunc branch is merged](/ticket/690 "View ticket")
 
 smk78
 
@@ -714,8 +678,7 @@ smk78
 
 fixed
 
-[Generate Zenodo DOI\'s for 4.0-beta and 4.0
-release](/ticket/689 "View ticket")
+[Generate Zenodo DOI\'s for 4.0-beta and 4.0 release](/ticket/689 "View ticket")
 
 smk78
 
@@ -723,8 +686,7 @@ smk78
 
 fixed
 
-[data explorer file boxes need to be
-expandable](/ticket/688 "View ticket")
+[data explorer file boxes need to be expandable](/ticket/688 "View ticket")
 
 piotr
 
@@ -764,8 +726,7 @@ smk78
 
 fixed
 
-[copy paste parameters should also copy
-constraints](/ticket/682 "View ticket")
+[copy paste parameters should also copy constraints](/ticket/682 "View ticket")
 
 piotr
 
@@ -785,8 +746,7 @@ ajj
 
 wontfix
 
-[Hard crash when running complex model on
-GPU](/ticket/678 "View ticket")
+[Hard crash when running complex model on GPU](/ticket/678 "View ticket")
 
 pkienzle
 
@@ -814,8 +774,7 @@ pkienzle
 
 fixed
 
-[custom models override builtin models of the same
-name](/ticket/673 "View ticket")
+[custom models override builtin models of the same name](/ticket/673 "View ticket")
 
 mathieu
 
@@ -835,8 +794,7 @@ pkienzle
 
 fixed
 
-[custom models not appearing with structure factor
-button](/ticket/664 "View ticket")
+[custom models not appearing with structure factor button](/ticket/664 "View ticket")
 
 mathieu
 
@@ -846,8 +804,7 @@ pkienzle
 
 fixed
 
-[Allow editing of C models from SasView GUI
-tools](/ticket/662 "View ticket")
+[Allow editing of C models from SasView GUI tools](/ticket/662 "View ticket")
 
 piotr
 
@@ -867,8 +824,7 @@ lewis
 
 fixed
 
-[Logging is broken when \"error while determining build number\" is
-emitted](/ticket/652 "View ticket")
+[Logging is broken when \"error while determining build number\" is emitted](/ticket/652 "View ticket")
 
 wojciech
 
@@ -878,8 +834,7 @@ smk78
 
 fixed
 
-[Instrumental smearing not set automatically based on
-data](/ticket/638 "View ticket")
+[Instrumental smearing not set automatically based on data](/ticket/638 "View ticket")
 
 mathieu
 
@@ -929,8 +884,7 @@ pkienzle
 
 fixed
 
-[Problem with Generic Scattering Calculator
-buttons](/ticket/616 "View ticket")
+[Problem with Generic Scattering Calculator buttons](/ticket/616 "View ticket")
 
 butler
 
@@ -940,8 +894,7 @@ butler
 
 fixed
 
-[min value on flat background should not be zero but
--inf](/ticket/581 "View ticket")
+[min value on flat background should not be zero but -inf](/ticket/581 "View ticket")
 
 richardh
 
@@ -971,8 +924,7 @@ richardh
 
 fixed
 
-[Remove MutiplicationModel.py once replacement from Sasmodels is
-available](/ticket/548 "View ticket")
+[Remove MutiplicationModel.py once replacement from Sasmodels is available](/ticket/548 "View ticket")
 
 pkienzle
 
@@ -982,8 +934,7 @@ ajj
 
 fixed
 
-[Change category management to load from models rather than default json
-file](/ticket/535 "View ticket")
+[Change category management to load from models rather than default json file](/ticket/535 "View ticket")
 
 mathieu
 
@@ -1003,8 +954,7 @@ butler
 
 fixed
 
-[Support loading of data files from Anton Parr
-SAXSess](/ticket/500 "View ticket")
+[Support loading of data files from Anton Parr SAXSess](/ticket/500 "View ticket")
 
 krzywon
 
@@ -1014,8 +964,7 @@ ajj
 
 fixed
 
-[Data Operations should allow for reasonable numerical fluctuations in
-q](/ticket/493 "View ticket")
+[Data Operations should allow for reasonable numerical fluctuations in q](/ticket/493 "View ticket")
 
 mathieu
 
@@ -1045,8 +994,7 @@ krzywon
 
 duplicate
 
-[Save Project and Save Analysis don\'t open on double
-clicking](/ticket/415 "View ticket")
+[Save Project and Save Analysis don\'t open on double clicking](/ticket/415 "View ticket")
 
 krzywon
 
@@ -1056,8 +1004,7 @@ krzywon
 
 fixed
 
-[Problem with multishell model - glitches at high
-Q](/ticket/288 "View ticket")
+[Problem with multishell model - glitches at high Q](/ticket/288 "View ticket")
 
 ajj
 
@@ -1077,8 +1024,7 @@ butler
 
 worksforme
 
-[Request for (x,y,e) readback from graph on mouse
-over](/ticket/185 "View ticket")
+[Request for (x,y,e) readback from graph on mouse over](/ticket/185 "View ticket")
 
 smk78
 
@@ -1086,8 +1032,7 @@ smk78
 
 fixed
 
-[Save Analysis doesn\'t work for combined
-models](/ticket/10 "View ticket")
+[Save Analysis doesn\'t work for combined models](/ticket/10 "View ticket")
 
 jhjcho
 
@@ -1110,8 +1055,7 @@ Milestone: SasView 4.2.0 [(8 matches)]{.numrows} {#milestone-sasview-4.2.0-8-mat
 
 fixed
 
-[core\_shell\_parallelepiped 1-D model is
-incorrect](/ticket/786 "View ticket")
+[core\_shell\_parallelepiped 1-D model is incorrect](/ticket/786 "View ticket")
 
 butler
 
@@ -1121,8 +1065,7 @@ pkienzle
 
 fixed
 
-[Add 3D integral to Correlation Function
-analysis](/ticket/784 "View ticket")
+[Add 3D integral to Correlation Function analysis](/ticket/784 "View ticket")
 
 lewis
 
@@ -1142,8 +1085,7 @@ dirk
 
 fixed
 
-[Sum/Product Models don\'t do what they
-should](/ticket/767 "View ticket")
+[Sum/Product Models don\'t do what they should](/ticket/767 "View ticket")
 
 lewis
 
@@ -1153,8 +1095,7 @@ smk78
 
 fixed
 
-[Recalculate P(Q) and S(Q) components on model
-update.](/ticket/741 "View ticket")
+[Recalculate P(Q) and S(Q) components on model update.](/ticket/741 "View ticket")
 
 lewis
 
@@ -1207,15 +1148,13 @@ Milestone: SasView 5.0.0 [(2 matches)]{.numrows} {#milestone-sasview-5.0.0-2-mat
 
 fixed
 
-[advanced plug-in model editor -
-improvements](/ticket/754 "View ticket")
+[advanced plug-in model editor - improvements](/ticket/754 "View ticket")
 
 richardh
 
 [\#747](/ticket/747 "View ticket")
 
-[Make it easier to use the same fit set-up with different data
-sets](/ticket/747 "View ticket")
+[Make it easier to use the same fit set-up with different data sets](/ticket/747 "View ticket")
 
 richardh
 
@@ -1240,8 +1179,7 @@ butler
 
 [\#773](/ticket/773 "View ticket")
 
-[Need to add a \"license\" field for each model in the
-marketplace](/ticket/773 "View ticket")
+[Need to add a \"license\" field for each model in the marketplace](/ticket/773 "View ticket")
 
 piotr
 
@@ -1279,8 +1217,7 @@ ajj
 
 fixed
 
-[deemphasize closed tickets in trac ticket
-lists](/ticket/740 "View ticket")
+[deemphasize closed tickets in trac ticket lists](/ticket/740 "View ticket")
 
 pkienzle
 
@@ -1316,8 +1253,7 @@ smk78
 
 [\#681](/ticket/681 "View ticket")
 
-[Move All Package Dependencies to a Single
-Place](/ticket/681 "View ticket")
+[Move All Package Dependencies to a Single Place](/ticket/681 "View ticket")
 
 piotr
 
@@ -1338,8 +1274,7 @@ Milestone: SasView 4.3.0 [(8 matches)]{.numrows} {#milestone-sasview-4.3.0-8-mat
 
 [\#787](/ticket/787 "View ticket")
 
-[models with the same name in different directories will not be
-distinguished](/ticket/787 "View ticket")
+[models with the same name in different directories will not be distinguished](/ticket/787 "View ticket")
 
 butler
 
@@ -1347,8 +1282,7 @@ pkienzle
 
 [\#785](/ticket/785 "View ticket")
 
-[Add volume fraction profile to Correlation Function
-analysis](/ticket/785 "View ticket")
+[Add volume fraction profile to Correlation Function analysis](/ticket/785 "View ticket")
 
 smk78
 
@@ -1356,15 +1290,13 @@ smk78
 
 [\#764](/ticket/764 "View ticket")
 
-[redefine rectangular distribution
-parameters](/ticket/764 "View ticket")
+[redefine rectangular distribution parameters](/ticket/764 "View ticket")
 
 pkienzle
 
 [\#757](/ticket/757 "View ticket")
 
-[improve multilayer\_vesicle model and
-vesicle](/ticket/757 "View ticket")
+[improve multilayer\_vesicle model and vesicle](/ticket/757 "View ticket")
 
 richardh
 
@@ -1376,8 +1308,7 @@ jhbakker
 
 [\#715](/ticket/715 "View ticket")
 
-[resolution calculation does not check for basis of support between q
-points](/ticket/715 "View ticket")
+[resolution calculation does not check for basis of support between q points](/ticket/715 "View ticket")
 
 pkienzle
 
@@ -1391,8 +1322,7 @@ dirk
 
 [\#686](/ticket/686 "View ticket")
 
-[Add some magnetic datasets to the test data
-folder](/ticket/686 "View ticket")
+[Add some magnetic datasets to the test data folder](/ticket/686 "View ticket")
 
 dirk
 
@@ -1413,8 +1343,7 @@ Milestone: SasView 5.1.0 [(1 match)]{.numrows} {#milestone-sasview-5.1.0-1-match
 
 [\#745](/ticket/745 "View ticket")
 
-[Consider saving the results of every fit in a
-session](/ticket/745 "View ticket")
+[Consider saving the results of every fit in a session](/ticket/745 "View ticket")
 
 richardh
 
@@ -1433,8 +1362,7 @@ Milestone: SasView Next Release +1 [(10 matches)]{.numrows} {#milestone-sasview-
 
 [\#780](/ticket/780 "View ticket")
 
-[let the user set effective radius in
-P(Q)\*S(Q)](/ticket/780 "View ticket")
+[let the user set effective radius in P(Q)\*S(Q)](/ticket/780 "View ticket")
 
 pkienzle
 
@@ -1454,8 +1382,7 @@ smk78
 
 [\#717](/ticket/717 "View ticket")
 
-[calculate all I(q) values needed for 1D resolution in one
-call](/ticket/717 "View ticket")
+[calculate all I(q) values needed for 1D resolution in one call](/ticket/717 "View ticket")
 
 pkienzle
 
@@ -1501,8 +1428,7 @@ smk78
 
 wontfix
 
-[On Mac with WX 3.0 can kill fitting perspective and can\'t get it
-back](/ticket/250 "View ticket")
+[On Mac with WX 3.0 can kill fitting perspective and can\'t get it back](/ticket/250 "View ticket")
 
 ajj
 
@@ -1525,15 +1451,13 @@ Milestone: sasmodels 1.0 [(4 matches)]{.numrows} {#milestone-sasmodels-1.0-4-mat
 
 fixed
 
-[Orientation of stacked\_discs model does not
-work](/ticket/775 "View ticket")
+[Orientation of stacked\_discs model does not work](/ticket/775 "View ticket")
 
 dirk
 
 [\#727](/ticket/727 "View ticket")
 
-[Check that Flexible Cylinders converges to cylinder
-model](/ticket/727 "View ticket")
+[Check that Flexible Cylinders converges to cylinder model](/ticket/727 "View ticket")
 
 dirk
 
@@ -1551,8 +1475,7 @@ dirk
 
 [\#716](/ticket/716 "View ticket")
 
-[reuse computed I(qx,qy) values when computing 2D
-resolution](/ticket/716 "View ticket")
+[reuse computed I(qx,qy) values when computing 2D resolution](/ticket/716 "View ticket")
 
 pkienzle
 
@@ -1579,8 +1502,7 @@ butler
 
 [\#726](/ticket/726 "View ticket")
 
-[Structur Factor of magnetic spin
-misalignment](/ticket/726 "View ticket")
+[Structur Factor of magnetic spin misalignment](/ticket/726 "View ticket")
 
 dirk
 
@@ -1604,8 +1526,7 @@ dirk
 
 [\#713](/ticket/713 "View ticket")
 
-[Orientational Distribution for Magnetic
-Models](/ticket/713 "View ticket")
+[Orientational Distribution for Magnetic Models](/ticket/713 "View ticket")
 
 dirk
 

@@ -4,14 +4,9 @@ SasView Code Camp VI {#SasViewCodeCampVI}
 Introduction {#Introduction}
 ------------
 
-The sixth SasView Code Camp was held at the
-[[​]{.icon}ESRF](http://www.esrf.eu){.ext-link} and the
-[[​]{.icon}Institut Laue Langevin (ILL)](http://www.ill.eu){.ext-link}
-in Grenoble, France from 4th to 11th April 2017.
+The sixth SasView Code Camp was held at the [[​]{.icon}ESRF](http://www.esrf.eu){.ext-link} and the [[​]{.icon}Institut Laue Langevin (ILL)](http://www.ill.eu){.ext-link} in Grenoble, France from 4th to 11th April 2017.
 
-Local arrangements were made by Miguel Gonzales with details on the
-[planning
-page](http://trac.sasview.org/wiki/CodeCampVI/Planning){.wiki}.
+Local arrangements were made by Miguel Gonzales with details on the [planning page](http://trac.sasview.org/wiki/CodeCampVI/Planning){.wiki}.
 
 Initial Goals {#InitialGoals}
 -------------
@@ -30,8 +25,7 @@ Next Steps {#NextSteps}
 Photos {#Photos}
 ------
 
-[[​]{.icon}All photos from the code camp on
-Flickr](https://www.flickr.com/photos/andrewjjackson/albums/72157678996673014){.ext-link}
+[[​]{.icon}All photos from the code camp on Flickr](https://www.flickr.com/photos/andrewjjackson/albums/72157678996673014){.ext-link}
 
 Ticket Summary {#TicketSummary}
 --------------
@@ -57,8 +51,7 @@ Milestone: SasView 4.2.0 [(12 matches)]{.numrows} {#milestone-sasview-4.2.0-12-m
 
 fixed
 
-[Need to fix upload of data files to
-marketplace](/ticket/932 "View ticket")
+[Need to fix upload of data files to marketplace](/ticket/932 "View ticket")
 
 ajj
 
@@ -68,8 +61,7 @@ butler
 
 fixed
 
-[Allow admins to edit all models and upload data etc on
-marketplace](/ticket/931 "View ticket")
+[Allow admins to edit all models and upload data etc on marketplace](/ticket/931 "View ticket")
 
 ajj
 
@@ -107,8 +99,7 @@ ricardo
 
 fixed
 
-[Need to add Diamond developer and logo in relevant
-places](/ticket/913 "View ticket")
+[Need to add Diamond developer and logo in relevant places](/ticket/913 "View ticket")
 
 smk78
 
@@ -118,8 +109,7 @@ smk78
 
 fixed
 
-[About box points to misleading contributors page on
-Github](/ticket/912 "View ticket")
+[About box points to misleading contributors page on Github](/ticket/912 "View ticket")
 
 ajj
 
@@ -139,8 +129,7 @@ smk78
 
 fixed
 
-[remove unnecessary sleep() in fitting
-perspective](/ticket/854 "View ticket")
+[remove unnecessary sleep() in fitting perspective](/ticket/854 "View ticket")
 
 pkienzle
 
@@ -168,8 +157,7 @@ smk78
 
 fixed
 
-[GUI logic problem in Batch vs single fit
-mode](/ticket/645 "View ticket")
+[GUI logic problem in Batch vs single fit mode](/ticket/645 "View ticket")
 
 butler
 
@@ -202,8 +190,7 @@ butler
 
 fixed
 
-[Fix link between git commit messages and
-trac](/ticket/874 "View ticket")
+[Fix link between git commit messages and trac](/ticket/874 "View ticket")
 
 ajj
 
@@ -320,8 +307,7 @@ butler
 
 fixed
 
-[Default \"load data\" directory to the last one
-used](/ticket/230 "View ticket")
+[Default \"load data\" directory to the last one used](/ticket/230 "View ticket")
 
 ajj
 
@@ -342,8 +328,7 @@ Milestone: SasView WishList [(1 match)]{.numrows} {#milestone-sasview-wishlist-1
 
 fixed
 
-[Need output of parameters to a file for later
-use](/ticket/48 "View ticket")
+[Need output of parameters to a file for later use](/ticket/48 "View ticket")
 
 anonymous
 

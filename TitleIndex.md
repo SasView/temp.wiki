@@ -1,4 +1,4 @@
-**Index by Title** | **[Index by Date](RecentChanges)**
+**Index by Title** \| **[Index by Date](RecentChanges)**
 
 -   [BootCamp](BootCamp)
 -   [BoothCamp](BoothCamp)
@@ -98,8 +98,7 @@
             -   [DevNotes/Projects/categories](DevNotes_Projects_categories)
             -   [DevNotes/Projects/sesans](DevNotes_Projects_sesans)
             -   [DevNotes/Projects/sesans/SESANSCodeCampIIIStatusReport](DevNotes_Projects_sesans_SESANSCodeCampIIIStatusReport)
--   [Documentation
-    Checks](http://trac.sasview.org/wiki/Documentation%20Checks)
+-   [Documentation Checks](http://trac.sasview.org/wiki/Documentation%20Checks)
 -   [IdeasNewGui](IdeasNewGui)
 -   [InterMapTxt](InterMapTxt)
 -   [InterTrac](InterTrac)

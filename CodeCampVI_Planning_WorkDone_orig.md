@@ -40,8 +40,7 @@ pkienzle
 
 fixed
 
-[cannot read canSAS1D file written out by
-SasView](/ticket/938 "View ticket")
+[cannot read canSAS1D file written out by SasView](/ticket/938 "View ticket")
 
 krzywon
 
@@ -84,8 +83,7 @@ Milestone: SasView 4.2.0 [(23 matches)]{.numrows} {#milestone-sasview-4.2.0-23-m
 
 duplicate
 
-[cross check dll/opencl/python polydispersity and orientation
-results](/ticket/954 "View ticket")
+[cross check dll/opencl/python polydispersity and orientation results](/ticket/954 "View ticket")
 
 pkienzle
 
@@ -93,8 +91,7 @@ pkienzle
 
 fixed
 
-[Most of the readers don\'t close files
-properly.](/ticket/950 "View ticket")
+[Most of the readers don\'t close files properly.](/ticket/950 "View ticket")
 
 krzywon
 
@@ -104,8 +101,7 @@ andyfaff
 
 fixed
 
-[Deep copy error on setting model after data is
-selected](/ticket/943 "View ticket")
+[Deep copy error on setting model after data is selected](/ticket/943 "View ticket")
 
 butler
 
@@ -131,8 +127,7 @@ smk78
 
 fixed
 
-[Need to fix upload of data files to
-marketplace](/ticket/932 "View ticket")
+[Need to fix upload of data files to marketplace](/ticket/932 "View ticket")
 
 ajj
 
@@ -142,8 +137,7 @@ butler
 
 fixed
 
-[Allow admins to edit all models and upload data etc on
-marketplace](/ticket/931 "View ticket")
+[Allow admins to edit all models and upload data etc on marketplace](/ticket/931 "View ticket")
 
 ajj
 
@@ -153,8 +147,7 @@ ajj
 
 fixed
 
-[fitting help says chisq is normalized to number of
-points](/ticket/930 "View ticket")
+[fitting help says chisq is normalized to number of points](/ticket/930 "View ticket")
 
 butler
 
@@ -172,8 +165,7 @@ ajj
 
 fixed
 
-[Remove support for all data formats that are not in q
-space](/ticket/922 "View ticket")
+[Remove support for all data formats that are not in q space](/ticket/922 "View ticket")
 
 GitHub \<noreply\@github.com\>
 
@@ -193,8 +185,7 @@ ajj
 
 fixed
 
-[Logarithmic binning option in the slice
-viewer](/ticket/920 "View ticket")
+[Logarithmic binning option in the slice viewer](/ticket/920 "View ticket")
 
 ricardo
 
@@ -224,8 +215,7 @@ richardh
 
 fixed
 
-[Need to add Diamond developer and logo in relevant
-places](/ticket/913 "View ticket")
+[Need to add Diamond developer and logo in relevant places](/ticket/913 "View ticket")
 
 smk78
 
@@ -235,8 +225,7 @@ smk78
 
 fixed
 
-[About box points to misleading contributors page on
-Github](/ticket/912 "View ticket")
+[About box points to misleading contributors page on Github](/ticket/912 "View ticket")
 
 ajj
 
@@ -256,8 +245,7 @@ smk78
 
 fixed
 
-[remove unnecessary sleep() in fitting
-perspective](/ticket/854 "View ticket")
+[remove unnecessary sleep() in fitting perspective](/ticket/854 "View ticket")
 
 pkienzle
 
@@ -265,8 +253,7 @@ pkienzle
 
 fixed
 
-[More unit tests, especially for oriented or 2d
-models](/ticket/852 "View ticket")
+[More unit tests, especially for oriented or 2d models](/ticket/852 "View ticket")
 
 richardh
 
@@ -306,8 +293,7 @@ smk78
 
 fixed
 
-[GUI logic problem in Batch vs single fit
-mode](/ticket/645 "View ticket")
+[GUI logic problem in Batch vs single fit mode](/ticket/645 "View ticket")
 
 butler
 
@@ -346,22 +332,19 @@ butler
 
 [\#941](/ticket/941 "View ticket")
 
-[Move menu items from regular menus to perspective
-menus](/ticket/941 "View ticket")
+[Move menu items from regular menus to perspective menus](/ticket/941 "View ticket")
 
 krzywon
 
 [\#939](/ticket/939 "View ticket")
 
-[fit values and parameters should be captured in cansas1D
-xml](/ticket/939 "View ticket")
+[fit values and parameters should be captured in cansas1D xml](/ticket/939 "View ticket")
 
 butler
 
 [\#933](/ticket/933 "View ticket")
 
-[Allow user to define order of models/fit pages for batch
-fitting](/ticket/933 "View ticket")
+[Allow user to define order of models/fit pages for batch fitting](/ticket/933 "View ticket")
 
 wojciech
 
@@ -369,8 +352,7 @@ wojciech
 
 [\#924](/ticket/924 "View ticket")
 
-[Need better feedback to user when fitting fails to
-converge](/ticket/924 "View ticket")
+[Need better feedback to user when fitting fails to converge](/ticket/924 "View ticket")
 
 butler
 
@@ -382,8 +364,7 @@ krzywon
 
 [\#911](/ticket/911 "View ticket")
 
-[Can correlation matrix be made visible for Levenberg
-Marquardt?](/ticket/911 "View ticket")
+[Can correlation matrix be made visible for Levenberg Marquardt?](/ticket/911 "View ticket")
 
 pkienzle
 
@@ -424,9 +405,7 @@ butler
 
 [\#914](/ticket/914 "View ticket")
 
-[Update install instructions / release notes for users who have Xcode
-installed but haven\'t authorised command line
-tools](/ticket/914 "View ticket")
+[Update install instructions / release notes for users who have Xcode installed but haven\'t authorised command line tools](/ticket/914 "View ticket")
 
 ajj
 
@@ -434,8 +413,7 @@ ajj
 
 fixed
 
-[Fix link between git commit messages and
-trac](/ticket/874 "View ticket")
+[Fix link between git commit messages and trac](/ticket/874 "View ticket")
 
 ajj
 
@@ -492,8 +470,7 @@ Milestone: SasView 4.3.0 [(5 matches)]{.numrows} {#milestone-sasview-4.3.0-5-mat
 
 [\#953](/ticket/953 "View ticket")
 
-[cross check dll/opencl/python polydispersity and orientation
-results](/ticket/953 "View ticket")
+[cross check dll/opencl/python polydispersity and orientation results](/ticket/953 "View ticket")
 
 pkienzle
 
@@ -538,8 +515,7 @@ Milestone: SasView Next Release +1 [(11 matches)]{.numrows} {#milestone-sasview-
 
 fixed
 
-[Include sasmodels api docs in sasview developer
-documentation](/ticket/947 "View ticket")
+[Include sasmodels api docs in sasview developer documentation](/ticket/947 "View ticket")
 
 ajj
 
@@ -623,8 +599,7 @@ butler
 
 fixed
 
-[Default \"load data\" directory to the last one
-used](/ticket/230 "View ticket")
+[Default \"load data\" directory to the last one used](/ticket/230 "View ticket")
 
 ajj
 
@@ -653,8 +628,7 @@ awashington
 
 fixed
 
-[Need output of parameters to a file for later
-use](/ticket/48 "View ticket")
+[Need output of parameters to a file for later use](/ticket/48 "View ticket")
 
 anonymous
 
@@ -675,8 +649,7 @@ Milestone: sasmodels 1.0 [(3 matches)]{.numrows} {#milestone-sasmodels-1.0-3-mat
 
 fixed
 
-[pearl\_necklace - check equation in
-documentation](/ticket/952 "View ticket")
+[pearl\_necklace - check equation in documentation](/ticket/952 "View ticket")
 
 ajj
 
@@ -686,8 +659,7 @@ richardh
 
 fixed
 
-[review and edit equations in documentation for oriented
-particles](/ticket/951 "View ticket")
+[review and edit equations in documentation for oriented particles](/ticket/951 "View ticket")
 
 richardh
 
@@ -728,8 +700,7 @@ richardh
 
 [\#926](/ticket/926 "View ticket")
 
-[draw orientation diagrams with interactive
-svg](/ticket/926 "View ticket")
+[draw orientation diagrams with interactive svg](/ticket/926 "View ticket")
 
 pkienzle
 
@@ -756,8 +727,7 @@ ajj
 
 [\#940](/ticket/940 "View ticket")
 
-[fit\_one\_of function to avoid redundant
-parameters](/ticket/940 "View ticket")
+[fit\_one\_of function to avoid redundant parameters](/ticket/940 "View ticket")
 
 pkienzle
 

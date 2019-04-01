@@ -1,25 +1,21 @@
 SasView Trac Site
 =================
 
-The following are the SasView dependencies currently installed on our
-Windows build machine:
+The following are the SasView dependencies currently installed on our Windows build machine:
 
 -   Python 2.7
 
 <!-- -->
 
--   wxPython 3.0.2 (win32 unicode)
-    [​https://sourceforge.net/projects/wxpython/files](https://sourceforge.net/projects/wxpython/files)
+-   wxPython 3.0.2 (win32 unicode) [​https://sourceforge.net/projects/wxpython/files](https://sourceforge.net/projects/wxpython/files)
 
 <!-- -->
 
--   matplotlib 1.1.0
-    [​https://sourceforge.net/projects/matplotlib/files](https://sourceforge.net/projects/matplotlib/files)
+-   matplotlib 1.1.0 [​https://sourceforge.net/projects/matplotlib/files](https://sourceforge.net/projects/matplotlib/files)
 
 <!-- -->
 
--   SciPy 0.10.1
-    [​https://sourceforge.net/projects/scipy/files/](https://sourceforge.net/projects/scipy/files/)
+-   SciPy 0.10.1 [​https://sourceforge.net/projects/scipy/files/](https://sourceforge.net/projects/scipy/files/)
 
 <!-- -->
 
@@ -39,8 +35,7 @@ Windows build machine:
 
 <!-- -->
 
--   periodictable 1.3.8 (requires pyparsing and setuptools before you
-    can install)
+-   periodictable 1.3.8 (requires pyparsing and setuptools before you can install)
 
 <!-- -->
 

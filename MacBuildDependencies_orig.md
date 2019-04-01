@@ -1,26 +1,21 @@
 SansView Trac Site {#SansViewTracSite}
 ==================
 
-The following are the SasView dependencies currently installed on our
-Mac OS X 10.6 build machine:
+The following are the SasView dependencies currently installed on our Mac OS X 10.6 build machine:
 
 -   Python 2.7
 
 <!-- -->
 
--   wxPython 3.0.2
-    [[​]{.icon}https://sourceforge.net/projects/wxpython/files](https://sourceforge.net/projects/wxpython/files){.ext-link}
+-   wxPython 3.0.2 [[​]{.icon}https://sourceforge.net/projects/wxpython/files](https://sourceforge.net/projects/wxpython/files){.ext-link}
 
 <!-- -->
 
--   matplotlib 1.1.0
-    [[​]{.icon}https://sourceforge.net/projects/matplotlib/files](https://sourceforge.net/projects/matplotlib/files){.ext-link}
+-   matplotlib 1.1.0 [[​]{.icon}https://sourceforge.net/projects/matplotlib/files](https://sourceforge.net/projects/matplotlib/files){.ext-link}
 
-(Read the following for [[​]{.icon}OSX
-installation](http://matplotlib.sourceforge.net/faq/installing_faq.html#install-osx-binaries){.ext-link})
+(Read the following for [[​]{.icon}OSX installation](http://matplotlib.sourceforge.net/faq/installing_faq.html#install-osx-binaries){.ext-link})
 
--   SciPy 0.10.0
-    [[​]{.icon}https://sourceforge.net/projects/scipy/files/](https://sourceforge.net/projects/scipy/files/){.ext-link}
+-   SciPy 0.10.0 [[​]{.icon}https://sourceforge.net/projects/scipy/files/](https://sourceforge.net/projects/scipy/files/){.ext-link}
 
 <!-- -->
 
@@ -44,8 +39,7 @@ installation](http://matplotlib.sourceforge.net/faq/installing_faq.html#install-
 
 <!-- -->
 
--   PIL 1.1.7 (optional by pisa and reportlab; For handling of different
-    image formats like GIF and PNG)
+-   PIL 1.1.7 (optional by pisa and reportlab; For handling of different image formats like GIF and PNG)
 
 <!-- -->
 

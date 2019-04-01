@@ -15,11 +15,9 @@ Customizing the Trac Interface {#CustomizingtheTracInterface}
 -   [Logging](http://trac.sasview.org/wiki/TracLogging){.False}
 -   [Permissions](http://trac.sasview.org/wiki/TracPermissions){.False}
 -   [The Wiki](http://trac.sasview.org/wiki/TracWiki){.False}
--   [Wiki
-    Formatting](http://trac.sasview.org/wiki/WikiFormatting){.False}
+-   [Wiki Formatting](http://trac.sasview.org/wiki/WikiFormatting){.False}
 -   [Timeline](http://trac.sasview.org/wiki/TracTimeline){.False}
--   [Repository
-    Browser](http://trac.sasview.org/wiki/TracBrowser){.False}
+-   [Repository Browser](http://trac.sasview.org/wiki/TracBrowser){.False}
 -   [Revision Log](http://trac.sasview.org/wiki/TracRevisionLog){.False}
 -   [Changesets](http://trac.sasview.org/wiki/TracChangeset){.False}
 -   [Tickets](http://trac.sasview.org/wiki/TracTickets){.False}
@@ -47,43 +45,22 @@ Customizing the Trac Interface {#CustomizingtheTracInterface}
 Introduction {#Introduction}
 ------------
 
-This page is meant to give users suggestions on how they can customize
-the look of Trac. Topics on this page cover editing the HTML templates
-and CSS files, but not the program code itself. The topics are intended
-to show users how they can modify the look of Trac to meet their
-specific needs. Suggestions for changes to Trac\'s interface applicable
-to all users should be filed as tickets, not listed on this page.
+This page is meant to give users suggestions on how they can customize the look of Trac. Topics on this page cover editing the HTML templates and CSS files, but not the program code itself. The topics are intended to show users how they can modify the look of Trac to meet their specific needs. Suggestions for changes to Trac\'s interface applicable to all users should be filed as tickets, not listed on this page.
 
 Project Logo and Icon {#ProjectLogoandIcon}
 ---------------------
 
-The easiest parts of the Trac interface to customize are the logo and
-the site icon. Both of these can be configured with settings in
-[trac.ini](http://trac.sasview.org/wiki/TracIni){.wiki}.
+The easiest parts of the Trac interface to customize are the logo and the site icon. Both of these can be configured with settings in [trac.ini](http://trac.sasview.org/wiki/TracIni){.wiki}.
 
-The logo or icon image should be put in a folder named \"htdocs\" in
-your project\'s environment folder. (*Note: in projects created with a
-Trac version prior to 0.9 you will need to create this folder*)
+The logo or icon image should be put in a folder named \"htdocs\" in your project\'s environment folder. (*Note: in projects created with a Trac version prior to 0.9 you will need to create this folder*)
 
-> *Note: you can actually put the logo and icon anywhere on your server
-> (as long as it\'s accessible through the web server), and use their
-> absolute or server-relative URLs in the configuration.*
+> *Note: you can actually put the logo and icon anywhere on your server (as long as it\'s accessible through the web server), and use their absolute or server-relative URLs in the configuration.*
 
-Now configure the appropriate section of your
-[trac.ini](http://trac.sasview.org/wiki/TracIni){.wiki}:
+Now configure the appropriate section of your [trac.ini](http://trac.sasview.org/wiki/TracIni){.wiki}:
 
 ### Logo {#Logo}
 
-Change the `src` setting to `site/` followed by the name of your image
-file. The `width` and `height` settings should be modified to match your
-image\'s dimensions (the Trac chrome handler uses \"`site/`\" for files
-within the project directory `htdocs`, and \"`common/`\" for the common
-`htdocs` directory belonging to a Trac installation). Note that
-\'site/\' is not a placeholder for your project name, it is the actual
-prefix that should be used (literally). For example, if your project is
-named \'sandbox\', and the image file is \'red\_logo.gif\' then the
-\'src\' setting would be \'site/red\_logo.gif\', not
-\'sandbox/red\_logo.gif\'.
+Change the `src` setting to `site/` followed by the name of your image file. The `width` and `height` settings should be modified to match your image\'s dimensions (the Trac chrome handler uses \"`site/`\" for files within the project directory `htdocs`, and \"`common/`\" for the common `htdocs` directory belonging to a Trac installation). Note that \'site/\' is not a placeholder for your project name, it is the actual prefix that should be used (literally). For example, if your project is named \'sandbox\', and the image file is \'red\_logo.gif\' then the \'src\' setting would be \'site/red\_logo.gif\', not \'sandbox/red\_logo.gif\'.
 
 ``` {.wiki}
 [header_logo]
@@ -95,30 +72,21 @@ height = 100
 
 ### Icon {#Icon}
 
-Icons should be a 32x32 image in `.gif` or `.ico` format. Change the
-`icon` setting to `site/` followed by the name of your icon file. Icons
-will typically be displayed by your web browser next to the site\'s URL
-and in the `Bookmarks` menu.
+Icons should be a 32x32 image in `.gif` or `.ico` format. Change the `icon` setting to `site/` followed by the name of your icon file. Icons will typically be displayed by your web browser next to the site\'s URL and in the `Bookmarks` menu.
 
 ``` {.wiki}
 [project]
 icon = site/my_icon.ico
 ```
 
-Note though that this icon is ignored by Internet Explorer, which only
-accepts a file named ``favicon.ico`` at the root of the host. To make
-the project icon work in both IE and other browsers, you can store the
-icon in the document root of the host, and reference it from
-``trac.ini`` as follows:
+Note though that this icon is ignored by Internet Explorer, which only accepts a file named ``favicon.ico`` at the root of the host. To make the project icon work in both IE and other browsers, you can store the icon in the document root of the host, and reference it from ``trac.ini`` as follows:
 
 ``` {.wiki}
 [project]
 icon = /favicon.ico
 ```
 
-Should your browser have issues with your favicon showing up in the
-address bar, you may put a \"?\" (less the quotation marks) after your
-favicon file extension.
+Should your browser have issues with your favicon showing up in the address bar, you may put a \"?\" (less the quotation marks) after your favicon file extension.
 
 ``` {.wiki}
 [project]
@@ -128,13 +96,9 @@ icon = /favicon.ico?
 Custom Navigation Entries {#CustomNavigationEntries}
 -------------------------
 
-The new \[mainnav\] and \[metanav\] can now be used to customize the
-text and link used for the navigation items, or even to disable them
-(but not for adding new ones).
+The new \[mainnav\] and \[metanav\] can now be used to customize the text and link used for the navigation items, or even to disable them (but not for adding new ones).
 
-In the following example, we rename the link to the Wiki start \"Home\",
-and hide the \"Help/Guide\". We also make the \"View Tickets\" entry
-link to a specific report .
+In the following example, we rename the link to the Wiki start \"Home\", and hide the \"Help/Guide\". We also make the \"View Tickets\" entry link to a specific report .
 
 ``` {.wiki}
 [mainnav]
@@ -145,21 +109,14 @@ tickets.href = /report/24
 help = disabled
 ```
 
-See also
-[TracNavigation](http://trac.sasview.org/wiki/TracNavigation){.wiki} for
-a more detailed explanation of the mainnav and metanav terms.
+See also [TracNavigation](http://trac.sasview.org/wiki/TracNavigation){.wiki} for a more detailed explanation of the mainnav and metanav terms.
 
 Site Appearance {#SiteAppearance}
 ---------------
 
-Trac is using [[​]{.icon}Genshi](http://genshi.edgewall.org){.ext-link}
-as the templating engine. Documentation is yet to be written, in the
-meantime the following tip should work.
+Trac is using [[​]{.icon}Genshi](http://genshi.edgewall.org){.ext-link} as the templating engine. Documentation is yet to be written, in the meantime the following tip should work.
 
-Say you want to add a link to a custom stylesheet, and then your own
-header and footer. Save the following content as `site.html` inside your
-projects `templates/` directory (each Trac project can have their own
-`site.html`), e.g. `/path/to/env/templates/site.html`:
+Say you want to add a link to a custom stylesheet, and then your own header and footer. Save the following content as `site.html` inside your projects `templates/` directory (each Trac project can have their own `site.html`), e.g. `/path/to/env/templates/site.html`:
 
 ::: {.code}
     <html xmlns="http://www.w3.org/1999/xhtml"
@@ -189,31 +146,11 @@ projects `templates/` directory (each Trac project can have their own
     </html>
 :::
 
-Those who are familiar with XSLT may notice that Genshi templates bear
-some similarities. However, there are some Trac specific features - for
-example `${href.chrome('site/style.css')}` attribute references a CSS
-file placed into environment\'s `htdocs/` directory. In a similar
-fashion `${chrome.htdocs_location}` is used to specify the common
-`htdocs/` directory belonging to a Trac installation. That latter
-location can however be overriden using the [\[trac\]
-htdocs\_location](http://trac.sasview.org/wiki/TracIni#trac-config){.wiki}
-configuration setting.
+Those who are familiar with XSLT may notice that Genshi templates bear some similarities. However, there are some Trac specific features - for example `${href.chrome('site/style.css')}` attribute references a CSS file placed into environment\'s `htdocs/` directory. In a similar fashion `${chrome.htdocs_location}` is used to specify the common `htdocs/` directory belonging to a Trac installation. That latter location can however be overriden using the [\[trac\] htdocs\_location](http://trac.sasview.org/wiki/TracIni#trac-config){.wiki} configuration setting.
 
-`site.html` is one file to contain all your modifications. It usually
-works using the `py:match` directive (element or attribute), and it
-allows you to modify the page as it renders - the matches hook onto
-specific sections depending on what it tries to find and modify them.
-See [[​]{.icon}this
-thread](http://groups.google.com/group/trac-users/browse_thread/thread/70487fb2c406c937/){.ext-link}
-for a detailed explanation of the above example `site.html`. A
-`site.html` can contain any number of such `py:match` sections for
-whatever you need to modify. This is all Genshi, so the [[​]{.icon}docs
-on the exact
-syntax](http://genshi.edgewall.org/wiki/Documentation/xml-templates.html){.ext-link}
-can be found there.
+`site.html` is one file to contain all your modifications. It usually works using the `py:match` directive (element or attribute), and it allows you to modify the page as it renders - the matches hook onto specific sections depending on what it tries to find and modify them. See [[​]{.icon}this thread](http://groups.google.com/group/trac-users/browse_thread/thread/70487fb2c406c937/){.ext-link} for a detailed explanation of the above example `site.html`. A `site.html` can contain any number of such `py:match` sections for whatever you need to modify. This is all Genshi, so the [[​]{.icon}docs on the exact syntax](http://genshi.edgewall.org/wiki/Documentation/xml-templates.html){.ext-link} can be found there.
 
-Example snippet of adding introduction text to the new ticket form (but
-not shown during preview):
+Example snippet of adding introduction text to the new ticket form (but not shown during preview):
 
 ::: {.code}
     <form py:match="div[@id='content' and @class='ticket']/form" py:attrs="select('@*')">
@@ -224,27 +161,13 @@ not shown during preview):
     </form>
 :::
 
-This example illustrates a technique of using `req.environ['PATH_INFO']`
-to limit scope of changes to one view only. For instance, to make
-changes in `site.html` only for timeline and avoid modifying other
-sections - use `req.environ['PATH_INFO'] == '/timeline'` condition in
-`<py:if>` test.
+This example illustrates a technique of using `req.environ['PATH_INFO']` to limit scope of changes to one view only. For instance, to make changes in `site.html` only for timeline and avoid modifying other sections - use `req.environ['PATH_INFO'] == '/timeline'` condition in `<py:if>` test.
 
-More examples snippets for `site.html` can be found at
-[[​]{.icon}CookBook/SiteHtml](http://trac.edgewall.org/intertrac/wiki%3ACookBook/SiteHtml "wiki:CookBook/SiteHtml in Trac project trac"){.ext-link}.
+More examples snippets for `site.html` can be found at [[​]{.icon}CookBook/SiteHtml](http://trac.edgewall.org/intertrac/wiki%3ACookBook/SiteHtml "wiki:CookBook/SiteHtml in Trac project trac"){.ext-link}.
 
-Example snippets for `style.css` can be found at
-[[​]{.icon}CookBook/SiteStyleCss](http://trac.edgewall.org/intertrac/wiki%3ACookBook/SiteStyleCss "wiki:CookBook/SiteStyleCss in Trac project trac"){.ext-link}.
+Example snippets for `style.css` can be found at [[​]{.icon}CookBook/SiteStyleCss](http://trac.edgewall.org/intertrac/wiki%3ACookBook/SiteStyleCss "wiki:CookBook/SiteStyleCss in Trac project trac"){.ext-link}.
 
-If the environment is upgraded from 0.10 and a `site_newticket.cs` file
-already exists, it can actually be loaded by using a workaround -
-providing it contains no
-[ClearSilver?](http://trac.sasview.org/wiki/ClearSilver){.missing .wiki}
-processing. In addition, as only one element can be imported, the
-content needs some sort of wrapper such as a `<div>` block or other
-similar parent container. The XInclude namespace must be specified to
-allow includes, but that can be moved to document root along with the
-others:
+If the environment is upgraded from 0.10 and a `site_newticket.cs` file already exists, it can actually be loaded by using a workaround - providing it contains no [ClearSilver?](http://trac.sasview.org/wiki/ClearSilver){.missing .wiki} processing. In addition, as only one element can be imported, the content needs some sort of wrapper such as a `<div>` block or other similar parent container. The XInclude namespace must be specified to allow includes, but that can be moved to document root along with the others:
 
 ::: {.code}
     <form py:match="div[@id='content' and @class='ticket']/form" py:attrs="select('@*')"
@@ -256,24 +179,14 @@ others:
     </form>
 :::
 
-Also note that the `site.html` (despite its name) can be put in a common
-templates directory - see the [\[inherit\]
-templates\_dir](http://trac.sasview.org/wiki/TracIni#inherit-section){.wiki}
-option. This could provide easier maintainence (and a migration path
-from 0.10 for larger installations) as one new global `site.html` file
-can be made to include any existing header, footer and newticket
-snippets.
+Also note that the `site.html` (despite its name) can be put in a common templates directory - see the [\[inherit\] templates\_dir](http://trac.sasview.org/wiki/TracIni#inherit-section){.wiki} option. This could provide easier maintainence (and a migration path from 0.10 for larger installations) as one new global `site.html` file can be made to include any existing header, footer and newticket snippets.
 
 Project List {#ProjectList}
 ------------
 
-You can use a custom Genshi template to display the list of projects if
-you are using Trac with multiple projects.
+You can use a custom Genshi template to display the list of projects if you are using Trac with multiple projects.
 
-The following is the basic template used by Trac to display a list of
-links to the projects. For projects that could not be loaded it displays
-an error message. You can use this as a starting point for your own
-index template.
+The following is the basic template used by Trac to display a list of links to the projects. For projects that could not be loaded it displays an error message. You can use this as a starting point for your own index template.
 
 ::: {.code}
     <!DOCTYPE html
@@ -300,9 +213,7 @@ index template.
     </html>
 :::
 
-Once you\'ve created your custom template you will need to configure the
-webserver to tell Trac where the template is located (pls verify ... not
-yet changed to 0.11):
+Once you\'ve created your custom template you will need to configure the webserver to tell Trac where the template is located (pls verify ... not yet changed to 0.11):
 
 For [mod\_wsgi](http://trac.sasview.org/wiki/TracModWSGI){.wiki}:
 
@@ -330,10 +241,7 @@ For [CGI](http://trac.sasview.org/wiki/TracCgi){.wiki}:
 SetEnv TRAC_ENV_INDEX_TEMPLATE /path/to/template
 ```
 
-For
-[TracStandalone](http://trac.sasview.org/wiki/TracStandalone){.wiki},
-you\'ll need to set up the `TRAC_ENV_INDEX_TEMPLATE` environment
-variable in the shell used to launch tracd:
+For [TracStandalone](http://trac.sasview.org/wiki/TracStandalone){.wiki}, you\'ll need to set up the `TRAC_ENV_INDEX_TEMPLATE` environment variable in the shell used to launch tracd:
 
 -   Unix
     ::: {.code}
@@ -348,46 +256,19 @@ variable in the shell used to launch tracd:
 Project Templates {#ProjectTemplates}
 -----------------
 
-The appearance of each individual Trac environment (that is, instance of
-a project) can be customized independently of other projects, even those
-hosted by the same server. The recommended way is to use a `site.html`
-template (see
-[\#SiteAppearance](http://trac.sasview.org/wiki/TracInterfaceCustomization#SiteAppearance){.wiki})
-whenever possible. Using `site.html` means changes are made to the
-original templates as they are rendered, and you should not normally
-need to redo modifications whenever Trac is upgraded. If you do make a
-copy of `theme.html` or any other Trac template, you need to migrate
-your modifiations to the newer version - if not, new Trac features or
-bug fixes may not work as expected.
+The appearance of each individual Trac environment (that is, instance of a project) can be customized independently of other projects, even those hosted by the same server. The recommended way is to use a `site.html` template (see [\#SiteAppearance](http://trac.sasview.org/wiki/TracInterfaceCustomization#SiteAppearance){.wiki}) whenever possible. Using `site.html` means changes are made to the original templates as they are rendered, and you should not normally need to redo modifications whenever Trac is upgraded. If you do make a copy of `theme.html` or any other Trac template, you need to migrate your modifiations to the newer version - if not, new Trac features or bug fixes may not work as expected.
 
-With that word of caution, any Trac template may be copied and
-customized. The default Trac templates are located inside the installed
-Trac egg
-(`/usr/lib/pythonVERSION/site-packages/Trac-VERSION.egg/trac/templates, .../trac/ticket/templates, .../trac/wiki/templates, ++`).
-The
-[\#ProjectList](http://trac.sasview.org/wiki/TracInterfaceCustomization#ProjectList){.wiki}
-template file is called `index.html`, while the template responsible for
-main layout is called `theme.html`. Page assets such as images and CSS
-style sheets are located in the egg\'s `trac/htdocs` directory.
+With that word of caution, any Trac template may be copied and customized. The default Trac templates are located inside the installed Trac egg (`/usr/lib/pythonVERSION/site-packages/Trac-VERSION.egg/trac/templates, .../trac/ticket/templates, .../trac/wiki/templates, ++`). The [\#ProjectList](http://trac.sasview.org/wiki/TracInterfaceCustomization#ProjectList){.wiki} template file is called `index.html`, while the template responsible for main layout is called `theme.html`. Page assets such as images and CSS style sheets are located in the egg\'s `trac/htdocs` directory.
 
-However, do not edit templates or site resources inside the Trac egg -
-installing Trac again can completely delete your modifications. Instead
-use one of two alternatives:
+However, do not edit templates or site resources inside the Trac egg - installing Trac again can completely delete your modifications. Instead use one of two alternatives:
 
--   For a modification to one project only, copy the template to project
-    `templates` directory.
--   For a modification shared by several projects, copy the template to
-    a shared location and have each project point to this location using
-    the `[inherit] templates_dir =` trac.ini option.
+-   For a modification to one project only, copy the template to project `templates` directory.
+-   For a modification shared by several projects, copy the template to a shared location and have each project point to this location using the `[inherit] templates_dir =` trac.ini option.
 
-Trac resolves requests for a template by first looking inside the
-project, then in any inherited templates location, and finally inside
-the Trac egg.
+Trac resolves requests for a template by first looking inside the project, then in any inherited templates location, and finally inside the Trac egg.
 
-Trac caches templates in memory by default to improve performance. To
-apply a template you need to restart the server.
+Trac caches templates in memory by default to improve performance. To apply a template you need to restart the server.
 
-------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-See also [TracGuide](http://trac.sasview.org/wiki/TracGuide){.wiki},
-[TracIni](http://trac.sasview.org/wiki/TracIni){.wiki}
+See also [TracGuide](http://trac.sasview.org/wiki/TracGuide){.wiki}, [TracIni](http://trac.sasview.org/wiki/TracIni){.wiki}

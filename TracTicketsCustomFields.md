@@ -1,16 +1,12 @@
 Custom Ticket Fields
 ====================
 
-Trac supports adding custom, user-defined fields to the ticket module.
-Using custom fields, you can add typed, site-specific properties to
-tickets.
+Trac supports adding custom, user-defined fields to the ticket module. Using custom fields, you can add typed, site-specific properties to tickets.
 
 Configuration
 -------------
 
-Configuring custom ticket fields is done in the [trac.ini](TracIni)
-file. All field definitions should be under a section named
-`     [ticket-custom]    ` .
+Configuring custom ticket fields is done in the [trac.ini](TracIni) file. All field definitions should be under a section named `     [ticket-custom]    ` .
 
 The syntax of each field definition is:
 
@@ -25,28 +21,24 @@ The example below should help to explain the syntax.
 -   **text** : A simple (one line) text field.
     -   label: Descriptive label.
     -   value: Default value.
-    -   order: Sort order placement. (Determines relative placement in
-        forms with respect to other custom fields.)
+    -   order: Sort order placement. (Determines relative placement in forms with respect to other custom fields.)
     -   format: One of:
         -   `          plain         ` for plain text
-        -   `          wiki         ` to interpret the content as
-            [WikiFormatting](WikiFormatting) ( *since 0.11.3* )
-        -   `          reference         ` to treat the content as a
-            queryable value ( *since 1.0* )
-        -   `          list         ` to interpret the content as a list
-            of queryable values, separated by whitespace ( *since 1.0* )
+        -   `          wiki         ` to interpret the content as [WikiFormatting](WikiFormatting) ( *since 0.11.3* )
+        -   `          reference         ` to treat the content as a queryable value ( *since 1.0* )
+        -   `          list         ` to interpret the content as a list of queryable values, separated by whitespace ( *since 1.0* )
 -   **checkbox** : A boolean value check box.
     -   label: Descriptive label.
     -   value: Default value (0 or 1).
     -   order: Sort order placement.
 -   **select** : Drop-down select box. Uses a list of values.
     -   label: Descriptive label.
-    -   options: List of values, separated by **|** (vertical pipe).
+    -   options: List of values, separated by **\|** (vertical pipe).
     -   value: Default value (one of the values from options).
     -   order: Sort order placement.
 -   **radio** : Radio buttons. Essentially the same as **select** .
     -   label: Descriptive label.
-    -   options: List of values, separated by **|** (vertical pipe).
+    -   options: List of values, separated by **\|** (vertical pipe).
     -   value: Default value (one of the values from options).
     -   order: Sort order placement.
 -   **textarea** : Multi-line text area.
@@ -55,9 +47,7 @@ The example below should help to explain the syntax.
     -   cols: Width in columns.
     -   rows: Height in lines.
     -   order: Sort order placement.
-    -   format: Either `        plain       ` for plain text or
-        `        wiki       ` to interpret the content as
-        [WikiFormatting](WikiFormatting) . ( *since 0.11.3* )
+    -   format: Either `        plain       ` for plain text or `        wiki       ` to interpret the content as [WikiFormatting](WikiFormatting) . ( *since 0.11.3* )
 
 ### Sample Config
 
@@ -91,16 +81,11 @@ The example below should help to explain the syntax.
     test_six.cols = 60
     test_six.rows = 30
 
-*Note: To make entering an option for a `      select     ` type field
-optional, specify a leading `      |     ` in the
-`      fieldname.options     ` option.*
+*Note: To make entering an option for a `      select     ` type field optional, specify a leading `      |     ` in the `      fieldname.options     ` option.*
 
 ### Reports Involving Custom Fields
 
-Custom ticket fields are stored in the `     ticket_custom    ` table,
-not in the `     ticket    ` table. So to display the values from custom
-fields in a report, you will need a join on the 2 tables. Let\'s use an
-example with a custom ticket field called `     progress    ` .
+Custom ticket fields are stored in the `     ticket_custom    ` table, not in the `     ticket    ` table. So to display the values from custom fields in a report, you will need a join on the 2 tables. Let\'s use an example with a custom ticket field called `     progress    ` .
 
     SELECT p.value AS __color__,
        id AS ticket, summary, owner, c.value AS progress
@@ -109,17 +94,9 @@ example with a custom ticket field called `     progress    ` .
     AND p.name = t.priority AND p.type = 'priority'
       ORDER BY p.value
 
-**Note** that this will only show tickets that have progress set in
-them, which is **not the same as showing all tickets** . If you created
-this custom ticket field *after* you have already created some tickets,
-they will not have that field defined, and thus they will never show up
-on this ticket query. If you go back and modify those tickets, the field
-will be defined, and they will appear in the query. If that\'s all you
-want, you\'re set.
+**Note** that this will only show tickets that have progress set in them, which is **not the same as showing all tickets** . If you created this custom ticket field *after* you have already created some tickets, they will not have that field defined, and thus they will never show up on this ticket query. If you go back and modify those tickets, the field will be defined, and they will appear in the query. If that\'s all you want, you\'re set.
 
-However, if you want to show all ticket entries (with progress defined
-and without), you need to use a `     JOIN    ` for every custom field
-that is in the query.
+However, if you want to show all ticket entries (with progress defined and without), you need to use a `     JOIN    ` for every custom field that is in the query.
 
     SELECT p.value AS __color__,
        id AS ticket, summary, component, version, milestone, severity,
@@ -138,12 +115,7 @@ Note in particular the `     LEFT OUTER JOIN    ` statement here.
 
 ### Updating the database
 
-As noted above, any tickets created before a custom field has been
-defined will not have a value for that field. Here\'s a bit of SQL
-(tested with SQLite) that you can run directly on the Trac database to
-set an initial value for custom ticket fields. Inserts the default value
-of \'None\' into a custom field called \'request\_source\' for all
-tickets that have no existing value:
+As noted above, any tickets created before a custom field has been defined will not have a value for that field. Here\'s a bit of SQL (tested with SQLite) that you can run directly on the Trac database to set an initial value for custom ticket fields. Inserts the default value of \'None\' into a custom field called \'request\_source\' for all tickets that have no existing value:
 
     INSERT INTO ticket_custom
        (ticket, name, value)
@@ -156,9 +128,7 @@ tickets that have no existing value:
           SELECT ticket FROM ticket_custom
        );
 
-If you added multiple custom fields at different points in time, you
-should be more specific in the subquery on table `     ticket    ` by
-adding the exact custom field name to the query:
+If you added multiple custom fields at different points in time, you should be more specific in the subquery on table `     ticket    ` by adding the exact custom field name to the query:
 
     INSERT INTO ticket_custom
        (ticket, name, value)
@@ -171,6 +141,6 @@ adding the exact custom field name to the query:
           SELECT ticket FROM ticket_custom WHERE name = 'request_source'
        );
 
-------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 See also: [TracTickets](TracTickets) , [TracIni](TracIni)

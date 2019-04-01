@@ -6,17 +6,9 @@ SasView Code Camp-III {#SasViewCodeCamp-III}
 Introduction {#Introduction}
 ------------
 
-The third [[​]{.icon}SasView](http://www.sasview.org/){.ext-link} Code
-Camp was held from February 11th to 20th 2015, hosted by the
-[[​]{.icon}European Spallation
-Source](http://www.europeanspallationsource.se){.ext-link} and held at
-the [[​]{.icon}ESS Data Management and Software
-Centre](http://europeanspallationsource.se/data-management-and-software){.ext-link}
-in Copenhagen.
+The third [[​]{.icon}SasView](http://www.sasview.org/){.ext-link} Code Camp was held from February 11th to 20th 2015, hosted by the [[​]{.icon}European Spallation Source](http://www.europeanspallationsource.se){.ext-link} and held at the [[​]{.icon}ESS Data Management and Software Centre](http://europeanspallationsource.se/data-management-and-software){.ext-link} in Copenhagen.
 
-Local arrangements were made by Torben Nielsen and Thomas Larsen with
-details on the [planning
-page](http://trac.sasview.org/wiki/CodeCampIII/Planning){.wiki}.
+Local arrangements were made by Torben Nielsen and Thomas Larsen with details on the [planning page](http://trac.sasview.org/wiki/CodeCampIII/Planning){.wiki}.
 
 Initial goals set for the Code Camp {#InitialgoalssetfortheCodeCamp}
 -----------------------------------
@@ -24,53 +16,31 @@ Initial goals set for the Code Camp {#InitialgoalssetfortheCodeCamp}
 -   Release 3.1 preparation with the minimum requirements:
     -   New Models interface
     -   Wx 3.0 and new documentation in installer version
-    -   Fix model documentation format to include implementation and
-        testing
+    -   Fix model documentation format to include implementation and testing
     -   BUMPS cleaned up and PARK removed
     -   Major bugs fixed
     -   Some new models added?
     -   IF POSSIBLE
-        -   ticket
-            [\#23](http://trac.sasview.org/ticket/23 "enhancement: Provide ability to submit bug report directly from SasView (accepted)"){.accepted
-            .ticket} and
-            [\#262](http://trac.sasview.org/ticket/262 "enhancement: Provide acknowledgement text from UI (closed: fixed)"){.closed
-            .ticket} addressed (acknowledgement and bug report in GUI)
-        -   Address tickets
-            [\#239](http://trac.sasview.org/ticket/239 "defect: Need to verify UTK vs. Caltech License ownership (new)"){.new
-            .ticket} and
-            [\#240](http://trac.sasview.org/ticket/240 "defect: Fix License.txt (closed: fixed)"){.closed
-            .ticket} (licensing)
+        -   ticket [\#23](http://trac.sasview.org/ticket/23 "enhancement: Provide ability to submit bug report directly from SasView (accepted)"){.accepted .ticket} and [\#262](http://trac.sasview.org/ticket/262 "enhancement: Provide acknowledgement text from UI (closed: fixed)"){.closed .ticket} addressed (acknowledgement and bug report in GUI)
+        -   Address tickets [\#239](http://trac.sasview.org/ticket/239 "defect: Need to verify UTK vs. Caltech License ownership (new)"){.new .ticket} and [\#240](http://trac.sasview.org/ticket/240 "defect: Fix License.txt (closed: fixed)"){.closed .ticket} (licensing)
 -   Non Release based Goals:
-    -   Easy developer set up - Ticket
-        [\#219](http://trac.sasview.org/ticket/219 "task: easy developer setup (closed: obsolete)"){.closed
-        .ticket}
-    -   Create first draft of priority roadmap (from Monday Discussion)
-        ticket
-        [\#300](http://trac.sasview.org/ticket/300 "task: Develop Roadmap Document For SasView development (closed: fixed)"){.closed
-        .ticket}
+    -   Easy developer set up - Ticket [\#219](http://trac.sasview.org/ticket/219 "task: easy developer setup (closed: obsolete)"){.closed .ticket}
+    -   Create first draft of priority roadmap (from Monday Discussion) ticket [\#300](http://trac.sasview.org/ticket/300 "task: Develop Roadmap Document For SasView development (closed: fixed)"){.closed .ticket}
     -   Report on code camp activities
     -   IF POSSIBLE
-        -   Unit testing working properly - ticket
-            [\#301](http://trac.sasview.org/ticket/301 "defect: Unit testing infrastructure is broken (closed: fixed)"){.closed
-            .ticket}
-        -   Paper started - ticket
-            [\#299](http://trac.sasview.org/ticket/299 "task: write SasView Paper (accepted)"){.accepted
-            .ticket}
-        -   Advances on other projects which could involve providing a
-            design or a report on options etc.
+        -   Unit testing working properly - ticket [\#301](http://trac.sasview.org/ticket/301 "defect: Unit testing infrastructure is broken (closed: fixed)"){.closed .ticket}
+        -   Paper started - ticket [\#299](http://trac.sasview.org/ticket/299 "task: write SasView Paper (accepted)"){.accepted .ticket}
+        -   Advances on other projects which could involve providing a design or a report on options etc.
 
 Participants {#Participants}
 ------------
 
-+------------------------+-----------------------+----------------------+
+|                        |                       |                      |
+|------------------------|-----------------------|----------------------|
 | Paul Butler (NIST)     | Steve King (ISIS)     | Andrew Jackson (ESS) |
-+------------------------+-----------------------+----------------------+
 | Jeff Krzywon (NIST)    | Peter Parker (ISIS)   | Torben Nielsen (ESS) |
-+------------------------+-----------------------+----------------------+
 | Paul Kienzle (NIST)    | Richard Heenan (ISIS) | Jurrian Bakker (DUT) |
-+------------------------+-----------------------+----------------------+
 | David Mannicke (ANSTO) | Miguel Gonzales (ILL) | Wim Bouwman (DUT)    |
-+------------------------+-----------------------+----------------------+
 
 Photos {#Photos}
 ------
@@ -80,122 +50,30 @@ Check back soon
 Progress and Outcomes {#ProgressandOutcomes}
 ---------------------
 
-The Code Camp gathered 10 developers working full time for over a week
-on the SasView code base. Further, the team was joined in the latter
-half of the camp by 2 new developers (Wim Bouwman and Jurrian Bakker
-from TUD) interested in adding support for SESANS data to the SasView
-package.
+The Code Camp gathered 10 developers working full time for over a week on the SasView code base. Further, the team was joined in the latter half of the camp by 2 new developers (Wim Bouwman and Jurrian Bakker from TUD) interested in adding support for SESANS data to the SasView package.
 
-The Camp began with an [introduction by Paul
-Butler](http://trac.sasview.org/attachment/wiki/CodeCampIII/CodeCampIIIKickOff.pptx "Attachment 'CodeCampIIIKickOff.pptx' in CodeCampIII"){.attachment}[​](http://trac.sasview.org/raw-attachment/wiki/CodeCampIII/CodeCampIIIKickOff.pptx "Download"){.trac-rawlink}
-outlining the goals for the week. Three major themes were identified as
-critical to the long term viability of SasView as a collaborative,
-community project: good and well maintained documentation, both user and
-developer, low barrier to entry for new developers, and ease of
-including new models both for developers and users. A [schedule and
-series of work
-packages](http://trac.sasview.org/wiki/CodeCampIII/ScheduleAndWork){.wiki}
-were formulated to guide the work.
+The Camp began with an [introduction by Paul Butler](http://trac.sasview.org/attachment/wiki/CodeCampIII/CodeCampIIIKickOff.pptx "Attachment 'CodeCampIIIKickOff.pptx' in CodeCampIII"){.attachment}[​](http://trac.sasview.org/raw-attachment/wiki/CodeCampIII/CodeCampIIIKickOff.pptx "Download"){.trac-rawlink} outlining the goals for the week. Three major themes were identified as critical to the long term viability of SasView as a collaborative, community project: good and well maintained documentation, both user and developer, low barrier to entry for new developers, and ease of including new models both for developers and users. A [schedule and series of work packages](http://trac.sasview.org/wiki/CodeCampIII/ScheduleAndWork){.wiki} were formulated to guide the work.
 
-Besides addressing feature requests and bug fixes, the first task was to
-migrate the SasView code repository from SourceForge, which has been
-problematic of late, to Github. This was successfully accomplished.
-Migration included redirecting host names, editing trac and web pages,
-moving web pages hosting from UTK to github as well as updating all the
-developer machines. In the process the final phase of renaming and
-reorganizing the folders in the SasView tree was completed. The official
-build servers and Jenkins site were moved to the DMSC servers and the
-development finally moved from using the old Wx 2.8 to using Wx 3.0.
+Besides addressing feature requests and bug fixes, the first task was to migrate the SasView code repository from SourceForge, which has been problematic of late, to Github. This was successfully accomplished. Migration included redirecting host names, editing trac and web pages, moving web pages hosting from UTK to github as well as updating all the developer machines. In the process the final phase of renaming and reorganizing the folders in the SasView tree was completed. The official build servers and Jenkins site were moved to the DMSC servers and the development finally moved from using the old Wx 2.8 to using Wx 3.0.
 
-The move to Wx 3.0 enabled the work on documentation begun at Code Camp
-II, addressing the first theme above, to be completed with a porting of
-all the non-model documentation to RST files that can be built by
-Sphinx. The use of Sphinx also allows the new documentation to be
-integrated into the GUI as well as be delivered to the web. The
-opportunity was take to simplify that part of the GUI code in the
-process. Most of the non-model documentation was also carefully edited
-and updated. This restructuring means that both the user documentation,
-and the developer documentation, (provided in the docstrings included in
-the code), are automatically generated and can be pushed to the website
-with each build. Further simplification is expected when the new model
-structure discussed below is completed. Thus the task of editing and
-updating user documentation is now more manageable and should allow for
-better and more timely upkeep as we move forward. Meanwhile the ease of
-access to the developer documentation should encourage better code
-documentation and starts addressing the second theme of lowering the
-barrier to entry for new developers.
+The move to Wx 3.0 enabled the work on documentation begun at Code Camp II, addressing the first theme above, to be completed with a porting of all the non-model documentation to RST files that can be built by Sphinx. The use of Sphinx also allows the new documentation to be integrated into the GUI as well as be delivered to the web. The opportunity was take to simplify that part of the GUI code in the process. Most of the non-model documentation was also carefully edited and updated. This restructuring means that both the user documentation, and the developer documentation, (provided in the docstrings included in the code), are automatically generated and can be pushed to the website with each build. Further simplification is expected when the new model structure discussed below is completed. Thus the task of editing and updating user documentation is now more manageable and should allow for better and more timely upkeep as we move forward. Meanwhile the ease of access to the developer documentation should encourage better code documentation and starts addressing the second theme of lowering the barrier to entry for new developers.
 
-With respect to that second theme, getting a developer environment
-properly installed has historically been a huge barrier, both for
-"amateur" developers lacking experience in installing the plethora of
-required packages and getting them running together, and for more
-professional programmers who may have a number of the wrong versions of
-required packages already installed. To address both issues, as well as
-others, such as ensuring that new required packages get propagated
-easily to developers and build machines, the Anaconda scientific python
-distribution was explored. This looks like a promising solution and
-significant progress was made in implementing it.
+With respect to that second theme, getting a developer environment properly installed has historically been a huge barrier, both for "amateur" developers lacking experience in installing the plethora of required packages and getting them running together, and for more professional programmers who may have a number of the wrong versions of required packages already installed. To address both issues, as well as others, such as ensuring that new required packages get propagated easily to developers and build machines, the Anaconda scientific python distribution was explored. This looks like a promising solution and significant progress was made in implementing it.
 
-In order to address the third theme, a very large effort to completely
-restructure the models interface, move models into an independent
-package and support GPU computing was begun and, while not finished,
-progressed far enough that a code branch integrating the new sasmodels
-package into SasView was created. Approximately a quarter of the
-existing models were moved to the new package during the code camp. The
-next steps are to move the remaining models, integrate magnetic models,
-ensure full test coverage, and generate a build with the new package for
-beta testing. This work was much more ambitious than originally
-envisaged, but it provides major advantages and it was determined that
-it was better done as one integrated effort rather than piece by piece.
-When complete, the learning curve for developers adding a new model
-should drop from many days to a few hours while implementing a new model
-should also drop from a day or more to a few hours at most. User
-supplied models will have full access to the SasView infrastructure (in
-particular the polydispersity algorithms) and will be able to be
-supplied in C as well as python. As an added bonus, SasView will gain
-transparent access to multiprocessing and GPUs on many computers.
+In order to address the third theme, a very large effort to completely restructure the models interface, move models into an independent package and support GPU computing was begun and, while not finished, progressed far enough that a code branch integrating the new sasmodels package into SasView was created. Approximately a quarter of the existing models were moved to the new package during the code camp. The next steps are to move the remaining models, integrate magnetic models, ensure full test coverage, and generate a build with the new package for beta testing. This work was much more ambitious than originally envisaged, but it provides major advantages and it was determined that it was better done as one integrated effort rather than piece by piece. When complete, the learning curve for developers adding a new model should drop from many days to a few hours while implementing a new model should also drop from a day or more to a few hours at most. User supplied models will have full access to the SasView infrastructure (in particular the polydispersity algorithms) and will be able to be supplied in C as well as python. As an added bonus, SasView will gain transparent access to multiprocessing and GPUs on many computers.
 
-The SESANS project, a completely new feature, championed by the Delft
-group, progressed remarkably rapidly, partly aided by the new models
-interface. Delft format data is now recognized by, and can be loaded
-into, SasView. Further, the current sasmodels can be used (by running
-through a Hankel transform routine), in conjunction with the BUMPS
-optimization engine, to fit the data. Thus SESANS data can now be
-analyzed with SasView using the command line using any models which have
-been ported to the new structure. Adding support for analytical SESANS
-models and fully integrating with the GUI will be the next steps. A
-[report of SESANS
-activities](http://trac.sasview.org/attachment/wiki/CodeCampIII/SESANSinSASVIEW5.pdf "Attachment 'SESANSinSASVIEW5.pdf' in CodeCampIII"){.attachment}[​](http://trac.sasview.org/raw-attachment/wiki/CodeCampIII/SESANSinSASVIEW5.pdf "Download"){.trac-rawlink}
-at the camp is attached
+The SESANS project, a completely new feature, championed by the Delft group, progressed remarkably rapidly, partly aided by the new models interface. Delft format data is now recognized by, and can be loaded into, SasView. Further, the current sasmodels can be used (by running through a Hankel transform routine), in conjunction with the BUMPS optimization engine, to fit the data. Thus SESANS data can now be analyzed with SasView using the command line using any models which have been ported to the new structure. Adding support for analytical SESANS models and fully integrating with the GUI will be the next steps. A [report of SESANS activities](http://trac.sasview.org/attachment/wiki/CodeCampIII/SESANSinSASVIEW5.pdf "Attachment 'SESANSinSASVIEW5.pdf' in CodeCampIII"){.attachment}[​](http://trac.sasview.org/raw-attachment/wiki/CodeCampIII/SESANSinSASVIEW5.pdf "Download"){.trac-rawlink} at the camp is attached
 
-Finally, the group spent a half day discussing the long term needs,
-desires and dreams for the future of SasView. Questions discussed ranged
-from technologies to use and where they are currently headed, to
-immediate requests from instrument scientists at facilities, to key new
-features, and to visions for pipelining, web applications and submission
-of large calculations to clusters. Priorities were also touched upon.
-The goal is to use that discussion to develop the first roadmap document
-for the project, an exercise currently underway.
+Finally, the group spent a half day discussing the long term needs, desires and dreams for the future of SasView. Questions discussed ranged from technologies to use and where they are currently headed, to immediate requests from instrument scientists at facilities, to key new features, and to visions for pipelining, web applications and submission of large calculations to clusters. Priorities were also touched upon. The goal is to use that discussion to develop the first roadmap document for the project, an exercise currently underway.
 
 Next Steps {#NextSteps}
 ----------
 
-At the end of the camp, the progress on all of the work packages was
-assessed and it was decided that the migration of models to the new,
-separate, models package should not hold up a 3.1 release which has
-other significant enhancements over 3.0. Thus the release plan is for a
-3.1 release incorporating the new documentation, the move to wx3.0,
-BUMPS as the only optimiser and bug fixes. There will then be a 4.0
-release later in the year making use of the new models package which
-will enable simpler adding of new models and GPU acceleration.
+At the end of the camp, the progress on all of the work packages was assessed and it was decided that the migration of models to the new, separate, models package should not hold up a 3.1 release which has other significant enhancements over 3.0. Thus the release plan is for a 3.1 release incorporating the new documentation, the move to wx3.0, BUMPS as the only optimiser and bug fixes. There will then be a 4.0 release later in the year making use of the new models package which will enable simpler adding of new models and GPU acceleration.
 
-The management team is currently formulating a roadmap document which
-will be circulated for comment amongst the developers before a public
-version is released.
+The management team is currently formulating a roadmap document which will be circulated for comment amongst the developers before a public version is released.
 
-The developers will continue to migrate models to the new sasmodels
-package and the necessary work to integrate it with the building of
-SasView will be performed.
+The developers will continue to migrate models to the new sasmodels package and the necessary work to integrate it with the building of SasView will be performed.
 
 Tickets Created and Addressed During the Code Camp {#TicketsCreatedandAddressedDuringtheCodeCamp}
 --------------------------------------------------
@@ -219,8 +97,7 @@ Work Package: Reporting Enhancements [(1 match)]{.numrows} {#work-package-report
 
 fixed
 
-[Remove all references to DANSE from user feedback
-messages](/ticket/331 "View ticket")
+[Remove all references to DANSE from user feedback messages](/ticket/331 "View ticket")
 
 smk78
 
@@ -326,8 +203,7 @@ Work Package: SasModels Redesign [(11 matches)]{.numrows} {#work-package-sasmode
 
 fixed
 
-[Check all models for order of parameters being
-passed](/ticket/361 "View ticket")
+[Check all models for order of parameters being passed](/ticket/361 "View ticket")
 
 richardh
 
@@ -337,8 +213,7 @@ ajj
 
 obsolete
 
-[Be able to use new models from sasmodels alongside sas.models
-models](/ticket/359 "View ticket")
+[Be able to use new models from sasmodels alongside sas.models models](/ticket/359 "View ticket")
 
 ajj
 
@@ -414,8 +289,7 @@ butler
 
 obsolete
 
-[Provide a way for plugin models to use the built-in polydispersity
-functions](/ticket/90 "View ticket")
+[Provide a way for plugin models to use the built-in polydispersity functions](/ticket/90 "View ticket")
 
 stephen.king\@stfc.ac.uk
 
@@ -444,8 +318,7 @@ butler
 
 [\#328](/ticket/328 "View ticket")
 
-[Create SasView organanization and resolve ownership
-issues](/ticket/328 "View ticket")
+[Create SasView organanization and resolve ownership issues](/ticket/328 "View ticket")
 
 butler
 
@@ -487,8 +360,7 @@ butler
 
 fixed
 
-[change CNAME for www.sasview.org to point to github
-page](/ticket/308 "View ticket")
+[change CNAME for www.sasview.org to point to github page](/ticket/308 "View ticket")
 
 butler
 
@@ -498,8 +370,7 @@ butler
 
 fixed
 
-[Set up build jobs for bumps and periodictable in
-Jenkins](/ticket/306 "View ticket")
+[Set up build jobs for bumps and periodictable in Jenkins](/ticket/306 "View ticket")
 
 pkienzle
 
@@ -574,8 +445,7 @@ krzywon
 
 fixed
 
-[Fix menu bar on generic scattering calculator
-tool](/ticket/354 "View ticket")
+[Fix menu bar on generic scattering calculator tool](/ticket/354 "View ticket")
 
 butler
 
@@ -583,8 +453,7 @@ butler
 
 fixed
 
-[Box Sum slicer parameter boxes are no longer editable on
-Windows](/ticket/349 "View ticket")
+[Box Sum slicer parameter boxes are no longer editable on Windows](/ticket/349 "View ticket")
 
 smk78
 
@@ -630,8 +499,7 @@ pkienzle
 
 fixed
 
-[fit panel not defaulting to min and max from model
-definition](/ticket/329 "View ticket")
+[fit panel not defaulting to min and max from model definition](/ticket/329 "View ticket")
 
 pkienzle
 
@@ -649,8 +517,7 @@ butler
 
 fixed
 
-[Error boxes in Fit panel appear and disappear
-randomly](/ticket/320 "View ticket")
+[Error boxes in Fit panel appear and disappear randomly](/ticket/320 "View ticket")
 
 gonzalezm
 
@@ -660,8 +527,7 @@ gonzalezm
 
 fixed
 
-[Provide better error message when CanSAS file has invalid
-units](/ticket/276 "View ticket")
+[Provide better error message when CanSAS file has invalid units](/ticket/276 "View ticket")
 
 smk78
 
@@ -669,8 +535,7 @@ smk78
 
 fixed
 
-[Failure to assign model when using attached data
-file](/ticket/269 "View ticket")
+[Failure to assign model when using attached data file](/ticket/269 "View ticket")
 
 krzywon
 
@@ -680,8 +545,7 @@ ajj
 
 fixed
 
-[Investigate why Image Viewer tool is not loading .TIF or
-.BMP](/ticket/265 "View ticket")
+[Investigate why Image Viewer tool is not loading .TIF or .BMP](/ticket/265 "View ticket")
 
 smk78
 
@@ -689,8 +553,7 @@ smk78
 
 fixed
 
-[Remove .TIF extension form Load Data file extension
-filter](/ticket/264 "View ticket")
+[Remove .TIF extension form Load Data file extension filter](/ticket/264 "View ticket")
 
 smk78
 
@@ -706,8 +569,7 @@ Richard Heenan
 
 fixed
 
-[Add warning about using the dataset drop down on Batch
-page](/ticket/234 "View ticket")
+[Add warning about using the dataset drop down on Batch page](/ticket/234 "View ticket")
 
 smk78
 
@@ -728,8 +590,7 @@ Work Package: SasView Documentation [(11 matches)]{.numrows} {#work-package-sasv
 
 obsolete
 
-[Several model file docstrings are incorrectly
-formatted](/ticket/360 "View ticket")
+[Several model file docstrings are incorrectly formatted](/ticket/360 "View ticket")
 
 smk78
 
@@ -757,8 +618,7 @@ smk78
 
 fixed
 
-[get models Detail button pointing to proper sphinx
-documentation](/ticket/339 "View ticket")
+[get models Detail button pointing to proper sphinx documentation](/ticket/339 "View ticket")
 
 butler
 
@@ -816,8 +676,7 @@ butler
 
 fixed
 
-[Integration of sasmodels documentation with
-SasView](/ticket/318 "View ticket")
+[Integration of sasmodels documentation with SasView](/ticket/318 "View ticket")
 
 smk78
 
@@ -827,8 +686,7 @@ ajj
 
 fixed
 
-[Non Model Documentation needs to be ported to
-ReST](/ticket/297 "View ticket")
+[Non Model Documentation needs to be ported to ReST](/ticket/297 "View ticket")
 
 butler
 
@@ -847,8 +705,7 @@ Work Package: SasView Framework Enhancements [(2 matches)]{.numrows} {#work-pack
 
 [\#322](/ticket/322 "View ticket")
 
-[Need to streamline requiring new version of
-packages](/ticket/322 "View ticket")
+[Need to streamline requiring new version of packages](/ticket/322 "View ticket")
 
 butler
 
@@ -856,8 +713,7 @@ butler
 
 fixed
 
-[Finish code reorg including removal of all mention of
-sans](/ticket/218 "View ticket")
+[Finish code reorg including removal of all mention of sans](/ticket/218 "View ticket")
 
 krzywon
 
@@ -880,8 +736,7 @@ Work Package: SasView GUI Enhancements [(1 match)]{.numrows} {#work-package-sasv
 
 fixed
 
-[control order in which fit parameters appear in
-gui](/ticket/348 "View ticket")
+[control order in which fit parameters appear in gui](/ticket/348 "View ticket")
 
 richardh
 
@@ -925,8 +780,7 @@ Work Package: SasView QA and testing [(4 matches)]{.numrows} {#work-package-sasv
 
 fixed
 
-[lamellarFFHG investigate polydisp
-integration](/ticket/347 "View ticket")
+[lamellarFFHG investigate polydisp integration](/ticket/347 "View ticket")
 
 richardh
 

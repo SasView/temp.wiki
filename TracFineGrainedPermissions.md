@@ -5,8 +5,7 @@ Contents
         1.  [Configuration](#Configuration)
         2.  [Usage Notes](#UsageNotes)
         3.  [Missing Features](#MissingFeatures)
-    2.  [AuthzSourcePolicy (mod\_authz\_svn-like permission
-        policy)](#AuthzSourcePolicy)
+    2.  [AuthzSourcePolicy (mod\_authz\_svn-like permission policy)](#AuthzSourcePolicy)
         1.  [Trac Configuration](#TracConfiguration)
         2.  [Subversion Configuration](#SubversionConfiguration)
 2.  [Debugging permissions](#Debuggingpermissions)
@@ -14,71 +13,39 @@ Contents
 Fine grained permissions
 ========================
 
-Before Trac 0.11, it was only possible to define fine-grained
-permissions checks on the repository browser sub-system.
+Before Trac 0.11, it was only possible to define fine-grained permissions checks on the repository browser sub-system.
 
-Since 0.11, there\'s a general mechanism in place that allows custom
-**permission policy plugins** to grant or deny any action on any kind of
-Trac resources, even at the level of specific versions of such
-resources.
+Since 0.11, there\'s a general mechanism in place that allows custom **permission policy plugins** to grant or deny any action on any kind of Trac resources, even at the level of specific versions of such resources.
 
-Note that for Trac 0.12, `     authz_policy    ` has been integrated as
-an optional module (in `     tracopt.perm.authz_policy.*    ` ), so
-it\'s installed by default and can simply be activated via the *Plugins*
-panel in the Trac administration module.
+Note that for Trac 0.12, `     authz_policy    ` has been integrated as an optional module (in `     tracopt.perm.authz_policy.*    ` ), so it\'s installed by default and can simply be activated via the *Plugins* panel in the Trac administration module.
 
 Permission Policies
 -------------------
 
-A great diversity of permission policies can be implemented, and Trac
-comes with a few examples.
+A great diversity of permission policies can be implemented, and Trac comes with a few examples.
 
-Which policies are currently active is determined by a configuration
-setting in [TracIni](TracIni) : e.g.
+Which policies are currently active is determined by a configuration setting in [TracIni](TracIni) : e.g.
 
     [trac]
     permission_policies = AuthzSourcePolicy, DefaultPermissionPolicy, LegacyAttachmentPolicy
 
-This lists the
-[\#AuthzSourcePolicy](TracFineGrainedPermissions#AuthzSourcePolicy)
-described below as the first policy, followed by the
-DefaultPermissionPolicy which checks for the traditional coarse grained
-style permissions described in [TracPermissions](TracPermissions) , and
-the LegacyAttachmentPolicy which knows how to use the coarse grained
-permissions for checking the permissions available on attachments.
+This lists the [\#AuthzSourcePolicy](TracFineGrainedPermissions#AuthzSourcePolicy) described below as the first policy, followed by the DefaultPermissionPolicy which checks for the traditional coarse grained style permissions described in [TracPermissions](TracPermissions) , and the LegacyAttachmentPolicy which knows how to use the coarse grained permissions for checking the permissions available on attachments.
 
-Among the possible optional choices, there is
-[\#AuthzPolicy](TracFineGrainedPermissions#AuthzPolicy) , a very generic
-permission policy, based on an Authz-style system. See
-[​authz\_policy.py](http://trac.edgewall.org/intertrac/source%3Abranches/0.12-stable/tracopt/perm/authz_policy.py "source:branches/0.12-stable/tracopt/perm/authz_policy.py in Trac project trac")
-for details.
+Among the possible optional choices, there is [\#AuthzPolicy](TracFineGrainedPermissions#AuthzPolicy) , a very generic permission policy, based on an Authz-style system. See [​authz\_policy.py](http://trac.edgewall.org/intertrac/source%3Abranches/0.12-stable/tracopt/perm/authz_policy.py "source:branches/0.12-stable/tracopt/perm/authz_policy.py in Trac project trac") for details.
 
-Another popular permission policy
-[\#AuthzSourcePolicy](TracFineGrainedPermissions#AuthzSourcePolicy) ,
-re-implements the pre-0.12 support for checking fine-grained permissions
-limited to Subversion repositories in terms of the new system.
+Another popular permission policy [\#AuthzSourcePolicy](TracFineGrainedPermissions#AuthzSourcePolicy) , re-implements the pre-0.12 support for checking fine-grained permissions limited to Subversion repositories in terms of the new system.
 
-See also
-[​sample-plugins/permissions](http://trac.edgewall.org/intertrac/source%3Abranches/0.12-stable/sample-plugins/permissions "source:branches/0.12-stable/sample-plugins/permissions in Trac project trac")
-for more examples.
+See also [​sample-plugins/permissions](http://trac.edgewall.org/intertrac/source%3Abranches/0.12-stable/sample-plugins/permissions "source:branches/0.12-stable/sample-plugins/permissions in Trac project trac") for more examples.
 
 ### AuthzPolicy
 
 Configuration
 
--   Install
-    [​ConfigObj](http://www.voidspace.org.uk/python/configobj.html)
-    (still needed for 0.12).
--   Copy authz\_policy.py into your plugins directory (only for Trac
-    0.11).
--   Put a [​authzpolicy.conf](http://swapoff.org/files/authzpolicy.conf)
-    file somewhere, preferably on a secured location on the server, not
-    readable for others than the webuser. If the file contains non-ASCII
-    characters, the UTF-8 encoding should be used.
+-   Install [​ConfigObj](http://www.voidspace.org.uk/python/configobj.html) (still needed for 0.12).
+-   Copy authz\_policy.py into your plugins directory (only for Trac 0.11).
+-   Put a [​authzpolicy.conf](http://swapoff.org/files/authzpolicy.conf) file somewhere, preferably on a secured location on the server, not readable for others than the webuser. If the file contains non-ASCII characters, the UTF-8 encoding should be used.
 -   Update your `      trac.ini     ` :
-    1.  modify the
-        [permission\_policies](http://trac.sasview.org/wiki/TracIni#trac-section)
-        entry in the `        [trac]       ` section
+    1.  modify the [permission\_policies](http://trac.sasview.org/wiki/TracIni#trac-section) entry in the `        [trac]       ` section
 
             [trac]
             ...
@@ -89,9 +56,7 @@ Configuration
             [authz_policy]
             authz_file = /some/trac/env/conf/authzpolicy.conf
 
-    3.  enable the plugin through
-        [WebAdmin](http://trac.sasview.org/admin/general/plugin) or by
-        editing the `        [components]       ` section
+    3.  enable the plugin through [WebAdmin](http://trac.sasview.org/admin/general/plugin) or by editing the `        [components]       ` section
 
             [components]
             ...
@@ -102,38 +67,24 @@ Configuration
 
 Usage Notes
 
-Note that the order in which permission policies are specified is quite
-critical, as policies will be examined in the sequence provided.
+Note that the order in which permission policies are specified is quite critical, as policies will be examined in the sequence provided.
 
-A policy will return either `     True    ` , `     False    ` or
-`     None    ` for a given permission check. `     True    ` is
-returned if the policy explicitly grants the permission.
-`     False    ` is returned if the policy explicitly denies the
-permission. `     None    ` is returned if the policy is unable to
-either grant or deny the permission.
+A policy will return either `     True    ` , `     False    ` or `     None    ` for a given permission check. `     True    ` is returned if the policy explicitly grants the permission. `     False    ` is returned if the policy explicitly denies the permission. `     None    ` is returned if the policy is unable to either grant or deny the permission.
 
-NOTE: Only if the return value is `     None    ` will the *next*
-permission policy be consulted. If none of the policies explicitly
-grants the permission, the final result will be `     False    ` (i.e.
-permission denied).
+NOTE: Only if the return value is `     None    ` will the *next* permission policy be consulted. If none of the policies explicitly grants the permission, the final result will be `     False    ` (i.e. permission denied).
 
-The `     authzpolicy.conf    ` file is a `     .ini    ` style
-configuration file:
+The `     authzpolicy.conf    ` file is a `     .ini    ` style configuration file:
 
     [wiki:PrivatePage@*]
     john = WIKI_VIEW, !WIKI_MODIFY
     jack = WIKI_VIEW
     * =
 
--   Each section of the config is a glob pattern used to match against a
-    Trac resource descriptor. These descriptors are in the form:
+-   Each section of the config is a glob pattern used to match against a Trac resource descriptor. These descriptors are in the form:
 
         <realm>:<id>@<version>[/<realm>:<id>@<version> ...]
 
-    Resources are ordered left to right, from parent to child. If any
-    component is inapplicable, `      *     ` is substituted. If the
-    version pattern is not specified explicitely, all versions (
-    `      @*     ` ) is added implicitly
+    Resources are ordered left to right, from parent to child. If any component is inapplicable, `      *     ` is substituted. If the version pattern is not specified explicitely, all versions ( `      @*     ` ) is added implicitly
 
 > Example: Match the [WikiStart](WikiStart) page
 >
@@ -142,9 +93,7 @@ configuration file:
 >     [wiki:WikiStart@*]
 >     [wiki:WikiStart]
 
-> Example: Match the attachment
-> `      wiki:WikiStart@117/attachment/FOO.JPG@*     ` on
-> [WikiStart](WikiStart)
+> Example: Match the attachment `      wiki:WikiStart@117/attachment/FOO.JPG@*     ` on [WikiStart](WikiStart)
 >
 >     [wiki:*]
 >     [wiki:WikiStart*]
@@ -152,30 +101,19 @@ configuration file:
 >     [wiki:WikiStart@*/attachment/*]
 >     [wiki:WikiStart@117/attachment/FOO.JPG]
 
--   Sections are checked against the current Trac resource descriptor
-    **IN ORDER** of appearance in the configuration file. **ORDER IS
-    CRITICAL** .
+-   Sections are checked against the current Trac resource descriptor **IN ORDER** of appearance in the configuration file. **ORDER IS CRITICAL** .
 
 <!-- -->
 
--   Once a section matches, the current username is matched against the
-    keys (usernames) of the section, **IN ORDER** .
-    -   If a key (username) is prefixed with a `        @       ` , it
-        is treated as a group.
-    -   If a value (permission) is prefixed with a `        !       ` ,
-        the permission is denied rather than granted.
+-   Once a section matches, the current username is matched against the keys (usernames) of the section, **IN ORDER** .
+    -   If a key (username) is prefixed with a `        @       ` , it is treated as a group.
+    -   If a value (permission) is prefixed with a `        !       ` , the permission is denied rather than granted.
 
-> The username will match any of \'anonymous\', \'authenticated\',
-> \<username\> or \'\*\', using normal Trac permission rules.
+> The username will match any of \'anonymous\', \'authenticated\', \<username\> or \'\*\', using normal Trac permission rules.
 >
-> +-----------------------------------------------------------------------+
-> | **Note:** Other groups which are created by user (e.g. by \'adding    |
-> | subjects to groups\' on web interface page *Admin / Permissions* )    |
-> | cannot be used. See                                                   |
-> | [​\#5648](http://trac.edgewall.org/intertrac/ticket%3A5648 "ticket:56 |
-> | 48 in Trac project trac")                                             |
-> | for details about this missing feature                                |
-> +-----------------------------------------------------------------------+
+> |                                                                                                                                                                                                                                                                                                 |
+> |-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+> | **Note:** Other groups which are created by user (e.g. by \'adding subjects to groups\' on web interface page *Admin / Permissions* ) cannot be used. See [​\#5648](http://trac.edgewall.org/intertrac/ticket%3A5648 "ticket:5648 in Trac project trac") for details about this missing feature |
 >
 For example, if the `     authz_file    ` contains:
 
@@ -194,8 +132,7 @@ and the default permissions are set like this:
 
 Then:
 
--   All versions of [WikiStart](WikiStart) will be viewable by everybody
-    (including anonymous)
+-   All versions of [WikiStart](WikiStart) will be viewable by everybody (including anonymous)
 -   PrivatePage will be viewable only by john
 -   other pages will be viewable only by john and jack
 
@@ -253,20 +190,11 @@ Very fine grain repository access:
     [repository:test_repo@*/source:trunk/src/some/location/somefile@1]
     john = BROWSER_VIEW, FILE_VIEW
 
-Note: In order for Timeline to work/visible for John, we must add
-CHANGESET\_VIEW to the above permission list.
+Note: In order for Timeline to work/visible for John, we must add CHANGESET\_VIEW to the above permission list.
 
 Missing Features
 
-Although possible with the DefaultPermissionPolicy handling (see Admin
-panel), fine-grained permissions still miss those grouping features (see
-[​\#9573](http://trac.edgewall.org/intertrac/ticket%3A9573 "ticket:9573 in Trac project trac")
-,
-[​\#5648](http://trac.edgewall.org/intertrac/ticket%3A5648 "ticket:5648 in Trac project trac")
-). Patches are partially available, see forgotten authz\_policy.2.patch
-part of
-[​\#6680](http://trac.edgewall.org/intertrac/ticket%3A6680 "ticket:6680 in Trac project trac")
-).
+Although possible with the DefaultPermissionPolicy handling (see Admin panel), fine-grained permissions still miss those grouping features (see [​\#9573](http://trac.edgewall.org/intertrac/ticket%3A9573 "ticket:9573 in Trac project trac") , [​\#5648](http://trac.edgewall.org/intertrac/ticket%3A5648 "ticket:5648 in Trac project trac") ). Patches are partially available, see forgotten authz\_policy.2.patch part of [​\#6680](http://trac.edgewall.org/intertrac/ticket%3A6680 "ticket:6680 in Trac project trac") ).
 
 You cannot do the following:
 
@@ -288,17 +216,9 @@ Permission groups are not supported either. You cannot do the following:
 
 ### AuthzSourcePolicy (mod\_authz\_svn-like permission policy)
 
-At the time of this writing, the old fine grained permissions system
-from Trac 0.11 and before used for restricting access to the repository
-has been converted to a permission policy component, but from the user
-point of view, this makes little if no difference.
+At the time of this writing, the old fine grained permissions system from Trac 0.11 and before used for restricting access to the repository has been converted to a permission policy component, but from the user point of view, this makes little if no difference.
 
-That kind of fine-grained permission control needs a definition file,
-which is the one used by Subversion\'s mod\_authz\_svn. More information
-about this file format and about its usage in Subversion is available in
-the [​Path-Based
-Authorization](http://svnbook.red-bean.com/en/1.5/svn.serverconfig.pathbasedauthz.html)
-section in the Server Configuration chapter of the svn book.
+That kind of fine-grained permission control needs a definition file, which is the one used by Subversion\'s mod\_authz\_svn. More information about this file format and about its usage in Subversion is available in the [​Path-Based Authorization](http://svnbook.red-bean.com/en/1.5/svn.serverconfig.pathbasedauthz.html) section in the Server Configuration chapter of the svn book.
 
 Example:
 
@@ -313,32 +233,21 @@ Example:
     harry =
 
 -   **/** = *Everyone has read access by default*
--   **/branches/calc/bug-142** = *harry has read/write access, sally
-    read only*
--   **/branches/calc/bug-142/secret** = *harry has no access, sally has
-    read access (inherited as a sub folder permission)*
+-   **/branches/calc/bug-142** = *harry has read/write access, sally read only*
+-   **/branches/calc/bug-142/secret** = *harry has no access, sally has read access (inherited as a sub folder permission)*
 
 Trac Configuration
 
-To activate fine grained permissions you must specify the
-`     authz_file    ` option in the `     [trac]    ` section of
-trac.ini. If this option is set to null or not specified the permissions
-will not be used.
+To activate fine grained permissions you must specify the `     authz_file    ` option in the `     [trac]    ` section of trac.ini. If this option is set to null or not specified the permissions will not be used.
 
     [trac]
     authz_file = /path/to/svnaccessfile
 
-If you want to support the use of the `     [    ` *modulename*
-`     :/    ` *some* `     /    ` *path* `     ]    ` syntax within the
-`     authz_file    ` , add
+If you want to support the use of the `     [    ` *modulename* `     :/    ` *some* `     /    ` *path* `     ]    ` syntax within the `     authz_file    ` , add
 
     authz_module_name = modulename
 
-where *modulename* refers to the same repository indicated by the
-`     repository_dir    ` entry in the `     [trac]    ` section. As an
-example, if the `     repository_dir    ` entry in the `     [trac]    `
-section is `     /srv/active/svn/blahblah    ` , that would yield the
-following:
+where *modulename* refers to the same repository indicated by the `     repository_dir    ` entry in the `     [trac]    ` section. As an example, if the `     repository_dir    ` entry in the `     [trac]    ` section is `     /srv/active/svn/blahblah    ` , that would yield the following:
 
     [trac]
     authz_file = /path/to/svnaccessfile
@@ -346,23 +255,18 @@ following:
     ...
     repository_dir = /srv/active/svn/blahblah 
 
-where the svn access file, `     /path/to/svnaccessfile    ` , contains
-entries such as `     [blahblah:/some/path]    ` .
+where the svn access file, `     /path/to/svnaccessfile    ` , contains entries such as `     [blahblah:/some/path]    ` .
 
-**Note:** Usernames inside the Authz file must be the same as those used
-inside trac.
+**Note:** Usernames inside the Authz file must be the same as those used inside trac.
 
-As of version 0.12, make sure you have *AuthzSourcePolicy* included in
-the permission\_policies list in trac.ini, otherwise the authz
-permissions file will be ignored.
+As of version 0.12, make sure you have *AuthzSourcePolicy* included in the permission\_policies list in trac.ini, otherwise the authz permissions file will be ignored.
 
     [trac]
     permission_policies = AuthzSourcePolicy, DefaultPermissionPolicy, LegacyAttachmentPolicy
 
 Subversion Configuration
 
-The same access file is typically applied to the corresponding
-Subversion repository using an Apache directive like this:
+The same access file is typically applied to the corresponding Subversion repository using an Apache directive like this:
 
     <Location /repos>
       DAV svn
@@ -372,9 +276,7 @@ Subversion repository using an Apache directive like this:
       AuthzSVNAccessFile /path/to/svnaccessfile
     </Location>
 
-For information about how to restrict access to entire projects in a
-multiple project environment see
-[​wiki:TracMultipleProjectsSVNAccess](http://trac.edgewall.org/intertrac/wiki%3ATracMultipleProjectsSVNAccess "wiki:TracMultipleProjectsSVNAccess in Trac project trac")
+For information about how to restrict access to entire projects in a multiple project environment see [​wiki:TracMultipleProjectsSVNAccess](http://trac.edgewall.org/intertrac/wiki%3ATracMultipleProjectsSVNAccess "wiki:TracMultipleProjectsSVNAccess in Trac project trac")
 
 Debugging permissions
 ---------------------
@@ -390,11 +292,8 @@ And watch:
 
     tail -n 0 -f log/trac.log | egrep '\[perm\]|\[authz_policy\]'
 
-to understand what checks are being performed. See the sourced
-documentation of the plugin for more info.
+to understand what checks are being performed. See the sourced documentation of the plugin for more info.
 
-------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-See also: [TracPermissions](TracPermissions) ,
-[​TracHacks:FineGrainedPageAuthzEditorPlugin](http://trac-hacks.org/wiki/FineGrainedPageAuthzEditorPlugin)
-for a simple editor plugin.
+See also: [TracPermissions](TracPermissions) , [​TracHacks:FineGrainedPageAuthzEditorPlugin](http://trac-hacks.org/wiki/FineGrainedPageAuthzEditorPlugin) for a simple editor plugin.

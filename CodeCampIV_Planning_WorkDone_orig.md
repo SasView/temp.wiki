@@ -40,8 +40,7 @@ smk78
 
 fixed
 
-[Selecting an S(Q) causes SasView 4.0-alpha to
-hang](/ticket/547 "View ticket")
+[Selecting an S(Q) causes SasView 4.0-alpha to hang](/ticket/547 "View ticket")
 
 smk78
 
@@ -59,8 +58,7 @@ smk78
 
 fixed
 
-[Integrated documentation tocs need manual updating when new models are
-added](/ticket/545 "View ticket")
+[Integrated documentation tocs need manual updating when new models are added](/ticket/545 "View ticket")
 
 smk78
 
@@ -70,8 +68,7 @@ smk78
 
 fixed
 
-[control order in which fit parameters appear in gui for user supplied
-models](/ticket/544 "View ticket")
+[control order in which fit parameters appear in gui for user supplied models](/ticket/544 "View ticket")
 
 ajj
 
@@ -79,8 +76,7 @@ ajj
 
 fixed
 
-[control order in which fit parameters appear in gui for easy sum/multi
-models](/ticket/543 "View ticket")
+[control order in which fit parameters appear in gui for easy sum/multi models](/ticket/543 "View ticket")
 
 pkienzle
 
@@ -98,8 +94,7 @@ awashington
 
 fixed
 
-[build servers to build working mac SasView 4.0
-dmg](/ticket/540 "View ticket")
+[build servers to build working mac SasView 4.0 dmg](/ticket/540 "View ticket")
 
 trnielsen
 
@@ -119,8 +114,7 @@ butler
 
 fixed
 
-[Need to clean out old sasmodels infrastructure from
-SasView](/ticket/538 "View ticket")
+[Need to clean out old sasmodels infrastructure from SasView](/ticket/538 "View ticket")
 
 krzywon
 
@@ -130,8 +124,7 @@ butler
 
 fixed
 
-[Add multiplicity model infrastructure to
-sasmodels](/ticket/536 "View ticket")
+[Add multiplicity model infrastructure to sasmodels](/ticket/536 "View ticket")
 
 pkienzle
 
@@ -141,8 +134,7 @@ butler
 
 fixed
 
-[Fitting not working in sasview with
-sasmodels](/ticket/534 "View ticket")
+[Fitting not working in sasview with sasmodels](/ticket/534 "View ticket")
 
 pkienzle
 
@@ -152,8 +144,7 @@ ajj
 
 fixed
 
-[Make polydispersy work in sasview with
-sasmodels](/ticket/533 "View ticket")
+[Make polydispersy work in sasview with sasmodels](/ticket/533 "View ticket")
 
 ajj
 
@@ -179,8 +170,7 @@ piotr
 
 fixed
 
-[Numerical instabilities in Teubner Strey
-model](/ticket/530 "View ticket")
+[Numerical instabilities in Teubner Strey model](/ticket/530 "View ticket")
 
 ajj
 
@@ -190,8 +180,7 @@ wimbouwman
 
 fixed
 
-[category handling needs updating for
-sasmodels](/ticket/524 "View ticket")
+[category handling needs updating for sasmodels](/ticket/524 "View ticket")
 
 butler
 
@@ -209,8 +198,7 @@ butler
 
 fixed
 
-[Remove all references to \"perspective\" from User
-Documentation](/ticket/513 "View ticket")
+[Remove all references to \"perspective\" from User Documentation](/ticket/513 "View ticket")
 
 butler
 
@@ -218,8 +206,7 @@ butler
 
 fixed
 
-[Restructure Document tree in User
-Documentation](/ticket/511 "View ticket")
+[Restructure Document tree in User Documentation](/ticket/511 "View ticket")
 
 butler
 
@@ -237,8 +224,7 @@ wojciech
 
 fixed
 
-[Fix loading of models in models.py and
-autodiscovery](/ticket/506 "View ticket")
+[Fix loading of models in models.py and autodiscovery](/ticket/506 "View ticket")
 
 ajj
 
@@ -248,8 +234,7 @@ butler
 
 fixed
 
-[List modules needing changing to accommodate sasmodels new
-structure](/ticket/505 "View ticket")
+[List modules needing changing to accommodate sasmodels new structure](/ticket/505 "View ticket")
 
 butler
 
@@ -277,8 +262,7 @@ pkienzle
 
 fixed
 
-[autogenerate theory curves for sasmodels
-documentation](/ticket/476 "View ticket")
+[autogenerate theory curves for sasmodels documentation](/ticket/476 "View ticket")
 
 pkienzle
 
@@ -296,8 +280,7 @@ butler
 
 fixed
 
-[Provide DREAM Results Panel with something to identify data and age of
-results shown](/ticket/456 "View ticket")
+[Provide DREAM Results Panel with something to identify data and age of results shown](/ticket/456 "View ticket")
 
 smk78
 
@@ -315,8 +298,7 @@ butler
 
 fixed
 
-[Display which Fit Option (optimizer) is in use on the
-FitPage](/ticket/434 "View ticket")
+[Display which Fit Option (optimizer) is in use on the FitPage](/ticket/434 "View ticket")
 
 smk78
 
@@ -344,8 +326,7 @@ butler
 
 fixed
 
-[HayterMSAsq erratic results at very small Q and needs test on
-Mac](/ticket/377 "View ticket")
+[HayterMSAsq erratic results at very small Q and needs test on Mac](/ticket/377 "View ticket")
 
 pkienzle
 
@@ -355,8 +336,7 @@ richardh
 
 fixed
 
-[Possible inconsistency in Poly\_GaussCoil
-model](/ticket/364 "View ticket")
+[Possible inconsistency in Poly\_GaussCoil model](/ticket/364 "View ticket")
 
 smk78
 
@@ -366,8 +346,7 @@ gonzalezm
 
 fixed
 
-[Check all models for order of parameters being
-passed](/ticket/361 "View ticket")
+[Check all models for order of parameters being passed](/ticket/361 "View ticket")
 
 richardh
 
@@ -377,8 +356,7 @@ ajj
 
 fixed
 
-[control order in which fit parameters appear in
-gui](/ticket/348 "View ticket")
+[control order in which fit parameters appear in gui](/ticket/348 "View ticket")
 
 richardh
 
@@ -388,8 +366,7 @@ richardh
 
 fixed
 
-[lamellarFFHG investigate polydisp
-integration](/ticket/347 "View ticket")
+[lamellarFFHG investigate polydisp integration](/ticket/347 "View ticket")
 
 richardh
 
@@ -407,8 +384,7 @@ ajj
 
 wontfix
 
-[Verify that BUMPS is computing reduced chisq
-correctly](/ticket/270 "View ticket")
+[Verify that BUMPS is computing reduced chisq correctly](/ticket/270 "View ticket")
 
 smk78
 
@@ -439,8 +415,7 @@ richardh
 
 fixed
 
-[Remove MutiplicationModel.py once replacement from Sasmodels is
-available](/ticket/548 "View ticket")
+[Remove MutiplicationModel.py once replacement from Sasmodels is available](/ticket/548 "View ticket")
 
 pkienzle
 
@@ -450,8 +425,7 @@ ajj
 
 fixed
 
-[Change category management to load from models rather than default json
-file](/ticket/535 "View ticket")
+[Change category management to load from models rather than default json file](/ticket/535 "View ticket")
 
 mathieu
 
@@ -484,8 +458,7 @@ Milestone: SasView 4.2.0 [(2 matches)]{.numrows} {#milestone-sasview-4.2.0-2-mat
 
 wontfix
 
-[Add GUI category defaults to models in
-sasmodels](/ticket/525 "View ticket")
+[Add GUI category defaults to models in sasmodels](/ticket/525 "View ticket")
 
 butler
 
@@ -549,8 +522,7 @@ richardh
 
 [\#542](/ticket/542 "View ticket")
 
-[capped\_cylinder & barbell docs and/or computations could be
-improved](/ticket/542 "View ticket")
+[capped\_cylinder & barbell docs and/or computations could be improved](/ticket/542 "View ticket")
 
 pkienzle
 
@@ -571,8 +543,7 @@ Milestone: SasView Next Release +1 [(14 matches)]{.numrows} {#milestone-sasview-
 
 [\#549](/ticket/549 "View ticket")
 
-[Remove pluginmodel.py once we have appropriate sasmodels
-replacement](/ticket/549 "View ticket")
+[Remove pluginmodel.py once we have appropriate sasmodels replacement](/ticket/549 "View ticket")
 
 ajj
 
@@ -580,8 +551,7 @@ ajj
 
 duplicate
 
-[Magnetic sld not implemented for python
-models](/ticket/537 "View ticket")
+[Magnetic sld not implemented for python models](/ticket/537 "View ticket")
 
 pkienzle
 
@@ -589,8 +559,7 @@ butler
 
 [\#528](/ticket/528 "View ticket")
 
-[What should we do with the (short) model
-description?](/ticket/528 "View ticket")
+[What should we do with the (short) model description?](/ticket/528 "View ticket")
 
 butler
 
@@ -602,8 +571,7 @@ pkienzle
 
 [\#523](/ticket/523 "View ticket")
 
-[add list of currently used parameters to the sasmodels developer
-docs](/ticket/523 "View ticket")
+[add list of currently used parameters to the sasmodels developer docs](/ticket/523 "View ticket")
 
 pkienzle
 
@@ -673,7 +641,6 @@ butler
 
 [\#465](/ticket/465 "View ticket")
 
-[Provide choice of fitting cost function beyond
-Chi2](/ticket/465 "View ticket")
+[Provide choice of fitting cost function beyond Chi2](/ticket/465 "View ticket")
 
 butler

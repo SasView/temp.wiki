@@ -1,3 +1,1 @@
-See
-[DevNotes/DevGuide/CondaDevSetup5.0](http://trac.sasview.org/wiki/DevNotes/DevGuide/CondaDevSetup5.0)
-.
+See [DevNotes/DevGuide/CondaDevSetup5.0](http://trac.sasview.org/wiki/DevNotes/DevGuide/CondaDevSetup5.0) .

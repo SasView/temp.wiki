@@ -1,5 +1,4 @@
-**Index by Title** | **[Index by
-Date](http://trac.sasview.org/wiki/RecentChanges){.wiki}**
+**Index by Title** \| **[Index by Date](http://trac.sasview.org/wiki/RecentChanges){.wiki}**
 
 ::: {.titleindex}
 -   [BootCamp](http://trac.sasview.org/wiki/BootCamp)
@@ -100,8 +99,7 @@ Date](http://trac.sasview.org/wiki/RecentChanges){.wiki}**
             -   [DevNotes/Projects/categories](http://trac.sasview.org/wiki/DevNotes/Projects/categories)
             -   [DevNotes/Projects/sesans](http://trac.sasview.org/wiki/DevNotes/Projects/sesans)
             -   [DevNotes/Projects/sesans/SESANSCodeCampIIIStatusReport](http://trac.sasview.org/wiki/DevNotes/Projects/sesans/SESANSCodeCampIIIStatusReport)
--   [Documentation
-    Checks](http://trac.sasview.org/wiki/Documentation%20Checks)
+-   [Documentation Checks](http://trac.sasview.org/wiki/Documentation%20Checks)
 -   [IdeasNewGui](http://trac.sasview.org/wiki/IdeasNewGui)
 -   [InterMapTxt](http://trac.sasview.org/wiki/InterMapTxt)
 -   [InterTrac](http://trac.sasview.org/wiki/InterTrac)

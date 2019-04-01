@@ -4,30 +4,24 @@ Code Camp V Planning {#CodeCampVPlanning}
 Dates {#Dates}
 -----
 
-The fifth SasView Code Camp will be held at the Spallation Neutron
-Source, Oak Ridge, Tennessee from 4th to 11th October, 2016
+The fifth SasView Code Camp will be held at the Spallation Neutron Source, Oak Ridge, Tennessee from 4th to 11th October, 2016
 
-The meeting will start on the morning of Tuesday October 4th and run
-through the end of the day on October 11th.
+The meeting will start on the morning of Tuesday October 4th and run through the end of the day on October 11th.
 
 Schedule {#Schedule}
 --------
 
-[Tickets to be addressed at code
-camp](http://trac.sasview.org/wiki/CodeCampV/Planning/Tickets){.wiki}
+[Tickets to be addressed at code camp](http://trac.sasview.org/wiki/CodeCampV/Planning/Tickets){.wiki}
 
-[Work done at the code
-camp](http://trac.sasview.org/wiki/CodeCampV/Planning/WorkDone){.wiki}
+[Work done at the code camp](http://trac.sasview.org/wiki/CodeCampV/Planning/WorkDone){.wiki}
 
-[Code Camp Working
-Groups](http://trac.sasview.org/wiki/CodeCampV/Planning/WorkingGroups){.wiki}
+[Code Camp Working Groups](http://trac.sasview.org/wiki/CodeCampV/Planning/WorkingGroups){.wiki}
 
 Tuesday 4
 
 -   8:30 process through visitor center
 -   9:00 Welcome and introductions (Mathieu & Steve K)
--   9:15 **Brief** informal update/introductions from partners (Steve
-    K.) - round the table, no slides :
+-   9:15 **Brief** informal update/introductions from partners (Steve K.) - round the table, no slides :
     -   ESS / SINE2020
     -   NIST
     -   ISIS
@@ -46,24 +40,20 @@ Tuesday 4
 
 Wednesday 5
 
--   9:00 Status update, questions for other teams and schedule
-    adjustments as needed
+-   9:00 Status update, questions for other teams and schedule adjustments as needed
 -   10:00 coding and design team meetings
 
 Thursday 6
 
 -   9:00 Status update and schedule adjustments as needed?
--   10.00 open presentation by a member of SasView: SasView a Small
-    Angle Scattering Analysis Software Package, by an international
-    collaboration of facilities
+-   10.00 open presentation by a member of SasView: SasView a Small Angle Scattering Analysis Software Package, by an international collaboration of facilities
 -   10:00 Coding and design team meetings for those not involved in talk
 -   12:30 Lunch
 -   13:30 coding and design team meetings
 
 Friday 7
 
--   9:00 Status update, questions for other teams and schedule
-    adjustments as needed
+-   9:00 Status update, questions for other teams and schedule adjustments as needed
 -   10:00 tour of SNS
 -   11:00 coding and design team meetings
 -   14:00 Group Photo
@@ -72,8 +62,7 @@ Friday 7
 Saturday 8
 
 -   9:00 Coding and design team meetings
--   12:00 Lunch and quick updates/discussion as appropriate + plans
-    going forward
+-   12:00 Lunch and quick updates/discussion as appropriate + plans going forward
 
 Sunday 9
 
@@ -94,87 +83,42 @@ Tuesday 11
 Travel and Accommodation {#TravelandAccommodation}
 ------------------------
 
--   The distance from Oak Ridge to the lab is about 20 min drive. It is
-    recommended that a number of participants have rental cars during
-    the code camp.
+-   The distance from Oak Ridge to the lab is about 20 min drive. It is recommended that a number of participants have rental cars during the code camp.
 
 ### Hotel Suggestion {#HotelSuggestion}
 
--   We suggest staying at the
-    [[​]{.icon}DoubleTree](http://doubletree3.hilton.com/en/hotels/tennessee/doubletree-by-hilton-hotel-oak-ridge-knoxville-ORKDTDT/index.html){.ext-link}
-    in Oak Ridge.
--   Hotel reservation link: use group name [[​]{.icon}SASVIEW Code Camp
-    V](http://doubletree.hilton.com/en/dt/groups/personalized/O/ORKDTDT-SCC-20161004/index.jhtml?WT.mc_id=POG){.ext-link}
+-   We suggest staying at the [[​]{.icon}DoubleTree](http://doubletree3.hilton.com/en/hotels/tennessee/doubletree-by-hilton-hotel-oak-ridge-knoxville-ORKDTDT/index.html){.ext-link} in Oak Ridge.
+-   Hotel reservation link: use group name [[​]{.icon}SASVIEW Code Camp V](http://doubletree.hilton.com/en/dt/groups/personalized/O/ORKDTDT-SCC-20161004/index.jhtml?WT.mc_id=POG){.ext-link}
 
 ### Getting to the Hotel and the SNS {#GettingtotheHotelandtheSNS}
 
--   The hotel is about 30 minutes aways from [[​]{.icon}McGhee Tyson
-    Airport](http://www.flyknoxville.com/){.ext-link} in Knoxville. See
-    [[​]{.icon}directions](https://goo.gl/maps/CJiFZA8JJD72){.ext-link}.
--   SNS is a [[​]{.icon}short
-    drive](https://goo.gl/maps/zcEetJzYXwq){.ext-link} away from the
-    hotel.
+-   The hotel is about 30 minutes aways from [[​]{.icon}McGhee Tyson Airport](http://www.flyknoxville.com/){.ext-link} in Knoxville. See [[​]{.icon}directions](https://goo.gl/maps/CJiFZA8JJD72){.ext-link}.
+-   SNS is a [[​]{.icon}short drive](https://goo.gl/maps/zcEetJzYXwq){.ext-link} away from the hotel.
 
 Contact Information {#ContactInformation}
 -------------------
 
-+-----------------------+-----------------------+-----------------------+
-| Oak Ridge National    | Mathieu Doucet        | Admin contact: Toni   |
-| Laboratory\           |                       | Sawyer                |
-| 1 Bethel Valley Road\ | Phone: +1 865         |                       |
-| Oak Ridge, TN 37831\  | 574-6494              | Phone: +1 865         |
-| USA                   |                       | 574-7399              |
-+-----------------------+-----------------------+-----------------------+
+<table><colgroup><col style="width: 33%" /><col style="width: 33%" /><col style="width: 33%" /></colgroup><tbody><tr class="odd"><td><p>Oak Ridge National Laboratory<br />
+1 Bethel Valley Road<br />
+Oak Ridge, TN 37831<br />
+USA</p></td><td><p>Mathieu Doucet</p><p>Phone: +1 865 574-6494</p></td><td><p>Admin contact: Toni Sawyer</p><p>Phone: +1 865 574-7399</p></td></tr></tbody></table>
 
 Participants {#Participants}
 ------------
 
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Participa | Affiliati | Arrival   | Departure | Hotel     | Car       |
-| nt        | on        |           |           |           |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Andrew    | ESS       | 22:13 Oct | 06:00 Oct | Doubletre | Plan to   |
-| Jackson   |           | 2 on      | 12 on     | e         | rent      |
-|           |           | UA4361    | UA4317    |           |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Paul      | NIST      | Oct 2     | Oct 12    | Doubletre | Plan to   |
-| Butler    |           | late      |           | e         | rent      |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Steve     | STFC      | 19:27 Oct | 17:41 Oct | Doubletre | Plan to   |
-| King      |           | 2 via CLT | 11 via    | e         | rent      |
-|           |           |           | CLT       |           |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Richard   | STFC      | 19:27 Oct | 17:41 Oct | Doubletre | share     |
-| Heenan    |           | 2 via CLT | 11 via    | e         | Steve\'s  |
-|           |           |           | CLT       |           |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Wim       | Delft     | 14:54 Oct | 15:38 11  | Doubletre | Plan to   |
-| Bouwman   |           | 3         | Oct       | e         | rent      |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Jurrian   | Delft     | 14:54 Oct | 15:38 11  | Doubletre | share     |
-| Bakker    |           | 3         | Oct       | e         | Wim\'s    |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Mathieu   | ORNL      |           |           |           |           |
-| Doucet    |           |           |           |           |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Ricardo   | ORNL      |           |           |           |           |
-| Ferraz    |           |           |           |           |           |
-| Leal      |           |           |           |           |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Wojciech  | ESS       | 18:51 Oct | 17:05 Oct | Doubletre | share     |
-| Potrzebow |           | 3         | 11        | e         | Piotr\'s  |
-| ski       |           |           |           |           |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Piotr     | ESS       | 18:51 Oct | 17:05 Oct | Doubletre | Renting   |
-| Rozyczko  |           | 3         | 11        | e         |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Jeff      | NIST      | 14:16 Oct | 14:50 Oct | Doubletre | Renting   |
-| Krzywon   |           | 3         | 11        | e         |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| Dirk      | ILL       | Oct 3     | Oct 12    | Doubletre | Renting   |
-| Honecker  |           |           |           | e         |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
-| David     | ANSTO     | 18:55 Oct | 17:41 Oct | Doubletre | share     |
-| Mannicke  |           | 2 via DFW | 11 via    | e         | Steve\'s  |
-|           |           |           | CLT       |           |           |
-+-----------+-----------+-----------+-----------+-----------+-----------+
+|                       |             |                       |                        |            |                |
+|-----------------------|-------------|-----------------------|------------------------|------------|----------------|
+| Participant           | Affiliation | Arrival               | Departure              | Hotel      | Car            |
+| Andrew Jackson        | ESS         | 22:13 Oct 2 on UA4361 | 06:00 Oct 12 on UA4317 | Doubletree | Plan to rent   |
+| Paul Butler           | NIST        | Oct 2 late            | Oct 12                 | Doubletree | Plan to rent   |
+| Steve King            | STFC        | 19:27 Oct 2 via CLT   | 17:41 Oct 11 via CLT   | Doubletree | Plan to rent   |
+| Richard Heenan        | STFC        | 19:27 Oct 2 via CLT   | 17:41 Oct 11 via CLT   | Doubletree | share Steve\'s |
+| Wim Bouwman           | Delft       | 14:54 Oct 3           | 15:38 11 Oct           | Doubletree | Plan to rent   |
+| Jurrian Bakker        | Delft       | 14:54 Oct 3           | 15:38 11 Oct           | Doubletree | share Wim\'s   |
+| Mathieu Doucet        | ORNL        |                       |                        |            |                |
+| Ricardo Ferraz Leal   | ORNL        |                       |                        |            |                |
+| Wojciech Potrzebowski | ESS         | 18:51 Oct 3           | 17:05 Oct 11           | Doubletree | share Piotr\'s |
+| Piotr Rozyczko        | ESS         | 18:51 Oct 3           | 17:05 Oct 11           | Doubletree | Renting        |
+| Jeff Krzywon          | NIST        | 14:16 Oct 3           | 14:50 Oct 11           | Doubletree | Renting        |
+| Dirk Honecker         | ILL         | Oct 3                 | Oct 12                 | Doubletree | Renting        |
+| David Mannicke        | ANSTO       | 18:55 Oct 2 via DFW   | 17:41 Oct 11 via CLT   | Doubletree | share Steve\'s |

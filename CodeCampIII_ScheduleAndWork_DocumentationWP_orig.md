@@ -1,46 +1,17 @@
-Documentation is an ongoing (never ending) process. Initial plans were
-drawn up in Code camp II to overhaul the infrastructure for developing
-and maintaining documentation and that infrastructure was mostly
-completed in code camp III along with an update to the usage
-documentation (not inclusive of the model documentation). At code camp
-IV the model documentation was overhauled as part of the process of
-moving to the sasmodels package and a plan for documentation in general
-was started as described in:
+Documentation is an ongoing (never ending) process. Initial plans were drawn up in Code camp II to overhaul the infrastructure for developing and maintaining documentation and that infrastructure was mostly completed in code camp III along with an update to the usage documentation (not inclusive of the model documentation). At code camp IV the model documentation was overhauled as part of the process of moving to the sasmodels package and a plan for documentation in general was started as described in:
 
-Documentation [Rework
-Proposal](http://trac.sasview.org/wiki/Rework%20Proposal){.wiki}
+Documentation [Rework Proposal](http://trac.sasview.org/wiki/Rework%20Proposal){.wiki}
 
-Model [Documentation
-Checks](http://trac.sasview.org/wiki/Documentation%20Checks){.wiki}
+Model [Documentation Checks](http://trac.sasview.org/wiki/Documentation%20Checks){.wiki}
 
 Documentation Tasks Code Camp III {#DocumentationTasksCodeCampIII}
 ---------------------------------
 
-Proper documentation has long been identified as a critical, yet often
-overlooked, component for usable and sustainable software. Currently (as
-of 3.0) most of the developer docs which are in the files as docstrings
-do not get scrapped properly. Moreover the docs strings are extremely
-limited and sometimes unhelpful. From the user documentation perspective
-there is a lot of poorly written and confusing documentation as well as
-obsolete documentation. Editing this is currently a nightmare as it is
-in a big html file generated from a word file containing tons of
-extraneous characters. Further the equations are given as images making
-them either large files or poor (and ugly - non professional) quality)
-and more importantly hard to change if an error is found. This has
-essentially frozen and documentation fixing and additions. Thus
-finishing the documentation infrastructure is identified as a critical
-task for SasView code camp III
+Proper documentation has long been identified as a critical, yet often overlooked, component for usable and sustainable software. Currently (as of 3.0) most of the developer docs which are in the files as docstrings do not get scrapped properly. Moreover the docs strings are extremely limited and sometimes unhelpful. From the user documentation perspective there is a lot of poorly written and confusing documentation as well as obsolete documentation. Editing this is currently a nightmare as it is in a big html file generated from a word file containing tons of extraneous characters. Further the equations are given as images making them either large files or poor (and ugly - non professional) quality) and more importantly hard to change if an error is found. This has essentially frozen and documentation fixing and additions. Thus finishing the documentation infrastructure is identified as a critical task for SasView code camp III
 
-At code camp II it was agreed that we would move to using Sphinx to
-generate all documentation. First getting sphinx to build the developer
-documentation properly. For user documentation we would turn all HTML
-help docs into ReST format. Equations should be converted to TeX format.
-Then a sphinx script made to generate an html output from those files
-with each build allowing for simple editing of documentation and
-constant updated documentation available both on the web and in the GUI.
+At code camp II it was agreed that we would move to using Sphinx to generate all documentation. First getting sphinx to build the developer documentation properly. For user documentation we would turn all HTML help docs into ReST format. Equations should be converted to TeX format. Then a sphinx script made to generate an html output from those files with each build allowing for simple editing of documentation and constant updated documentation available both on the web and in the GUI.
 
-Unfortunately to do the above requires moving to Wx3.0 which has proper
-html support
+Unfortunately to do the above requires moving to Wx3.0 which has proper html support
 
 <div>
 
@@ -111,8 +82,7 @@ html support
 :   Add panel help to each too item
 
 [\#378](/ticket/378 "Add documentation for BUMPS usage and integrate rst files to SasView from ..."){.closed}
-:   Add documentation for BUMPS usage and integrate rst files to SasView
-    from BUMPS repo
+:   Add documentation for BUMPS usage and integrate rst files to SasView from BUMPS repo
 
 [\#387](/ticket/387 "Need new tutorial documentation"){.closed}
 :   Need new tutorial documentation
@@ -181,8 +151,7 @@ html support
 :   What should we do with the (short) model description?
 
 [\#545](/ticket/545 "Integrated documentation tocs need manual updating when new models are ..."){.closed}
-:   Integrated documentation tocs need manual updating when new models
-    are added
+:   Integrated documentation tocs need manual updating when new models are added
 
 [\#546](/ticket/546 "Get rid of .copy files when happy with docs"){.closed}
 :   Get rid of .copy files when happy with docs
@@ -203,8 +172,7 @@ html support
 :   surface fractal I(q) \< 0
 
 [\#621](/ticket/621 "update plotting documentation to reflect new range option and text box ..."){.closed}
-:   update plotting documentation to reflect new range option and text
-    box positioning
+:   update plotting documentation to reflect new range option and text box positioning
 
 [\#646](/ticket/646 "Check all model documentation for standardization"){.closed}
 :   Check all model documentation for standardization
@@ -300,19 +268,16 @@ html support
 :   Should we use Dispersity instead of Polydispersity/Monodispersity?
 
 [\#1021](/ticket/1021 "add PDF documentation to website and document in wiki release process"){.closed}
-:   add PDF documentation to website and document in wiki release
-    process
+:   add PDF documentation to website and document in wiki release process
 
 [\#1054](/ticket/1054 "Check plugin & orientation descriptions in full docs once SasModels PR #57 ..."){.closed}
-:   Check plugin & orientation descriptions in full docs once SasModels
-    PR \#57 is merged
+:   Check plugin & orientation descriptions in full docs once SasModels PR \#57 is merged
 
 [\#1108](/ticket/1108 ""Writing a Plugin Model" does not explain function "random""){.closed}
 :   \"Writing a Plugin Model\" does not explain function \"random\"
 
 [\#1128](/ticket/1128 "AutoPlot generation for model documentation does not include background"){.closed}
-:   AutoPlot generation for model documentation does not include
-    background
+:   AutoPlot generation for model documentation does not include background
 
 [\#1139](/ticket/1139 "Missing Docs and Help for new Batch Slicing"){.closed}
 :   Missing Docs and Help for new Batch Slicing
@@ -336,12 +301,10 @@ html support
 :   documentation for magnetism need update
 
 [\#1225](/ticket/1225 "Update correlation function documentation re non-Lorentz-corrected data"){.closed}
-:   Update correlation function documentation re non-Lorentz-corrected
-    data
+:   Update correlation function documentation re non-Lorentz-corrected data
 
 [\#1227](/ticket/1227 "Copy over pdfs of updated correlation function tutorial before 4.2.1 ..."){.closed}
-:   Copy over pdfs of updated correlation function tutorial before 4.2.1
-    release
+:   Copy over pdfs of updated correlation function tutorial before 4.2.1 release
 
 [\#1228](/ticket/1228 "RELEASE.html needs updating before 4.2.1 release"){.closed}
 :   RELEASE.html needs updating before 4.2.1 release
@@ -353,8 +316,7 @@ html support
 :   Many models do not have their equation in the documentation
 
 [\#1253](/ticket/1253 "Clarify no longer any pure python orientation/magnetism plugin support in ..."){.closed}
-:   Clarify no longer any pure python orientation/magnetism plugin
-    support in docs
+:   Clarify no longer any pure python orientation/magnetism plugin support in docs
 
 [\#1263](/ticket/1263 "Change source links in model docs to local paths"){.new}
 :   Change source links in model docs to local paths
@@ -364,34 +326,15 @@ html support
 Tasks - **ALL [DONE]{.wikiextras .phrase .done}**
 
 -   Move to Wx3.0 - **[DONE]{.wikiextras .phrase .done}**
--   Get Sphinx to properly build all the docstrings and produce user
-    documentation pushed to website at every build - **Peter Parker:
-    [DONE]{.wikiextras .phrase .done}**
--   Clean up and add developer documentation to modules. This will be a
-    *forever* ongoing maintenance task. However the initial
-    restructuring and implementation is - **[DONE]{.wikiextras .phrase
-    .done}**
--   Get Sphinx to collect all RST documentation in various folders and
-    create user documentation pushed to website on every build AND
-    available in
-    [SasView?](http://trac.sasview.org/wiki/CodeCampIII/ScheduleAndWork/SasView){.missing
-    .wiki} application directly - **Peter Parker: [DONE]{.wikiextras
-    .phrase .done}**
--   copy all model documentation to ReST files - **Steve King:
-    [DONE]{.wikiextras .phrase .done}**
--   copy all remaining documentation into ReST files (except for PDF
-    tutorial for now which will need rewriting) - **Steve King (lead)
-    and Paul Butler: [DONE]{.wikiextras .phrase .done}**
--   convert eqations from images to TeX - Peter Parker to do first then
-    **Paul Kienzle: [DONE]{.wikiextras .phrase .done}**
--   Split the models documentation --- wait to see how new model
-    structure works. - **[DONE]{.wikiextras .phrase .done}**
--   Integrate into GUI - **Paul Kienzle Plus all developers:
-    [DONE]{.wikiextras .phrase .done}**
--   For models make example/test data/output self generate from the
-    model itself. This will be a *forever* ongoing maintenance task.
-    However the initial restructuring and implementation is -
-    **[DONE]{.wikiextras .phrase .done}**
+-   Get Sphinx to properly build all the docstrings and produce user documentation pushed to website at every build - **Peter Parker: [DONE]{.wikiextras .phrase .done}**
+-   Clean up and add developer documentation to modules. This will be a *forever* ongoing maintenance task. However the initial restructuring and implementation is - **[DONE]{.wikiextras .phrase .done}**
+-   Get Sphinx to collect all RST documentation in various folders and create user documentation pushed to website on every build AND available in [SasView?](http://trac.sasview.org/wiki/CodeCampIII/ScheduleAndWork/SasView){.missing .wiki} application directly - **Peter Parker: [DONE]{.wikiextras .phrase .done}**
+-   copy all model documentation to ReST files - **Steve King: [DONE]{.wikiextras .phrase .done}**
+-   copy all remaining documentation into ReST files (except for PDF tutorial for now which will need rewriting) - **Steve King (lead) and Paul Butler: [DONE]{.wikiextras .phrase .done}**
+-   convert eqations from images to TeX - Peter Parker to do first then **Paul Kienzle: [DONE]{.wikiextras .phrase .done}**
+-   Split the models documentation --- wait to see how new model structure works. - **[DONE]{.wikiextras .phrase .done}**
+-   Integrate into GUI - **Paul Kienzle Plus all developers: [DONE]{.wikiextras .phrase .done}**
+-   For models make example/test data/output self generate from the model itself. This will be a *forever* ongoing maintenance task. However the initial restructuring and implementation is - **[DONE]{.wikiextras .phrase .done}**
 
 Developers {#Developers}
 ----------
