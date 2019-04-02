@@ -8,26 +8,26 @@ We need to replace the dated and monolithic (SasView 2.x) Tutorial [​(here)](h
 
 Several existing tickets relating to the provision of \'tutorials\' are now captured on this wiki page and the corresponding tickets closed:
 
--   <http://trac.sasview.org/ticket/387> - Need new tutorial documentation
--   <http://trac.sasview.org/ticket/516> - Add Pr Tutorial module
--   <http://trac.sasview.org/ticket/517> - Add Invariant Tutorial Module
--   <http://trac.sasview.org/ticket/518> - Add 1D model fitting tutorial
--   <http://trac.sasview.org/ticket/519> - Add 2D model fitting Tutorial
--   <http://trac.sasview.org/ticket/520> - Add constrained fit Tutorial
--   <http://trac.sasview.org/ticket/521> - Add simultaneous fitting tutorial
--   <http://trac.sasview.org/ticket/522> - Add Batch Fitting Tutorial
+-   [SasView/sasview\#521](SasView/sasview#521) - Need new tutorial documentation
+-   [SasView/sasview\#649](SasView/sasview#649) - Add Pr Tutorial module
+-   [SasView/sasview\#650](SasView/sasview#650) - Add Invariant Tutorial Module
+-   [SasView/sasview\#651](SasView/sasview#651) - Add 1D model fitting tutorial
+-   [SasView/sasview\#652](SasView/sasview#652) - Add 2D model fitting Tutorial
+-   [SasView/sasview\#653](SasView/sasview#653) - Add constrained fit Tutorial
+-   [SasView/sasview\#654](SasView/sasview#654) - Add simultaneous fitting tutorial
+-   [SasView/sasview\#655](SasView/sasview#655) - Add Batch Fitting Tutorial
 
 Some of the \'next generation\' material will require our SasView documentation build processes to produce PDF files. Tickets relevant to this are:
 
--   <http://trac.sasview.org/ticket/510> - Build PDF documentation along with HTML
--   <http://trac.sasview.org/ticket/927> - Add LibreOffice to Build Servers
--   <http://trac.sasview.org/ticket/934> - Slurp tutorial repo for tutorials
--   <http://trac.sasview.org/ticket/935> - Build new tutorials as PDF
+-   [SasView/sasview\#643](SasView/sasview#643) - Build PDF documentation along with HTML
+-   [SasView/sasview\#1009](SasView/sasview#1009) - Add LibreOffice to Build Servers
+-   [SasView/sasview\#1014](SasView/sasview#1014) - Slurp tutorial repo for tutorials
+-   [SasView/sasview\#1015](SasView/sasview#1015) - Build new tutorials as PDF
 
 Once LibreOffice is installed on the Build Servers it will also be straightforward to output the \'next generation\' material as HTML and eBook. Tickets relevant to this are:
 
--   <http://trac.sasview.org/ticket/936> - Build new tutorials as HTML
--   <http://trac.sasview.org/ticket/937> - Build new tutorials as eBook
+-   [SasView/sasview\#1016](SasView/sasview#1016) - Build new tutorials as HTML
+-   [SasView/sasview\#1017](SasView/sasview#1017) - Build new tutorials as eBook
 
 The issue of \'tutorials\' has previously been raised on this Wiki at:
 
