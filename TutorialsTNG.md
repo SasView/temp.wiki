@@ -8,7 +8,7 @@ We need to replace the dated and monolithic (SasView 2.x) Tutorial [​(here)](h
 
 Several existing tickets relating to the provision of \'tutorials\' are now captured on this wiki page and the corresponding tickets closed:
 
--   SasView/sasview#521 - Need new tutorial documentation
+-   [SasView/sasview#521](SasView/sasview#521) - Need new tutorial documentation
 -   SasView/sasview\#649 - Add Pr Tutorial module
 -   SasView/sasview\#650 - Add Invariant Tutorial Module
 -   SasView/sasview\#651 - Add 1D model fitting tutorial
