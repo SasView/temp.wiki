@@ -32,7 +32,7 @@ Once LibreOffice is installed on the Build Servers it will also be straightforwa
 The issue of \'tutorials\' has previously been raised on this Wiki at:
 
 -   <http://trac.sasview.org/wiki/Documentation%20Work%20Package> (first created Jan 2015)
--   <http://trac.sasview.org/wiki/Rework%20Proposal> (first created Mar 2016)
+-   [Rework Proposal](Rework%20Proposal) (first created Mar 2016)
 
 Wojciech has also made some suggestions regarding frameworks and infrastructure for new tutorial material in [​this document](https://github.com/SasView/documents/blob/master/Development/Tutorials/DAM-SasViewtutorial-040417-1545-114.pdf)
 
